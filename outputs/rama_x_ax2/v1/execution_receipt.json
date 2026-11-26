@@ -1,0 +1,20 @@
+{
+  "status": "BLOCKED_BY_EXACT_DATA_REQUIREMENTS",
+  "B2_trained": false,
+  "V1_trained": false,
+  "market_configurations_executed": 0,
+  "new_market_predictions": 0,
+  "out_of_sample_decisions": 0,
+  "B2_rank_IC": null,
+  "V1_rank_IC": null,
+  "paired_delta_IC": null,
+  "CI95": null,
+  "p_value": null,
+  "net_cost_evidence": null,
+  "recovered_content_rows": 12,
+  "recovered_content_not_used_to_fit": true,
+  "source_scoped_primary_blocker": "Noacceptedhistoricalavailability/versionbindingforprice/volumethroughcandidatecutoffs;requiredscopeunit/identity/actionevidencealsoincomplete",
+  "sectors_not_a_blocker": true,
+  "no_requirement_for_B49approval": true,
+  "no_strict_return_certification_upgrade": true
+}

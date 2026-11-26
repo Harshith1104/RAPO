@@ -1,0 +1,23 @@
+{
+  "symbol": "BAJAJ-AUTO",
+  "instrument_key": "NSE_EQ|INE917I01010",
+  "kind": "daily",
+  "part": 2,
+  "snapshot": 2,
+  "start": "2025-01-16",
+  "end": "2026-01-16",
+  "started_at": "2026-10-31T07:13:12.543663+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE917I01010/days/1/2026-01-16/2025-01-16",
+  "retrieved_at": "2026-10-31T07:13:12.766612+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/2d7dde06bfaf3071e4a826116b1e35ec5493ddb0eb745e4370747e50e816dfa8.json",
+  "sha256": "2d7dde06bfaf3071e4a826116b1e35ec5493ddb0eb745e4370747e50e816dfa8",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 249,
+  "earliest": "2025-01-16",
+  "latest": "2026-01-16",
+  "bytes": 16821
+}

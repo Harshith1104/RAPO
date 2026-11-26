@@ -1,0 +1,28 @@
+{
+  "python": {
+    "passed": 872,
+    "failed": 1,
+    "seconds": 146.05,
+    "new_cases": 30,
+    "known_failure": "pre-B0 .gitignore hash exception; secret ignore retained; no test weakened"
+  },
+  "frontend": {
+    "passed": 87,
+    "failed": 0,
+    "typescript": "PASSED",
+    "build": "PASSED_WITH_EXISTING_DEPENDENCY_WARNINGS"
+  },
+  "cpp": {
+    "release_passed": 5,
+    "failed": 0
+  },
+  "firefox": {
+    "rerun": false,
+    "reason": "No backend API, UI or serving code changed. Original B4.8 Firefox receipts preserved; no new browser verification claimed."
+  },
+  "scope": "New offline parsers and separate evidence projection only; no original matching, gates, models, APIs or UI changed",
+  "prior_intake_attempts": {
+    "source_verification": "First launch preceded inventory availability and failed before any request; later bounded run completed; both logs retained",
+    "inventory": "Initial checkpoint-path detection included old October19ZIP as new. Final inventory corrects to15 using old provenance record; originals unchanged."
+  }
+}

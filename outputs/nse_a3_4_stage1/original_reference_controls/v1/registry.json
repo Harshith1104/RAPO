@@ -1,0 +1,150 @@
+{
+  "schema_version": "stage1-reference-definition-v1",
+  "origin": "User-required original A3.3 raw-return reversal reference",
+  "formula": "rank of negative compounded adjusted return over 3 or 5 sessions",
+  "reason_for_separate_version": "initial matched controls summed arithmetic daily returns",
+  "horizons": [
+    1,
+    5
+  ],
+  "reversal_windows": [
+    3,
+    5
+  ],
+  "folds": [
+    2021,
+    2022,
+    2023
+  ],
+  "parameter_selection": "none",
+  "changes_primary_research": false,
+  "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY",
+  "completed_trial_count": 12,
+  "trials": [
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_3:h1:fold2021",
+      "fold": 2021,
+      "signal": "C_A33_compounded_reversal_3",
+      "horizon": 1,
+      "status": "COMPLETED",
+      "train_end": "2020-12-31",
+      "last_label_end": "2021-12-31",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_3:h1:fold2022",
+      "fold": 2022,
+      "signal": "C_A33_compounded_reversal_3",
+      "horizon": 1,
+      "status": "COMPLETED",
+      "train_end": "2021-12-31",
+      "last_label_end": "2022-12-30",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_3:h1:fold2023",
+      "fold": 2023,
+      "signal": "C_A33_compounded_reversal_3",
+      "horizon": 1,
+      "status": "COMPLETED",
+      "train_end": "2022-12-31",
+      "last_label_end": "2023-12-29",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_3:h5:fold2021",
+      "fold": 2021,
+      "signal": "C_A33_compounded_reversal_3",
+      "horizon": 5,
+      "status": "COMPLETED",
+      "train_end": "2020-12-31",
+      "last_label_end": "2021-12-31",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_3:h5:fold2022",
+      "fold": 2022,
+      "signal": "C_A33_compounded_reversal_3",
+      "horizon": 5,
+      "status": "COMPLETED",
+      "train_end": "2021-12-31",
+      "last_label_end": "2022-12-30",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_3:h5:fold2023",
+      "fold": 2023,
+      "signal": "C_A33_compounded_reversal_3",
+      "horizon": 5,
+      "status": "COMPLETED",
+      "train_end": "2022-12-31",
+      "last_label_end": "2023-12-29",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_5:h1:fold2021",
+      "fold": 2021,
+      "signal": "C_A33_compounded_reversal_5",
+      "horizon": 1,
+      "status": "COMPLETED",
+      "train_end": "2020-12-31",
+      "last_label_end": "2021-12-31",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_5:h1:fold2022",
+      "fold": 2022,
+      "signal": "C_A33_compounded_reversal_5",
+      "horizon": 1,
+      "status": "COMPLETED",
+      "train_end": "2021-12-31",
+      "last_label_end": "2022-12-30",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_5:h1:fold2023",
+      "fold": 2023,
+      "signal": "C_A33_compounded_reversal_5",
+      "horizon": 1,
+      "status": "COMPLETED",
+      "train_end": "2022-12-31",
+      "last_label_end": "2023-12-29",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_5:h5:fold2021",
+      "fold": 2021,
+      "signal": "C_A33_compounded_reversal_5",
+      "horizon": 5,
+      "status": "COMPLETED",
+      "train_end": "2020-12-31",
+      "last_label_end": "2021-12-31",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_5:h5:fold2022",
+      "fold": 2022,
+      "signal": "C_A33_compounded_reversal_5",
+      "horizon": 5,
+      "status": "COMPLETED",
+      "train_end": "2021-12-31",
+      "last_label_end": "2022-12-30",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    },
+    {
+      "trial_id": "original_reference:C_A33_compounded_reversal_5:h5:fold2023",
+      "fold": 2023,
+      "signal": "C_A33_compounded_reversal_5",
+      "horizon": 5,
+      "status": "COMPLETED",
+      "train_end": "2022-12-31",
+      "last_label_end": "2023-12-29",
+      "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+    }
+  ],
+  "initial_frozen_trials_preserved": 180,
+  "total_registered_fold_trials": 192,
+  "initial_pooled_tests": 60,
+  "expanded_multiplicity_tests": 64,
+  "total_paired_tests": 12
+}

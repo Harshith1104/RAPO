@@ -1,0 +1,11 @@
+{
+  "annual_only_report": "content_window_gap_assessment.csv",
+  "scope": "Annual files only; not all available local sources",
+  "additive_recovery": "special_session_all_series_source_content.csv",
+  "corrected_content_diagnostic": "content_liquidity_with_official_special_sessions_NOT_QUALIFICATION.csv",
+  "eight_missing_annual_sessions_recovered_from_existing_official_archives": true,
+  "covered_actual_sessions_2017_2023": 1733,
+  "unresolved": "Before2017 scope, complete preopen master/status, exact historical versions, action/unit chain and exit payoffs remain unqualified",
+  "qualification_gate_changed": false,
+  "qualified_dates": 0
+}

@@ -1,0 +1,14 @@
+{
+  "validated_at_utc": "2026-10-30T07:34:05.634789+00:00",
+  "protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "processing_hash": "a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed",
+  "protocol_file_sha256": "430ccc664e383f1ba3f932c6716b4556b493e28bf3be0067081c7abe190c3781",
+  "parent_protocol_hash": "fe26cb5dd0e3d52e735455ee6f02c99b758cc98a96ea4c6b6a7e624383e5e219",
+  "parent_processing_hash": "6c977cefd8d6651901eb795fbe0a0f26c11057457305f2b43faa4f213485b976",
+  "code_pin_count": 95,
+  "data_pin_count": 13,
+  "current_external_target": "ABSENT",
+  "candidate_changed": false,
+  "registration_executed": false,
+  "independent_acceptance_scope": "Exact candidate9 inactive processing only;proposed publishing invocation is separately reviewed administrative tooling,not genuine entrypoint acceptance"
+}

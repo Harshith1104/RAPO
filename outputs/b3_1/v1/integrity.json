@@ -1,0 +1,62 @@
+{
+  "schema_version": "B3_1_PRESERVATION_V1",
+  "original_protected": {
+    "total": 1260,
+    "unchanged": 1259,
+    "changed": [
+      ".gitignore"
+    ]
+  },
+  "pre_hotfix": {
+    "total": 243,
+    "unchanged": 228,
+    "changed": [
+      "paper_trading/b2_api.py",
+      "paper_trading/b2_provider.py",
+      "paper_trading/b3_provider.py",
+      "paper_trading/frontend/dist/assets/TradingChart-s26qHpK6.js",
+      "paper_trading/frontend/dist/assets/index-3qNWvwod.css",
+      "paper_trading/frontend/dist/assets/index-t7BqBZZK.js",
+      "paper_trading/frontend/dist/index.html",
+      "paper_trading/frontend/src/QuantTerminal.tsx",
+      "paper_trading/frontend/src/TradingChart.tsx",
+      "paper_trading/frontend/src/marketState.ts",
+      "paper_trading/frontend/src/midnight.css",
+      "paper_trading/frontend/src/ui/MarketViews.tsx",
+      "paper_trading/frontend/src/ui/OrderViews.tsx",
+      "paper_trading/frontend/src/ui/primitives.tsx",
+      "paper_trading/frontend/src/useMarketStream.ts"
+    ]
+  },
+  "authorized_source_changes": [
+    "paper_trading/b2_api.py",
+    "paper_trading/b2_provider.py",
+    "paper_trading/b3_provider.py",
+    "paper_trading/frontend/src/QuantTerminal.tsx",
+    "paper_trading/frontend/src/TradingChart.tsx",
+    "paper_trading/frontend/src/marketState.ts",
+    "paper_trading/frontend/src/midnight.css",
+    "paper_trading/frontend/src/ui/MarketViews.tsx",
+    "paper_trading/frontend/src/ui/OrderViews.tsx",
+    "paper_trading/frontend/src/ui/primitives.tsx",
+    "paper_trading/frontend/src/useMarketStream.ts"
+  ],
+  "rebuilt_frontend_outputs": [
+    "paper_trading/frontend/dist/assets/TradingChart-s26qHpK6.js",
+    "paper_trading/frontend/dist/assets/index-3qNWvwod.css",
+    "paper_trading/frontend/dist/assets/index-t7BqBZZK.js",
+    "paper_trading/frontend/dist/index.html"
+  ],
+  "unexpected_changes": [],
+  "previous_ui_archives": {
+    "total": 177,
+    "unchanged": 177,
+    "changed": []
+  },
+  "existing_tests_unchanged": true,
+  "env_metadata_identical": true,
+  "env_mode": "0o600",
+  "env_contents_not_opened_by_audit": true,
+  "env_ignore_rule_retained": true,
+  "strict_original_preservation_gate": "FAIL_KNOWN_PREEXISTING_GITIGNORE_MISMATCH"
+}

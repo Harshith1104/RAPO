@@ -1,0 +1,21 @@
+{
+  "python_passed": 80,
+  "python_failed": 0,
+  "new_operational_tests": 30,
+  "retained_bridge_tests": 50,
+  "frontend_passed": 103,
+  "browser_passed": 18,
+  "browser_failed": 0,
+  "typescript": "PASS",
+  "vite_build": "PASS",
+  "javascript_syntax": "PASS",
+  "positive_quotes": "SYNTHETIC_WIRE_FIXTURES_ONLY",
+  "real_provider_observations": 15,
+  "real_quote_eligible": 0,
+  "real_orders": 0,
+  "virtual_orders": 0,
+  "validation_credentials_loaded": false,
+  "actual_probe_secure_credentials_used": true,
+  "actual_account_mutation": false,
+  "validation_server_closed": true
+}

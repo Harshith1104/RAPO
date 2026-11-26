@@ -1,0 +1,160 @@
+{
+  "documents": [
+    {
+      "document": "terms.html",
+      "url": "https://www.nseindia.com/static/nse-terms-of-use",
+      "requested_at_utc": "2026-10-30T07:05:06.103019+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "disclaimer.html",
+      "url": "https://www.nseindia.com/static/nse-disclaimer",
+      "requested_at_utc": "2026-10-30T07:05:06.103561+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "research_initiatives.html",
+      "url": "https://www.nseindia.com/static/research/research-initiatives",
+      "requested_at_utc": "2026-10-30T07:05:06.103911+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "research_request_form.pdf",
+      "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20Seeking%20Request%20Form-20250319.pdf",
+      "requested_at_utc": "2026-10-30T07:05:26.327598+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "data_policy.html",
+      "url": "https://www.nseindia.com/static/market-data/nse-data-policy",
+      "requested_at_utc": "2026-10-30T07:05:26.328549+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "data_policy.pdf",
+      "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NSE_Data_Sharing%26Usage_Policy.pdf",
+      "requested_at_utc": "2026-10-30T07:05:26.332196+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "sebi_research_2024.pdf",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734693561713.pdf",
+      "requested_at_utc": "2026-10-30T07:05:46.584723+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "document": "research_catalogue.pdf",
+      "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+      "requested_at_utc": "2026-10-30T07:05:46.647132+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "reports_catalogue.html",
+      "url": "https://www.nseindia.com/all-reports",
+      "requested_at_utc": "2026-10-30T07:05:46.648811+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "master_specification.pdf",
+      "url": "https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf",
+      "requested_at_utc": "2026-10-30T07:06:06.808522+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "securities_catalogue.html",
+      "url": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "requested_at_utc": "2026-10-30T07:06:06.841847+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "actions_catalogue.html",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "requested_at_utc": "2026-10-30T07:06:06.909348+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "announcements_catalogue.html",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "requested_at_utc": "2026-10-30T07:06:27.016916+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "circulars_catalogue.html",
+      "url": "https://www.nseindia.com/resources/exchange-communication-circulars",
+      "requested_at_utc": "2026-10-30T07:06:27.037853+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "calendar_catalogue.html",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "requested_at_utc": "2026-10-30T07:06:27.071906+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "paid_master_catalogue.html",
+      "url": "https://www.nseindia.com/static/market-data/paid-master-data",
+      "requested_at_utc": "2026-10-30T07:06:47.214914+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "document": "paid_corporate_catalogue.html",
+      "url": "https://www.nseindia.com/static/market-data/corporate-data-subscription",
+      "requested_at_utc": "2026-10-30T07:06:47.220770+00:00",
+      "purpose": "ONE_OFF_REVIEW_DOCUMENTATION_ONLY",
+      "attempts": 1,
+      "retrieval": "UNAVAILABLE_NO_RETRY_NO_BYPASS",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ],
+  "retrieval_date_is_not_publication_date": true,
+  "market_payload_requests": 0,
+  "external_submissions": 0
+}

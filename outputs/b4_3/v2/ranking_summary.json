@@ -1,0 +1,122 @@
+[
+  {
+    "model": "momentum",
+    "dates": 544,
+    "mean_ic": -0.06470858613942232,
+    "median_ic": -0.04582111436950147,
+    "ic_variance": 0.048105748086759915,
+    "positive_ic_fraction": 0.40625,
+    "nonoverlap_dates": 26,
+    "nonoverlap_ic": -0.033230915831708736,
+    "top_bottom_complete_dates": 90,
+    "interval": {
+      "n": 544,
+      "mean": -0.06470858613942232,
+      "low": -0.11588414870252439,
+      "high": -0.008027631828062263,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 544,
+      "mean": -0.06470858613942232,
+      "se": 0.02791295558295567,
+      "p_value": 0.020436950683788258
+    }
+  },
+  {
+    "model": "reversal",
+    "dates": 544,
+    "mean_ic": 0.00927322205020438,
+    "median_ic": 0.006016042780748663,
+    "ic_variance": 0.05769553253944318,
+    "positive_ic_fraction": 0.5073529411764706,
+    "nonoverlap_dates": 26,
+    "nonoverlap_ic": -0.000137287622412048,
+    "top_bottom_complete_dates": 89,
+    "interval": {
+      "n": 544,
+      "mean": 0.00927322205020438,
+      "low": -0.029674819920753187,
+      "high": 0.04581348307291212,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 544,
+      "mean": 0.00927322205020438,
+      "se": 0.019211448582927296,
+      "p_value": 0.6293140928304501
+    }
+  },
+  {
+    "model": "ridge",
+    "dates": 544,
+    "mean_ic": 0.0495663359691228,
+    "median_ic": 0.06785874943769679,
+    "ic_variance": 0.05026353003770969,
+    "positive_ic_fraction": 0.59375,
+    "nonoverlap_dates": 26,
+    "nonoverlap_ic": 0.027359464160325753,
+    "top_bottom_complete_dates": 109,
+    "interval": {
+      "n": 544,
+      "mean": 0.0495663359691228,
+      "low": -0.007429967566449349,
+      "high": 0.1076147274464828,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 544,
+      "mean": 0.0495663359691228,
+      "se": 0.0281107667843582,
+      "p_value": 0.0778581756399357
+    }
+  },
+  {
+    "model": "volmom",
+    "dates": 544,
+    "mean_ic": -0.07725415142970882,
+    "median_ic": -0.0897016016437923,
+    "ic_variance": 0.05005555824566637,
+    "positive_ic_fraction": 0.3547794117647059,
+    "nonoverlap_dates": 26,
+    "nonoverlap_ic": -0.06336889700345097,
+    "top_bottom_complete_dates": 102,
+    "interval": {
+      "n": 544,
+      "mean": -0.07725415142970882,
+      "low": -0.13549888037632826,
+      "high": -0.02080663855396041,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 544,
+      "mean": -0.07725415142970882,
+      "se": 0.02763511473535777,
+      "p_value": 0.005181841010852379
+    }
+  },
+  {
+    "model": "xgb",
+    "dates": 544,
+    "mean_ic": 0.0157487456627259,
+    "median_ic": 0.021364505060157232,
+    "ic_variance": 0.043246791267432326,
+    "positive_ic_fraction": 0.5459558823529411,
+    "nonoverlap_dates": 26,
+    "nonoverlap_ic": 0.010376906102875212,
+    "top_bottom_complete_dates": 106,
+    "interval": {
+      "n": 544,
+      "mean": 0.0157487456627259,
+      "low": -0.03954371221174429,
+      "high": 0.07310344414101573,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 544,
+      "mean": 0.0157487456627259,
+      "se": 0.02842981785523671,
+      "p_value": 0.579611907959078
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "schema_version": "bounded-recovery-requests-v1",
+  "requests": [],
+  "status": "NO_NEW_MARKET_DOWNLOAD_AUTHORIZED_BY_COMPLETED_RIGHTS_REVIEW",
+  "pending_pilot": {
+    "provider": "TejHQ",
+    "symbols": [
+      "RELIANCE",
+      "HDFCBANK",
+      "TCS"
+    ],
+    "dates": [
+      "2023-06-14",
+      "2023-06-15",
+      "2023-06-16"
+    ],
+    "reason": "only after written rights review and documented filtered transfer; annual 2023 Parquet contains far more symbols/dates than the authorized pilot"
+  }
+}

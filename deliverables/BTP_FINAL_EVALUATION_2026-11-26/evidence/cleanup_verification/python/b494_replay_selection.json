@@ -1,0 +1,11 @@
+{
+  "selected": [
+    "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_candidate9_b494_replay.py::test_F01_final_source_review_cannot_predate_the_source_session",
+    "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_candidate9_b494_replay.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+    "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_candidate9_b494_replay.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+    "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_candidate9_b494_replay.py::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+    "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_candidate9_b494_replay.py::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome"
+  ],
+  "fixture_corrections": [],
+  "historical_assertions_outside_release": []
+}

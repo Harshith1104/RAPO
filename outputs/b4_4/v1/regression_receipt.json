@@ -1,0 +1,82 @@
+[
+  {
+    "log": "defect_before.log",
+    "exit_code": 1,
+    "sha256": "7070e79dac66aa3cf31371e5856021b481d7ada61450383a9ff8c4c8f663d50b",
+    "command": [
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+      "-c",
+      "import pytest;import research.forensic_b44.governance as g;g.corrected_counts=lambda d,c:{m:len(c) for m in d.model.unique()};raise SystemExit(pytest.main(['research/forensic_b44/tests/test_audit.py::test_reporting_denominator_regression','-q']))"
+    ]
+  },
+  {
+    "log": "defect_after.log",
+    "exit_code": 0,
+    "sha256": "04478de98b6df1d9e097c0beff49c2fa4a99b3930a1f0d934abb2c8c77958d62",
+    "command": [
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+      "-m",
+      "pytest",
+      "research/forensic_b44/tests",
+      "-q"
+    ]
+  },
+  {
+    "log": "python_tests.log",
+    "exit_code": 1,
+    "sha256": "0da2d17105f9a7cdb40a01fa9a19a410cd8c51ca93e9cd00041f9be08c7d34ca",
+    "command": [
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+      "-m",
+      "pytest",
+      "tests",
+      "research",
+      "paper_trading/tests",
+      "-q"
+    ]
+  },
+  {
+    "log": "frontend_tests.log",
+    "exit_code": 0,
+    "sha256": "0da480ccdf4637dfae7659643805bab2f750ce7ae405c4539a1a387105308c73",
+    "command": [
+      "npm",
+      "--prefix",
+      "paper_trading/frontend",
+      "test"
+    ]
+  },
+  {
+    "log": "frontend_build.log",
+    "exit_code": 0,
+    "sha256": "51543321ab445f420954606f49675013433af1386840d3227f2a1430019665a8",
+    "command": [
+      "npm",
+      "--prefix",
+      "paper_trading/frontend",
+      "run",
+      "build"
+    ]
+  },
+  {
+    "log": "cpp_release.log",
+    "exit_code": 0,
+    "sha256": "1c9ebf71b14bcbc5cffb9cad8f02b49499e3a5613ff739db42a65aa4028569b6",
+    "command": [
+      "ctest",
+      "--test-dir",
+      "hft_engine/build-release",
+      "--output-on-failure"
+    ]
+  },
+  {
+    "log": "browser.log",
+    "exit_code": 0,
+    "sha256": "84b81f2b15bb7543c0e8d34aefd03efefad11f5c9b54b93ccc8170621e64533a",
+    "command": [
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+      "-c",
+      "code='\"\"\"B4.3 real Firefox acceptance; isolated synthetic account, no provider secrets.\"\"\"\\nimport base64,json,time,subprocess,sys\\nimport httpx\\nfrom .b2_browser import Browser\\nfrom .verify_b3_1_browser import trade\\nfrom .verify_b2_5_visual import theme\\nfrom .b3_config import ROOT\\nfrom .engine import fee\\n\\ndef main():\\n    out=ROOT/\\'outputs/b4_4/v1/browser-v1\\';out.mkdir(exist_ok=False)\\n    db=ROOT/\\'paper_trading/runtime/forensic-acceptance-v1.sqlite3\\'\\n    if db.exists():raise RuntimeError(\\'Never reuse existing ledgers\\')\\n    client=httpx.Client(base_url=\\'http://127.0.0.1:8010/api\\',timeout=10)\\n    code=\"from paper_trading.rama_rank_api import create_app;from paper_trading.b3_config import Settings;import uvicorn;uvicorn.run(create_app(\"+repr(str(db))+\",provider_settings=Settings()),host=\\'127.0.0.1\\',port=8010,proxy_headers=False)\"\\n    checks=[]\\n    with (out/\\'backend.log\\').open(\\'x\\') as log:\\n        backend=subprocess.Popen([sys.executable,\\'-c\\',code],cwd=ROOT,stdout=log,stderr=log)\\n        try:\\n            for _ in range(200):\\n                try:\\n                    if client.get(\\'/v1/health\\').status_code==200:break\\n                except httpx.HTTPError:pass\\n                time.sleep(.1)\\n            assert client.get(\\'/v1/research/rama-rank\\').status_code==200\\n            assert client.post(\\'/v1/research/rama-rank\\',json={}).status_code in (403,405)\\n            allowed=client.options(\\'/v1/research/rama-rank\\',headers={\\'Origin\\':\\'http://localhost:5174\\',\\'Access-Control-Request-Method\\':\\'GET\\'})\\n            denied=client.options(\\'/v1/research/rama-rank\\',headers={\\'Origin\\':\\'https://untrusted.invalid\\',\\'Access-Control-Request-Method\\':\\'GET\\'})\\n            # CORS origins are the existing app\\'s policy; Vite uses same-origin proxy.\\n            assert \\'access-control-allow-origin\\' not in denied.headers\\n            with Browser(out) as b:\\n                b.goto(\\'/strategy\\');b.text(\\'RAMA-Rank: ranking, not a promise.\\');b.text(\\'544 / 26\\')\\n                b.text(\\'RAMA-Rank forward state: INACTIVE\\');b.text(\\'Net returns, costs, Sharpe and CAGR: not estimable.\\')\\n                theme(b,True)\\n                node=\"document.querySelector(\\'.rank-research\\')\"\\n                def shot(name):\\n                    b.js(node+\".scrollIntoView({block:\\'start\\'})\")\\n                    (out/name).write_bytes(base64.b64decode(b.cmd(\\'browsingContext.captureScreenshot\\',dict(context=b.context,origin=\\'viewport\\'))[\\'data\\']))\\n                shot(\\'research_dark.png\\')\\n                b.click(b.button(\\'Ridge rankings\\'))\\n                b.wait(\"document.querySelector(\\'.rank-research th:nth-child(4)\\').getAttribute(\\'aria-sort\\')===\\'descending\\'\")\\n                prior=b.js(\"document.querySelector(\\'.rank-controls select\\').value\")\\n                b.click(b.button(\\'Previous research date\\'))\\n                b.wait(\"document.querySelector(\\'.rank-controls select\\').value!==\"+json.dumps(prior))\\n                checks.append(\\'Real Firefox GET evidence, historical date selection and ranking control via trusted pointer/keyboard\\')\\n                for width in (390,768,1440):\\n                    b.viewport(width,900);shot(\\'research_\\'+str(width)+\\'.png\\')\\n                    assert b.js(\\'document.documentElement.scrollWidth<=innerWidth\\')\\n                theme(b,False);shot(\\'research_light.png\\');theme(b,True)\\n                assert client.get(\\'/v2/activity\\').json()[\\'orders\\']==[]\\n                checks.append(\\'Responsive dark/light research and no allocation-to-order mutation\\')\\n                b.viewport(1500,1050);b.goto(\\'/stocks/WIPRO\\');b.text(\\'SYNTHETIC STREAM\\');b.wait(\"!!document.querySelector(\\'.q-price\\')?.dataset.quoteId\")\\n                b.click(b.button(\\'Initialize virtual account\\'));b.text(\\'Synthetic virtual account initialized.\\')\\n                initial=client.get(\\'/v2/account\\').json()[\\'cash_paise\\']\\n                trade(b,\\'WIPRO\\',\\'BUY\\',5,authorized=False);trade(b,\\'WIPRO\\',\\'SELL\\',2,authorized=False)\\n                account=client.get(\\'/v2/account\\').json();activity=client.get(\\'/v2/activity\\').json()\\n                expected=initial\\n                for order in reversed(activity[\\'orders\\']):\\n                    amount=order[\\'quantity\\']*order[\\'price_paise\\'];assert order[\\'fee_paise\\']==fee(amount,10)\\n                    expected+=(-amount if order[\\'side\\']==\\'BUY\\' else amount)-order[\\'fee_paise\\']\\n                assert account[\\'cash_paise\\']==expected and account[\\'positions\\'][0][\\'quantity\\']==3 and account[\\'reserved_paise\\']==0\\n                for tx in {j[\\'transaction_id\\'] for j in activity[\\'journal\\']}:assert sum(j[\\'amount_paise\\'] for j in activity[\\'journal\\'] if j[\\'transaction_id\\']==tx)==0\\n                b.viewport(390,844);trade(b,\\'WIPRO\\',\\'SELL\\',1,mobile=True,authorized=False)\\n                assert client.get(\\'/v2/account\\').json()[\\'positions\\'][0][\\'quantity\\']==2\\n                assert not client.get(\\'/v2/account?mode=AUTHORIZED_LIVE\\').json()[\\'initialized\\']\\n                checks.append(\\'Browser BUY5/SELL2/mobile SELL1; exact paise/fees, balanced journal, holdings and authorized-account isolation\\')\\n                backend.terminate();backend.wait(timeout=15)\\n                until=time.monotonic()+31\\n                while time.monotonic()<until:b.js(\\'document.readyState\\');time.sleep(.25)\\n                b.click(\"document.querySelector(\\'.mq-trade-dock .q-primary\\')\");b.text(\\'Virtual trading ticket\\')\\n                assert b.js(b.button(\\'Review BUY\\')+\\'.disabled\\')\\n                checks.append(\\'Expired/disconnected quotes still block browser order review\\')\\n                errors=[e for e in b.events if e.get(\\'method\\')==\\'log.entryAdded\\' and e.get(\\'params\\',{}).get(\\'level\\')==\\'error\\']\\n                (out/\\'acceptance.json\\').write_text(json.dumps(dict(checks=checks,source=\\'DEMO_SYNTHETIC for trade regression only\\',broker_orders=False,\\n                    initial_cash_paise=initial,cash_after_desktop=account[\\'cash_paise\\'],intentional_disconnect=True,console_error_events=len(errors),\\n                    cors_untrusted_blocked=True,cors_local_5174_allowed=\\'access-control-allow-origin\\' in allowed.headers),indent=2))\\n                print(\\'PASS\\',checks,flush=True)\\n        finally:\\n            if backend.poll() is None:backend.terminate();backend.wait(timeout=15)\\n            client.close()\\n\\nif __name__==\\'__main__\\':main()\\n';exec(compile(code,'paper_trading/verify_rank_browser.py','exec'),{'__name__':'__main__','__package__':'paper_trading'})"
+    ]
+  }
+]

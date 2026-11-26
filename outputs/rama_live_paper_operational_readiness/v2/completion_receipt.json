@@ -1,0 +1,17 @@
+{
+  "sealed_at": "2026-11-01T13:45:33.771444+00:00",
+  "sha256": {
+    "outputs/rama_live_paper_operational_readiness/v2/account_snapshot.json": "b4b7adaa331cd432d648714eb43abc0684f15f0636f0fd3f884c7b1079e457bd",
+    "outputs/rama_live_paper_operational_readiness/v2/run.log": "fc5ccb2e0d4767b398cbc99b9c417473e159fe2c5c290c4a418435c3ec36ab7e",
+    "outputs/rama_live_paper_operational_readiness/v2/tests.xml": "28947791e68147582b18f52a3e9017f4fd5788217eddc627e4f9cd894672683c",
+    "outputs/rama_live_paper_operational_readiness/v2/provider_session_receipt.json": "32c79dd7ad37a57474b0f5e7b2232529d0fffd14ab2bd9d56a61dfd70c6aa064",
+    "outputs/rama_live_paper_operational_readiness/v2/FINAL_VERIFICATION_REPORT.md": "c5348275b2c184428744152fc354e6c7574fe2275948a001d286bcfb87e8934e",
+    "outputs/rama_live_paper_operational_readiness/v2/entry_preservation.json": "829d17b0b74d9744ba513c476b5e432bb96467f71f388ea267b1a95c5db56372",
+    "outputs/rama_live_paper_operational_readiness/v2/preview_verdicts.json": "c265653f4e7491adf2f780d5ad3bb5bb8a6579c5034126233bc59939fce4c120",
+    "outputs/rama_live_paper_operational_readiness/v2/tests.log": "51136bfd565cc8383e4c2746fdca59f00ecf1016ba7e5e41294d847aa0e69531",
+    "outputs/rama_live_paper_operational_readiness/v2/preservation_receipt.json": "99ee5427a19cbb8e0c6d32fe72451a23ca1e415551408a6e24a636f6c93de280",
+    "research/rama_live_paper_operational_readiness/v2/verify_session.py": "5816ece1f1e3a32c39363f67048e1880b3687058a14230e78f73dfc9df7030b1",
+    "research/rama_live_paper_operational_readiness/v2/test_session.py": "0f2212d6cfdaab731ba94d5eb00282b3c5d438961a019a214bc4fe28c7983df9"
+  },
+  "execution_authority": "DISABLED"
+}

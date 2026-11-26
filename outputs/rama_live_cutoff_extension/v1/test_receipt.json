@@ -1,0 +1,27 @@
+{
+  "new_tests": {
+    "tests": 26,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "retained_history_and_shadow_regressions": {
+    "tests": 94,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "total_passed": 120,
+  "total_failed": 0,
+  "official_source_browser": "Actual normal Firefox, date selectors and download clicks;3 source files retained",
+  "replay": "Exact feature hash, CSV/JSON feature values and all15 saved Ridge scores verified with no new signal call",
+  "all15_single_name_failures_block": true,
+  "positive_current_inference_calls": 1,
+  "subsequent_replay_calls_are_not_new_predictions": true,
+  "real_or_virtual_orders": 0,
+  "new_fits": 0,
+  "no_frontend_or_CPP_changes_or_rebuilds": true,
+  "prior_full_repository_legacy_gitignore_failure_not_retested_or_repaired": true,
+  "repeated_test_runs_not_pooled": true,
+  "development_collection_error_retained": true
+}

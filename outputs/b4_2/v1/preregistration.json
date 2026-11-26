@@ -1,0 +1,86 @@
+{
+  "config": {
+    "version": "RAMA_X_V1",
+    "primary": "H1: conventional-risk-residualized HMM persistence hazard predicts residual-expert error and justifies training-calibrated shrinkage",
+    "hypotheses": [
+      "H1 transition hazard",
+      "H2 posterior entropy",
+      "H3 state-conditional residual experts"
+    ],
+    "global_novelty_claim": false,
+    "seed": 42,
+    "development_end": "2023-12-31",
+    "evaluation_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "fit_policy": "HMM fit through y-2; coefficients calibrated in y-1; predictions scored in y. No parameter refit on evaluation labels.",
+    "hmm_states_primary": 2,
+    "hmm_iterations": 300,
+    "minimum_hmm_rows": 500,
+    "minimum_beta_rows": 50,
+    "minimum_history_rows": 126,
+    "beta_window": 126,
+    "momentum_window": 63,
+    "momentum_skip": 5,
+    "reversal_window": 3,
+    "information_delay_sessions": 1,
+    "label_offset_from_information": 2,
+    "ridge_grid_training_only": [
+      10.0,
+      1000.0
+    ],
+    "ridge_selection": "first half calibration year to second half; purge last two information rows; one selected penalty reused across matched controls per fold",
+    "alpha_shrinkage": 0.1,
+    "max_alpha_daily": 0.005,
+    "primary_family": [
+      "X2_error_vs_B4",
+      "X3_error_vs_B4",
+      "X5_error_vs_B5"
+    ],
+    "promotion": "Mean paired MSE improvement with Holm p<0.05 over the three hypotheses; positive improvement in all three years; must beat conventional-risk control B5. No trading promotion without executable data/cost evidence.",
+    "configurations": {
+      "B0": "equal weight",
+      "B1": "capped minimum variance",
+      "B2": "residual momentum proportional weights",
+      "B3": "residual reversal proportional weights",
+      "B4": "fixed expert ridge + robust MVO",
+      "B5": "conventional risk error shrinkage + MVO",
+      "X1": "state risk adaptation only + MVO",
+      "X2": "H1 hazard error shrinkage + MVO",
+      "X3": "H2 entropy error shrinkage + MVO",
+      "X4": "primary combined shrinkage and uncertainty + MVO",
+      "X5": "H3 state expert interactions + MVO",
+      "B6": "same B4 forecast without MVO",
+      "B7": "same B4 MVO without target-turnover penalty"
+    },
+    "sensitivity_budget": [
+      "three-state X4",
+      "one additional information-session delay",
+      "strict complete-window residual features"
+    ],
+    "total_configuration_limit": 16,
+    "allocation_stride": 21,
+    "equity_budget": 0.9,
+    "max_weight": 0.1,
+    "max_turnover": 0.2,
+    "turnover_penalty_daily": 0.0001,
+    "cost_scenarios": [
+      "zero diagnostic",
+      "base pending qualified price/effective-date charges",
+      "high pending qualified price/effective-date charges"
+    ],
+    "execution": "P&L remains blocked if no defensible price/action panel; complete predictive/risk and numerical allocation tests regardless.",
+    "forward": "INACTIVE unless preregistered evidence criteria and current completed-bar/identity requirements pass; no automatic orders"
+  },
+  "frozen_at": "2026-10-23T10:25:51.150988+00:00",
+  "code_sha256": {
+    "research/rama_x/__init__.py": "a0989333cc18f088020ccb0917bab0e963ba55be81f8a4da14c928637701965b",
+    "research/rama_x/data.py": "7a849e08b0ec2a55b29ad80f2607d4234aafff810fd95aa22a9131a422161830",
+    "research/rama_x/model.py": "2ec3734b4b3e7f69b37e703399d33ea75bb199628d197fbe5d815fc65c9c3797",
+    "research/rama_x/run.py": "cd948a247d89754d3c9aeb4c10b4a33f624034df7a67a8a5d7e18ae8c0e199d2"
+  },
+  "hypothesis_sha256": "dcfd717b493fb5354547b6ed37bfb88f925a9134e231871586f2fed46763a726",
+  "data_sha256": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29"
+}

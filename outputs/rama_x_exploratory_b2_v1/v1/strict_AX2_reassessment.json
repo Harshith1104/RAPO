@@ -1,0 +1,16 @@
+{
+  "recorded_at_utc": "2026-10-30T03:57:05.031590+00:00",
+  "frozen_core_sha256": "98eb9e1b97de2113310ba703ce2bbae4d56d53a9335b48105289a3d80f6ec640",
+  "frozen_specification_sha256": "6ae0a1266ca06d0355424934bdc2cc6d9f4647323ff0bef8417a6fcbc89b449c",
+  "checked_historical_slots": 27728,
+  "qualified_slots": 0,
+  "market_fits": 0,
+  "improved_evidence": "Eight currently authenticated NSE archive payloads; dated identity/split notices and2025 HDFCBANK bonus confirmed",
+  "remaining_blockers": [
+    "Historical original-version/revision availability",
+    "Complete action/correction scope",
+    "Complete dated identity/unit continuity scope",
+    "Historical completion/availability support"
+  ],
+  "exploratory_assumptions_not_substituted": true
+}

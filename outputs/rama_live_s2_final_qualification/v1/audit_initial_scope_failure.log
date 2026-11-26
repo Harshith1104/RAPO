@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_s2_final_qualification/v1/audit.py", line 168, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_s2_final_qualification/v1/audit.py", line 20, in main
+    raise ValueError('OFFICIAL_QUERY_ORIGIN_OR_SCOPE_INVALID')
+ValueError: OFFICIAL_QUERY_ORIGIN_OR_SCOPE_INVALID

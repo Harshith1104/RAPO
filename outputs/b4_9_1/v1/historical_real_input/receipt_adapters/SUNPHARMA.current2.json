@@ -1,0 +1,14 @@
+{
+  "namespace": "REAL_OBSERVATION",
+  "source_url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE044A01036/days/1/2026-10-23/2026-10-13",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE044A01036",
+  "retrieved_at": "2026-10-24T08:08:21.934853+00:00",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/v1/private/c27f9148b0a41393fb947266098f70e6557e1d8acbf781e78ad425a4eb3bc7ff.json",
+  "payload_sha256": "c27f9148b0a41393fb947266098f70e6557e1d8acbf781e78ad425a4eb3bc7ff",
+  "original_receipt": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/v1/requests/SUNPHARMA.daily.2.json",
+    "sha256": "8695533cdd563d8a21bc79116b47500f0db6e39059f430586fa40c703d1ad8ae"
+  },
+  "adaptation": "Schema wrapper only;original source bytes/timestamps unchanged"
+}

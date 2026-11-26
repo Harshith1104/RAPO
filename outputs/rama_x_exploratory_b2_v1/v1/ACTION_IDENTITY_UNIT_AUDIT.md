@@ -1,0 +1,18 @@
+# Action, identity and unit audit
+
+`event_unit_mapping.csv` preserves 150 positive retrospective action facts, effective dates, raw subjects, original action ISIN, contemporaneous quote ISIN, source hashes and documented factors. **63** action identifiers disagree with quote identifiers. They are retained and never used as dated security masters. No absence/completeness claim is inferred from this partial feed.
+
+| Security | Ex-date | Raw identity changes on | Old → new ISIN | Documented share factor |
+|---|---|---|---|---:|
+| BRITANNIA |2018-11-29|2018-11-30|INE216 A01022 → INE216 A01030|2|
+| HDFCBANK |2019-09-19|2019-09-20|INE040 A01026 → INE040 A01034|2|
+| EICHERMOT |2020-08-24|2020-08-25|INE066 A01013 → INE066 A01021|10|
+| TATASTEEL |2022-07-28|2022-07-29|INE081 A01012 → INE081 A01020|10|
+
+[NSE BRITANNIA clearing notice](https://nsearchives.nseindia.com/content/circulars/CMPT39438.pdf) supports its split, ex/record dates and old code; new code is observed in raw rows. [NSE HDFCBANK clearing notice](https://nsearchives.nseindia.com/content/circulars/CMPT42091.pdf) supports its split; [dated MSE identity notice](https://www.msei.in/SX-Content/Circulars/2019/September/Circular-8106.pdf) names both codes. EICHERMOT is supported by [NSE Clearing](https://archives.nseindia.com/content/circulars/CMPT45406.pdf) and the [dated MSE identity notice](https://www.msei.in/SX-Content/Circulars/2020/August/Circular-9380.pdf). [NSE TATASTEEL listing notice](https://archives.nseindia.com/content/circulars/CML53019.pdf) specifies the new code,10-to-1 split and ex-date applicability. All these PDFs were freshly retrieved and hashed; note that raw identity can change later than trading units. JSWSTEEL's fifth observed split/identity boundary is also excluded.
+
+Known equity bonus rows include ICICIBANK1:10, LT1:2 and INFY1:1. Their dated positive source records supply diagnostic multipliers 1.1,1.5 and 2, which are **never applied**. Rights, buybacks, structural arrangements and ambiguous material events receive conservative boundary exclusion. The two Britannia 'bonus' rows refer to debenture distributions and never create an equity share multiplier. Ordinary dividends remain raw **price returns**, excluding cash reinvestment; the frozen all-actions sensitivity removes them. No adjusted total-return series is manufactured.
+
+The six HDFCBANK provider volumes are exactly 2 x official quantity, while prices are approximately half. The issuer's [2025-08-28 allotment notice](https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/about-us/stakeholders-information/disclosures/other-stock-exchange-disclosure/18/28aug2025-se-disclosure-allotment.pdf) independently confirms a 1:1 equity bonus with record date 2025-08-27. The dated action is verified in a freshly downloaded issuer PDF (`hdfcbank_bonus_verification.json`); the old issuer URL timed out. A later bonus adjustment is compatible with the numerical discrepancies. **The provider's adjustment policy/causal attribution remains unproved**, and no inverse correction is inferred. That 2025 event is outside the panel and never used in features or rescaling.
+
+For primary returns, an effective structural event, reported ISIN change, >30% daily raw move or >.011 predecessor-close mismatch invalidates that interval and the following interval. Volume requires 21 actual compatible positive-integer slots; unit boundaries reset the full span. No event affects a feature before its effective date; retrospective exclusion is disclosed quality screening, not proof of historical announcement knowledge. No factor is concatenated across any incompatible unit boundary. Unknown full action/correction scope remains a strict AX2 blocker.

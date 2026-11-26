@@ -1,0 +1,9 @@
+{
+  "scope": "Saved sources first; one repeated action-range query, first and last pages and one export; no full pagination crawl, no candles/provider/master requests; existing HDFCBANK issuer/NSE evidence reused",
+  "max_action_queries": 1,
+  "max_export_downloads": 1,
+  "max_observed_pages": 2,
+  "normal_browser": true,
+  "credentials_read": false,
+  "website_rebuild": false
+}

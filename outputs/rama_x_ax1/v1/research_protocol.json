@@ -1,0 +1,329 @@
+{
+  "schema_version": "AX1_RESEARCH_SPEC_V1",
+  "created_at": "2026-10-27T07:54:57.128000+00:00",
+  "scope": "ISOLATED_EXPLORATORY_PREDICTIVE_RESEARCH_NO_PROSPECTIVE_RECORDS_NO_ORDERS",
+  "input_audit_sha256": "7eafda9784c73ceef60c6d34360c103781912c06eb2ef794ab41c70aa26a8670",
+  "input_receipt_sha256": "5b0a1c0d75404472b4210cedab1869a2c36b68e3d9454658eb03126f82757b18",
+  "original_40": [
+    {
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021"
+    },
+    {
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "isin": "INE742F01042",
+      "instrument_key": "NSE_EQ|INE742F01042"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "isin": "INE437A01024",
+      "instrument_key": "NSE_EQ|INE437A01024"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "instrument_key": "NSE_EQ|INE021A01026"
+    },
+    {
+      "symbol": "AXISBANK",
+      "isin": "INE238A01034",
+      "instrument_key": "NSE_EQ|INE238A01034"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "instrument_key": "NSE_EQ|INE917I01010"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "isin": "INE918I01026",
+      "instrument_key": "NSE_EQ|INE918I01026"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "isin": "INE296A01032",
+      "instrument_key": "NSE_EQ|INE296A01032"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "isin": "INE397D01024",
+      "instrument_key": "NSE_EQ|INE397D01024"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "instrument_key": "NSE_EQ|INE216A01030"
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "instrument_key": "NSE_EQ|INE059A01026"
+    },
+    {
+      "symbol": "COALINDIA",
+      "isin": "INE522F01014",
+      "instrument_key": "NSE_EQ|INE522F01014"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "instrument_key": "NSE_EQ|INE361B01024"
+    },
+    {
+      "symbol": "DRREDDY",
+      "isin": "INE089A01031",
+      "instrument_key": "NSE_EQ|INE089A01031"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "instrument_key": "NSE_EQ|INE066A01021"
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "instrument_key": "NSE_EQ|INE047A01021"
+    },
+    {
+      "symbol": "HCLTECH",
+      "isin": "INE860A01027",
+      "instrument_key": "NSE_EQ|INE860A01027"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034"
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "instrument_key": "NSE_EQ|INE038A01020"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "isin": "INE030A01027",
+      "instrument_key": "NSE_EQ|INE030A01027"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "instrument_key": "NSE_EQ|INE095A01012"
+    },
+    {
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "instrument_key": "NSE_EQ|INE154A01025"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "instrument_key": "NSE_EQ|INE019A01038"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "isin": "INE237A01036",
+      "instrument_key": "NSE_EQ|INE237A01036"
+    },
+    {
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "instrument_key": "NSE_EQ|INE018A01030"
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "instrument_key": "NSE_EQ|INE585B01010"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "isin": "INE239A01024",
+      "instrument_key": "NSE_EQ|INE239A01024"
+    },
+    {
+      "symbol": "NTPC",
+      "isin": "INE733E01010",
+      "instrument_key": "NSE_EQ|INE733E01010"
+    },
+    {
+      "symbol": "ONGC",
+      "isin": "INE213A01029",
+      "instrument_key": "NSE_EQ|INE213A01029"
+    },
+    {
+      "symbol": "POWERGRID",
+      "isin": "INE752E01010",
+      "instrument_key": "NSE_EQ|INE752E01010"
+    },
+    {
+      "symbol": "RELIANCE",
+      "isin": "INE002A01018",
+      "instrument_key": "NSE_EQ|INE002A01018"
+    },
+    {
+      "symbol": "SBIN",
+      "isin": "INE062A01020",
+      "instrument_key": "NSE_EQ|INE062A01020"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "isin": "INE044A01036",
+      "instrument_key": "NSE_EQ|INE044A01036"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "isin": "INE081A01020",
+      "instrument_key": "NSE_EQ|INE081A01020"
+    },
+    {
+      "symbol": "TCS",
+      "isin": "INE467B01029",
+      "instrument_key": "NSE_EQ|INE467B01029"
+    },
+    {
+      "symbol": "TECHM",
+      "isin": "INE669C01036",
+      "instrument_key": "NSE_EQ|INE669C01036"
+    },
+    {
+      "symbol": "TITAN",
+      "isin": "INE280A01028",
+      "instrument_key": "NSE_EQ|INE280A01028"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "isin": "INE481G01011",
+      "instrument_key": "NSE_EQ|INE481G01011"
+    },
+    {
+      "symbol": "WIPRO",
+      "isin": "INE075A01022",
+      "instrument_key": "NSE_EQ|INE075A01022"
+    }
+  ],
+  "universe_policy": "Fixed previously selected survivor cohort;never claim historical investible membership. Eligibility at each date from prior evidence only;no outcome-dependent subset.",
+  "explicit_unresolved_identity_exclusions": [
+    "BAJFINANCE",
+    "DRREDDY",
+    "KOTAKBANK",
+    "NESTLEIND"
+  ],
+  "trust_policy": "Existing FREE_SOURCE_EXPLORATORY_RETURN preserved for retrospective diagnostics. AX1point-in-time forecasts require affirmative per-observation/interval evidence;unknown timestamps are not assigned synthetic next-day availability.",
+  "development": [
+    "2017-01-01",
+    "2023-12-31"
+  ],
+  "exposed_2024_2025": "NOT_FRESH_HOLDOUT_NOT_INPUT_TO_AX1V1",
+  "target": {
+    "horizon": 20,
+    "basis": "screened unadjusted close-price return;not dividend-inclusive",
+    "label": "product(1+r) over20consecutive exchange slots,decision counts1;all intervals admitted,minimum15matched stocks",
+    "rank": "Within-date percentile with average ties;labels never determine prediction eligibility"
+  },
+  "availability": "Every bar completed at a supported actual session close and observed before the decision cutoff;effective and publication timestamps for sectors/actions;unknown is ineligible",
+  "training": {
+    "years": [
+      2021,
+      2022,
+      2023
+    ],
+    "schedule": "For year y:train through y-3;validation y-2;calibration y-1;frozen evaluation y. Every training label end strictly precedes next segment.",
+    "minimum_distinct_training_dates": 126,
+    "minimum_history_returns": 126,
+    "history_closes": 190,
+    "scaling_imputation": "Training-only median/missing indicators and standardization;no global preprocessing",
+    "tuning": "NONE:ridge alpha100fixed;no post-result grid;C3conditional configuration fixed",
+    "seed": 49
+  },
+  "models": {
+    "B0_MOMENTUM": "Original complete20-session momentum",
+    "B0_REVERSAL": "Negative complete3-session return",
+    "B1": "Unchanged frozen2023Ridge JSON/runtime artifact;no fit;historical replay only after input gate;selection-exposed,not independent confirmation",
+    "B2": {
+      "kind": "ridge",
+      "alpha": 100,
+      "features": "Original15frozen definitions,matched refit distinguished fromB1"
+    },
+    "C1": {
+      "kind": "ridge",
+      "alpha": 100,
+      "features": "B2plus sector_relative_momentum20,sector_relative_reversal3,sector_relative_strength20"
+    },
+    "C_VOLUME_ONLY": {
+      "kind": "ridge",
+      "alpha": 100,
+      "features": "B2plus volume_surprise20,price_volume_interaction"
+    },
+    "C2": {
+      "kind": "ridge",
+      "alpha": 100,
+      "features": "Both registered feature blocks"
+    },
+    "C3": {
+      "kind": "HistGradientBoostingRegressor",
+      "max_iter": 100,
+      "max_depth": 2,
+      "min_samples_leaf": 50,
+      "learning_rate": 0.05,
+      "l2_regularization": 10,
+      "enabled_only_if": "Primary data gates pass;at least500distinct and50prescheduled nonoverlapping evaluation dates;no tuning"
+    }
+  },
+  "features": {
+    "sector": "Dated,source-bound assignment known before decision;leave-one-out peer compound-return mean;>=3qualified other peers;never infer sectors from names/current labels",
+    "volume": "log(volume_s)-median(log(volume_s-20:s-1));20complete prior actual sessions,positive integer volume,entire21slot window action/identity/unit compatible;features shifted to next decision",
+    "price_volume_interaction": "volume_surprise20*last_session_return;no future normalization",
+    "missingness": "No forward filling,zero volume substitution,action-factor inversion or present-day sector backfill"
+  },
+  "ablations": [
+    "B2baseline",
+    "C1sector_only",
+    "C_VOLUME_ONLYvolume_only",
+    "C2both"
+  ],
+  "secondary": {
+    "prerequisite": "Primary qualifying signal baselines established;otherwise do not run",
+    "target": "Same20-session rank target asAX1primary;NOT the oldRAMA-X one-session residual target",
+    "R0": "Regime-blind momentum/reversal experts",
+    "R1": "R0plus conventional volatility/trend expert interactions",
+    "R2": "R1plus stock-varying expert*filtered-state-probability interactions",
+    "R3": "Chronological out-of-fold expert-error reliability with matched calibration;compareR3versusR1",
+    "calibration": "Same fixed ridge100and unpenalized intercept in all arms;>=126distinct completed training-label dates;OOF blocks21sessions;reliability fit only completed OOF errors",
+    "HMM": "Two diagonal Gaussian states only;training-only scaling/fit,causal forward filter;never full-sample smoothing;no state-count search"
+  },
+  "inference": {
+    "primary_comparisons": [
+      "C1-B2",
+      "C_VOLUME_ONLY-B2",
+      "C2-C1",
+      "R2-R1",
+      "R3-R1"
+    ],
+    "baseline_checks": [
+      "versus B0_MOMENTUM",
+      "versus B0_REVERSAL",
+      "versus B1only where exact comparison established"
+    ],
+    "statistic": "Date-average paired Spearman rank IC;not pooled stock-day correlations",
+    "bootstrap": "2000paired moving-block resamples;block63actual scheduled sessions;retain NaNcalendar gaps;seed49;heuristic dependence choice disclosed",
+    "multiplicity": "Holm adjustment over the five declared primary comparisons;unexecuted hypotheses stay unexecuted,not p=1results",
+    "nonoverlap": "Every20th scheduled decision selected BEFORE label availability;retain missing selected outcomes",
+    "minimum_scored_dates": 126,
+    "minimum_nonoverlap_dates": 26,
+    "promising": "Positive paired mean,95%blockCI lower>0,Holm p<.05,positive in>=2of3years,coverage/stock influence checks;fresh confirmation still required"
+  },
+  "economics": {
+    "actual_execution_supported": false,
+    "net_performance": null,
+    "costs": "Unavailable until price/unit/fill/cost evidence supports it. Pure scenario arithmetic only;not current NSE tariffs.",
+    "original_top10": "Original9%each plus10%cash convention unchanged;no AX1account orders",
+    "allocation": "Secondary only after predictive gate;MVOcannot certify alpha"
+  },
+  "stopping": "No grid expansion or winner forcing. BLOCKEDdata is INCONCLUSIVEpredictive evidence;do not run fit when required input qualification fails.",
+  "original_experiment": "B49protocol,126-month prospective assessment,registrations/approvals/ledger and all frozen artifacts unchanged"
+}

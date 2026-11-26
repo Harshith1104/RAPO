@@ -1,0 +1,9 @@
+# BLOCKED — no admissible real-quote S1/S2 trade preview
+
+Frozen S1/S2 targets, versions, model hashes, identity ordering, 30 October cutoff, original inference/solve timestamps and 2 November intended session were reverified using the existing pinned binding. S1 remains Top 10 at 9% each plus 10% cash; S2 retains its exact 15-name weights, 90% equity/10% cash, 10% stock cap, frozen calibration and 537-row risk provenance. No Ridge inference, S2 covariance estimate, optimizer or retraining was repeated.
+
+Actual Upstox authentication/receipt succeeded, but all 15 observations failed individual quote eligibility. The current session precedes the intended session, the market is closed, the verification connection is closed, and the actual account contains APOLLOHOSP outside the target universe. Both S1 and S2 were evaluated through the existing pure preview admission against the actual account snapshot and explicitly ineligible verification references. Both returned **no proposed orders, null hypothetical after-state and executable=false**. No quantity, fee or NAV calculation used stale last-trade values. Exact responses are in `actual_preview_verdicts.json`.
+
+Software calculations of whole shares, fees, cash conservation, concentration, target drift, turnover and same-snapshot paired effects pass synthetic-only checks retained from the bridge. These are not real-quote portfolio results. S1-to-S2 target distance remains about 25.33%; deployment from all cash remains 90%. Both exceed the unchanged operational 20% guard. The actual APOLLOHOSP portfolio cannot be assumed to equal either comparator.
+
+No balances, holdings, journal or order records changed. No real-account order POST was invoked, and no synthetic fallback, last-close substitution or archived model replay produced a current recommendation.

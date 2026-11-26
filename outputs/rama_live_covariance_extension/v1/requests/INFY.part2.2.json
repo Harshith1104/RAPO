@@ -1,0 +1,23 @@
+{
+  "symbol": "INFY",
+  "instrument_key": "NSE_EQ|INE009A01021",
+  "kind": "daily",
+  "part": 2,
+  "snapshot": 2,
+  "start": "2025-01-16",
+  "end": "2026-01-16",
+  "started_at": "2026-10-31T07:12:55.667342+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE009A01021/days/1/2026-01-16/2025-01-16",
+  "retrieved_at": "2026-10-31T07:12:55.818025+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/1a7d4394bdc5fd7cbf7c6270e7c9fcdbf3131326a5193a78019680eceec830ce.json",
+  "sha256": "1a7d4394bdc5fd7cbf7c6270e7c9fcdbf3131326a5193a78019680eceec830ce",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 249,
+  "earliest": "2025-01-16",
+  "latest": "2026-01-16",
+  "bytes": 17121
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "outputs/rama_live_markowitz_qualification/v1/completion_receipt.json": "925effb2448483a0397f332be4b1f65068833e95f6c5d81add6bbc0b3bd05b81",
+    "outputs/rama_live_cutoff_extension/v1/completion_receipt.json": "9bbe77fc0a5f9c59ac4c78e1573b8e3429e4b632ecc8a202b265b051c209ccc7",
+    "outputs/rama_live_cutoff_extension/v1/current_ridge_result.json": "53eb937e12dcd917d2a8576394d6ae6c495c12b61d629daf0bfbbd9932f7ba0a",
+    "outputs/b4_3/v2/calibration.json": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+    "research/rama_rank/risk.py": "3d80f0078e605a981ec65389cd97a475dd543befd549f467f65a754d4bf08efc",
+    "research/nse_direct_a35/numerics.py": "dbc9be4cbff53831ea22d2596bdb65b46b0eeb6928ef444e5ce94e0106c21b1f",
+    "outputs/rama_x_exploratory_b2_v1/v1/hdfcbank_bonus_verification.json": "100c1e2de8cca8882d6f44ea915adde24fc0855f805c062b0be790f562f9a45c",
+    "outputs/rama_x_exploratory_b2_v1/v1/evidence/HDFCBANK_2025_BONUS_CURRENT_ISSUER.pdf": "62674bb7d8f4b9f09eba645df14c6793f66114743fd8f48f73d1fca348b1fe94",
+    "outputs/b4_3/v2/action_sources/hdfcbank_2025.pdf": "b631523697e47ee5a7482dbd4dc3718717047d25c02747ba259592b720020c25"
+  }
+}

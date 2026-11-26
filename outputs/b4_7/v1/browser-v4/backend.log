@@ -1,0 +1,84 @@
+INFO:     Started server process [44296]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42196 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42196 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42196 - "POST /api/v1/research/dividends HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:42196 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42196 - "POST /api/v1/research/prospective/status HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:42196 - "OPTIONS /api/v1/research/prospective/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53120 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53138 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53128 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53164 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53150 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53184 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53210 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53174 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53196 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53188 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53238 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53244 - "GET /api/v1/research/rama-x HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53228 - "GET /api/v1/research/rama-rank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53200 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53226 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53252 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48674 - "GET /api/v1/research/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48684 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44122 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44118 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44142 - "GET /api/v1/research/prospective/events?limit=10&after=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44130 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44160 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44144 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52786 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52794 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52814 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52800 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52824 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52840 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52870 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52846 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52892 - "GET /api/v2/stream-history/WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52908 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:52860 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52872 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52888 - "GET /api/v1/research/forecasts?symbol=WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52886 - "GET /api/v1/history/WIPRO?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52914 - "POST /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52920 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52926 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52786 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52942 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52958 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52972 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60268 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60278 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60288 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60290 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60290 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60296 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60308 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60312 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60290 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60290 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [44296]
+INFO:     Started server process [44832]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54782 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54782 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54782 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54782 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [44832]

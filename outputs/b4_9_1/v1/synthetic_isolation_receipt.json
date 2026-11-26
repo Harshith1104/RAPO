@@ -1,0 +1,14 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "genuine_writes": 0,
+  "source": "synthetic_recorder_receipts_v4.json",
+  "evaluation": "synthetic_evaluation_receipt_v4.json",
+  "ledger_files": [
+    "outputs/b4_9_1/v1/synthetic33_v4/operator/ISOLATED_DRY_RUN.sqlite3",
+    "outputs/b4_9_1/v1/synthetic31_v4/operator/ISOLATED_DRY_RUN.sqlite3",
+    "outputs/b4_9_1/v1/synthetic36_v4/operator/ISOLATED_DRY_RUN.sqlite3"
+  ],
+  "genuine_destination_refused_in_QA": true,
+  "clock_injection_refused_in_genuine_mode": true,
+  "synthetic_values_not_NSE_evidence": true
+}

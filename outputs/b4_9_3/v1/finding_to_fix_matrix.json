@@ -1,0 +1,177 @@
+[
+  {
+    "id": "B492-F01",
+    "severity": "HIGH",
+    "title": "Maturation rejection propagation",
+    "status": "FIXED",
+    "changed_code": [
+      "research/safety_b493/adapter.py",
+      "research/safety_b493/evaluation.py"
+    ],
+    "repaired_cases": [
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[provenance]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[cutoff]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[identity_ref]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[basis_ref]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[action_ref]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[identity_support]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[basis_support]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[action_support]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[wrong_key]",
+      "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[combo]",
+      "tests.test_safety_b493::test_F01_one_rejected_stock_pending_then_censored_with_reasons",
+      "tests.test_safety_b493::test_F01_global_missing_source_has_durable_rejection"
+    ],
+    "failed_cases": [],
+    "legacy_reproduction": "tests.test_safety_b493_legacy::test_F01_legacy_rejected_outcome_must_not_score",
+    "before": "Reproduced actual failing assertion on sealed code,isolated fixtures",
+    "after": "Isolated synthetic QA;not real forward observations",
+    "independent_acceptance": "PENDING_RE_AUDIT"
+  },
+  {
+    "id": "B492-F02",
+    "severity": "HIGH",
+    "title": "Scoped historical correction invalidation",
+    "status": "FIXED",
+    "changed_code": [
+      "research/safety_b493/semantics.py",
+      "research/safety_b493/adapter.py",
+      "research/safety_b493/evaluation.py"
+    ],
+    "repaired_cases": [
+      "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[dividend]",
+      "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[buyback]",
+      "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[identity]",
+      "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[basis]",
+      "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[unit]",
+      "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[scoped_revision]",
+      "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[combo]",
+      "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_security]",
+      "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[future_effective]",
+      "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[coverage_extension]",
+      "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_interval]",
+      "tests.test_safety_b493::test_F02_matured_evaluation_invalidated_by_new_review_without_overwrite"
+    ],
+    "failed_cases": [],
+    "legacy_reproduction": "tests.test_safety_b493_legacy::test_F02_legacy_historical_action_correction_must_invalidate",
+    "before": "Reproduced actual failing assertion on sealed code,isolated fixtures",
+    "after": "Isolated synthetic QA;not real forward observations",
+    "independent_acceptance": "PENDING_RE_AUDIT"
+  },
+  {
+    "id": "B492-F03",
+    "severity": "HIGH",
+    "title": "Complete five-session deadline coverage",
+    "status": "FIXED",
+    "changed_code": [
+      "research/safety_b493/calendar.py",
+      "research/safety_b493/adapter.py"
+    ],
+    "repaired_cases": [
+      "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[december]",
+      "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[truncate]",
+      "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[month_unreviewed]",
+      "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[special_removed]",
+      "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[holiday_added]",
+      "tests.test_safety_b493::test_F03_supported_deadline_and_loss_at_maturity"
+    ],
+    "failed_cases": [],
+    "legacy_reproduction": "tests.test_safety_b493_legacy::test_F03_legacy_requires_deadline",
+    "before": "Reproduced actual failing assertion on sealed code,isolated fixtures",
+    "after": "Isolated synthetic QA;not real forward observations",
+    "independent_acceptance": "PENDING_RE_AUDIT"
+  },
+  {
+    "id": "B492-F04",
+    "severity": "MEDIUM",
+    "title": "Durable abstentions and review trigger",
+    "status": "FIXED",
+    "changed_code": [
+      "research/safety_b493/adapter.py",
+      "research/safety_b493/commit.py",
+      "research/safety_b493/lifecycle.py"
+    ],
+    "repaired_cases": [
+      "tests.test_safety_b493::test_F04_abstain_durable_dedup_restart_and_no_fake_signal",
+      "tests.test_safety_b493::test_F04_three_month_receipts_trigger_review_not_retuning",
+      "tests.test_safety_b493::test_F04_abstention_crash_rolls_back_and_retry_is_durable"
+    ],
+    "failed_cases": [],
+    "legacy_reproduction": "tests.test_safety_b493_legacy::test_F04_legacy_abstention_must_be_durable",
+    "before": "Reproduced actual failing assertion on sealed code,isolated fixtures",
+    "after": "Isolated synthetic QA;not real forward observations",
+    "independent_acceptance": "PENDING_RE_AUDIT"
+  },
+  {
+    "id": "B492-F05",
+    "severity": "MEDIUM",
+    "title": "Independent and inclusive 180-slot accounting",
+    "status": "FIXED",
+    "changed_code": [
+      "research/safety_b493/lifecycle.py",
+      "research/safety_b493/adapter.py"
+    ],
+    "repaired_cases": [
+      "tests.test_safety_b493::test_F05_empty_experiment_cap_independent_of_predictions[2044-09-01-179-False]",
+      "tests.test_safety_b493::test_F05_empty_experiment_cap_independent_of_predictions[2044-10-01-180-False]",
+      "tests.test_safety_b493::test_F05_empty_experiment_cap_independent_of_predictions[2044-11-01-180-True]",
+      "tests.test_safety_b493::test_F05_inclusive_month180_boundary[0-True]",
+      "tests.test_safety_b493::test_F05_inclusive_month180_boundary[178-True]",
+      "tests.test_safety_b493::test_F05_inclusive_month180_boundary[179-True]",
+      "tests.test_safety_b493::test_F05_inclusive_month180_boundary[180-False]",
+      "tests.test_safety_b493::test_F05_inclusive_month180_boundary[181-False]",
+      "tests.test_safety_b493::test_F05_inclusive_month180_boundary[-1-False]",
+      "tests.test_safety_b493::test_F05_attempts_missed_abstained_and_eligible_are_distinct"
+    ],
+    "failed_cases": [],
+    "legacy_reproduction": "tests.test_safety_b493_legacy::test_F05_legacy_empty_cap_count",
+    "before": "Reproduced actual failing assertion on sealed code,isolated fixtures",
+    "after": "Isolated synthetic QA;not real forward observations",
+    "independent_acceptance": "PENDING_RE_AUDIT"
+  },
+  {
+    "id": "B492-F06",
+    "severity": "MEDIUM",
+    "title": "Atomic immutable terminal sample and stop",
+    "status": "FIXED",
+    "changed_code": [
+      "research/safety_b493/commit.py",
+      "research/safety_b493/lifecycle.py",
+      "research/safety_b493/evaluation.py"
+    ],
+    "repaired_cases": [
+      "tests.test_safety_b493::test_F06_terminal_sample_immutable_despite_later_correction_or_source_loss",
+      "tests.test_safety_b493::test_F06_historical_threshold_latches_after_crash_before_marker",
+      "tests.test_safety_b493::test_F06_atomic_terminal_rollback_and_retry",
+      "tests.test_safety_b493::test_F06_cap_without_predictions_freezes_durably",
+      "tests.test_safety_b493::test_F06_no_formal_primary_until_terminal_marker_is_durable"
+    ],
+    "failed_cases": [],
+    "legacy_reproduction": "tests.test_safety_b493_legacy::test_F06_legacy_terminal_must_survive_source_loss",
+    "before": "Reproduced actual failing assertion on sealed code,isolated fixtures",
+    "after": "Isolated synthetic QA;not real forward observations",
+    "independent_acceptance": "PENDING_RE_AUDIT"
+  },
+  {
+    "id": "B492-F07",
+    "severity": "MEDIUM",
+    "title": "Runtime dependency closure",
+    "status": "FIXED",
+    "changed_code": [
+      "research/safety_b493/binding.py"
+    ],
+    "repaired_cases": [
+      "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/prospective_b45/data.py]",
+      "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/protocol_b49/registry.py]",
+      "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/nse_data_recovery/controls.py]",
+      "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/safety_b493/adapter.py]",
+      "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[outputs/b4_6/v2/official/CMTR71775.json]",
+      "tests.test_safety_b493::test_F07_no_hash_gaps_cycles_or_runtime_evidence_in_code_closure"
+    ],
+    "failed_cases": [],
+    "legacy_reproduction": "tests.test_safety_b493_legacy::test_F07_legacy_dependency_closure",
+    "before": "Reproduced actual failing assertion on sealed code,isolated fixtures",
+    "after": "Isolated synthetic QA;not real forward observations",
+    "independent_acceptance": "PENDING_RE_AUDIT"
+  }
+]

@@ -1,0 +1,452 @@
+{
+  "members": [
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/CML50808.zip",
+      "archive_sha256": "e8e55a4296e5d047fe8977e123cedce51d32abeab9364d600b0e252d1ff21e8a",
+      "member": "CML50808.pdf",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/CML50808/CML50808.pdf",
+      "member_sha256": "f88f459048d18a2bb41892dbb1b3b4b04564293ec244c5452d83f81b7544e4cb",
+      "bytes": 193016
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/CML50808.zip",
+      "archive_sha256": "e8e55a4296e5d047fe8977e123cedce51d32abeab9364d600b0e252d1ff21e8a",
+      "member": "SHP_UNITEDPOLY.pdf",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/CML50808/SHP_UNITEDPOLY.pdf",
+      "member_sha256": "eceb3040fb3b8e3dfe6b4c44eeff54462e5ccc4bd1887577cb019b4de9782d40",
+      "bytes": 1291382
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "An301221.txt",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/An301221.txt",
+      "member_sha256": "89fa10574cc5bdf625be538fdc7e97409622ab77cfa0b2ece97e1599ee4f979f",
+      "bytes": 430119
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "Bc301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/Bc301221.csv",
+      "member_sha256": "86448339e9cd022b480c048eb5c2c13eb0beaa8da79b8c47452045f04650f809",
+      "bytes": 13719
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "bh301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/bh301221.csv",
+      "member_sha256": "86c45b520ef711163fbb6da8626cb894987a2233795bad63d452b088d8b3c8a3",
+      "bytes": 10541
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "Bm301221.txt",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/Bm301221.txt",
+      "member_sha256": "8c6abbd810a52c2324248048ca2dd731beeb6d9587ad441733a28df4bec7e706",
+      "bytes": 2401
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "corpbond301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/corpbond301221.csv",
+      "member_sha256": "9c919a18234922c77f803546bbd77bade2944585da4c82484e2725a87b026729",
+      "bytes": 24987
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "etf301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/etf301221.csv",
+      "member_sha256": "557f322e8552ac0fb1ee6d946ba13181c52ef2dade70b4c0df663cc06f8d82e5",
+      "bytes": 22011
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "Gl301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/Gl301221.csv",
+      "member_sha256": "848c485a7733bf4643e6cdd119c290fb154e46096714fd74cae4c0967ad46881",
+      "bytes": 9332
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "HL301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/HL301221.csv",
+      "member_sha256": "d72712688c8cb2e1aa4163069099ba7234421b75ea1c9cadddd7ea5203665cef",
+      "bytes": 3095
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "Pd301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/Pd301221.csv",
+      "member_sha256": "abf9cd65b673183feaa2c26579eebaab7a09c5774561195cc97ea5d57161a36c",
+      "bytes": 391604
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "Pr301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/Pr301221.csv",
+      "member_sha256": "f4363c412d94b25edda4b57ecdb89447cb4b77787cc0467b3011da620e67aa42",
+      "bytes": 366548
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "Readme.txt",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/Readme.txt",
+      "member_sha256": "7d69055c7e698a851e2975502bd0914586465f1e2d42fe8edb9671e671a0ba8c",
+      "bytes": 2008
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "sme301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/sme301221.csv",
+      "member_sha256": "8eb35362e2f161f6fb849b2398eb9300e2148c59a208146532b874c7e40c086f",
+      "bytes": 12101
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR301221.zip",
+      "archive_sha256": "a2142d8f3017c6369abbcaf6240216a0217c2ef794c314ed14761b6d5219fb49",
+      "member": "Tt301221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR301221/Tt301221.csv",
+      "member_sha256": "208be4ade53c5faf35e66079791ee8ad827476804bc84f52bb37b74d29aec57e",
+      "bytes": 2206
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "An311221.txt",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/An311221.txt",
+      "member_sha256": "57b995066696aa32199e153b1bb3fea7490b99dfdb22297d97fea20c128f53da",
+      "bytes": 523628
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "Bc311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/Bc311221.csv",
+      "member_sha256": "46bb6e115adfe6706aa72f4f1c6ce455b8e8aea9073a2c44e7faa99174c5e41c",
+      "bytes": 12107
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "bh311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/bh311221.csv",
+      "member_sha256": "abaa4b66b891f205f0651883867081b8b3c464f7fffc1fec55f047241967553d",
+      "bytes": 11527
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "Bm311221.txt",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/Bm311221.txt",
+      "member_sha256": "995e3a9c84e12ba44132c894593910206bf75aea33b1c41eb22fa1048f657868",
+      "bytes": 6153
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "corpbond311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/corpbond311221.csv",
+      "member_sha256": "98ca160f3715097c3cebafa19b57f4eec2a85dd9ba501194144fd50777932512",
+      "bytes": 26722
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "etf311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/etf311221.csv",
+      "member_sha256": "ff24069f7bf32b3d722f2fa8b9397a57e5bbb501b68f435b1530dea1823b1fc9",
+      "bytes": 22045
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "Gl311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/Gl311221.csv",
+      "member_sha256": "3fa8bd5d9f1d1c2e183e40d5febf64c868d304432fd6a56601a63ff8a8fabe58",
+      "bytes": 7473
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "HL311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/HL311221.csv",
+      "member_sha256": "9bd5fe3c25f91b7117f79538ef0a448d6a1133a5925027f53699d60b864b9d81",
+      "bytes": 3135
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "Pd311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/Pd311221.csv",
+      "member_sha256": "ba5283865b1f45e39a87bc721834136e1ecbe8e5c028fe8343009955f96c20fb",
+      "bytes": 394478
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "Pr311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/Pr311221.csv",
+      "member_sha256": "e16f6c37422d87b94ee20cf2f369344b95b8f89a4f64c44b2dcce91dd13ee561",
+      "bytes": 369230
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "Readme.txt",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/Readme.txt",
+      "member_sha256": "7d69055c7e698a851e2975502bd0914586465f1e2d42fe8edb9671e671a0ba8c",
+      "bytes": 2008
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "sme311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/sme311221.csv",
+      "member_sha256": "02b2e6170a080824ed0f00f5ed9443510ebe4aaebf0bcf83e9ad7c96b3204553",
+      "bytes": 12592
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/PR311221.zip",
+      "archive_sha256": "b339d98a81cf8095507a8e1c8beeba236166ff3c21c2756cd100261678f37dc9",
+      "member": "Tt311221.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/PR311221/Tt311221.csv",
+      "member_sha256": "9f0da673878d7107f5672caeac7df43a615685f13becf5cb0ccc6d20d37a91e5",
+      "bytes": 2216
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/SURV50843.zip",
+      "archive_sha256": "4aed5aebdf0218392c961437846ecd40db1ab691b75d04fac402485230935593",
+      "member": "Annexure_Qtly.xlsx",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50843/Annexure_Qtly.xlsx",
+      "member_sha256": "7385b93961cd889419253ed43e7ad82c6379622c32520a02b5a5c9ad7960354d",
+      "bytes": 5994173
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/SURV50843.zip",
+      "archive_sha256": "4aed5aebdf0218392c961437846ecd40db1ab691b75d04fac402485230935593",
+      "member": "SURV50843.pdf",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50843/SURV50843.pdf",
+      "member_sha256": "372ee58dc729707e45fa7957ce188dd4e49b6ee7d0e07c7858650ab39a522cca",
+      "bytes": 269615
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/cm30DEC2021bhav.csv.zip",
+      "archive_sha256": "e255569491d79ca9fc6b6ae5df1d54aa98fda93650e59c0d481b22738f52d165",
+      "member": "cm30DEC2021bhav.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/cm30DEC2021bhav.csv/cm30DEC2021bhav.csv",
+      "member_sha256": "c91d061547c21ff20fd75add50a272604d9aff7e48a2d13941f6f81a15557c1e",
+      "bytes": 201340
+    },
+    {
+      "archive": "outputs/rama_x_20220103_bridge/v1/raw/cm31DEC2021bhav.csv.zip",
+      "archive_sha256": "2fe78bf6119e569626dc046d05dfe979ccf8047c4d0178fad2615d3a33366604",
+      "member": "cm31DEC2021bhav.csv",
+      "extracted_file": "outputs/rama_x_20220103_bridge/v1/extracted/cm31DEC2021bhav.csv/cm31DEC2021bhav.csv",
+      "member_sha256": "b6cb6efa538f381afbb3ce040f8ce723fca5182b24af2b20bafed6a37e6d8801",
+      "bytes": 202935
+    }
+  ],
+  "texts": [
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50803.pdf",
+      "source_sha256": "6a972a9cbec900747fa31faf82faa1fd6ef653b9e9fc96d7e2778385e50be648",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50803__CML50803.txt",
+      "text_sha256": "3abc2ec49406223be666e7c683c85e52a1c4396364ee4142d0b8ae557baf62d4",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50803.pdf",
+      "source_sha256": "6a972a9cbec900747fa31faf82faa1fd6ef653b9e9fc96d7e2778385e50be648",
+      "rendered_image": "outputs/rama_x_20220103_bridge/v1/ocr/CML50803-1.png",
+      "image_sha256": "403d437ae958ea59cc9bfcad282905ee4d215c88426c1514ea40f5721d04ac82",
+      "text_file": null,
+      "text_sha256": null,
+      "method": "tesseract_derived_not_original",
+      "ocr_exit_code": 1,
+      "ocr_stderr": "Error opening data file /usr/share/tessdata/eng.traineddata\nPlease make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory.\nFailed loading language 'eng'\nTesseract couldn't load any languages!\nCould not initialize tesseract.\n",
+      "manual_image_review_required": true,
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50806.pdf",
+      "source_sha256": "d8bdda0c33294dc6e81b3ab336e35bda6e8e4039f9408bba69fed4e8c324becf",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50806__CML50806.txt",
+      "text_sha256": "4c902d65b53455bf385644249993c62f504d220e1c72a710334bc86976225490",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50806.pdf",
+      "source_sha256": "d8bdda0c33294dc6e81b3ab336e35bda6e8e4039f9408bba69fed4e8c324becf",
+      "rendered_image": "outputs/rama_x_20220103_bridge/v1/ocr/CML50806-1.png",
+      "image_sha256": "1b567299919ac4e45dbd59a50bfbfa2201c5825c34b214f6371333473a1c61fc",
+      "text_file": null,
+      "text_sha256": null,
+      "method": "tesseract_derived_not_original",
+      "ocr_exit_code": 1,
+      "ocr_stderr": "Error opening data file /usr/share/tessdata/eng.traineddata\nPlease make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory.\nFailed loading language 'eng'\nTesseract couldn't load any languages!\nCould not initialize tesseract.\n",
+      "manual_image_review_required": true,
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/extracted/CML50808/CML50808.pdf",
+      "source_sha256": "f88f459048d18a2bb41892dbb1b3b4b04564293ec244c5452d83f81b7544e4cb",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50808__CML50808.txt",
+      "text_sha256": "2204627bd99e26e0d5514b2606959ccd4de4dc8f39853ad99a5f4ff54fa58066",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/extracted/CML50808/SHP_UNITEDPOLY.pdf",
+      "source_sha256": "eceb3040fb3b8e3dfe6b4c44eeff54462e5ccc4bd1887577cb019b4de9782d40",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50808__SHP_UNITEDPOLY.txt",
+      "text_sha256": "20a080968dbb236d77286d27a6482c0c0e22cbfacdefaecaf43def132ffe3f33",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50811.pdf",
+      "source_sha256": "6f3a414160606dbc8268d68184a413e862d14708f17a5ec41858ed3c80a2f119",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50811__CML50811.txt",
+      "text_sha256": "5e469af4baa0f7d5639d656e26ce68e40ebc19981ef8c920e7bba84328b8e171",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50811.pdf",
+      "source_sha256": "6f3a414160606dbc8268d68184a413e862d14708f17a5ec41858ed3c80a2f119",
+      "rendered_image": "outputs/rama_x_20220103_bridge/v1/ocr/CML50811-1.png",
+      "image_sha256": "1f23a471bf8e59e4e784e48a49c0e249cc54ce82669af88b86896aef66a9a855",
+      "text_file": null,
+      "text_sha256": null,
+      "method": "tesseract_derived_not_original",
+      "ocr_exit_code": 1,
+      "ocr_stderr": "Error opening data file /usr/share/tessdata/eng.traineddata\nPlease make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory.\nFailed loading language 'eng'\nTesseract couldn't load any languages!\nCould not initialize tesseract.\n",
+      "manual_image_review_required": true,
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50815.pdf",
+      "source_sha256": "45da87598200b1e4dfb53b7949cd2572d66ed7dfc68927185f923bb2021222cd",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50815__CML50815.txt",
+      "text_sha256": "bb696171fc2fde5d7fc11cb730c6b7954e9dd4183804c4f8c290f48ec3c96628",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50825.pdf",
+      "source_sha256": "87b290eaafff78fe48d0b00d196f9da4f01e833abde172d2142732f53930bde3",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50825__CML50825.txt",
+      "text_sha256": "9ae135522bedb57df6af570d4705f25c209df50608b38bef948484959d11a26f",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50827.pdf",
+      "source_sha256": "b1622a3ec14c45cb2be69fa793ecbb3b9f2433daaa55cf6ca060c246e183cf80",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50827__CML50827.txt",
+      "text_sha256": "5600e7e78ee5b363a96fbee81145c351b14746cae6eccb7ee85009c8910d4a03",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50827.pdf",
+      "source_sha256": "b1622a3ec14c45cb2be69fa793ecbb3b9f2433daaa55cf6ca060c246e183cf80",
+      "rendered_image": "outputs/rama_x_20220103_bridge/v1/ocr/CML50827-1.png",
+      "image_sha256": "b1a1c6afe80f709a09436948d706950f91c17948b1c1a739ba59761f91bf2a81",
+      "text_file": null,
+      "text_sha256": null,
+      "method": "tesseract_derived_not_original",
+      "ocr_exit_code": 1,
+      "ocr_stderr": "Error opening data file /usr/share/tessdata/eng.traineddata\nPlease make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory.\nFailed loading language 'eng'\nTesseract couldn't load any languages!\nCould not initialize tesseract.\n",
+      "manual_image_review_required": true,
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50842.pdf",
+      "source_sha256": "95a5f25d2a680b6fae9e45f59919e7d7d4622549a07283debe772c276f2013aa",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50842__CML50842.txt",
+      "text_sha256": "d9801e4bbda3b9b61d7fb0996d1fc8e6c4e679f5b8cb4e8352ac6c60bf73a08a",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50866.pdf",
+      "source_sha256": "32c9383a244a05b4ad224c7c633a6f8dfe11b7a3cb23c24f4c952305d51ae464",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50866__CML50866.txt",
+      "text_sha256": "f30452ccba7ecee5ddfeef814715f408152a5e64dc7aeabd1a722d6c777e79e8",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/CML50882.pdf",
+      "source_sha256": "895db529a260b20656a6b8080c011fe8785ea6fbd71b6f027f99d96b919f1218",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/CML50882__CML50882.txt",
+      "text_sha256": "39234c6085de9fedac5547c0cc2903662915b78acfd697e0b54acd4fc709a6f2",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/MSD60315.pdf",
+      "source_sha256": "02d851cec85512d10440d47bf5c253545510711504cf53b35f67f3b134b02a35",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/MSD60315__MSD60315.txt",
+      "text_sha256": "03f406c38819ff52fb2df227dc0151589d0c5e1e896058358a5dc9dfc21df96f",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/raw/MSE_11300_MICEL.pdf",
+      "source_sha256": "476f7e275c00413f0597a7b1e3d675553938f161726b1e6b426945cb7ef4cba0",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/MSE_11300_MICEL__MSE_11300_MICEL.txt",
+      "text_sha256": "4b74744cc70c536509f3d096406678bc938fe38a5d80497ba1476c8ca7404ea1",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50843/SURV50843.pdf",
+      "source_sha256": "372ee58dc729707e45fa7957ce188dd4e49b6ee7d0e07c7858650ab39a522cca",
+      "text_file": "outputs/rama_x_20220103_bridge/v1/text/SURV50843__SURV50843.txt",
+      "text_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "method": "pdftotext",
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50843/SURV50843.pdf",
+      "source_sha256": "372ee58dc729707e45fa7957ce188dd4e49b6ee7d0e07c7858650ab39a522cca",
+      "rendered_image": "outputs/rama_x_20220103_bridge/v1/ocr/SURV50843-1.png",
+      "image_sha256": "003bff05fc399b066b9ff80f4aea4a2ba5ebad0ffad73930519dc390efafb118",
+      "text_file": null,
+      "text_sha256": null,
+      "method": "tesseract_derived_not_original",
+      "ocr_exit_code": 1,
+      "ocr_stderr": "Error opening data file /usr/share/tessdata/eng.traineddata\nPlease make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory.\nFailed loading language 'eng'\nTesseract couldn't load any languages!\nCould not initialize tesseract.\n",
+      "manual_image_review_required": true,
+      "authoritative": false
+    },
+    {
+      "source": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50843/SURV50843.pdf",
+      "source_sha256": "372ee58dc729707e45fa7957ce188dd4e49b6ee7d0e07c7858650ab39a522cca",
+      "rendered_image": "outputs/rama_x_20220103_bridge/v1/ocr/SURV50843-2.png",
+      "image_sha256": "8bf7e6f24318340b04eec7bc36d1617130df07e8eefd61382882b43406ea7053",
+      "text_file": null,
+      "text_sha256": null,
+      "method": "tesseract_derived_not_original",
+      "ocr_exit_code": 1,
+      "ocr_stderr": "Error opening data file /usr/share/tessdata/eng.traineddata\nPlease make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory.\nFailed loading language 'eng'\nTesseract couldn't load any languages!\nCould not initialize tesseract.\n",
+      "manual_image_review_required": true,
+      "authoritative": false
+    }
+  ]
+}

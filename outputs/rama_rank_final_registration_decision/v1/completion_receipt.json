@@ -1,0 +1,29 @@
+{
+  "sealed_at_utc": "2026-10-30T07:59:15.927902+00:00",
+  "state": "PROPOSED_INACTIVE_AWAITING_HUMAN_REVIEW",
+  "sha256": {
+    "outputs/rama_rank_final_registration_decision/v1/AUTHORIZATION_FIELDS_REQUIRED.json": "3fbb2dba0085b62740ac1f34d51a38bfe452595164a773103c72f37d4eb3be24",
+    "outputs/rama_rank_final_registration_decision/v1/EXACT_INACTIVE_REGISTRATION_AUTHORIZATION_BRIEF.md": "0e93c73c116ec1ec54914c3fbd7238f3a0a61062280c66401b32a92211912d81",
+    "outputs/rama_rank_final_registration_decision/v1/FINAL_RANK_REGISTRATION_DECISION.md": "f9798b30d34e3a67888bbf548fada5a1579d51301b74a8db7700729997ec5362",
+    "outputs/rama_rank_final_registration_decision/v1/PRESERVATION_RECEIPT.md": "bf60c647b1ea17f46b5e6db61d440e7b34e9b7ca1f0a939e3e25df4342be6c03",
+    "outputs/rama_rank_final_registration_decision/v1/README.md": "dc84a505cffbd52d9bde0e5f5ac815f7d319a46802a28fdb3f4c3e74fbd83d88",
+    "outputs/rama_rank_final_registration_decision/v1/REGISTER_INACTIVE_PROPOSED.py.txt": "a1dbb91263238fa0995f80cdaeb3ea0b1163cabdf15bf71ce208a86ed4f61f44",
+    "outputs/rama_rank_final_registration_decision/v1/VERIFICATION_COMMANDS.md": "e853090d817d35d1403a792a7d1e393a5983573d381b1222a4640b1609c0468c",
+    "outputs/rama_rank_final_registration_decision/v1/evidence_and_reuse_manifest.json": "b80d64e7df6c4cb45d2b9bf8b66190c9163aeba512ca4f8effc36fbadeb3e7ed",
+    "outputs/rama_rank_final_registration_decision/v1/final_decision.json": "a3de503745844a67338f10a3d1fef313081dfa1e39000ec90067e08502634c33",
+    "outputs/rama_rank_final_registration_decision/v1/preservation_baseline.json": "0e82b28e91b8713b9274c2e5795c5e33adf6cabc3c654d9f00d92c6820e1a0df",
+    "outputs/rama_rank_final_registration_decision/v1/preservation_receipt.json": "2e8db25311418a41865fe6fa2afece3786c9073bbe704b90e004e4a0aef9463c",
+    "outputs/rama_rank_final_registration_decision/v1/proposed_design_bindings.json": "e8124ebd50624c0231869bb5c2c73c6f0ba18a704dfd5c1d0be48c28f0694e90",
+    "outputs/rama_rank_final_registration_decision/v1/registration_record_PROPOSED.json": "0ef72c737ff8a620dc571c1bbcb13b09b5aad7be0d0190ab24f83510a21b0332",
+    "outputs/rama_rank_final_registration_decision/v1/subject_validation.json": "83a6827b7204fd650ea5185ac54dec58777f5e7dd2164fdcf1c4858c14183a7d",
+    "outputs/rama_rank_final_registration_decision/v1/test_receipt.json": "3c72921de5e56282a58638def4c2719494acab33279d504ab670f9fe17a33648",
+    "research/rama_accelerated_revision/v1/common.py": "a25b20b43c0f0412ec405debfe3592044942aee0ecede407f33626b77cbe6d67",
+    "research/rama_accelerated_revision/v1/finish.py": "d4e8b9383a59087798e8815d6f43ba2b87de81c72cb073b75b31b43e46fd98a6",
+    "research/rama_accelerated_revision/v1/planning.py": "4475531980fcf34861a27d104051d3a9297620b12d53252ea76d84594447e9cd",
+    "research/rama_accelerated_revision/v1/prepare.py": "59b10e6469970da46d57ba684cea79398cfd86a0c32e3e61326cfb5d21f10069",
+    "research/rama_accelerated_revision/v1/reports.py": "9aaa3e204cf9a700eae2a79946b6bf941749a56bd9bbfd873098459d6c13de64",
+    "research/rama_accelerated_revision/v1/runtime.py": "2657f36bbccb5d7b36c23213b7635512c25492c21b4e2e54efbfe78b20efe9d3",
+    "research/rama_accelerated_revision/v1/test_revision.py": "19b5f298cb5c553bee1c0548f4b1e18c3b9e2186d9b4716b7fe6d01d6b73a6a4"
+  },
+  "scope": "Bounded offline decision/design/synthetic work;systems inactive"
+}

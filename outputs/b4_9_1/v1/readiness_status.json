@@ -1,0 +1,30 @@
+{
+  "engineering": "COMPLETE",
+  "protocol": "READY_FOR_DESIGN_APPROVAL",
+  "operation": "RECORDER_OFF_AWAITING_SEPARATE_APPROVAL",
+  "future_evidence": "PENDING_FUTURE_DECISION_DATE",
+  "protocol_revision": 4,
+  "protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+  "processing_hash": "6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4",
+  "engineering_scope": "Required functional adapters and safety tests;NOT an all-green regression or deploy/activation approval",
+  "regression_exceptions": [
+    "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...",
+    "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite",
+    "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation",
+    "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off",
+    "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts"
+  ],
+  "concurrent_user_activity_acknowledged": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "ledger_unchanged": true,
+  "next_operator_decision": "Review revision4 research DESIGN only;no passive activation requested",
+  "remaining": [
+    "Separate design approval",
+    "Later separate passive-only activation approval",
+    "Actual decision-date calendar/notice,identity/action/basis and stable provider review",
+    "November2 requires real October26-30 data,not old October23 snapshot",
+    "Future calendar/version reviews beyond2026;no self-updating assumptions",
+    "Regression not all green:known.gitignore plus4 user-activity runtime assertions"
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ICICIBANK",
+    "kind": "daily",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2023-12-31/2017-01-01",
+    "retrieved_at": "2026-10-23T10:23:46.320234+00:00",
+    "http_status": 200,
+    "status": "RECEIVED_NOT_CERTIFIED",
+    "path": "outputs/b4_2/v1/private_provider/ICICIBANK_daily.json",
+    "sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "kind": "weekly",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/weeks/1/2023-12-31/2017-01-01",
+    "retrieved_at": "2026-10-23T10:23:50.379733+00:00",
+    "http_status": 200,
+    "status": "RECEIVED_NOT_CERTIFIED",
+    "path": "outputs/b4_2/v1/private_provider/ICICIBANK_weekly.json",
+    "sha256": "c0891bf647330d8a4790deedc360c275438795a6e6891175dde637b2578c5b97"
+  },
+  {
+    "symbol": "INFY",
+    "kind": "daily",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE009A01021/days/1/2023-12-31/2017-01-01",
+    "retrieved_at": "2026-10-23T10:23:50.986208+00:00",
+    "http_status": 200,
+    "status": "RECEIVED_NOT_CERTIFIED",
+    "path": "outputs/b4_2/v1/private_provider/INFY_daily.json",
+    "sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd"
+  },
+  {
+    "symbol": "INFY",
+    "kind": "weekly",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE009A01021/weeks/1/2023-12-31/2017-01-01",
+    "retrieved_at": "2026-10-23T10:23:51.603228+00:00",
+    "http_status": 200,
+    "status": "RECEIVED_NOT_CERTIFIED",
+    "path": "outputs/b4_2/v1/private_provider/INFY_weekly.json",
+    "sha256": "7fa3ac31fe8c4f53fee1c6a0dd3b7a20a4182318cf05ffdffa6290c0f93dbeb2"
+  },
+  {
+    "symbol": "TCS",
+    "kind": "daily",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE467B01029/days/1/2023-12-31/2017-01-01",
+    "retrieved_at": "2026-10-23T10:23:52.331695+00:00",
+    "http_status": 200,
+    "status": "RECEIVED_NOT_CERTIFIED",
+    "path": "outputs/b4_2/v1/private_provider/TCS_daily.json",
+    "sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc"
+  },
+  {
+    "symbol": "TCS",
+    "kind": "weekly",
+    "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE467B01029/weeks/1/2023-12-31/2017-01-01",
+    "retrieved_at": "2026-10-23T10:23:52.998916+00:00",
+    "http_status": 200,
+    "status": "RECEIVED_NOT_CERTIFIED",
+    "path": "outputs/b4_2/v1/private_provider/TCS_weekly.json",
+    "sha256": "37adc88088a338e646fc4f62ed8b837058ed0b097c9f400a05004a8f7344f4b3"
+  }
+]

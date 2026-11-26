@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-10-30T05:34:32.761105+00:00",
+  "decision": "DELIBERATELY_BLOCKED_BY_AUTHORIZATION",
+  "collection": "NO_GO",
+  "technical_defect_conclusively_identified": false,
+  "repair_required_by_evidence": false,
+  "repair_implemented": false,
+  "missing_test_evidence": "Registered genuine deployment not tested because no authorized registered implementation exists",
+  "environmental_limitation": "None needed to explain current guard denial",
+  "approvals_cannot_be_replaced_by_tests": true,
+  "accepted_candidate9_changed": false,
+  "next_milestone": "Human decision on a versioned registered-entrypoint and registration/design workflow; no guard-removal authorization inferred",
+  "independent_acceptance_required_for": "Any future new or changed pinned deployment/authorization processing identity; not performed here"
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "INFY",
+  "instrument_key": "NSE_EQ|INE009A01021",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-31T06:13:28.932326+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE009A01021/days/1/2026-10-30/2026-01-16",
+  "retrieved_at": "2026-10-31T06:13:29.104497+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/ab860b1c6df196dc4930a953251cc62b0f5d85c7c6c5239daf2a36fe6c78006c.json",
+  "sha256": "ab860b1c6df196dc4930a953251cc62b0f5d85c7c6c5239daf2a36fe6c78006c",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "rows": 195,
+  "latest_session": "2026-10-30"
+}

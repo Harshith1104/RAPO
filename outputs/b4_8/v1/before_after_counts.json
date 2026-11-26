@@ -1,0 +1,69 @@
+{
+  "schema_version": "B48_COUNTS_V1",
+  "before_cutoff": "2026-10-22",
+  "after_cutoff": "2026-10-23",
+  "stages": [
+    {
+      "stage": "Observed candles",
+      "before": 7920,
+      "after": 7956
+    },
+    {
+      "stage": "Raw history",
+      "before": 40,
+      "after": 40
+    },
+    {
+      "stage": "Calendar-aligned history",
+      "before": 40,
+      "after": 40
+    },
+    {
+      "stage": "Numerical 126 valid returns in 189 slots",
+      "before": 40,
+      "after": 40
+    },
+    {
+      "stage": "Current master identity",
+      "before": 40,
+      "after": 40
+    },
+    {
+      "stage": "Supported full feature-window identity",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "stage": "Supported raw/adjustment basis interval",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "stage": "Complete scoped action evidence",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "stage": "Fully corroborated dividend ex/record/amount",
+      "before": 4,
+      "after": 20
+    },
+    {
+      "stage": "Finite numeric frozen vectors at respective observed cutoff",
+      "before": 34,
+      "after": 33
+    },
+    {
+      "stage": "Stable required October23 cutoff",
+      "before": 0,
+      "after": 36
+    },
+    {
+      "stage": "Simultaneously fully qualified",
+      "before": 0,
+      "after": 0
+    }
+  ],
+  "independent_stages_not_cumulative": true,
+  "numerical_history_is_not_independent_semantic_qualification": true
+}

@@ -1,0 +1,1140 @@
+...................................FFFF.FEEEEEEEEEEEEEEEE                [100%]
+==================================== ERRORS ====================================
+_ ERROR at setup of test_A1_exact_endorsement_bound_and_valid_late_review[False-False] _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A1_exact_endorsement_boun0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A1_exact_endorsement_bound_and_valid_late_review[True-True] _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A1_exact_endorsement_boun1')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+____ ERROR at setup of test_A1_lookback_ignores_unconsumed_ancient_receipts ____
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A1_lookback_ignores_uncon0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend] _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split] _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur1')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus] _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur2')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights] _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur3')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger] _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur4')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A3_cache_interleaving_invalidation_and_restart_cannot_return_old_metrics _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A3_cache_interleaving_inv0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+___ ERROR at setup of test_A3_cached_batch_detects_unavailable_nested_source ___
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A3_cached_batch_detects_u0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A4_unreadable_ack_recovery_is_unknown_not_false_or_success _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A4_unreadable_ack_recover0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A4_before_intent_permission_failure_reports_verified_absence _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A4_before_intent_permissi0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+____ ERROR at setup of test_A5_atomic_namespace_crash_rolls_back_all_schema ____
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_atomic_namespace_crash0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A5_conflicting_initial_bindings_cannot_share_namespace _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_conflicting_initial_bi0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+____ ERROR at setup of test_A5_partial_store_does_not_get_silently_migrated ____
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_partial_store_does_not0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+_ ERROR at setup of test_A5_independent_process_initialization_and_duplicate_decision _
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_independent_process_in0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+>       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+=================================== FAILURES ===================================
+_____________ test_F07_tampering[research/safety_b495/finality.py] _____________
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5adaf22b0>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_sa0'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7ff60213aa50>
+request = <FixtureRequest for <Function test_F07_tampering[research/safety_b495/finality.py]>>
+target = 'research/safety_b495/finality.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+>       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+______________ test_F07_tampering[research/safety_b495/commit.py] ______________
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5adacd950>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_sa1'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7ff5acc6e190>
+request = <FixtureRequest for <Function test_F07_tampering[research/safety_b495/commit.py]>>
+target = 'research/safety_b495/commit.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+>       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+____________ test_F07_tampering[research/safety_b495/operations.py] ____________
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5adaf2cb0>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_sa2'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7ff5ada0ae40>
+request = <FixtureRequest for <Function test_F07_tampering[research/safety_b495/operations.py]>>
+target = 'research/safety_b495/operations.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+>       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+_____________ test_F07_tampering[research/prospective_b45/data.py] _____________
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad936fd0>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_pr0'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7ff6021c0750>
+request = <FixtureRequest for <Function test_F07_tampering[research/prospective_b45/data.py]>>
+target = 'research/prospective_b45/data.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+>       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+__________ test_routing_candidate7_and_exact_scientific_preservation ___________
+
+self = <research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad937430>
+phase = 'PREDICTION', target = '2026-11-02'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-10-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_routing_candidate7_and_ex0/inputs/snapshot.json')
+body = <function SafetyRecorder.record.<locals>.body at 0x7ff5adae1010>
+signal = '2026-11-02'
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())>ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_current_view(recovered,self._own()) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+>           try:
+                 
+
+research/safety_stabilization/adapter.py:160: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/safety_stabilization/adapter.py:214: in body
+    if result['status']=='ABSTAIN':return self._abstain(signal,result['reason'],calendar,bundle)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:47: in _write
+    proof=self._approved(data.get('signal_session'));c,p=self.config,self.protocol;operation=ops.ACTIVE.get()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/adapter.py:37: in _approved
+    proof=super()._approved(signal)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+research/monthly_b491/adapter.py:48: in _approved
+    c,p=self._settings()
+        ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+>       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+
+The above exception was the direct cause of the following exception:
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad937430>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_routing_candidate7_and_ex0'))
+
+    def test_F07_actual_new_and_transitive_code_tampering(lab,monkeypatch,request,target):
+>       old.test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target)
+          ^^^^^^^^^^^^^
+
+tests/test_safety_stabilization.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adversarial_b496.py:102: in decision
+    def decision(lab):return lab.a.record(lab.cal,lab.start,'2026-11-02')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:215: in record
+    q=result['candidate'];q['approved_first_signal']=c['first_signal'];q['append_requested_at']=instant(self.now()).isoformat()
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad937430>
+phase = 'PREDICTION', target = '2026-11-02'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-10-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_routing_candidate7_and_ex0/inputs/snapshot.json')
+body = <function SafetyRecorder.record.<locals>.body at 0x7ff5adae1010>
+signal = '2026-11-02'
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())>ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_current_view(recovered,self._own()) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+            try:
+                if operation.get('bundle') and operation['bundle']['sha256']=='FORBIDDEN_SOURCE_PATH':raise ValueError('SOURCE_PATH_FORBIDDEN')
+                result=body();events=self._own();done=self._completed(events,operation)
+                if not done:
+                    data=dict(operation_id=operation['operation_id'],disposition='SUCCESS',response=result)
+                    self._write('B495_ATTEMPT_RESULT','B495_ATTEMPT_RESULT:'+operation['operation_id'],data,calendar=calendar)
+                return self._batch_current_view(result,self._own()) if phase=='MATURATION_BATCH' else result
+            except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as ex:
+                # ACK loss after an atomic commit is read recovery,not a false
+                # failure and never a duplicate scientific observation.
+                try:
+                    events=self._own();done=self._completed(events,operation)
+                    if done:
+                        recovered=ops.recovered(events,done)
+                        return self._batch_current_view(recovered,self._own()) if phase=='MATURATION_BATCH' else recovered
+                    reason=str(ex) if isinstance(ex,(ValueError,PermissionError)) else type(ex).__name__
+                    data=dict(signal_session=signal,raised_reason=reason,reason=reason,phase=phase,target=target,
+                        dependency_fingerprint=operation['operation_id'],recorded=False,prediction=False,outcome=False)
+                    kind='B493_ABSTENTION' if phase=='PREDICTION' else 'B493_ASSESSMENT_REJECTED'
+                    event=self._write(kind,'B495_REJECTION:'+operation['operation_id'],data,calendar=calendar)
+>               except ops.AuditRejection:raise
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               research.safety_b495.operations.PersistenceUnresolved: SAFETY_STORAGE_UNRESOLVED:ValueError
+
+research/safety_stabilization/adapter.py:180: PersistenceUnresolved
+=========================== short test summary info ============================
+FAILED tests/test_safety_stabilization.py::test_F07_tampering[research/safety_b495/finality.py]
+FAILED tests/test_safety_stabilization.py::test_F07_tampering[research/safety_b495/commit.py]
+FAILED tests/test_safety_stabilization.py::test_F07_tampering[research/safety_b495/operations.py]
+FAILED tests/test_safety_stabilization.py::test_F07_tampering[research/prospective_b45/data.py]
+FAILED tests/test_safety_stabilization.py::test_routing_candidate7_and_exact_scientific_preservation
+ERROR tests/test_safety_stabilization.py::test_A1_exact_endorsement_bound_and_valid_late_review[False-False]
+ERROR tests/test_safety_stabilization.py::test_A1_exact_endorsement_bound_and_valid_late_review[True-True]
+ERROR tests/test_safety_stabilization.py::test_A1_lookback_ignores_unconsumed_ancient_receipts
+ERROR tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]
+ERROR tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]
+ERROR tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]
+ERROR tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]
+ERROR tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]
+ERROR tests/test_safety_stabilization.py::test_A3_cache_interleaving_invalidation_and_restart_cannot_return_old_metrics
+ERROR tests/test_safety_stabilization.py::test_A3_cached_batch_detects_unavailable_nested_source
+ERROR tests/test_safety_stabilization.py::test_A4_unreadable_ack_recovery_is_unknown_not_false_or_success
+ERROR tests/test_safety_stabilization.py::test_A4_before_intent_permission_failure_reports_verified_absence
+ERROR tests/test_safety_stabilization.py::test_A5_atomic_namespace_crash_rolls_back_all_schema
+ERROR tests/test_safety_stabilization.py::test_A5_conflicting_initial_bindings_cannot_share_namespace
+ERROR tests/test_safety_stabilization.py::test_A5_partial_store_does_not_get_silently_migrated
+ERROR tests/test_safety_stabilization.py::test_A5_independent_process_initialization_and_duplicate_decision
+5 failed, 36 passed, 16 errors in 83.53s (0:01:23)

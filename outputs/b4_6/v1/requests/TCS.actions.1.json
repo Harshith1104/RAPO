@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE467B01029/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:47.397439+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "TCS",
+  "instrument_key": "NSE_EQ|INE467B01029",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:46.893501+00:00",
+  "sha256": "55c90b056451f7420261b7a621e001a15250b09650a8e9d8a2a08303e16be493",
+  "file": "private/55c90b056451f7420261b7a621e001a15250b09650a8e9d8a2a08303e16be493.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

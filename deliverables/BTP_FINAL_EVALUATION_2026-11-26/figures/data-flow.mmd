@@ -1,0 +1,11 @@
+flowchart LR
+  A[NSE OHLCV archives] --> B[Source, calendar, ISIN and action checks]
+  B --> C[Admitted historical return panel]
+  C --> D[Ridge ranking, shrinkage and regime research]
+  D --> E[Hash-bound saved targets and diagnostics]
+  E --> F[FastAPI strategy and preview endpoints]
+  G[Upstox V3 authenticated Protobuf feed] -. disabled in evaluation .-> H[Quote age, identity and session gates]
+  H --> F
+  I[Local SQLite account snapshot] --> F
+  F --> J[React / Vite QuantLab]
+  J --> K[Portfolio preview with no execution]

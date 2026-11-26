@@ -1,0 +1,11 @@
+# Current S3: BLOCKED
+
+The frozen two-state2023-fold HMM parameters and three-dimensional scaler are in `outputs/b4_3/v2/hmm_diagnostics.json`, SHA256 `55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430`, with parameter training cutoff **31December2022**. Existing features are cross-sectional mean return, log rolling20 market volatility and cross-sectional dispersion on the original **at-least30-stock** qualified market basis. Current Rank's15-stock cohort does not supply that regime observation basis. Original minimum500 training rows describes the frozen artifact; it is not permission to fit a new HMM.
+
+Causal inference requires the same feature convention, stock/date basis, frozen scaler/transition/emission parameters and a same-model terminal filtered state followed by a complete qualified sequential path through30October2026, or a justified complete causal replay under those parameters. Neither a current terminal binding nor the intervening source-qualified history is present. Archived probabilities from another date, smoothed states and volatility heuristics cannot fill the gap. No current filtered probabilities are emitted.
+
+The conditional covariance constructor requires126 matched finite rows; each state's probability mass and effective support must both reach50, with126-row prior pooling toward the global covariance. The mixture adds within-state covariance and between-state-mean dispersion. Current S2 already lacks its qualified mean vector and plain covariance. Thus S3 cannot qualify merely by finding an old parameter file.
+
+When both strategies qualify, use exactly the same stock order, expected returns and constraints, and evaluate **both portfolios under each common matrix** (plain C2 and HMM C3). Own-model risk figures alone are not comparable. Because the regularization anchor is also covariance-derived, the archived S2/S3 comparison changes that anchor as well; it does not isolate covariance alone.
+
+The preserved33-date study has33 computational pairs and0strict historical-PIT-qualified pairs. Its mean daily S3-minus-S2 estimated volatility is +0.764838bp under common plain covariance and -0.672804bp under common HMM covariance; the verdict remains model-dependent, with no independently established HMM risk or return advantage. No new performance experiment or hypothesis test was run here.

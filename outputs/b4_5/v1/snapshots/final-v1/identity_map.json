@@ -1,0 +1,61 @@
+{
+  "schema_version": "B45_IDENTITY_V1",
+  "pilot_events": [
+    {
+      "seq": 5,
+      "event_key": "IDENTITY:1af8e6c939f4c932eead0c84a2fe2d6fd74eee36c683e54255564af13e318c8d",
+      "kind": "IDENTITY",
+      "created_at": "2026-10-23T16:13:26.657675+00:00",
+      "payload": {
+        "active": true,
+        "compatible_history": false,
+        "effective_from": "2026-10-23",
+        "effective_to": "2026-10-23",
+        "exchange": "NSE",
+        "instrument_key": "NSE_EQ|INE090A01021",
+        "isin": "INE090A01021",
+        "limitation": "current BOD observation only; no historical effective interval inferred",
+        "reorganization": false,
+        "source": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz",
+        "source_hash": "8333ad5c533726252fd0123eb49d2f4a354a8073b4100f15aba2598151587980",
+        "symbol": "ICICIBANK",
+        "version": "CURRENT_MASTER_8333ad5c5337"
+      },
+      "previous_hash": "cbe720afb0d1fbcad72fb728e3e4268081f21324ae422e96e98ea96925c1cb3e",
+      "record_hash": "08622cefb5b5b6e68fe8bda24308369cbd63dc98c568504c076520908a2dfc31"
+    },
+    {
+      "seq": 24,
+      "event_key": "IDENTITY:a20381b327c0b8a4aebc1cf3dd44fc519618d7ed65e3c18b49eb712846d1b2d1",
+      "kind": "IDENTITY",
+      "created_at": "2026-10-23T16:13:29.765147+00:00",
+      "payload": {
+        "active": true,
+        "compatible_history": false,
+        "effective_from": "2026-10-23",
+        "effective_to": "2026-10-23",
+        "exchange": "NSE",
+        "instrument_key": "NSE_EQ|INE009A01021",
+        "isin": "INE009A01021",
+        "limitation": "current BOD observation only; no historical effective interval inferred",
+        "reorganization": false,
+        "source": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz",
+        "source_hash": "8333ad5c533726252fd0123eb49d2f4a354a8073b4100f15aba2598151587980",
+        "symbol": "INFY",
+        "version": "CURRENT_MASTER_8333ad5c5337"
+      },
+      "previous_hash": "1dfe92b71a654ce5934b2413b0c15a7c085891553b56e957845976e5da6315ee",
+      "record_hash": "ba1f004c61277fc8be58a8eacb7da4facfba2a1d24738c7a54ed59d5707d9f50"
+    }
+  ],
+  "unresolved_chains": [
+    "BAJFINANCE",
+    "DRREDDY",
+    "KOTAKBANK",
+    "NESTLEIND"
+  ],
+  "historical_source": "outputs/b4_3/v2/observed_identity_mapping.json",
+  "historical_source_hash": "d65188f1d3c86086c9c89155ae48d382974cd6c4bd506c69bdf616bd9e0d0f36",
+  "no_symbol_only_splice": true,
+  "current_master_is_not_historical_effective_evidence": true
+}

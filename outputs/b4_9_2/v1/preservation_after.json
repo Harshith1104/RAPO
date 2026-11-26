@@ -1,0 +1,58 @@
+{
+  "schema_version": "B492_PRESERVATION_AFTER_V1",
+  "recorded_at": "2026-10-25T16:33:55.057975+00:00",
+  "existing_files": {
+    "total": 5343,
+    "matched": 5343,
+    "mismatches": []
+  },
+  "runtime": {
+    "total_before": 130,
+    "total_after": 130,
+    "changed": [],
+    "added": [],
+    "missing": []
+  },
+  "env_metadata_unchanged": true,
+  "env_contents_not_read_or_hashed": true,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "events_unchanged": true,
+    "head_unchanged": true,
+    "event_kinds": {
+      "ABSTAIN": 1,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "CALENDAR": 1,
+      "FREEZE": 3,
+      "IDENTITY": 2,
+      "MODE": 3,
+      "SOURCE": 7
+    },
+    "prediction_or_outcome_events": 0,
+    "new_genuine_events": 0
+  },
+  "protocol_approved": false,
+  "activated": false,
+  "recorder_mode": "OFF",
+  "paused": true,
+  "approval_references": {
+    "design": null,
+    "passive": null
+  },
+  "added_files_at_comparison": [
+    "outputs/b4_9_2/v1/B4_9_2_IMPLEMENTATION_SAFETY_AUDIT.md",
+    "outputs/b4_9_2/v1/B4_9_2_METHOD_AND_REPRODUCIBILITY.md",
+    "outputs/b4_9_2/v1/B4_9_2_NOVEMBER2_CONDITIONAL_REQUIREMENTS.md",
+    "outputs/b4_9_2/v1/B4_9_2_PROTOCOL_CONFORMANCE.md",
+    "outputs/b4_9_2/v1/B4_9_2_VALIDATION_FAILURE_REVIEW.md",
+    "outputs/b4_9_2/v1/audit_before.json",
+    "outputs/b4_9_2/v1/findings.json",
+    "outputs/b4_9_2/v1/read_only_checks.json",
+    "outputs/b4_9_2/v1/read_only_followup.json"
+  ],
+  "unexpected_additions": [],
+  "allowed_remaining_writes": "Only new B4.9.2 final verdict, this preservation report and completion receipt; no existing file may be changed",
+  "git_cleanliness_claimed": false
+}

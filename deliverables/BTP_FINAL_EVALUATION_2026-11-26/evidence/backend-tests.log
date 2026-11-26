@@ -1,0 +1,65 @@
+...........................................F............................ [ 25%]
+........................................................................ [ 50%]
+..................................F..................F.................. [ 75%]
+.....................................................................    [100%]
+=================================== FAILURES ===================================
+_______________________ test_every_pre_b0_file_preserved _______________________
+
+    def test_every_pre_b0_file_preserved():
+        baseline=json.loads((ROOT/'outputs/b0/v1/protected_before.json').read_text())
+        assert len(baseline['files'])>=1260
+        for path,expected in baseline['files'].items():
+>           assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==expected,path
+E           AssertionError: .gitignore
+E           assert '60a7d47387e4...054ea63ebb355' == '3f67a50b515f...ec4b079128411'
+E             
+E             - 3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411
+E             + 60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355
+
+paper_trading/tests/test_b0.py:239: AssertionError
+____________ test_real_account_projection_and_sources_stay_isolated ____________
+
+app = <fastapi.applications.FastAPI object at 0x7f97c67ab8c0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f97cd640710>
+
+    def test_real_account_projection_and_sources_stay_isolated(app,monkeypatch):
+        def forbidden():raise AssertionError('CREDENTIALS_READ_ON_GET')
+        monkeypatch.setattr('paper_trading.strategy_completion_api.load_settings',forbidden)
+        with TestClient(app) as c:
+            a=app.state.authorized_engine.account();d=c.get('/api/v2/strategy-terminal').json()
+            assert d['account']['cash_paise']==61388927 and d['account']['positions'][0]['quantity']==50
+            assert d['completion']['last_mission_check']['exchange_status']=='CLOSING_END'
+            assert not d['provider']['live_connection_verified'] and d['completion']['latest_explicit_check'] is None
+>           assert d['completion']['current_master']['valid']
+E           assert False
+
+research/rama_live_completion/v1/test_completion.py:150: AssertionError
+_________ test_eligible_fixture_valuation_uses_exact_paise_and_expires _________
+
+app = <fastapi.applications.FastAPI object at 0x7f97c79b7380>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f97c654b650>
+
+    def test_eligible_fixture_valuation_uses_exact_paise_and_expires(app,monkeypatch):
+        at=app.state.engine.clock();q=Observation(symbol='APOLLOHOSP',isin='INE437A01024',price_paise=800000,
+            eligible=True,provider='Upstox',source_type='LIVE_OR_DELAYED_AUTHORIZED',
+            market_timestamp=at.isoformat(),provider_timestamp=at.isoformat(),receive_timestamp=at.isoformat())
+        original=app.state.shadow.snapshot
+        def port():
+            n,p,_,a=original();p.update(authentication_verified=True,live_connection_verified=True,market_state='MARKET_OPEN');return n,p,[q],a
+        monkeypatch.setattr(app.state.shadow,'snapshot',port)
+        d=snapshot(app);a=d['account']
+>       assert a['equity_paise']==40000000 and a['valuation_paise']==101388927
+E       assert (None == 40000000)
+
+research/rama_live_terminal_redesign/v1/test_api.py:64: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...
+FAILED research/rama_live_completion/v1/test_completion.py::test_real_account_projection_and_sources_stay_isolated
+FAILED research/rama_live_terminal_redesign/v1/test_api.py::test_eligible_fixture_valuation_uses_exact_paise_and_expires
+3 failed, 282 passed, 1 warning in 102.71s (0:01:42)

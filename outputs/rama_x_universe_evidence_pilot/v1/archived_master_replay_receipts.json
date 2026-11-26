@@ -1,0 +1,70 @@
+[
+  {
+    "urlkey": "com,nseindia)/content/equities/equity_l.csv",
+    "timestamp": "20160722160357",
+    "original": "https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "mimetype": "application/csv",
+    "statuscode": "200",
+    "digest": "QLITKJKXMM2CT7N3IQ2R6UTTNZFLHN7D",
+    "length": "37100",
+    "url": "https://web.archive.org/web/20160722160357id_/https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "attempted_at_utc": "2026-10-30T04:37:46.345153+00:00",
+    "http_status": 429,
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+    "urlkey": "com,nseindia)/content/equities/equity_l.csv",
+    "timestamp": "20170704082238",
+    "original": "https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "mimetype": "application/csv",
+    "statuscode": "200",
+    "digest": "X6BL7QXJJJW456WOXHAHRNRISPAU62ET",
+    "length": "37638",
+    "url": "https://web.archive.org/web/20170704082238id_/https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "attempted_at_utc": "2026-10-30T04:37:46.346913+00:00",
+    "http_status": 429,
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+    "urlkey": "com,nseindia)/content/equities/equity_l.csv",
+    "timestamp": "20181219143033",
+    "original": "https://nseindia.com/content/equities/EQUITY_L.csv",
+    "mimetype": "application/csv",
+    "statuscode": "200",
+    "digest": "CT4GAOUOQ5XIRCTOER5ARWIJ5WVHLN3R",
+    "length": "38726",
+    "url": "https://web.archive.org/web/20181219143033id_/https://nseindia.com/content/equities/EQUITY_L.csv",
+    "attempted_at_utc": "2026-10-30T04:37:46.348201+00:00",
+    "http_status": 429,
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+    "urlkey": "com,nseindia)/content/equities/equity_l.csv",
+    "timestamp": "20220102154932",
+    "original": "https://www1.nseindia.com/content/equities/EQUITY_L.csv",
+    "mimetype": "application/csv",
+    "statuscode": "200",
+    "digest": "QSQLQTDM6SD343NGFUJWJUFZHQCIHISB",
+    "length": "42377",
+    "url": "https://web.archive.org/web/20220102154932id_/https://www1.nseindia.com/content/equities/EQUITY_L.csv",
+    "attempted_at_utc": "2026-10-30T04:37:46.349782+00:00",
+    "http_status": 200,
+    "final_url": "https://web.archive.org/web/20220102154932id_/https://www1.nseindia.com/content/equities/EQUITY_L.csv",
+    "bytes": 126343,
+    "sha256": "42fa12e6fa8d073a53ceb359d4dccf11e108350ac7cc68a30056542b5c948a01",
+    "retrieved_at_utc": "2026-10-30T04:37:50.945121+00:00",
+    "cdx_sha1_match": true,
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/ARCHIVED_EQUITY_L_20220102154932.csv",
+    "headers": [
+      "SYMBOL",
+      "NAME OF COMPANY",
+      " SERIES",
+      " DATE OF LISTING",
+      " PAID UP VALUE",
+      " MARKET LOT",
+      " ISIN NUMBER",
+      " FACE VALUE"
+    ],
+    "rows": 1784
+  }
+]

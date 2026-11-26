@@ -1,0 +1,122 @@
+{
+  "schema_version": "RAMA_DUAL_MISSION_FINAL_VERDICTS_V1",
+  "rank": {
+    "engineering": "FIXED_WITHIN_TESTED_SCOPE",
+    "independent_acceptance": "PENDING",
+    "tests": {
+      "passed": 63,
+      "failed": 0,
+      "errors": 0,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "original_counterexamples_passed": 6,
+    "registration": false,
+    "approval": false,
+    "active": false,
+    "seal": {
+      "files": 38,
+      "sha256": "5e7ad188d3acfb064d3fe4fbbd4a3634dfeeba0fcc09ad543873b13ea0102041"
+    }
+  },
+  "ax2": {
+    "science": "BLOCKED_BY_EXACT_DATA_REQUIREMENTS",
+    "tests": {
+      "passed": 37,
+      "failed": 0,
+      "errors": 0,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "pilot": [
+      "INFY",
+      "HDFCBANK",
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI",
+      "TATASTEEL"
+    ],
+    "qualified_symbols": 0,
+    "qualified_rows": 0,
+    "recovered_content_rows": 12,
+    "missing_payload_rows": 116,
+    "B2_market_fits": 0,
+    "V1_market_fits": 0,
+    "out_of_sample_decisions": 0,
+    "seal": {
+      "files": 56,
+      "sha256": "38d195ee2b7c4a305d9cf8bfb021217cec467a289ca813a16539997d5a5d2d1a"
+    }
+  },
+  "broader_regression": {
+    "passed": 1053,
+    "failed": 16,
+    "errors": 0,
+    "xfail": 7,
+    "skipped": 0
+  },
+  "baseline_deselected": 186,
+  "regression_failure_categories": {
+    "ordinary_preserved_candidate_failures": 11,
+    "historical_baseline_failures": 4,
+    "isolation_harness_failures": 1,
+    "expected_legacy_xfails": 7
+  },
+  "cpp_passed": 5,
+  "preserved": {
+    "protected": {
+      "total": 5610,
+      "matched": 5610,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 130,
+      "matched": 130,
+      "mismatches": []
+    },
+    "ledger": {
+      "events": 47,
+      "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+      "types": {
+        "CALENDAR": 1,
+        "MODE": 3,
+        "FREEZE": 3,
+        "SOURCE": 7,
+        "IDENTITY": 2,
+        "ACTIONS": 2,
+        "BAR": 28,
+        "ABSTAIN": 1
+      },
+      "mode": {
+        "mode": "OFF",
+        "reason": "new experiment requires explicit opt-in"
+      },
+      "predictions": 0,
+      "outcomes": 0
+    },
+    "approvals_unchanged": true,
+    "runtime_file_set_unchanged": true,
+    "prior_seals_unchanged": true,
+    "recorder": "OFF",
+    "original_artifacts": {
+      "total": 93,
+      "matched": 93,
+      "mismatches": [],
+      "manifest": "outputs/rama_dual_mission/v1/resume_inventory.json",
+      "existing_reports_logs_sources_and_caches_preserved": true
+    }
+  },
+  "no_new_phase": true,
+  "no_gate_weakened": true,
+  "no_existing_evidence_overwritten": true
+}

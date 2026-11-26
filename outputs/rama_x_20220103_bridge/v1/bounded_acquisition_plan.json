@@ -1,0 +1,77 @@
+{
+  "frozen_at_utc": "2026-10-30T05:17:58.588264+00:00",
+  "tasks": [
+    {
+      "id": "MII_PUBLIC_DISSEMINATION_2024",
+      "url": "https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf",
+      "name": "MSD60315.pdf",
+      "kind": "OFFICIAL_SOURCE_CHANNEL_SCOPE",
+      "embedded_document_date": "2024-01-19",
+      "effective_date": "2024-02-05"
+    },
+    {
+      "id": "LEGACY_SECURITY_FORMAT",
+      "url": "https://nsearchives.nseindia.com/content/circulars/cmtr11581.htm",
+      "name": "cmtr11581.htm",
+      "kind": "OFFICIAL_LEGACY_MASTER_FORMAT",
+      "embedded_document_date": "2008-11-04",
+      "effective_date": null
+    },
+    {
+      "id": "MICEL_MSE_SERIES_NOTICE",
+      "url": "https://www.msei.in/SX-Content/Circulars/2021/December/Circular-11300.pdf",
+      "name": "MSE_11300_MICEL.pdf",
+      "kind": "OTHER_EXCHANGE_PRIMARY_NOT_NSE_STATUS_AUTHORITY",
+      "embedded_document_date": "2021-12-29",
+      "effective_date": "2022-01-03"
+    },
+    {
+      "id": "CIRCULAR_INDEX_WINDOW",
+      "url": "https://www.nseindia.com/api/circulars?fromDate=29-12-2021&toDate=03-01-2022",
+      "name": "circulars_20211229_20220103.json",
+      "kind": "CURRENT_HISTORICAL_CIRCULAR_INDEX_NOT_VERSION_PROOF",
+      "embedded_document_date": null,
+      "effective_date": null
+    },
+    {
+      "id": "BHAV_2021-12-30",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/DEC/cm30DEC2021bhav.csv.zip",
+      "name": "cm30DEC2021bhav.csv.zip",
+      "kind": "ADJACENT_DATE_IDENTITY_RECONCILIATION_NOT_EXTRA_TRAINING_DATA",
+      "embedded_document_date": "2021-12-30",
+      "effective_date": "2021-12-30"
+    },
+    {
+      "id": "PR_2021-12-30",
+      "url": "https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR301221.zip",
+      "name": "PR301221.zip",
+      "kind": "ADJACENT_DATE_ANNOUNCEMENTS_AND_INSTRUMENT_CLASSIFICATION",
+      "embedded_document_date": "2021-12-30",
+      "effective_date": "2021-12-30"
+    },
+    {
+      "id": "BHAV_2021-12-31",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/DEC/cm31DEC2021bhav.csv.zip",
+      "name": "cm31DEC2021bhav.csv.zip",
+      "kind": "ADJACENT_DATE_IDENTITY_RECONCILIATION_NOT_EXTRA_TRAINING_DATA",
+      "embedded_document_date": "2021-12-31",
+      "effective_date": "2021-12-31"
+    },
+    {
+      "id": "PR_2021-12-31",
+      "url": "https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR311221.zip",
+      "name": "PR311221.zip",
+      "kind": "ADJACENT_DATE_ANNOUNCEMENTS_AND_INSTRUMENT_CLASSIFICATION",
+      "embedded_document_date": "2021-12-31",
+      "effective_date": "2021-12-31"
+    }
+  ],
+  "max_requests": 8,
+  "max_bytes_per_file": 10000000,
+  "timeout_seconds": 25,
+  "retries": 0,
+  "paid_cost_limit": 0,
+  "dates_expanded": false,
+  "wayback_rate_limited_replays_not_retried": true,
+  "scope": "Resolve source-channel dates, adjacent identity states and relevant series notices; no bulk OHLCV or full experiment acquisition"
+}

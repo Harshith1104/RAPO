@@ -1,0 +1,9 @@
+# Preservation verified
+
+7,526 inherited files were captured at entry; 7,522 remain byte-identical. Exactly four authorized source amendments are listed in `CHANGED_FILES.json`, with their original bytes preserved under `original_sources/`. No inherited model, account/order-engine code, research input/output/report/seal, approval, S1/S2 calculation or scientific specification was changed. Historical seals are preserved as historical receipts; ones binding the four amended source files naturally identify the authorized new versions. No inherited drift was observed against the previous redesign seal at entry.
+
+All 130 original runtime files, including both accounts, remain byte-identical to task entry. Existing authorized cash, 50 APOLLOHOSP shares, epoch/revision, journal and order remain intact. Credentials were accessed only by secure backend settings for explicit source checks; their file bytes/metadata are unchanged and no values/signed socket URL were logged. No permission flags changed.
+
+Ledger 47 events, head `4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b`; genuine predictions 0, outcomes 0, recorder OFF/paused, candidate 9 inactive and approvals unchanged. Frozen Ridge `60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4`; HMM/X4/S1/S2 artifacts unchanged. Current Ridge/HMM/X4 inference and S2/S3 solves 0; new fits 0. One archived X4 forward replay verified arithmetic without fitting. Virtual orders 0, brokerage orders 0, genuine writes 0, unattended collection/decisions 0. Supervised execution stays DISABLED.
+
+`entry_preservation.json`, `PRESERVATION_RECEIPT.json`, `CHANGED_FILES.json` and `completion_receipt.json` bind original and new bytes. Reverify with `PYTHONPATH=. .venv/bin/python -B -m research.rama_live_completion.v1.finalize --verify`.

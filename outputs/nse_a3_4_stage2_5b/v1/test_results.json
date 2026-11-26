@@ -1,0 +1,39 @@
+[
+  {
+    "name": "python_tests",
+    "command": [
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "summary": [
+      "256 passed, 30 warnings in 12.44s"
+    ]
+  },
+  {
+    "name": "cpp_release_build",
+    "command": [
+      "cmake",
+      "--build",
+      "hft_engine/build-release",
+      "-j2"
+    ],
+    "exit_code": 0,
+    "summary": []
+  },
+  {
+    "name": "cpp_release_tests",
+    "command": [
+      "ctest",
+      "--test-dir",
+      "hft_engine/build-release",
+      "--output-on-failure"
+    ],
+    "exit_code": 0,
+    "summary": [
+      "100% tests passed out of 5"
+    ]
+  }
+]

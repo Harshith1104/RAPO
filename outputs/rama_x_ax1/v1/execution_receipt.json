@@ -1,0 +1,55 @@
+{
+  "schema_version": "AX1_EXECUTION_V1",
+  "protocol_hash": "dabdd87e588cf63b2d614fb009bace1f9cb95423ba54fa5c448fa456d256dac3",
+  "data_gate": {
+    "B0": {
+      "status": "BLOCKED",
+      "reason": "AX1_INPUT_QUALIFICATION_BLOCKED:price_basis_supported,identity_scope_supported,actions_complete,action_publication_supported,bar_availability_supported,calendar_completion_supported",
+      "fit_allowed": false
+    },
+    "B1": {
+      "status": "BLOCKED",
+      "reason": "AX1_INPUT_QUALIFICATION_BLOCKED:price_basis_supported,identity_scope_supported,actions_complete,action_publication_supported,bar_availability_supported,calendar_completion_supported",
+      "fit_allowed": false
+    },
+    "B2": {
+      "status": "BLOCKED",
+      "reason": "AX1_INPUT_QUALIFICATION_BLOCKED:price_basis_supported,identity_scope_supported,actions_complete,action_publication_supported,bar_availability_supported,calendar_completion_supported",
+      "fit_allowed": false
+    },
+    "C1": {
+      "status": "BLOCKED",
+      "reason": "AX1_INPUT_QUALIFICATION_BLOCKED:price_basis_supported,identity_scope_supported,actions_complete,action_publication_supported,bar_availability_supported,calendar_completion_supported,historical_sector_supported",
+      "fit_allowed": false
+    },
+    "C_VOLUME_ONLY": {
+      "status": "BLOCKED",
+      "reason": "AX1_INPUT_QUALIFICATION_BLOCKED:price_basis_supported,identity_scope_supported,actions_complete,action_publication_supported,bar_availability_supported,calendar_completion_supported,volume_units_supported,volume_availability_supported",
+      "fit_allowed": false
+    },
+    "C2": {
+      "status": "BLOCKED",
+      "reason": "AX1_INPUT_QUALIFICATION_BLOCKED:price_basis_supported,identity_scope_supported,actions_complete,action_publication_supported,bar_availability_supported,calendar_completion_supported,historical_sector_supported,volume_units_supported,volume_availability_supported",
+      "fit_allowed": false
+    }
+  },
+  "market_model_fits": 0,
+  "market_configurations_executed": 0,
+  "new_market_forecasts": 0,
+  "qualified_OOS_dates": 0,
+  "primary_IC": null,
+  "paired_incremental_IC": null,
+  "statistical_uncertainty": null,
+  "model_artifacts": [],
+  "secondary_HMM_fits": 0,
+  "reliability_market_fits": 0,
+  "net_cost_performance": null,
+  "risk_allocation_run": false,
+  "archive_reproduction_only": true,
+  "archived_score_rows_reused_for_check": 104250,
+  "decision": "INCONCLUSIVE",
+  "execution_status": "BLOCKED_REQUIRED_DATA",
+  "independent_return_certification_upgrades": 0,
+  "prospective_recorder_calls": 0,
+  "account_or_order_calls": 0
+}

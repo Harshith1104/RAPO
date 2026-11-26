@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE216A01030/corporate-actions",
+  "retrieved_at": "2026-10-23T17:00:25.632127+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BRITANNIA",
+  "instrument_key": "NSE_EQ|INE216A01030",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:00:25.156644+00:00",
+  "sha256": "756348958f1ed67c0e2fc2a97a2c2fd0c56b43bfb836f8a9fc1d42f89c473cd0",
+  "file": "private/756348958f1ed67c0e2fc2a97a2c2fd0c56b43bfb836f8a9fc1d42f89c473cd0.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

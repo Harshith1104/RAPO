@@ -1,0 +1,71 @@
+{
+  "archive": "outputs/rama_x_universe_evidence_pilot/v1/raw/PR010120.zip",
+  "archive_sha256": "42c202e6132427bdec838745cb936727bca71916cb02dc596a58ea8f82e850cc",
+  "members": [
+    {
+      "member": "An010120.txt",
+      "bytes": 860893,
+      "sha256": "30464863d17937d3a8b692dbe60c919557cae972db6280bb320e52245ec8f20a"
+    },
+    {
+      "member": "Bc010120.csv",
+      "bytes": 10747,
+      "sha256": "65cacbe3d0726a5efee590ce3455f789a32d4da6889126192277d32d52aceaa6"
+    },
+    {
+      "member": "bh010120.csv",
+      "bytes": 11940,
+      "sha256": "bc7b772c935e5917cc0f3a022a5fe0c129ef7fe29414fadc43146f6c5a58bd5c"
+    },
+    {
+      "member": "Bm010120.txt",
+      "bytes": 4162,
+      "sha256": "fa249b823c13dd7cc0c74556ad1c0a31c2bf960592afe2c3b6815f5451368724"
+    },
+    {
+      "member": "corpbond010120.csv",
+      "bytes": 25596,
+      "sha256": "8b36c72a3e1611af337dec44fae54bd28990e30eb1b632752c94ee3c7b2063b3"
+    },
+    {
+      "member": "etf010120.csv",
+      "bytes": 13318,
+      "sha256": "f8eb03f7fd25913f2a7092e5f3dc31eeb50d5133d50583212809a8691ba122f0"
+    },
+    {
+      "member": "Gl010120.csv",
+      "bytes": 9470,
+      "sha256": "1946d8fd1162bd4fe016690f0211d3a6d9f486c5e78673026828ff2c478d3aba"
+    },
+    {
+      "member": "HL010120.csv",
+      "bytes": 1385,
+      "sha256": "6296838477b00b39d704bf6ca98675606f4f50c7625460f6062bd6f33122dff9"
+    },
+    {
+      "member": "Pd010120.csv",
+      "bytes": 343941,
+      "sha256": "07eafabe11da6aa3353b073a5ffaaa6879a45d76c259551829d5c999c5834f09"
+    },
+    {
+      "member": "Pr010120.csv",
+      "bytes": 321832,
+      "sha256": "243cbbe50dbebd26f35e64bae367ece37626c03c107cb9052da618c261ca6b61"
+    },
+    {
+      "member": "Readme.txt",
+      "bytes": 2008,
+      "sha256": "7d69055c7e698a851e2975502bd0914586465f1e2d42fe8edb9671e671a0ba8c"
+    },
+    {
+      "member": "sme010120.csv",
+      "bytes": 9521,
+      "sha256": "f55c3b9af85becfe979c00c15117b752a53d0edb4361c260d2f737ac8705ffdf"
+    },
+    {
+      "member": "Tt010120.csv",
+      "bytes": 2221,
+      "sha256": "5ce1ba5a46d47abab15caecd98bc1076f857d23db0cc6bd0aa69ba4bff589a17"
+    }
+  ]
+}

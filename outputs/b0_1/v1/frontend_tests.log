@@ -1,0 +1,31 @@
+✔ no quote is unavailable, not a misleading zero-price trade (9.509495ms)
+✔ valid quote gives exact integer amounts and enables acknowledged buy (1.225757ms)
+✔ acknowledgment remains required even after quote arrives (1.805561ms)
+✔ uninitialized account explains required setup (6.144419ms)
+✔ quantity 0 is rejected with guidance (1.648504ms)
+✔ quantity -1 is rejected with guidance (0.907693ms)
+✔ quantity 1.5 is rejected with guidance (0.794543ms)
+✔ quantity NaN is rejected with guidance (0.606344ms)
+✔ quantity Infinity is rejected with guidance (0.835417ms)
+✔ quantity 1000001 is rejected with guidance (1.390886ms)
+✔ wrong symbol or ISIN never creates a valid preview (1.631533ms)
+✔ ineligible quote {"price_paise":0} (0.982207ms)
+✔ ineligible quote {"price_paise":1.5} (0.382436ms)
+✔ ineligible quote {"source_type":"HISTORICAL_EXPLORATORY"} (0.402387ms)
+✔ ineligible quote {"source_type":"MANUAL_TEST_QUOTE"} (0.275805ms)
+✔ ineligible quote {"eligible_for_demo":false} (0.345031ms)
+✔ freshness includes market and receive timestamps, including invalid/future values (1.296052ms)
+✔ cash checks include fees, zero-fee quotes remain supported (0.76536ms)
+✔ sell net proceeds and naked-short prohibition (0.848718ms)
+✔ busy and invalid side do not submit (0.552513ms)
+✔ uncertain retries preserve original instruction even after quote expires (0.701613ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 735.524032
+npm notice run btp-paper-terminal@0.1.0 test
+npm notice run node --test tests/orderFlow.test.mjs

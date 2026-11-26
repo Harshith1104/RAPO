@@ -1,0 +1,31 @@
+{
+  "sealed_at_utc": "2026-10-30T04:28:25.465647+00:00",
+  "sha256": {
+    "outputs/rama_x_next_program/v1/COVERAGE_FEASIBILITY.md": "768a359786d58214a8906e6f945831bee085c69a4478210b940b9c3b3ccbcdfb",
+    "outputs/rama_x_next_program/v1/DIRECTION_COMPARISON.csv": "96327991b4d35d8496cc843caa0d39cdcf355b80cc7b6a28448d4db1cba331bb",
+    "outputs/rama_x_next_program/v1/LEAKAGE_MULTIPLICITY_AND_IMPLEMENTATION.md": "5dd63a61b084f302496898fe4d9acb0a05712429ec6b3b9e0de3d3c76d146ca7",
+    "outputs/rama_x_next_program/v1/PRESERVATION_RECEIPT.md": "41e0f7bad7efdff5205a40d6d03eb74e86053a84c1768cfca7f01f262cdd662d",
+    "outputs/rama_x_next_program/v1/PROPOSED_PROTOCOL.md": "e272ad1e1fddb131da244be38c0048594ee4a20f2894769281cb62a9dc9a2e0b",
+    "outputs/rama_x_next_program/v1/SCIENTIFIC_HANDOFF.md": "e7f61e329fb1cc4e05121945782580aed798b30ef72cdb2cc55ec60785e99749",
+    "outputs/rama_x_next_program/v1/SELECTED_DIRECTION_AND_RATIONALE.md": "24d3a626591ba5ed380946e4139e57e173045cbf4e592ee460672ebb447eb400",
+    "outputs/rama_x_next_program/v1/SOURCE_AVAILABILITY_AND_ACTION_GATE_MATRIX.csv": "89292ed8c373217c2bfde983b8b3648d1c1bb260e803d450bd242b29fd3c2b51",
+    "outputs/rama_x_next_program/v1/V1_SCIENTIFIC_CLOSEOUT.md": "dd368e571c46ee5960b47380f4ee8daf83ebd8c3f18f059ae572a2bb3cbac9e7",
+    "outputs/rama_x_next_program/v1/combined_handoff.json": "9679733a688a65ab8c52ba92faacc117abca84147c8037495128f7efcb25e4b0",
+    "outputs/rama_x_next_program/v1/eligibility_tests.xml": "5b6e4bd05bf64c88b670a9f4b572ca2b76a44755f022daf82992bb5f7a014f77",
+    "outputs/rama_x_next_program/v1/eligibility_tests_final.xml": "b960d9d06c63f9885caa56a58bf0545eee7c6aa9ebaeb56cf5f30accba4d86cd",
+    "outputs/rama_x_next_program/v1/free_data_acquisition_manifest.json": "c0e126234397191118809b10ecf41f68a3f4212da197165c8f4b28138bf1f177",
+    "outputs/rama_x_next_program/v1/preservation_baseline.json": "896bceb0a07171fbc1301b9f87aeef7ac354795d4ed6f8379ed115fa33d7f4f5",
+    "outputs/rama_x_next_program/v1/preservation_initial_state.json": "65e54cf7377e1e931cf78b975cbddfa1144901e4ccb34b7cea9eea55ed444469",
+    "outputs/rama_x_next_program/v1/preservation_receipt.json": "2baedad1ede46fa3fa723e76697c562071b6cbde0e0b54ee321a61acbdcba1da",
+    "outputs/rama_x_next_program/v1/primary_source_notes.json": "984fe55d9459fd9cb92a1fb381b2411c165674f1e41bc32aae60d2ee0186092e",
+    "outputs/rama_x_next_program/v1/prior_study_and_inventory_receipt.json": "bf0e977731b90ca47701e32d75a1c678a616fad0b4211ac87135cde3c08ae76d",
+    "outputs/rama_x_next_program/v1/proposal_seal.json": "52896ad67695075bde3947989aace9687bb87c5b74e3c85f977ab60e8131bcb4",
+    "outputs/rama_x_next_program/v1/proposed_protocol_config.json": "ad53b56672682be94687755975fbbea6d4157b4437d7ba964c30d817fa4ff131",
+    "research/rama_x_next_program/v1/eligibility.py": "9798fa31a0c1ea02264f6328bde9771975525c3dfcdbf1478513c870c45a55b8",
+    "research/rama_x_next_program/v1/propose.py": "92f6ac6b728ca2cc6f6d0472b8380456d48139e49a7051a254dec1ab52ea6535",
+    "research/rama_x_next_program/v1/test_eligibility.py": "1a342c2691b40e12d4682f5acec619394025846f474e0edfe925570baa703cd4"
+  },
+  "manifest_sha256": "91457946ef6e798d93b80c6386af95d76bd929423d31b8dcea6a24261187e64a",
+  "integrity_only": true,
+  "registration_or_activation_authority": false
+}

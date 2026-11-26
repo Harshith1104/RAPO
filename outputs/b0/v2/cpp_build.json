@@ -1,0 +1,12 @@
+{
+  "name": "cpp_build",
+  "command": [
+    "cmake",
+    "--build",
+    "hft_engine/build-release",
+    "-j2"
+  ],
+  "exit_code": 0,
+  "started": "2026-10-22T09:53:01.702739+00:00",
+  "finished": "2026-10-22T09:53:01.719520+00:00"
+}

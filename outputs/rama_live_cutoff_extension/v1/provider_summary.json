@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-10-31T06:13:26.533256+00:00",
+  "requests": 42,
+  "new_candle_observations": 5460,
+  "new_action_records": 15,
+  "completed_symbols": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI"
+  ],
+  "reused_pilot": "ICICIBANK",
+  "secure_loader_used": true,
+  "credentials_logged": false,
+  "orders": 0,
+  "stop_reason": null,
+  "finished_at": "2026-10-31T06:14:12.854402+00:00"
+}

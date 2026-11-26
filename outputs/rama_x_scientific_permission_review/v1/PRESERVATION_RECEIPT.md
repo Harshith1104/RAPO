@@ -1,0 +1,11 @@
+# Preservation PASS
+
+All7,840 protected baseline files match byte-for-byte, with no unexpected files added to protected directories outside the new review namespaces. Inherited5,917-file preservation and 130 runtime files match; all12 referenced prior completion seals verify. Candidate9 code, parent/scientific definitions, independent acceptance, current registry, approvals, datasets, prior specifications/reports and frozen Ridge remain exact.
+
+Genuine ledger:47 events, head `4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b`, zero genuine predictions and outcomes, MODE OFF. Candidate9 remains OFF/paused with null design/passive/start/review approvals. Frozen Ridge SHA256: `e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1`. RAMA-X proposal remains PROPOSED_INACTIVE_AWAITING_REVIEW with every authority flag false; collector forward mode remains disabled, scheduling unapproved. The proposed external registration destination is absent.
+
+Twenty-one focused review assertions pass, including five fictional guard probes and two pure-function contract witnesses; no recorder/store constructor, genuine write, market performance backtest or model fit ran. Old acceptance/regression tests remain retained evidence, not additional new test counts. Synthetic guard proof files exist only under the new Rank review's scratch directory, and no scratch ledger was created.
+
+New source work is bounded policy/catalogue/specification review.17 local documentation retrieval attempts failed without bypass/retry;4 retained web-verification extract files preserve primary documentation tool responses and actual capture dates. Their SHA256s identify retained extracts, not original source-response bytes or historical publication times. No market file/API payload, genuine forward observation, external enquiry/form, purchase, registration, approval, activation, scheduling, account/broker/trading action or implementation repair occurred.
+
+Exact baseline, source/configuration/evidence hashes, focused-check receipts, decisions and completion seals accompany this report. Prior environment metadata and account databases also match; secret contents were not read or hashed. This is a review completion seal, not scientific approval or evidence of alpha.

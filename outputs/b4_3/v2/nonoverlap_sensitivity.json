@@ -1,0 +1,15 @@
+{
+  "dates": 26,
+  "means": {
+    "momentum": -0.03323091583170873,
+    "reversal": -0.00013728762241203306,
+    "ridge": 0.027359464160325756,
+    "volmom": -0.06336889700345096,
+    "xgb": 0.010376906102875201
+  },
+  "xgb_minus_ridge": -0.01698255805745056,
+  "xgb_minus_momentum": 0.043607821934583915,
+  "interval": null,
+  "p_value": null,
+  "reason": "Only26 nonoverlapping dates; no asymptotic or IID significance claimed"
+}

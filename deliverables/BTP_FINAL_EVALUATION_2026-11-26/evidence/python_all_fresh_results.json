@@ -1,0 +1,3810 @@
+{
+  "counts": {
+    "passed": 924,
+    "failed": 19,
+    "xfail": 7
+  },
+  "unique": 950,
+  "results": {
+    "tests/test_adversarial_b494.py::test_independent_40_stock_positive_control": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[custom_provenance]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[missing_identity_refs]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[basis_false]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[unknown_structural_action]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[mixed_cutoff]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F01_final_source_review_cannot_predate_the_source_session": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F02_action_amount_outside_scope_does_not_invalidate_an_unrelated_signal": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F03_only_deadline_dependency_damage_still_blocks[deadline_barrier_missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F03_only_deadline_dependency_damage_still_blocks[deadline_month_missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F03_only_deadline_dependency_damage_still_blocks[closure_day_added]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F03_independent_session_index_and_actual_December_counterexample": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F04_source_rejection_just_before_commit_must_leave_durable_reason": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F04_failure_after_abstention_commit_recovers_single_receipt": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[179]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[180]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[181]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F05_slot180_opening_is_inclusive_and_not_reopened": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F06_empty_terminal_primary_rejects_later_prediction_atomically": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/prospective_b45/data.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/nse_data_recovery/controls.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/rama_rank/core.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_F07_missing_pin_and_timestamp_only_changes_are_distinguished": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b494.py::test_OFF_guard_never_reaches_any_writer": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_original_F01": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_original_F02[other_asset_source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_original_F02[same_asset_source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_original_F04": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_original_F06": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_candidate6_routing_and_40_name_positive_control": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_original_replay_helpers_have_consistent_prices_and_no_prior_invalidation": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F01_equal_before_missing_and_naive_timestamps[2026-11-30T11:20:07Z]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F01_equal_before_missing_and_naive_timestamps[2026-11-30T11:20:06Z]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F01_equal_before_missing_and_naive_timestamps[None]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F01_equal_before_missing_and_naive_timestamps[2026-11-30T16:51:00]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F01_review_must_follow_all_consumed_observations[prediction]": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F01_review_must_follow_all_consumed_observations[outcome]": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[4]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F02_effective_boundaries_and_unrelated_scope[2026-10-30-True]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F02_effective_boundaries_and_unrelated_scope[2026-11-02-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F02_effective_boundaries_and_unrelated_scope[2026-01-01-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F02_known_correction_survives_restart_and_reverse_clean_review": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_storage_faults_never_claim_false_durable_success[initial_storage]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_storage_faults_never_claim_false_durable_success[business_insert]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_storage_faults_never_claim_false_durable_success[ack_after_business]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_intent_ack_loss_must_not_claim_intent_absent": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_fresh_process_recovers_interrupted_intent": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_under_lock_source_change_records_rejection": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_fresh_process_recovers_business_commit_after_lost_process": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_concurrent_duplicate_and_OFF_rejection_isolation": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F04_namespace_initialization_race_is_explicitly_unresolved": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F05_F06_invalid_and_missing_slots_do_not_extend_cap[179]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F05_F06_invalid_and_missing_slots_do_not_extend_cap[180]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F05_F06_invalid_and_missing_slots_do_not_extend_cap[181]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F06_failed_freeze_retries_once_and_post_freeze_correction_does_not_reopen": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F06_matured_terminal_remains_immutable_after_correction": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F06_first126_membership_is_latched_from_original_prefix": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F03_calendar_gaps_and_special_session_damage_reject[missing_January]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F03_calendar_gaps_and_special_session_damage_reject[special_removed]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F03_calendar_gaps_and_special_session_damage_reject[deadline_changed]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F07_new_and_transitive_dependency_tampering_rejects[research/safety_b495/finality.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F07_new_and_transitive_dependency_tampering_rejects[research/safety_b495/commit.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F07_new_and_transitive_dependency_tampering_rejects[research/safety_b495/operations.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F07_new_and_transitive_dependency_tampering_rejects[research/prospective_b45/data.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_adversarial_b496.py::test_F07_missing_pin_and_library_version_changes_reject": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_coverage_b46.py::test_base_calendar_holidays_not_weekdays": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_coverage_b46.py::test_127_closes_not_qualification": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_coverage_b46.py::test_empty_and_bad_response": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_ordinary_dividend_does_not_reject_entire_verified_raw_window": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_independent_cash_dividend_financial_math": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_missing_amount_does_not_invalidate_known_raw_price_return": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change1]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change2]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change3]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change4]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change5]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change6]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_wrong_ex_date_or_unsupported_cash_entitlement_rejected[change7]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_already_adjusted_and_unknown_basis_never_double_adjusted[VERIFIED_ADJUSTED_PRICE_RETURN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_already_adjusted_and_unknown_basis_never_double_adjusted[VERIFIED_TOTAL_RETURN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_already_adjusted_and_unknown_basis_never_double_adjusted[PRICE_BASIS_UNKNOWN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_complex_event_with_dividend_not_simplified[Split]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_complex_event_with_dividend_not_simplified[Bonus]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_complex_event_with_dividend_not_simplified[Rights]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_complex_event_with_dividend_not_simplified[Demerger]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_complex_event_with_dividend_not_simplified[Merger]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_complex_event_with_dividend_not_simplified[SpecialDividend]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_unknown_identity_endpoints_and_empty_event_coverage_fail_closed[identity_verified]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_unknown_identity_endpoints_and_empty_event_coverage_fail_closed[endpoints_verified]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_unknown_identity_endpoints_and_empty_event_coverage_fail_closed[coverage_verified]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_invalid_prices_rejected[0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_invalid_prices_rejected[-10]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_invalid_prices_rejected[nan]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_invalid_prices_rejected[inf]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_versioned_policy_keeps_identity_coverage_and_complex_gates": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_complex_invalidity_is_window_local_not_permanent": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_training_inference_semantic_mismatch[VERIFIED_RAW_PRICE_RETURN-True-VERIFIED_RAW_PRICE_RETURN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_training_inference_semantic_mismatch[VERIFIED_RAW_PRICE_RETURN-False-FEATURE_BASIS_INCOMPATIBLE]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_training_inference_semantic_mismatch[VERIFIED_ADJUSTED_PRICE_RETURN-True-FEATURE_BASIS_INCOMPATIBLE]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_training_inference_semantic_mismatch[VERIFIED_TOTAL_RETURN-True-FEATURE_BASIS_INCOMPATIBLE]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_training_inference_semantic_mismatch[PRICE_BASIS_UNKNOWN-True-PRICE_BASIS_UNKNOWN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_frozen126_valid_in189_not126_consecutive_and_causal_shift": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_exact_original_event_mask_not_total_return_conversion": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_actual40_audit_and_frozen_preservation": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_api_fails_closed_for_changed_evidence[schema]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_api_fails_closed_for_changed_evidence[hash]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_api_fails_closed_for_changed_evidence[source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_api_fails_closed_for_changed_evidence[recorder]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_api_fails_closed_for_changed_evidence[qualified]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_api_fails_closed_for_changed_evidence[pnl]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_api_fails_closed_for_changed_evidence[prediction]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_dividend_b47.py::test_readonly_api_and_no_silent_orders": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_root_only_inventory_not_private_or_recursive": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_new_download_detection_preserves_known_old_october19": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_malformed_csv_not_silently_accepted[a,a\\n1,2\\n]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_malformed_csv_not_silently_accepted[a,b\\n1\\n]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_malformed_csv_not_silently_accepted[a,b\\n1,2,3\\n]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_malformed_csv_not_silently_accepted[a\\n]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_malformed_csv_not_silently_accepted[]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_utf8_bom_and_quoted_fields_are_supported": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_zip_path_traversal_never_extracts[../payload.csv]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_zip_path_traversal_never_extracts[/payload.csv]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_zip_path_traversal_never_extracts[folder/payload.csv]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_zip_path_traversal_never_extracts[folder\\\\payload.csv]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_bad_zip_and_gzip_crc_are_rejected": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_record_date_never_becomes_ex_date": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_combined_dividends_retain_two_amounts_and_one_effective_date": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_broad_export_filename_is_not_origin_or_scope_proof": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_unsupported_origin_is_not_certified[hash]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_unsupported_origin_is_not_certified[host]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_unsupported_origin_is_not_certified[http]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_unsupported_origin_is_not_certified[status]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_unsupported_origin_is_not_certified[flag]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_matching_official_bytes_separate_from_unknown_download_date": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_identity_content_discontinuity_not_hidden[missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_identity_content_discontinuity_not_hidden[wrong_isin]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_identity_content_discontinuity_not_hidden[wrong_series]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_identity_content_discontinuity_not_hidden[duplicate]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_local_coherent_contents_do_not_bypass_existing_interval_gates": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_real_files_newly_support_three_sessions_without_renaming": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_real_pdf_origin_verified_by_four_current_official_byte_matches": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_pdf_actual_reference_integrity_and_independent_official_bytes": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_special_timing_table_matches_actual_stages_and_calendar": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_no_1530_special_bar_completion_for_any_security_class[CAS]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_no_1530_special_bar_completion_for_any_security_class[NON_CAS]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_no_1530_special_bar_completion_for_any_security_class[SPECIAL_PREOPEN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_no_1530_special_bar_completion_for_any_security_class[UNKNOWN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_closures_special_monthly_first_and20_session_off_by_one": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_actual_NSE_top10_adaptation_differs_from_author_fully_invested_rule": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_dynamic_genuine_adapter_codepath_all_eligible_under_synthetic_namespace[31]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_dynamic_genuine_adapter_codepath_all_eligible_under_synthetic_namespace[33]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_dynamic_genuine_adapter_codepath_all_eligible_under_synthetic_namespace[36]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_dynamic_genuine_adapter_codepath_all_eligible_under_synthetic_namespace[40]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_under15_abstain_no_partial_prediction": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_bad_security_excluded_without_relaxation[identity]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_bad_security_excluded_without_relaxation[actions]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_bad_security_excluded_without_relaxation[final_close]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_bad_security_excluded_without_relaxation[provenance]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_bad_security_excluded_without_relaxation[feature]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_bad_security_excluded_without_relaxation[source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_stale_missing_mixed_cutoff_and_network_disconnection_fail_closed": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_distinct_design_activation_boundary_no_old_ON_bypass[mode_off]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_distinct_design_activation_boundary_no_old_ON_bypass[only_design]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_distinct_design_activation_boundary_no_old_ON_bypass[wrong_scope]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_distinct_design_activation_boundary_no_old_ON_bypass[expired]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_distinct_design_activation_boundary_no_old_ON_bypass[same_approval]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_distinct_design_activation_boundary_no_old_ON_bypass[paused]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_distinct_design_activation_boundary_no_old_ON_bypass[generic_ON]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_wrong_protocol_model_processing_and_QA_runtime_target_rejected": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_no_early_close_or_past_prediction_backfill[2026-10-30T15:30:00+05:30]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_no_early_close_or_past_prediction_backfill[2026-11-02T09:15:00+05:30]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_duplicate_retry_restart_and_after_market_read_recovery": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_crash_before_during_after_append_and_concurrency": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_approval_revocation_during_candidate_build_prevents_append": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_due_scheduler_and_evaluation_states_and_null_not_zero": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[missing_special]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[premature_special_close]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[masked_action]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[input_revision]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[missing_bar]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[wrong_identity]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_append_only_outcome_revisions_no_promotion_and_mixed_calendar": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_and_receipt_tampering_cannot_bypass_gates[special_end]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_and_receipt_tampering_cannot_bypass_gates[missing_sunday]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_and_receipt_tampering_cannot_bypass_gates[unreviewed_month]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_and_receipt_tampering_cannot_bypass_gates[source_missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_and_receipt_tampering_cannot_bypass_gates[wrong_instrument]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_and_receipt_tampering_cannot_bypass_gates[mixed_cutoff]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_calendar_and_receipt_tampering_cannot_bypass_gates[late_provider_revision]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_mature_evaluator_matched_comparator_omission_is_not_zero_IC": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_terminal126_month_evaluation_and_missing_calendar_grid_are_deterministic": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_current_decision_requires_calendar_review_after_actual_cutoff": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_maturity_requires_fresh_endpoint_calendar_review": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_evaluation_fails_closed_if_committed_outcome_source_bytes_changed": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_write_lock_wait_cannot_outlive_deadline_or_approval[open]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_write_lock_wait_cannot_outlive_deadline_or_approval[revoked]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_covariance_shrinkage_is_psd_and_does_not_mutate_input": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_fixed_seed_math_is_deterministic": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_hybrid_formula_and_unit_sum": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_nested_windows_are_strictly_chronological": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_next_day_execution_shift": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_no_trade_band_uses_drifted_actual_weight": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_optimizer_respects_allocation_limits": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_rebalancing_schedules": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_spec_grid_identity_is_stable": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_phase6.py::Phase6Tests::test_transaction_cost_and_turnover": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_predictive_allocation.py::PredictiveAllocationTests::test_benchmarks_distinguish_buy_hold_and_rebalanced": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_predictive_allocation.py::PredictiveAllocationTests::test_execution_lag_and_transaction_cost": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_predictive_allocation.py::PredictiveAllocationTests::test_next_day_regime_probability_is_matrix_product": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_predictive_allocation.py::PredictiveAllocationTests::test_optimizer_weights_are_long_only_and_sum_to_one": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_predictive_allocation.py::PredictiveAllocationTests::test_predicted_return_and_total_covariance": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_predictive_allocation.py::PredictiveAllocationTests::test_regime_moments_only_use_supplied_training_rows": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_original40_and_reference33_and_secondary16_exact": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_dynamic_all_eligible_not_cap15_or33[15]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_dynamic_all_eligible_not_cap15_or33[31]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_dynamic_all_eligible_not_cap15_or33[33]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_dynamic_all_eligible_not_cap15_or33[36]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_dynamic_all_eligible_not_cap15_or33[40]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_under15_abstains_without_partial_candidate[0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_under15_abstains_without_partial_candidate[1]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_under15_abstains_without_partial_candidate[14]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_secondary16_subset_not_alternative_primary_reselection": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_calendar_includes_special_first_session_and_holidays": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_not_daily_or_late_monthly_catchup[2026-10-26]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_not_daily_or_late_monthly_catchup[2026-11-03]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_not_daily_or_late_monthly_catchup[2026-11-07]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_unverified_special_hours_block_candidate": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_no_backfill_and_real_availability_clock[late]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_no_backfill_and_real_availability_clock[early]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_no_backfill_and_real_availability_clock[before_registration]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_no_backfill_and_real_availability_clock[calendar_available_after]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_protocol_and_model_hash_fail_closed[protocol]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_protocol_and_model_hash_fail_closed[model]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_protocol_and_model_hash_fail_closed[features]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_protocol_and_model_hash_fail_closed[code]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_protocol_and_model_hash_fail_closed[recorder_on]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_protocol_and_model_hash_fail_closed[missing_population]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_source_data_and_review_binding[source_bytes]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_source_data_and_review_binding[returns]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_source_data_and_review_binding[review_rows]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_source_data_and_review_binding[future_review]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_source_data_and_review_binding[missing_anchor]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_current_action_masks_cannot_be_removed_to_keep_count": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_missing126_history_and_chronology_do_not_relax_gates": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_comparator_no_fit_orientation_ties_and_original90_percent_rule": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_retry_restart_and_concurrent_idempotency": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_expected_head_rollback_no_partial_commit": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_append_only_ledger_chain_and_dry_namespace": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_maturity_is_twentieth_session_from_cutoff_and_early_rejected": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_special_session_cannot_be_dropped_or_horizon_extended": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_censoring_negative_or_missing_not_favorable_resampling[action]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_censoring_negative_or_missing_not_favorable_resampling[missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_censoring_negative_or_missing_not_favorable_resampling[identity]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_censoring_negative_or_missing_not_favorable_resampling[input_revision]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_censoring_negative_or_missing_not_favorable_resampling[anchor_revision]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_censoring_negative_or_missing_not_favorable_resampling[late_evidence]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_partial_matched_outcomes_same_both_models_no_top10_reselection": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_source_revision_appends_never_edits_or_promotes_censored": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_impossible_outcome_availability_and_source_changed": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_monthly_not_daily_statistics_no_early_significance": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_real_reference_reconstruction_is_not_new_genuine_commitment": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_authentication_now_does_not_recover_original_download_time": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_filename_or_hash_alone_does_not_authenticate_source[hash]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_filename_or_hash_alone_does_not_authenticate_source[host]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_filename_or_hash_alone_does_not_authenticate_source[http]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_filename_or_hash_alone_does_not_authenticate_source[context]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_filename_or_hash_alone_does_not_authenticate_source[short_hash]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_full_export_not_only_first_page_or_upcoming_six_rows": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_wrong_filter_scope_or_pagination_not_accepted[company]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_wrong_filter_scope_or_pagination_not_accepted[purpose]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_wrong_filter_scope_or_pagination_not_accepted[from]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_wrong_filter_scope_or_pagination_not_accepted[to]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_wrong_filter_scope_or_pagination_not_accepted[last_page]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_wrong_filter_scope_or_pagination_not_accepted[outside_interval]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_wrong_filter_scope_or_pagination_not_accepted[wrong_host]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_three_point_matches_are_not_an_interval_attestation": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[sources_authenticated]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[master_identity_coherent]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[current_list_identity_coherent]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[stable_security_id_and_face_value]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[no_unresolved_identity_change]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[action_scope_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[no_unresolved_structural_event]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[independent_ohlc_anchors_agree]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[frozen_basis_is_unadjusted_screened]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[all_consumed_bars_same_instrument]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[provider_observations_hash_bound]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[no_unexplained_integrity_trigger]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_composite_review_fails_closed_on_each_material_safeguard[all_known_events_retained]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_scoped_support_is_never_historical_execution_or_total_return_certificate": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_real_ten_official_copies_match_originals_without_renaming": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_bajaj_and_wipro_masks_are_retained_without_cohort_contamination": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_real_window_does_not_consume_return_crossing_unaudited_endpoint": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_current_masks_and_missing_bars_still_block_stocks": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_frozen_model_features_threshold_and_cohort_are_unchanged": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_current_source_availability_does_not_claim_historical_vintage": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_two_real_input_reconstructions_and_frozen_matrix_predictions_are_identical": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_official_calendar_facts": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_consecutive_returns_do_not_bridge_missing_closes[None]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_consecutive_returns_do_not_bridge_missing_closes[50]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_consecutive_returns_do_not_bridge_missing_closes[126]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_action_window_is_interval_local[Dividend]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_action_window_is_interval_local[Split]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_action_window_is_interval_local[Bonus]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_action_window_is_interval_local[Rights]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_action_window_is_interval_local[Demerger]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_unknown_action_date_not_inferred_from_expiry": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_exact_frozen_feature_schema_on127_fixture_closes": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_constant_price_scale_cancels_but_transition_does_not": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_actual_funnel_and_independent_checks": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_readonly_projection_fails_closed[projection]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_readonly_projection_fails_closed[source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_readonly_projection_fails_closed[capability]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_readonly_projection_fails_closed[schema]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_new_endpoints_readonly_and_account_isolation": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b46.py::test_frozen_ledger_unchanged_and_model_hash_bound": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_official_action_terms_reconciliation": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_wrong_dividend_ex_date_conflict_not_silent_repair": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_missing_dividend_amount_does_not_invent_cash_or_date": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_duplicate_evidence_not_duplicate_events_or_cash": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_independently_seen_structural_event_is_not_dropped[Rights]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_independently_seen_structural_event_is_not_dropped[Split]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_independently_seen_structural_event_is_not_dropped[Demerger]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_independently_seen_structural_event_is_not_dropped[BuyBack]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_record_date_is_not_ex_date_and_conflict_preserved": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_identity_current_point_cannot_certify_historical_interval[change0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_identity_current_point_cannot_certify_historical_interval[change1]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_identity_current_point_cannot_certify_historical_interval[change2]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_identity_current_point_cannot_certify_historical_interval[change3]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_identity_current_point_cannot_certify_historical_interval[change4]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_true_bounded_identity_interval_no_lifetime_requirement": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_raw_versus_adjusted_incompatibility[UNKNOWN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_raw_versus_adjusted_incompatibility[TOTAL_RETURN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_raw_versus_adjusted_incompatibility[DIVIDEND_BACK_ADJUSTED]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_single_matching_price_or_current_isin_not_interval_certificate": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_constant_scale_and_action_transition_are_distinct": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_current_completed_cutoff_requires_actual_pair[missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_current_completed_cutoff_requires_actual_pair[revised]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_current_completed_cutoff_requires_actual_pair[intraday]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_current_completed_cutoff_requires_actual_pair[too_close]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_prospective_availability_not_fake_original_publication": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_frozen_preview_deterministic_synthetic_only_no_recording": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[14stocks]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[mixed_cutoff]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[future_retrieval]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[wrong_model_hash]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[wrong_processing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[unreviewed]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[missing_cutoff]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[event_mask_latest]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_strict_preview_abstention[nonfinite]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_cohort_ranking_ignores_outcomes_and_deterministic": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_real_review_preserves_b47_and_no_inference_claim": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_readonly_api_fails_closed[projection]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_readonly_api_fails_closed[processing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_readonly_api_fails_closed[source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_readonly_api_fails_closed[activation]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_readonly_api_fails_closed[prediction]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_qualification_b48.py::test_api_research_account_isolation_and_readonly": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[source_hashes_verified]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[price_basis_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[identity_scope_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[actions_complete]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[action_publication_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[bar_availability_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[calendar_completion_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[historical_sector_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[volume_units_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_evidence_cannot_be_overridden_by_structural_prices[volume_availability_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_exact_publication_and_completed_session_cutoff[2023-06-15T16:50:00+05:30-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-True]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_exact_publication_and_completed_session_cutoff[2023-06-15T11:20:00Z-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-True]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_exact_publication_and_completed_session_cutoff[2023-06-16T09:15:00+05:30-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_exact_publication_and_completed_session_cutoff[2023-06-15T16:40:00+05:30-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_exact_publication_and_completed_session_cutoff[None-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_naive_timestamp_is_not_a_publication_evidence_convention": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_sector_assignment_effective_and_publication_dates": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_conflicting_sector_versions_and_unbound_current_labels_reject": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_sector_features_use_own_group_and_only_prior_completed_data": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_missing_sector_or_insufficient_peers_never_filled_with_market": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_volume_baseline_excludes_current_and_future_values": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_volume_missing_or_bad_units_invalidate_complete_window[0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_volume_missing_or_bad_units_invalidate_complete_window[-1]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_volume_missing_or_bad_units_invalidate_complete_window[100.5]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_volume_missing_or_bad_units_invalidate_complete_window[nan]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_dividend_or_split_unit_transition_resets_volume_normalization": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_string_or_integer_compatibility_flags_cannot_authorize_volume[False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_string_or_integer_compatibility_flags_cannot_authorize_volume[UNKNOWN]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_string_or_integer_compatibility_flags_cannot_authorize_volume[1]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_string_or_integer_compatibility_flags_cannot_authorize_volume[0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_corporate_action_correction_changes_source_binding_not_old_knowledge": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_all_real_data_gates_block_before_any_fit": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_training_label_purge_and_future_preprocessing_invariance": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_stock_rows_do_not_substitute_for126distinct_training_dates": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_eligible_features_do_not_depend_on_future_label_presence": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_AX1_declared190close_warmup_is_not_silently_replaced_by126rows": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_feature_ablations_change_only_declared_information_blocks": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_frozen_reference_no_refit_and_exact_repeatability": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_nonlinear_model_is_not_trained_when_effective_sample_is_small": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_chronological_OOF_errors_have_purged_training_proofs": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_reliability_uses_proven_OOF_errors_and_unpenalized_intercept": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_reliability_parameter_fit_does_not_use_future_errors": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_causal_hmm_filter_ignores_future_and_marginalizes_missing_emissions": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_invalid_regime_probabilities_rejected[probabilities0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_invalid_regime_probabilities_rejected[probabilities1]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_invalid_regime_probabilities_rejected[probabilities2]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_smoothed_states_forbidden_and_stock_specific_interactions_present": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_common_positive_gate_cannot_manufacture_ranking_improvement": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_matched_benchmark_predictions_and_missing_outcomes": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_block_uncertainty_retains_calendar_gaps_and_repeats_exactly": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_holm_corrects_the_whole_registered_family": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_transaction_cost_arithmetic_counts_actual_traded_notional_once": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_registry_input_hashes_and_namespace_isolation": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax1.py::test_all_protected_research_models_accounts_and_ledger_preserved": {
+      "status": "failed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_exact_fixed_pilot_and_original_gap_diagnosis": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_actual_archived_content_recovery_is_separate_from_historical_availability": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_recovered_source_rows_not_silently_promoted_or_spliced_into_prior_returns": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_publisher_calendar_filter_is_evidence_not_proven_root_cause": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_observed2026record_cannot_be_backdated_into2023prediction": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_supported_conservative_availability_bound_does_not_require_original_download_time": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_unknown_or_false_scope_never_becomes_positive_qualification[price_units_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_unknown_or_false_scope_never_becomes_positive_qualification[volume_units_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_unknown_or_false_scope_never_becomes_positive_qualification[identity_scope_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_unknown_or_false_scope_never_becomes_positive_qualification[action_scope_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_unknown_or_false_scope_never_becomes_positive_qualification[completion_supported]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_exact_cutoff_and_naive_times_fail_closed": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[dividend]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[split]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[bonus]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[rights]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[identity]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[basis]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_absence_needs_supported_complete_scope_and_unrelated_dates_isolated": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[2023-06-99]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[2023-02-30]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[June1,2023]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[None]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_volume_formula_excludes_current_observation_from_reference_and_future": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_missing_volume_cannot_be_inferred_or_forward_filled[0]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_missing_volume_cannot_be_inferred_or_forward_filled[-1]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_missing_volume_cannot_be_inferred_or_forward_filled[100.5]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_missing_volume_cannot_be_inferred_or_forward_filled[nan]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_unit_transition_resets_full21slot_volume_window_and_boolean_mask_required": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_only_one_volume_feature_added_and_same_eligible_sample_for_both_models": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_exact_predefined_pilot_identities_and_order_are_enforced[unrelated16]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_exact_predefined_pilot_identities_and_order_are_enforced[reordered16]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_real_gate_fails_before_estimator_construction": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_actual_synthetic_walkforward_matches_dates_names_and_purges_label_boundaries": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_synthetic_model_fits_are_exactly_reproducible_and_not_market_outputs": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_synthetic_future_features_and_labels_cannot_change_earlier_fit": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_rama_x_ax2.py::test_spec_registry_and_output_namespace_immutable": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AcquisitionTests::test_checksum_validation_and_no_overwrite": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AcquisitionTests::test_duplicate_content_detection": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AcquisitionTests::test_interruption_and_resume": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AdapterTests::test_csv_parsing": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AdapterTests::test_daily_schema_separates_date_from_timestamp": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AdapterTests::test_hdf5_parsing": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AdapterTests::test_parquet_reading": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::AdapterTests::test_timezone_normalization_requires_declared_zone": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::QualityTests::test_corporate_action_anomaly_reporting": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::QualityTests::test_cross_source_discrepancy_is_report_only": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::QualityTests::test_intraday_session_grouping": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::QualityTests::test_ohlc_and_missing_value_flags": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::QualityTests::test_qualification": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::QualityTests::test_rejection_on_duplicates": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::CatalogueAndLoaderTests::test_chronological_filter_and_no_future_leakage": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::CatalogueAndLoaderTests::test_manifest_and_source_discovery": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_research_pipeline.py::CatalogueAndLoaderTests::test_multi_symbol_synchronization": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_positive_dynamic_record_mature_and_replay": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[provenance]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[cutoff]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[identity_ref]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[basis_ref]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[action_ref]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[identity_support]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[basis_support]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[action_support]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[wrong_key]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_all_rejections_propagate_without_accepted_labels[combo]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_one_rejected_stock_pending_then_censored_with_reasons": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F01_global_missing_source_has_durable_rejection": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[dividend]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[buyback]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[identity]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[basis]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[unit]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[scoped_revision]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[combo]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_security]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_scoped_noncorrections_do_not_invalidate_inputs[future_effective]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_scoped_noncorrections_do_not_invalidate_inputs[coverage_extension]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_interval]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F02_matured_evaluation_invalidated_by_new_review_without_overwrite": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F03_missing_or_changed_authority_blocks_horizon[december]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F03_missing_or_changed_authority_blocks_horizon[truncate]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F03_missing_or_changed_authority_blocks_horizon[month_unreviewed]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F03_missing_or_changed_authority_blocks_horizon[special_removed]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F03_missing_or_changed_authority_blocks_horizon[holiday_added]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F03_supported_deadline_and_loss_at_maturity": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F04_abstain_durable_dedup_restart_and_no_fake_signal": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F04_three_month_receipts_trigger_review_not_retuning": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_empty_experiment_cap_independent_of_predictions[2044-09-01-179-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_empty_experiment_cap_independent_of_predictions[2044-10-01-180-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_empty_experiment_cap_independent_of_predictions[2044-11-01-180-True]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_inclusive_month180_boundary[0-True]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_inclusive_month180_boundary[178-True]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_inclusive_month180_boundary[179-True]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_inclusive_month180_boundary[180-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_inclusive_month180_boundary[181-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_inclusive_month180_boundary[-1-False]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F05_attempts_missed_abstained_and_eligible_are_distinct": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F06_terminal_sample_immutable_despite_later_correction_or_source_loss": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F06_historical_threshold_latches_after_crash_before_marker": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F06_atomic_terminal_rollback_and_retry": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F06_cap_without_predictions_freezes_durably": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F07_runtime_dependencies_reject_tamper[research/prospective_b45/data.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F07_runtime_dependencies_reject_tamper[research/protocol_b49/registry.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F07_runtime_dependencies_reject_tamper[research/nse_data_recovery/controls.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F07_runtime_dependencies_reject_tamper[research/safety_b493/adapter.py]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F07_runtime_dependencies_reject_tamper[outputs/b4_6/v2/official/CMTR71775.json]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F07_no_hash_gaps_cycles_or_runtime_evidence_in_code_closure": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_default_off_wrong_binding_and_runtime_namespace_refuse": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_atomic_crash_duplicate_and_concurrent_restart_receipts": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_conflicting_historical_subinterval_support_cannot_enter_prediction": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_review_ack_must_follow_actual_abstention_receipts": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F06_no_formal_primary_until_terminal_marker_is_durable": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493.py::test_F04_abstention_crash_rolls_back_and_retry_is_durable": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493_legacy.py::test_F01_legacy_rejected_outcome_must_not_score": {
+      "status": "xfail",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493_legacy.py::test_F02_legacy_historical_action_correction_must_invalidate": {
+      "status": "xfail",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493_legacy.py::test_F03_legacy_requires_deadline": {
+      "status": "xfail",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493_legacy.py::test_F04_legacy_abstention_must_be_durable": {
+      "status": "xfail",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493_legacy.py::test_F05_legacy_empty_cap_count": {
+      "status": "xfail",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493_legacy.py::test_F06_legacy_terminal_must_survive_source_loss": {
+      "status": "xfail",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b493_legacy.py::test_F07_legacy_dependency_closure": {
+      "status": "xfail",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_replay_F01": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_replay_F02[other_asset_source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_replay_F02[same_asset_source]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_replay_F04": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_replay_F06": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F03_damage[deadline_barrier_missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F03_damage[deadline_month_missing]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F03_damage[closure_day_added]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F03_dates": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F05_counts[179]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F05_counts[180]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F05_counts[181]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_regression_F05_inclusive": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_positive_and_idempotent_receipt": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_same_day_review_before_second_observation_rejected": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_outcome_commit_rechecks_dependencies[source_change]": {
+      "status": "passed",
+      "receipt": "python-corrected.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_complete_buy_partial_sell_restart": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_virtual_account_singleton_and_no_public_id": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[quantity-0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[quantity--1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[quantity-1.5]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[quantity-True]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[quantity-1000001]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[side-SHORT]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[symbol-../RELIANCE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[quote_id-../file]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[epoch-0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[price_paise-100]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[account_id-2]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_closed_order_schemas[acknowledge_synthetic-False]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_account_schemas[initial_paise-True]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_account_schemas[initial_paise-0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_account_schemas[initial_paise-1.5]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_account_schemas[initial_paise-100000000001]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_account_schemas[fee_bps--1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_account_schemas[fee_bps-1001]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_fee_exact_price_cash_is_rejected": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_fee_rounding_zero_and_small_notional": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_duplicate_and_conflicting_order": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_stale_and_future_quotes[-1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_stale_and_future_quotes[31]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_wrong_identity_and_source_type": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_received_timestamp_freshness": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_no_naked_shorts_and_oversell": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_concurrent_overspending_and_duplicate": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_failure_rolls_back_every_state_mutation": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_reset_retains_audit_and_rejects_previous_epoch": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_unavailable_marks_do_not_invent_pnl": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_quote_determinism_and_restart_sequence": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_origin_host_and_write_guard": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_research_route_schemas_and_read_only_modes": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_preview_safety_and_no_order_conversion[minimum_variance]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_preview_safety_and_no_order_conversion[equal_weight]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_preview_safety_and_no_order_conversion[regularized_mvo]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_unsupported_capability_and_model_rejected": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_adapter_changed_missing_and_traversal_fail_closed": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_openapi_response_models": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_randomized_multistep_account_invariants": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_cpp_isolated_boundary": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved": {
+      "status": "failed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_synthetic_seed_independence_and_restart": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_existing_demo_quote_is_used_only_as_synthetic_anchor_not_rebased": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_generator_parameters[0-0.001]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_generator_parameters[31-0.001]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_generator_parameters[3-0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_generator_parameters[3-0.02]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_buffer_bound_and_fill_quote_preserved": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_accepted_price_is_validated_atomically_and_retry_remains_idempotent": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_reviewed_quote_expiry_and_funds_unchanged": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_b2_websocket_quotes_and_snapshot_account": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_bad_subscriptions_close[symbols0-SYNTHETIC_STREAM]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_bad_subscriptions_close[symbols1-SYNTHETIC_STREAM]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_bad_subscriptions_close[symbols2-SYNTHETIC_STREAM]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_bad_subscriptions_close[symbols3-FAKE_LIVE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_unauthorized_websocket_origin_denied": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_watchlist_persistence_and_unknown_symbol": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_modes_never_relabel_synthetic_account_or_execute_when_unconfigured": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_hmm_stored_filtering_and_forward_abstention": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_allocation_stored_only_no_orders[equal_weight]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_allocation_stored_only_no_orders[minimum_variance]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_allocation_stored_only_no_orders[regularized_mvo]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_allocation_stored_only_no_orders[shrinkage_mvo]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_status_does_not_invent_market_calendar_or_indices": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_uninitialized_b2_account_has_safe_response_shape": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_real_protobuf_wire_mock_precision_clock_and_market_closed": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_duplicates_out_of_order_unknown_keys_gaps": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_provider_prices[0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_provider_prices[-1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_provider_prices[nan]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_provider_prices[inf]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_invalid_provider_prices[10000001]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_paise_rounding_and_future_timestamp_rejection": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_instrument_mapping_hash_eq_isin_and_duplicate_safety": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_mocked_upstream_authorize_subscribe_binary_decode_and_unsubscribe": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_missing_credentials_never_attempts_network": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_market_status_not_weekday_guess[0-PRE_OPEN]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_market_status_not_weekday_guess[1-PRE_OPEN_ENDED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_market_status_not_weekday_guess[2-MARKET_OPEN]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_market_status_not_weekday_guess[3-MARKET_CLOSED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_market_status_not_weekday_guess[4-CLOSING_AUCTION]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_market_status_not_weekday_guess[5-MARKET_CLOSED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_provider_staleness_requires_genuine_timestamp_progress": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_auth_expiry_never_connects_or_exposes_secrets": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b2.py::test_reconnect_after_mock_transport_error_is_bounded_and_no_fallback": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_settings_never_repr_token_or_interpolate_and_require_0600": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_environment_precedence_without_mutation": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[http://feed.upstox.com/x]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[wss://upstox.com.evil/x]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[wss://evil/x]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[wss://user:pass@feed.upstox.com/x]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[wss://feed.upstox.com:8443/x]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[wss://feed.upstox.com/x#fragment]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[wss://feed.upstox.com:bad/x]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_signed_url_validation[None]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_official_proto_hash_and_descriptor": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_official_mapping_does_not_guess_keys_and_rejects_ambiguity": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_provider_identity_timestamps_units_and_metadata": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_closed_preopen_auction_never_fill[0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_closed_preopen_auction_never_fill[1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_closed_preopen_auction_never_fill[3]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_closed_preopen_auction_never_fill[4]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_closed_preopen_auction_never_fill[5]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_indicative_price_is_not_continuous_trade": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_execution_fail_closed[stale_trade]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_execution_fail_closed[stale_feed]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_execution_fail_closed[disconnect]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_execution_fail_closed[generation]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_execution_fail_closed[missing_status]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_execution_fail_closed[wrong_isin]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_buy_partial_sell_fees_balanced_cash_and_idempotency": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_requote_rejects_client_price_and_changed_server_price": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_missing_contract_and_synthetic_quote_cannot_enter_live_ledger": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_insufficient_funds_and_shares": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_concurrent_idempotency": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_operational_retention_bounds_preserve_fills": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_probe_failure_sanitized_no_socket_or_retry[401-AUTHENTICATION_REJECTED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_probe_failure_sanitized_no_socket_or_retry[403-ACCESS_DENIED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_probe_failure_sanitized_no_socket_or_retry[429-RATE_LIMITED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_missing_token_never_requests_network": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_malformed_future_duplicate_unknown_and_out_of_order": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_cas_status_blocks_even_if_normal_open": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_probe_transport_exception_never_serializes_sensitive_text": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_frozen_review_survives_stream_updates_at_same_price": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_recording_disabled_and_bounded_whitelisted_when_enabled": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_pilot_auth_fail_does_not_open_socket_or_retry[401-AUTHENTICATION_REJECTED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_pilot_auth_fail_does_not_open_socket_or_retry[403-ACCESS_DENIED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_pilot_reauthorizes_one_use_url_and_restores_subscription": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_concurrent_distinct_buys_cannot_overdraw": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_api_contract_mode_separation_and_no_real_order_routes": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3.py::test_optional_audit_needs_separate_permission_confirmation": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_full_universe_subscription_is_binary_deduplicated_and_restored": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_connected_provider_does_not_imply_each_instrument_has_a_quote": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_all_40_official_identities_resolve_without_inventing_keys": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch2]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch3]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch4]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch5]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch6]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_wrong_market_derivative_guessed_or_ineligible_identity_rejected[patch7]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_duplicate_symbol_is_ambiguous_and_missing_is_not_replaced": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_isin_based_rename_and_current_isin_change_are_distinct": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_alias_collision_does_not_route_one_key_to_two_stocks": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_versioned_source_hash_expiry_and_tamper_checks": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_multistock_snapshot_dedup_bad_price_and_out_of_order_routing": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_per_symbol_staleness_and_closed_market_do_not_rewrite_trade_time": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_quiet_data_does_not_invent_a_socket_disconnect": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "paper_trading/tests/test_b3_1.py::test_mapping_expiry_blocks_fresh_quotes_during_a_running_session": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_exact_NAV_and_pnl_with_eligible_identity": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[stale]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[future]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[synthetic]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[missing_id]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[wrong_isin]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[wrong_key]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[missing_quote]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[closed]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[disconnected]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_all_marks_fail_closed[unauthenticated]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_session_failure_never_exposes_instructions[2026-11-01T04:30:00+00:00]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_session_failure_never_exposes_instructions[2026-11-02T03:30:00+00:00]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_session_failure_never_exposes_instructions[2026-11-03T04:30:00+00:00]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_outside_holding_prevents_full_rebalance_even_with_marks": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_whole_share_fee_and_actual_distance_fixture_only": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_turnover_is_account_distance_not_saved_strategy_distance": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_one_status_outside_target_never_subscribes[NORMAL_OPEN]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_one_status_outside_target_never_subscribes[CLOSING_END]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_one_status_outside_target_never_subscribes[UNKNOWN]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_source_denial_is_not_mislabeled_session_failure[401]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_source_denial_is_not_mislabeled_session_failure[403]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_source_denial_is_not_mislabeled_session_failure[429]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_source_denial_is_not_mislabeled_session_failure[500]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_bounded_16_security_wire_snapshot_synthetic_only": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_real_account_projection_and_sources_stay_isolated": {
+      "status": "failed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_current_master_expires_without_recertifying_identity_or_quotes": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_explicit_request_local_guard_cache_and_account_epoch": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_no_execution_path[/api/v2/orders?mode=AUTHORIZED_LIVE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_no_execution_path[/api/v1/orders]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_no_execution_path[/api/v2/strategy-readiness/execute]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_no_execution_path[/api/v2/strategy-readiness/activate]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_hash_drift_suppresses_terminal": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_HMM_finite_matrix_has_exact_original_universe_and_no_invented_clock": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_X4_loaded_components_and_real_inference_denied_without_refitting": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_X4_feature_contract_rejects_unsafe_inputs[order]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_X4_feature_contract_rejects_unsafe_inputs[missing]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_X4_feature_contract_rejects_unsafe_inputs[range]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_X4_feature_contract_rejects_unsafe_inputs[scale]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_X4_pure_numeric_algebra_fixture_only": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_completion/v1/test_completion.py::test_X4_hash_drift_is_not_loadable": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_native_snapshot_exact_account_and_targets": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_stale_marks_do_not_value_actual_account": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_synthetic_source_cannot_value_account_even_if_port_claims_eligible": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_eligible_fixture_valuation_uses_exact_paise_and_expires": {
+      "status": "failed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_port_cannot_override_quote_age_admission[31]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_port_cannot_override_quote_age_admission[-1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_no_execution_or_write[/api/v1/orders]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_no_execution_or_write[/api/v2/orders?mode=AUTHORIZED_LIVE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_no_execution_or_write[/api/v2/strategy-terminal]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_no_execution_or_write[/api/v2/paper-strategy-bridge/execute]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_terminal_redesign/v1/test_api.py::test_binding_drift_fails_closed": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_even_fully_confirmed_review_cannot_commit": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[batch-BATCH_CONFIRMATION_MISMATCH]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[order-PER_ORDER_CONFIRMATION_REQUIRED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[price-REQUOTE_REQUIRED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[epoch-ACCOUNT_CHANGED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[revision-ACCOUNT_CHANGED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[generation-RECONNECT_REVIEW_REQUIRED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[closed-SESSION_UNQUALIFIED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[continuous-SESSION_UNQUALIFIED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[cash-INSUFFICIENT_FUNDS]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[holdings-INSUFFICIENT_HOLDINGS]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[uncertain-UNCERTAIN_SETTLEMENT_RECONCILE_FIRST]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[quote-QUOTE_NOT_ELIGIBLE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[identity-QUOTE_IDENTITY_OR_REFERENCE_CHANGED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[age-QUOTE_EXPIRED_OR_FUTURE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[future-QUOTE_EXPIRED_OR_FUTURE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[timestamp-QUOTE_TIMESTAMP_INVALID]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[idempotency-IDEMPOTENCY_KEY_INVALID]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[fee-FEE_REVALIDATION_REQUIRED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[guards-PORTFOLIO_PREFLIGHT_REFUSED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_contract_guards[quantity-ORDER_UNITS_INVALID]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_bounded_probe_synthetic_wire_only": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_probe_disabled_never_requests": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_real_receipt_is_closed_and_rejected": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_actual_api_evidence_and_read_only": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_no_settlement[/api/v1/orders]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_no_settlement[/api/v2/orders?mode=AUTHORIZED_LIVE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_no_settlement[/api/v2/paper-strategy-bridge/activate]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_no_settlement[/api/v2/paper-strategy-bridge/execute]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py::test_evidence_tamper_fails_closed": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_exact_binding": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_tampered_binding": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_session[2026-10-31T10:00:00+00:00-BEFORE_INTENDED_SESSION]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_session[2026-11-02T03:30:00+00:00-BEFORE_CONTINUOUS_SESSION]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_session[2026-11-02T10:00:00+00:00-DATED_STRATEGY_SESSION_EXPIRED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_session[2026-11-03T04:30:00+00:00-DATED_STRATEGY_SESSION_EXPIRED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_session[2026-10-30T04:30:00+00:00-STRATEGY_NOT_YET_AVAILABLE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_rounding_and_no_mutation": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_fee_cash_and_before_after": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[uninitialized-VIRTUAL_ACCOUNT_NOT_INITIALIZED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[reserved-VIRTUAL_ACCOUNT_UNAVAILABLE_OR_RESERVED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[negative_cash-INVALID_VIRTUAL_CASH]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[invalid_fee-INVALID_COST_SCENARIO]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[outside-HOLDINGS_IDENTITY_OR_LONG_ONLY]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[short-HOLDINGS_IDENTITY_OR_LONG_ONLY]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[empty_nav-INVALID_NAV]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[all_cash-TURNOVER_LIMIT]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[missing_quote-MISSING_AUTHORIZED_QUOTE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[stale-STALE_OR_FUTURE_QUOTE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[future_quote-STALE_OR_FUTURE_QUOTE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[identity-FROZEN_CURRENT_IDENTITY_MISMATCH]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[source-QUOTE_SOURCE_PROVENANCE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[ineligible-INELIGIBLE_QUOTE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[zero_price-INVALID_PRICE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[closed-MARKET_CLOSED_OR_SESSION_UNQUALIFIED]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[bad_target-TARGET_BOUNDS_OR_CASH_RESERVE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[big_order-ORDER_SIZE_LIMIT]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_guards[low_nav-INSUFFICIENT_CASH_OR_FEE_RESERVE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_post_cost_concentration": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_blocked_strategies[S3]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_blocked_strategies[S4]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_replay_and_conflicts": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_actual_app_status_and_no_mutation": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_disabled_execution[/api/v1/orders]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_disabled_execution[/api/v2/orders?mode=AUTHORIZED_LIVE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_disabled_execution[/api/v2/paper-strategy-bridge/execute]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_disabled_execution[/api/v2/paper-strategy-bridge/activate]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_request_contract[body0]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_request_contract[body1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_request_contract[body2]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_request_contract[body3]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_origin_size_and_tamper": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_complete_api_preview_synthetic_only[S1]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_complete_api_preview_synthetic_only[S2]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_existing_shadow_quote_port_revalidates[patch0-QUOTE_SOURCE_PROVENANCE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_existing_shadow_quote_port_revalidates[patch1-QUOTE_SOURCE_PROVENANCE]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_existing_shadow_quote_port_revalidates[patch2-QUOTE_IDENTITY_MISMATCH]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_existing_shadow_quote_port_revalidates[patch3-QUOTE_IDENTITY_MISMATCH]": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_no_quote_id_and_small_rebalance": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py::test_local_header_required": {
+      "status": "passed",
+      "receipt": "backend.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_outcome_commit_rechecks_dependencies[fingerprint]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F02_semantic_correction_and_unrelated_gap_always_invalidate[basis]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_crash_during_business_insert_leaves_intent_for_restart": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_invalidated_exclusion_at_cap_is_not_a_fake_outcome[180]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_OFF_does_not_create_even_an_operational_intent": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_malformed_source_still_has_attributed_history[malformed1]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_review_changed_while_waiting_to_append_is_rejected": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_old_or_ambiguous_finality_cannot_supersede_current_labels[False]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F07_copied_runtime_source_change_rejected[research/safety_b495/dependencies.py]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_conflicting_retry_is_attributed_without_second_prediction": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A1_late_history[prediction]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A3_batch_invalidation": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F02_original[other_asset_source]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_positive_control": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F01_times[2026-11-30T16:51:00]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F02_restart": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F04_lock": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F03_calendar[deadline_changed]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F06_freeze_retry": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F01_same_clock_price_changes_still_reject[True]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/storage.py]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A1_exact_endorsement_bound_and_valid_late_review[True-True]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A3_cached_batch_detects_unavailable_nested_source": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A3_unavailable_cached_current_view_is_explicitly_unresolved": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A5_conflicting_initial_bindings_cannot_share_namespace": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_walk_forward.py::WalkForwardTests::test_first_oos_is_after_initial_training_cutoff": {
+      "status": "passed",
+      "receipt": "python-remaining-1.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_outcome_commit_rechecks_dependencies[ledger_invalidation]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F02_partial_export_cannot_erase_known_correction": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_revocation_never_bypassed_to_log_failure": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_invalidated_exclusion_at_cap_is_not_a_fake_outcome[181]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_existing_unreadable_ledger_is_explicitly_unresolved": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_malformed_source_still_has_attributed_history[malformed2]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F02_known_fact_survives_later_clean_or_unknown_review": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_unavailable_read_after_commit_reports_unknown_then_recovers": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_invalidation_arriving_at_cap_freezes_atomically": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F02_nonconsumed_symbol_correction_does_not_invalidate": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A1_late_history[outcome]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A4_intent_ack": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F02_original[same_asset_source]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F01_times[2026-11-30T11:20:07Z]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F02_scope[2026-10-30-True]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F04_storage[initial_storage]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F04_duplicates": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F05_F06_cap[179]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F06_correction": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F01_same_clock_price_changes_still_reject[False]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/prospective_b45/data.py]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A1_lookback_ignores_unconsumed_ancient_receipts": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A3_prediction_only_source_change_invalidates_cached_summary[snapshot]": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A4_unreadable_ack_recovery_is_unknown_not_false_or_success": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A5_partial_store_does_not_get_silently_migrated": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_walk_forward.py::WalkForwardTests::test_no_future_changes_past_results": {
+      "status": "passed",
+      "receipt": "python-remaining-2.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_cached_result_not_promoted_after_nested_source_change": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F02_unrelated_future_action_and_excluded_symbol_preserve_scope": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_lost_ack_recovers_committed_subject_exactly": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_freeze_failure_rolls_back_marker_then_retries_without_rescue": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_pending_intent_counted_and_explicit_abandonment_not_backfill": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_malformed_source_still_has_attributed_history[malformed3]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_maturation_batch_deadline_failure_logged": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_unsupported_calendar_cannot_close_last_slot_early": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_post_freeze_correction_cannot_mutate_original_primary": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_process_interruption_after_intent_restarts_without_backfill": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A2_mixed_action_gap[0]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A5_namespace_race": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F04_original": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F01_times[2026-11-30T11:20:06Z]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F02_scope[2026-11-02-False]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F04_storage[business_insert]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F03_calendar[missing_January]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F05_F06_cap[180]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F06_prefix": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/finality.py]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_routing_candidate7_and_exact_scientific_preservation": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A3_prediction_only_source_change_invalidates_cached_summary[payload]": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A4_before_intent_permission_failure_reports_verified_absence": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A5_independent_process_initialization_and_duplicate_decision": {
+      "status": "passed",
+      "receipt": "python-remaining-3.xml"
+    },
+    "tests/test_safety_b495.py::test_F02_semantic_correction_and_unrelated_gap_always_invalidate[identity]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_unavailable_initial_storage_does_not_claim_durability": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_invalidated_exclusion_at_cap_is_not_a_fake_outcome[179]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F07_new_transitive_dependency_pin_tamper_rejected": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_malformed_source_still_has_attributed_history[None]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_old_static_identity_metadata_does_not_invent_a_TTL": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F01_old_or_ambiguous_finality_cannot_supersede_current_labels[True]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F07_copied_runtime_source_change_rejected[research/prospective_b45/data.py]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F04_simultaneous_duplicate_attempts_commit_one_cross_section": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_b495.py::test_F06_original126_statistics_and_latched_prefix_are_preserved": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A2_mixed_action_gap[4]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F01_original": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F06_original": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F01_times[None]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F02_scope[2026-01-01-False]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F04_storage[ack_after_business]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F03_calendar[special_removed]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F05_F06_cap[181]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F07_pins": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/adapter.py]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A1_exact_endorsement_bound_and_valid_late_review[False-False]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A3_cache_interleaving_invalidation_and_restart_cannot_return_old_metrics": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A3_pending_batch_cache_expires_at_frozen_censor_deadline": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_safety_stabilization.py::test_A5_atomic_namespace_crash_rolls_back_all_schema": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    },
+    "tests/test_walk_forward.py::WalkForwardTests::test_applied_returns_use_previous_day_decision": {
+      "status": "passed",
+      "receipt": "python-remaining-4.xml"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "src/hmm_model.py": {
+    "sha256": "a42e6f89f61b95066a355ea6a105253b36024f385120cb36a36c65cfdc439253",
+    "modified": false
+  },
+  "src/phase6.py": {
+    "sha256": "4639926fba093efd5291d83ad92b9f6766e97dfac780c3bb734bfa9d50379298",
+    "modified": false
+  },
+  "research/nse_mvo_stability/optimizer.py": {
+    "sha256": "032018ae83db7371e63d015ab81c0c20cda2e779d473335842dd5c0d96d4e8c4",
+    "modified": false
+  },
+  "research/rama_x/model.py": {
+    "sha256": "2ec3734b4b3e7f69b37e703399d33ea75bb199628d197fbe5d815fc65c9c3797",
+    "modified": false
+  },
+  "research/rama_rank/core.py": {
+    "sha256": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745",
+    "modified": false
+  },
+  "research/nse_direct_a35/data.py": {
+    "sha256": "96eff21043b9e52ec9eb28f204152b9cb9e7e908d7bc7897982bd0226e5852dc",
+    "modified": false
+  },
+  "research/b4/pilot.py": {
+    "sha256": "4ca3f0cd28a99c566f56e77730404635ee49f1d1f12a2b904c7060a7f5f4f13a",
+    "modified": false
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "schema_version": "stage25c-two-date-reference-v1",
+  "review_date": "2026-10-22",
+  "source_files": [
+    {
+      "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+      "sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "bytes": 88815,
+      "trading_date": "2023-01-16",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "source_attribution": "User identifies supplied bytes as official NSE historical Capital Market bhavcopy; independently bound to user-specified SHA256",
+      "source_landing_page": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "candidate_archive_url_not_verified_download_evidence": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JAN/cm16JAN2023bhav.csv.zip",
+      "download_date": null,
+      "source_publication_timestamp": null,
+      "filesystem_birth_time": "2026-10-22 11:33:06.237430088 +0530",
+      "filesystem_modification_time": "2026-10-22 11:33:06.389430786 +0530",
+      "timestamp_scope": "local filesystem metadata only, not independently verified download/publication evidence",
+      "source_license": "Existing NSE educational/noncommercial/attribution conditions; no redistribution rights inferred",
+      "inspection": {
+        "zip_crc": "PASS",
+        "internal_filename": "cm16JAN2023bhav.csv",
+        "csv_headers": [
+          "SYMBOL",
+          "SERIES",
+          "OPEN",
+          "HIGH",
+          "LOW",
+          "CLOSE",
+          "LAST",
+          "PREVCLOSE",
+          "TOTTRDQTY",
+          "TOTTRDVAL",
+          "TIMESTAMP",
+          "TOTALTRADES",
+          "ISIN",
+          ""
+        ],
+        "trailing_empty_column": true,
+        "row_count": 2390,
+        "quote_count": 5,
+        "record_layout": "one CSV header, comma separated rows; final empty field retained; legacy TIMESTAMP date and EQ series checked"
+      }
+    },
+    {
+      "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+      "sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "bytes": 91812,
+      "trading_date": "2023-06-15",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "source_attribution": "User identifies supplied bytes as official NSE historical Capital Market bhavcopy; independently bound to user-specified SHA256",
+      "source_landing_page": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "candidate_archive_url_not_verified_download_evidence": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JUN/cm15JUN2023bhav.csv.zip",
+      "download_date": null,
+      "source_publication_timestamp": null,
+      "filesystem_birth_time": "2026-10-22 11:33:46.450677167 +0530",
+      "filesystem_modification_time": "2026-10-22 11:33:46.496677515 +0530",
+      "timestamp_scope": "local filesystem metadata only, not independently verified download/publication evidence",
+      "source_license": "Existing NSE educational/noncommercial/attribution conditions; no redistribution rights inferred",
+      "inspection": {
+        "zip_crc": "PASS",
+        "internal_filename": "cm15JUN2023bhav.csv",
+        "csv_headers": [
+          "SYMBOL",
+          "SERIES",
+          "OPEN",
+          "HIGH",
+          "LOW",
+          "CLOSE",
+          "LAST",
+          "PREVCLOSE",
+          "TOTTRDQTY",
+          "TOTTRDVAL",
+          "TIMESTAMP",
+          "TOTALTRADES",
+          "ISIN",
+          ""
+        ],
+        "trailing_empty_column": true,
+        "row_count": 2436,
+        "quote_count": 5,
+        "record_layout": "one CSV header, comma separated rows; final empty field retained; legacy TIMESTAMP date and EQ series checked"
+      }
+    }
+  ],
+  "records": [
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-01-16",
+      "series": "EQ",
+      "isin": "INE040A01034",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 1615.0,
+        "high": 1621.3,
+        "low": 1580.3,
+        "close": 1585.3
+      },
+      "nse_reference_volume": 7374047.0,
+      "vendor_ohlc": {
+        "open": 807.5,
+        "high": 810.6500244140625,
+        "low": 790.1500244140625,
+        "close": 792.6500244140625
+      },
+      "vendor_raw_ohlc": {
+        "open": 807.5,
+        "high": 810.6500244140625,
+        "low": 790.1500244140625,
+        "close": 792.6500244140625
+      },
+      "vendor_adjusted_close": 750.3843994140625,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 14748094.0,
+      "vendor_dataset_sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e",
+      "vendor_price_over_reference": {
+        "open": 0.5,
+        "high": 0.5000000150583251,
+        "low": 0.500000015449005,
+        "close": 0.5000000154002792
+      },
+      "vendor_adjusted_close_over_base_close": 0.9466780751930925,
+      "comparison": {
+        "valid": true,
+        "price_match": false,
+        "volume_match": false,
+        "median_vendor_price_over_exchange": 0.5000000152293022,
+        "ratio_dispersion": 1.5449004964196433e-08,
+        "volume_vendor_over_exchange": 2.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+        "vendor_ohlc": {
+          "open": 807.5,
+          "high": 810.6500244140625,
+          "low": 790.1500244140625,
+          "close": 792.6500244140625
+        },
+        "vendor_volume": 14748094.0,
+        "vendor_file_sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": false,
+      "explanation": "Vendor OHLC approximately half reference; volume exactly double. Consistent with later 1:1 bonus. Verified 2025 bonus mechanism, but no full vendor transformation chain or cash ex-date boundary certification. Not the earlier 2019 split, which predates both sampled dates.",
+      "action_evidence_ids": [
+        "HDFC_BONUS_NSE",
+        "HDFC_BONUS_ISSUER"
+      ],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-01-16",
+      "series": "EQ",
+      "isin": "INE090A01021",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC",
+        "vendor_sampled_OHLC_matches_reference_within_0.011_INR",
+        "vendor_sampled_volume_matches_reference"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 877.25,
+        "high": 877.45,
+        "low": 861.05,
+        "close": 865.25
+      },
+      "nse_reference_volume": 8319812.0,
+      "vendor_ohlc": {
+        "open": 877.25,
+        "high": 877.4500122070312,
+        "low": 861.0499877929688,
+        "close": 865.25
+      },
+      "vendor_raw_ohlc": {
+        "open": 877.25,
+        "high": 877.4500122070312,
+        "low": 861.0499877929688,
+        "close": 865.25
+      },
+      "vendor_adjusted_close": 837.2872924804688,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 8319812.0,
+      "vendor_dataset_sha256": "3362e38284972c276d8452b70cf0f511389b04bc5a3dad2580ff60d9ca4f3efe",
+      "vendor_price_over_reference": {
+        "open": 1.0,
+        "high": 1.0000000139119394,
+        "low": 0.9999999858230867,
+        "close": 1.0
+      },
+      "vendor_adjusted_close_over_base_close": 0.9676825108124458,
+      "comparison": {
+        "valid": true,
+        "price_match": true,
+        "volume_match": true,
+        "median_vendor_price_over_exchange": 1.0,
+        "ratio_dispersion": 2.8088852688235022e-08,
+        "volume_vendor_over_exchange": 1.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "MATCH",
+        "vendor_ohlc": {
+          "open": 877.25,
+          "high": 877.4500122070312,
+          "low": 861.0499877929688,
+          "close": 865.25
+        },
+        "vendor_volume": 8319812.0,
+        "vendor_file_sha256": "3362e38284972c276d8452b70cf0f511389b04bc5a3dad2580ff60d9ca4f3efe"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": true,
+      "explanation": "Vendor base/raw OHLC and volume match sampled reference; adjusted_close remains lower and must not be substituted for raw execution prices. Match certifies these samples only, not action chains or the full history.",
+      "action_evidence_ids": [],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-01-16",
+      "series": "EQ",
+      "isin": "INE009A01021",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC",
+        "vendor_sampled_OHLC_matches_reference_within_0.011_INR",
+        "vendor_sampled_volume_matches_reference"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 1510.0,
+        "high": 1528.0,
+        "low": 1502.3,
+        "close": 1525.5
+      },
+      "nse_reference_volume": 6073063.0,
+      "vendor_ohlc": {
+        "open": 1510.0,
+        "high": 1528.0,
+        "low": 1502.300048828125,
+        "close": 1525.5
+      },
+      "vendor_raw_ohlc": {
+        "open": 1510.0,
+        "high": 1528.0,
+        "low": 1502.300048828125,
+        "close": 1525.5
+      },
+      "vendor_adjusted_close": 1369.4439697265625,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 6073063.0,
+      "vendor_dataset_sha256": "f2231387301b8e9e9801e23a9c9bad91c0c307e03a4293341f07cf41fd7f5ab4",
+      "vendor_price_over_reference": {
+        "open": 1.0,
+        "high": 1.0,
+        "low": 1.0000000325022467,
+        "close": 1.0
+      },
+      "vendor_adjusted_close_over_base_close": 0.8977017172904376,
+      "comparison": {
+        "valid": true,
+        "price_match": true,
+        "volume_match": true,
+        "median_vendor_price_over_exchange": 1.0,
+        "ratio_dispersion": 3.250224667183943e-08,
+        "volume_vendor_over_exchange": 1.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "MATCH",
+        "vendor_ohlc": {
+          "open": 1510.0,
+          "high": 1528.0,
+          "low": 1502.300048828125,
+          "close": 1525.5
+        },
+        "vendor_volume": 6073063.0,
+        "vendor_file_sha256": "f2231387301b8e9e9801e23a9c9bad91c0c307e03a4293341f07cf41fd7f5ab4"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": true,
+      "explanation": "Vendor base/raw OHLC and volume match sampled reference; adjusted_close remains lower and must not be substituted for raw execution prices. Match certifies these samples only, not action chains or the full history.",
+      "action_evidence_ids": [],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-01-16",
+      "series": "EQ",
+      "isin": "INE002A01018",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 2472.7,
+        "high": 2479.65,
+        "low": 2427.0,
+        "close": 2444.1
+      },
+      "nse_reference_volume": 6287407.0,
+      "vendor_ohlc": {
+        "open": 1141.150634765625,
+        "high": 1144.3580322265625,
+        "low": 1120.06005859375,
+        "close": 1127.9517822265625
+      },
+      "vendor_raw_ohlc": {
+        "open": 1141.150634765625,
+        "high": 1144.3580322265625,
+        "low": 1120.06005859375,
+        "close": 1127.9517822265625
+      },
+      "vendor_adjusted_close": 1110.58837890625,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 13623855.0,
+      "vendor_dataset_sha256": "2ea115cbd1fe251f5ae001657e14892a97be2cd6aa30e565b8caab291123383c",
+      "vendor_price_over_reference": {
+        "open": 0.4614998320724815,
+        "high": 0.46149982143712315,
+        "low": 0.46149981812680263,
+        "close": 0.46149984952602696
+      },
+      "vendor_adjusted_close_over_base_close": 0.9846062539251125,
+      "comparison": {
+        "valid": true,
+        "price_match": false,
+        "volume_match": false,
+        "median_vendor_price_over_exchange": 0.46149982675480233,
+        "ratio_dispersion": 3.139922433170739e-08,
+        "volume_vendor_over_exchange": 2.1668479549677633,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+        "vendor_ohlc": {
+          "open": 1141.150634765625,
+          "high": 1144.3580322265625,
+          "low": 1120.06005859375,
+          "close": 1127.9517822265625
+        },
+        "vendor_volume": 13623855.0,
+        "vendor_file_sha256": "2ea115cbd1fe251f5ae001657e14892a97be2cd6aa30e565b8caab291123383c"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": false,
+      "explanation": "Vendor OHLC scaled by about 0.461499; volume approximately reciprocal-scaled. Later 2024 bonus explains factor 0.5 only. Residual factor about 0.923 is consistent with another historical adjustment, potentially July 2023 demerger; exact vendor factor attribution remains UNVERIFIED.",
+      "action_evidence_ids": [
+        "RIL_BONUS",
+        "RIL_DEMERGER"
+      ],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-01-16",
+      "series": "EQ",
+      "isin": "INE467B01029",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC",
+        "vendor_sampled_OHLC_matches_reference_within_0.011_INR",
+        "vendor_sampled_volume_matches_reference"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 3317.0,
+        "high": 3353.0,
+        "low": 3298.05,
+        "close": 3334.05
+      },
+      "nse_reference_volume": 1843607.0,
+      "vendor_ohlc": {
+        "open": 3317.0,
+        "high": 3353.0,
+        "low": 3298.050048828125,
+        "close": 3334.050048828125
+      },
+      "vendor_raw_ohlc": {
+        "open": 3317.0,
+        "high": 3353.0,
+        "low": 3298.050048828125,
+        "close": 3334.050048828125
+      },
+      "vendor_adjusted_close": 3008.70947265625,
+      "vendor_dividend_field": 75.0,
+      "vendor_volume": 1843607.0,
+      "vendor_dataset_sha256": "538e51abef1e54bd789d9683028f47b25ceb5013e1373076adb065c77375ada9",
+      "vendor_price_over_reference": {
+        "open": 1.0,
+        "high": 1.0,
+        "low": 1.00000001480515,
+        "close": 1.0000000146452888
+      },
+      "vendor_adjusted_close_over_base_close": 0.9024188085340147,
+      "comparison": {
+        "valid": true,
+        "price_match": true,
+        "volume_match": true,
+        "median_vendor_price_over_exchange": 1.0000000073226443,
+        "ratio_dispersion": 1.4805149994856492e-08,
+        "volume_vendor_over_exchange": 1.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "MATCH",
+        "vendor_ohlc": {
+          "open": 3317.0,
+          "high": 3353.0,
+          "low": 3298.050048828125,
+          "close": 3334.050048828125
+        },
+        "vendor_volume": 1843607.0,
+        "vendor_file_sha256": "538e51abef1e54bd789d9683028f47b25ceb5013e1373076adb065c77375ada9"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": true,
+      "explanation": "Vendor base/raw OHLC and volume match sampled reference; adjusted_close remains lower and must not be substituted for raw execution prices. Match certifies these samples only, not action chains or the full history.",
+      "action_evidence_ids": [
+        "TCS_JAN_DIVIDEND"
+      ],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-15",
+      "series": "EQ",
+      "isin": "INE040A01034",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 1604.0,
+        "high": 1605.95,
+        "low": 1579.0,
+        "close": 1582.05
+      },
+      "nse_reference_volume": 17688738.0,
+      "vendor_ohlc": {
+        "open": 802.0,
+        "high": 802.9749755859375,
+        "low": 789.5,
+        "close": 791.0250244140625
+      },
+      "vendor_raw_ohlc": {
+        "open": 802.0,
+        "high": 802.9749755859375,
+        "low": 789.5,
+        "close": 791.0250244140625
+      },
+      "vendor_adjusted_close": 757.4336547851562,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 35377476.0,
+      "vendor_dataset_sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e",
+      "vendor_price_over_reference": {
+        "open": 0.5,
+        "high": 0.4999999847977443,
+        "low": 0.5,
+        "close": 0.5000000154319159
+      },
+      "vendor_adjusted_close_over_base_close": 0.9575343780637174,
+      "comparison": {
+        "valid": true,
+        "price_match": false,
+        "volume_match": false,
+        "median_vendor_price_over_exchange": 0.5,
+        "ratio_dispersion": 3.0634171532817334e-08,
+        "volume_vendor_over_exchange": 2.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+        "vendor_ohlc": {
+          "open": 802.0,
+          "high": 802.9749755859375,
+          "low": 789.5,
+          "close": 791.0250244140625
+        },
+        "vendor_volume": 35377476.0,
+        "vendor_file_sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": false,
+      "explanation": "Vendor OHLC approximately half reference; volume exactly double. Consistent with later 1:1 bonus. Verified 2025 bonus mechanism, but no full vendor transformation chain or cash ex-date boundary certification. Not the earlier 2019 split, which predates both sampled dates.",
+      "action_evidence_ids": [
+        "HDFC_BONUS_NSE",
+        "HDFC_BONUS_ISSUER"
+      ],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-15",
+      "series": "EQ",
+      "isin": "INE090A01021",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC",
+        "vendor_sampled_OHLC_matches_reference_within_0.011_INR",
+        "vendor_sampled_volume_matches_reference"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 940.7,
+        "high": 942.95,
+        "low": 924.35,
+        "close": 926.6
+      },
+      "nse_reference_volume": 19366819.0,
+      "vendor_ohlc": {
+        "open": 940.7000122070312,
+        "high": 942.9500122070312,
+        "low": 924.3499755859375,
+        "close": 926.5999755859375
+      },
+      "vendor_raw_ohlc": {
+        "open": 940.7000122070312,
+        "high": 942.9500122070312,
+        "low": 924.3499755859375,
+        "close": 926.5999755859375
+      },
+      "vendor_adjusted_close": 896.6546020507812,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 19366819.0,
+      "vendor_dataset_sha256": "3362e38284972c276d8452b70cf0f511389b04bc5a3dad2580ff60d9ca4f3efe",
+      "vendor_price_over_reference": {
+        "open": 1.00000001297654,
+        "high": 1.0000000129455764,
+        "low": 0.999999973587859,
+        "close": 0.9999999736519938
+      },
+      "vendor_adjusted_close_over_base_close": 0.967682522853273,
+      "comparison": {
+        "valid": true,
+        "price_match": true,
+        "volume_match": true,
+        "median_vendor_price_over_exchange": 0.9999999932987851,
+        "ratio_dispersion": 3.938868109454319e-08,
+        "volume_vendor_over_exchange": 1.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "MATCH",
+        "vendor_ohlc": {
+          "open": 940.7000122070312,
+          "high": 942.9500122070312,
+          "low": 924.3499755859375,
+          "close": 926.5999755859375
+        },
+        "vendor_volume": 19366819.0,
+        "vendor_file_sha256": "3362e38284972c276d8452b70cf0f511389b04bc5a3dad2580ff60d9ca4f3efe"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": true,
+      "explanation": "Vendor base/raw OHLC and volume match sampled reference; adjusted_close remains lower and must not be substituted for raw execution prices. Match certifies these samples only, not action chains or the full history.",
+      "action_evidence_ids": [],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-15",
+      "series": "EQ",
+      "isin": "INE009A01021",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC",
+        "vendor_sampled_OHLC_matches_reference_within_0.011_INR",
+        "vendor_sampled_volume_matches_reference"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 1293.95,
+        "high": 1293.95,
+        "low": 1282.65,
+        "close": 1286.8
+      },
+      "nse_reference_volume": 6161155.0,
+      "vendor_ohlc": {
+        "open": 1293.949951171875,
+        "high": 1293.949951171875,
+        "low": 1282.6500244140625,
+        "close": 1286.800048828125
+      },
+      "vendor_raw_ohlc": {
+        "open": 1293.949951171875,
+        "high": 1293.949951171875,
+        "low": 1282.6500244140625,
+        "close": 1286.800048828125
+      },
+      "vendor_adjusted_close": 1170.6890869140625,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 6161155.0,
+      "vendor_dataset_sha256": "f2231387301b8e9e9801e23a9c9bad91c0c307e03a4293341f07cf41fd7f5ab4",
+      "vendor_price_over_reference": {
+        "open": 0.9999999622642876,
+        "high": 0.9999999622642876,
+        "low": 1.0000000190340799,
+        "close": 1.0000000379453877
+      },
+      "vendor_adjusted_close_over_base_close": 0.9097676736803022,
+      "comparison": {
+        "valid": true,
+        "price_match": true,
+        "volume_match": true,
+        "median_vendor_price_over_exchange": 0.9999999906491837,
+        "ratio_dispersion": 7.568110016453744e-08,
+        "volume_vendor_over_exchange": 1.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "MATCH",
+        "vendor_ohlc": {
+          "open": 1293.949951171875,
+          "high": 1293.949951171875,
+          "low": 1282.6500244140625,
+          "close": 1286.800048828125
+        },
+        "vendor_volume": 6161155.0,
+        "vendor_file_sha256": "f2231387301b8e9e9801e23a9c9bad91c0c307e03a4293341f07cf41fd7f5ab4"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": true,
+      "explanation": "Vendor base/raw OHLC and volume match sampled reference; adjusted_close remains lower and must not be substituted for raw execution prices. Match certifies these samples only, not action chains or the full history.",
+      "action_evidence_ids": [],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-15",
+      "series": "EQ",
+      "isin": "INE002A01018",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 2551.8,
+        "high": 2562.55,
+        "low": 2535.5,
+        "close": 2552.55
+      },
+      "nse_reference_volume": 5451926.0,
+      "vendor_ohlc": {
+        "open": 1177.6552734375,
+        "high": 1182.616455078125,
+        "low": 1170.1328125,
+        "close": 1178.00146484375
+      },
+      "vendor_raw_ohlc": {
+        "open": 1177.6552734375,
+        "high": 1182.616455078125,
+        "low": 1170.1328125,
+        "close": 1178.00146484375
+      },
+      "vendor_adjusted_close": 1159.8677978515625,
+      "vendor_dividend_field": 0.0,
+      "vendor_volume": 11813494.0,
+      "vendor_dataset_sha256": "2ea115cbd1fe251f5ae001657e14892a97be2cd6aa30e565b8caab291123383c",
+      "vendor_price_over_reference": {
+        "open": 0.4614998328385845,
+        "high": 0.46149985564306056,
+        "low": 0.46149982745020707,
+        "close": 0.46149985890335155
+      },
+      "vendor_adjusted_close_over_base_close": 0.9846064138854083,
+      "comparison": {
+        "valid": true,
+        "price_match": false,
+        "volume_match": false,
+        "median_vendor_price_over_exchange": 0.4614998442408225,
+        "ratio_dispersion": 3.1453144477833206e-08,
+        "volume_vendor_over_exchange": 2.1668478258875856,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+        "vendor_ohlc": {
+          "open": 1177.6552734375,
+          "high": 1182.616455078125,
+          "low": 1170.1328125,
+          "close": 1178.00146484375
+        },
+        "vendor_volume": 11813494.0,
+        "vendor_file_sha256": "2ea115cbd1fe251f5ae001657e14892a97be2cd6aa30e565b8caab291123383c"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": false,
+      "explanation": "Vendor OHLC scaled by about 0.461499; volume approximately reciprocal-scaled. Later 2024 bonus explains factor 0.5 only. Residual factor about 0.923 is consistent with another historical adjustment, potentially July 2023 demerger; exact vendor factor attribution remains UNVERIFIED.",
+      "action_evidence_ids": [
+        "RIL_BONUS",
+        "RIL_DEMERGER"
+      ],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-15",
+      "series": "EQ",
+      "isin": "INE467B01029",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [
+        "hash_bound_user_supplied_NSE_reference_OHLC",
+        "vendor_sampled_OHLC_matches_reference_within_0.011_INR",
+        "vendor_sampled_volume_matches_reference"
+      ],
+      "official_origin_assertion": "USER_IDENTIFIED_OFFICIAL_NSE_FILE_HASH_MATCHED_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+      "schema": "NSE_CM_LEGACY_CSV_v1",
+      "nse_reference_ohlc": {
+        "open": 3245.3,
+        "high": 3247.45,
+        "low": 3210.0,
+        "close": 3216.3
+      },
+      "nse_reference_volume": 2273810.0,
+      "vendor_ohlc": {
+        "open": 3245.300048828125,
+        "high": 3247.449951171875,
+        "low": 3210.0,
+        "close": 3216.300048828125
+      },
+      "vendor_raw_ohlc": {
+        "open": 3245.300048828125,
+        "high": 3247.449951171875,
+        "low": 3210.0,
+        "close": 3216.300048828125
+      },
+      "vendor_adjusted_close": 2924.035888671875,
+      "vendor_dividend_field": 24.0,
+      "vendor_volume": 2273810.0,
+      "vendor_dataset_sha256": "538e51abef1e54bd789d9683028f47b25ceb5013e1373076adb065c77375ada9",
+      "vendor_price_over_reference": {
+        "open": 1.000000015045797,
+        "high": 0.9999999849641642,
+        "low": 1.0,
+        "close": 1.0000000151814585
+      },
+      "vendor_adjusted_close_over_base_close": 0.9091303187764656,
+      "comparison": {
+        "valid": true,
+        "price_match": true,
+        "volume_match": true,
+        "median_vendor_price_over_exchange": 1.0000000075228985,
+        "ratio_dispersion": 3.0217294333390043e-08,
+        "volume_vendor_over_exchange": 1.0,
+        "reason": "cash OHLC compared; no inverse adjustment applied",
+        "status": "MATCH",
+        "vendor_ohlc": {
+          "open": 3245.300048828125,
+          "high": 3247.449951171875,
+          "low": 3210.0,
+          "close": 3216.300048828125
+        },
+        "vendor_volume": 2273810.0,
+        "vendor_file_sha256": "538e51abef1e54bd789d9683028f47b25ceb5013e1373076adb065c77375ada9"
+      },
+      "raw_columns_equal_base_columns": true,
+      "vendor_raw_is_unadjusted_on_this_date": true,
+      "explanation": "Vendor base/raw OHLC and volume match sampled reference; adjusted_close remains lower and must not be substituted for raw execution prices. Match certifies these samples only, not action chains or the full history.",
+      "action_evidence_ids": [
+        "TCS_JUNE_DIVIDEND"
+      ],
+      "capability_scope": "Only exact supplied symbol/EQ/ISIN/date OHLC comparison. No return, actual fill, full-session path, publication vintage, or whole-series certification.",
+      "historical_execution_gate": "UNCHANGED_BLOCKED"
+    }
+  ],
+  "ohlc_absolute_comparison_tolerance_INR": 0.011,
+  "matched_vendor_ohlc_records": 6,
+  "adjusted_vendor_raw_records": 4,
+  "execution_certification_granted": false,
+  "period_2017_2023_certified": false,
+  "download_evidence_independently_verified": false,
+  "action_evidence_path": "research/nse_price_stage25c/evidence.json",
+  "action_evidence_sha256": "8b40221342150542bdc478af9753a78fd64e54c8e2f1626e33cc471083f46ae6",
+  "no_vendor_factor_inversion": true,
+  "prior_gates_unchanged": true
+}

@@ -1,0 +1,30 @@
+import {useEffect,useState} from 'react';
+import {createPortal} from 'react-dom';
+import {api} from '../api';
+import {GlassPanel,StatusBadge} from './primitives';
+import './qualification.css';
+type Row={symbol:string;investigation:string;feature_window:string[];valid_masked_returns:number;current_completed_bar:boolean;official_reconciled_events:number;source_compatibility:boolean;identity_continuity:boolean;exact_features_finite:boolean;first_blocker:string;blockers:string[];evidence_links:string[]};
+type Evidence={counts:Record<string,number>;rows:Row[];cutoff:string;next_signal:string;protocol_status:string;model_hash:string;recorder:string;genuine_predictions:number;genuine_outcomes:number;preview:{status:string}};
+export function QualificationResearch(){
+ const [data,setData]=useState<Evidence|null>(null),[error,setError]=useState(''),[query,setQuery]=useState(''),[attempt,setAttempt]=useState(0);
+ useEffect(()=>{let active=true;setError('');api<Evidence>('/research/qualification').then(d=>{if(active)setData(d)}).catch(()=>{if(active)setError('B4.8 evidence is unavailable or failed hash validation. Start the qualification backend and inspect its versioned source register; no replacement scores are displayed.')});return()=>{active=false}},[attempt]);
+ if(error)return <GlassPanel><h2>B4.8 real-data qualification</h2><p role="alert">{error}</p><button className="q-secondary" onClick={()=>setAttempt(v=>v+1)}>Retry qualification evidence</button></GlassPanel>;
+ if(!data)return <GlassPanel><h2>B4.8 real-data qualification</h2><p role="status">Verifying B4.8 source evidence…</p></GlassPanel>;
+ const rows=data.rows.filter(r=>r.symbol.includes(query.trim().toUpperCase()));
+ const stages=[['Raw history','raw_history'],['Calendar history','calendar_history'],['Numerically valid masked histories','valid_masked_history'],['Current identities','current_identity'],['Supported full-window identity','identity_continuity'],['Corroborative local price anchors (not certification)','unit_anchor_matches'],['Supported full-window raw basis','price_basis_compatible'],['Scoped complete action coverage','action_coverage'],['Finite current numerical feature vectors (not qualified)','numerical_frozen_features'],['Stable current completed cutoff','current_completed'],['Fully qualified inputs','fully_qualified']];
+ return <section className="qualification-research" aria-label="B4.8 real-data qualification"><GlassPanel><div className="mq-section-header"><h2>B4.8 real-data qualification</h2><StatusBadge tone="caution">Recorder {data.recorder}</StatusBadge></div>
+ <p>24 evidence-ranked primary candidates; 12 frozen-candidate expansion checks. No score or performance-based cohort selection.</p><p>Required completed cutoff: {data.cutoff}. Next signal session: {data.next_signal}. Refreshed stocks: {data.counts.refreshed_stocks}.</p>
+ <p className="q-warning">B4.8 inference: {data.preview.status}. {data.counts.fully_qualified} fully qualified stocks; minimum 15. Current bars do not establish full-window identity or price-basis compatibility.</p>
+ <div className="q-table" tabIndex={0} role="region" aria-label="B4.8 qualification stages"><table><caption>Independent evidence checks; numerical availability is not inference approval</caption><thead><tr><th>Stage</th><th>Stocks</th></tr></thead><tbody>{stages.map(([label,key])=><tr key={key}><th scope="row">{label}</th><td>{data.counts[key]}</td></tr>)}</tbody></table></div>
+ <p>{data.counts.official_full_new_dividends} additional dividends have official ex-date and terms evidence. Missing-provider official events: {data.counts.official_missing_provider_events}. A local matching bhavcopy still has unresolved independent download provenance.</p>
+ <p>Genuine forward predictions: {data.genuine_predictions}. Genuine outcomes: {data.genuine_outcomes}. Passive recorder OFF. No strategy or broker orders are authorized.</p>
+ <details><summary>Processing and operator readiness</summary><p>{data.protocol_status}. Model hash: {data.model_hash}. A new processing commitment and separate operator approval remain required; historical training bias is not retrospectively certified.</p></details></GlassPanel>
+ <GlassPanel><h3>Instrument evidence progress</h3><label htmlFor="qualification-filter">Filter B4.8 evidence by symbol</label><input id="qualification-filter" value={query} onChange={e=>setQuery(e.target.value)}/><p role="status" aria-atomic="true">{rows.length} matching B4.8 instruments</p>
+ <div className="q-table" tabIndex={0} role="region" aria-label="B4.8 stock evidence"><table><caption>All 40 stocks remain visible, including the four frozen-universe exclusions</caption><thead><tr><th>Stock</th><th>Valid masked returns</th><th>Current cutoff</th><th>Evidence / exact blockers</th></tr></thead><tbody>{rows.map(r=><tr key={r.symbol}><th scope="row">{r.symbol}</th><td>{r.valid_masked_returns}</td><td>{r.current_completed_bar?'Stable':'Missing'}</td><td><details><summary>B4.8 evidence for {r.symbol}</summary><p>{r.investigation}; window {r.feature_window.join(' to ')}. Official reconciled events: {r.official_reconciled_events}. Numerical features: {r.exact_features_finite?'finite, not qualified':'unavailable or excluded'}.</p><p>First blocker: {r.first_blocker}.</p><p>{r.blockers.join('; ')}</p>{r.evidence_links.map(url=><p key={url}><a href={url} target="_blank" rel="noreferrer">Official source for {r.symbol}</a></p>)}</details></td></tr>)}</tbody></table></div>
+ {!rows.length&&<p>No matching B4.8 instrument. Clear the filter to inspect all stocks.</p>}</GlassPanel></section>;
+}
+export function QualificationMount(){
+ const [target,setTarget]=useState<Element|null>(null);
+ useEffect(()=>{const check=()=>setTarget(document.querySelector('.prospective-research'));const observer=new MutationObserver(check);observer.observe(document.getElementById('root')!,{childList:true,subtree:true});check();return()=>observer.disconnect()},[]);
+ return target?createPortal(<QualificationResearch/>,target):null;
+}

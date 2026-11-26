@@ -1,0 +1,37 @@
+{
+  "schema": "HUMAN_DECISION_SCOPE_ONLY_V1",
+  "do_not_execute": true,
+  "proposed_future_action": "EXCLUSIVE_CREATE_ONE_EXTERNAL_INACTIVE_ADMINISTRATIVE_REGISTRATION_RECORD",
+  "proposed_future_target": "outputs/rama_rank_external_inactive_registration/v1/registration_record.json",
+  "target_must_not_exist": true,
+  "immutable_preview": {
+    "file": "outputs/rama_rank_inactive_authorization_review/v1/external_record_preview_NOT_SUBMITTED.json",
+    "sha256": "16bf7f5be1ca1f867c76fff3868297c97163b60ed080f859cba67f28ee43bdc2"
+  },
+  "subject_protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "subject_processing_hash": "a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed",
+  "future_required_metadata": [
+    "explicit human instruction reference",
+    "designated registration authority",
+    "actual execution timestamp"
+  ],
+  "current_authorization": null,
+  "current_registration_performed": false,
+  "required_resulting_operational_flags": {
+    "design_approved": false,
+    "passive_authorized": false,
+    "activated": false,
+    "write_permission": false,
+    "recorder": "OFF_PAUSED"
+  },
+  "prohibited_mutations": [
+    "accepted candidate bytes",
+    "active_registry.json",
+    "recorder configs",
+    "scientific definitions",
+    "genuine ledger",
+    "runtime",
+    "collector/scheduler"
+  ],
+  "rollback": "Append a dated withdrawal/superseding INACTIVE record; preserve originals; keep runtime OFF."
+}

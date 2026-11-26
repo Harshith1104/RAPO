@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE154A01025/corporate-actions",
+  "retrieved_at": "2026-10-24T08:08:03.719909+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ITC",
+  "instrument_key": "NSE_EQ|INE154A01025",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/c3703cb1811131e2dd496dade71365375ab0c533ba8dcddbb11e24aa2c433862.json",
+  "sha256": "c3703cb1811131e2dd496dade71365375ab0c533ba8dcddbb11e24aa2c433862",
+  "started_at": "2026-10-24T08:08:03.394661+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

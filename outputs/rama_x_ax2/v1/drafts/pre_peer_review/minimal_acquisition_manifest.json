@@ -1,0 +1,348 @@
+{
+  "scope": "16ASSETMETADATAREQUESTSPLUS128EXACTGAPROWS;NOAUTOMATICDOWNLOAD",
+  "requests": [
+    {
+      "symbol": "INFY",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE009A01021",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "HDFCBANK",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE040A01026;INE040A01034",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE021A01026",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE917I01010",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "BRITANNIA",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE216A01022;INE216A01030",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "CIPLA",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE059A01026",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "DIVISLAB",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE361B01024",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "EICHERMOT",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE066A01013;INE066A01021",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "GRASIM",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE047A01021",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "HINDALCO",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE038A01020",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "ICICIBANK",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE090A01021",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE095A01012",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE019A01020;INE019A01038",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "LT",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE018A01030",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "MARUTI",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE585B01010",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    },
+    {
+      "symbol": "TATASTEEL",
+      "exact_session_grid": "2017\u20132023canonicalV2sessions;pilot_gap_manifest.csvlistsexact8missingdates",
+      "raw_identity_values": "INE081A01012;INE081A01020",
+      "required_fields": [
+        "session",
+        "EQseries",
+        "ISIN",
+        "unadjustedOHLC",
+        "actualvolume",
+        "sourcehash",
+        "unitbasis"
+      ],
+      "remaining_primary_blocker": "Noacceptedhistoricalavailabilityupperbound/contemporaneousversionorrevisionbindingforpriceandvolume",
+      "acceptable_availability": "ActualpriorobservationORdocumentedconservativepublicationboundwithhistoricalsourceversionandrevisionpolicy;originaldownloadtimestampnotintrinsicallyrequired",
+      "unit_action_scope": "Datedidentity/price/volumeunitcontinuityplusdefinedcompleteactionscope;retrospectiveeventexclusionallowedbutnotproofabsence",
+      "exact_gap_request_rows": 8,
+      "acquisition_route": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "source_authentication": "ZIPintegrity,internaldate/series/ISIN,hash,documentedofficialexportcontext;archiveURLaloneinsufficient",
+      "no_sector_requirement": true
+    }
+  ],
+  "gap_detail": "pilot_gap_manifest.csv",
+  "provider_recovered_rows": 12,
+  "remaining_gap_payload_rows": 116,
+  "source_docs": "official_documentation_review.json",
+  "bulk_downloads_performed": 0,
+  "new_credentials_requested": false,
+  "smallest_unblock": "Source-specificavailability/revisionboundandunit/actioncontinuityforoneadequatetraining/evaluationinterval,notnecessarilyentire2017\u20132023history"
+}

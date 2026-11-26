@@ -1,0 +1,17 @@
+{
+  "scope": "ARCHIVED_RESULT_REPRODUCTION_ONLY_NOT_AX1_OUT_OF_SAMPLE_EXPERIMENT",
+  "source": "outputs/b4_3/v2/predictions.parquet",
+  "sha256": "bf7513a66c4ff1ce25e1b1210624241f8f48916599b219e915d9bf56ed9fff58",
+  "mean_rank_IC": {
+    "momentum": -0.06470858613942232,
+    "reversal": 0.009273222050204382,
+    "ridge": 0.0495663359691228,
+    "volmom": -0.0772541514297088,
+    "xgb": 0.015748745662725903
+  },
+  "new_model_fits": 0,
+  "new_predictions": 0,
+  "selection_exposed": true,
+  "comparability_to_B1": "NOT_COMPARABLE_AS_IDENTICAL_MODELS:archived walk-forward Ridge uses year-specific coefficients;B1is fixed2023artifact",
+  "comparability_RAMA_X_RAMA_RANK": "NOT_COMPARABLE:one-session residual target versus20-session raw price-return target;universe40versus36"
+}

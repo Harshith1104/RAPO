@@ -1,0 +1,34 @@
+{
+  "schema_version": "direct-calendar-review-v2",
+  "source_evidence": {
+    "2020-02-01": "https://nsearchives.nseindia.com/content/circulars/CMTR43290.pdf",
+    "2023-11-12": "https://nsearchives.nseindia.com/content/circulars/CMTR59124.pdf"
+  },
+  "old_calendar_slots": 1731,
+  "current_calendar_slots": 1733,
+  "market_source_sessions": 1725,
+  "missing_market_source_sessions": [
+    "2017-10-19",
+    "2018-11-07",
+    "2019-10-27",
+    "2020-02-01",
+    "2020-11-14",
+    "2021-11-04",
+    "2022-10-24",
+    "2023-11-12"
+  ],
+  "previously_admitted_observations_now_rejected": 2,
+  "previously_admitted_gap_keys": [
+    {
+      "date": "2020-02-03",
+      "symbol": "WIPRO"
+    },
+    {
+      "date": "2020-02-04",
+      "symbol": "WIPRO"
+    }
+  ],
+  "numerical_returns_fabricated": 0,
+  "old_research_files_changed": false,
+  "action": "v1 analytical ingress superseded; v2 excludes all missing-session chains; source files retained"
+}

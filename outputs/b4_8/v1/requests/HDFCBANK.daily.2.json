@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE040A01034/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:04:35.799350+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "HDFCBANK",
+  "instrument_key": "NSE_EQ|INE040A01034",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/95955c28dcb0a769e63acb76419622d44d4f22ef1fe282bf02056952d85d4677.json",
+  "sha256": "95955c28dcb0a769e63acb76419622d44d4f22ef1fe282bf02056952d85d4677",
+  "started_at": "2026-10-24T08:04:35.476217+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

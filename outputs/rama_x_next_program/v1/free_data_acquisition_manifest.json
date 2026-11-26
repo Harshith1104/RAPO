@@ -1,0 +1,75 @@
+{
+  "created_at_utc": "2026-10-30T04:26:34.365787+00:00",
+  "required_datasets": [
+    {
+      "dataset": "Complete historical NSE security/status master",
+      "required_fields": "security_id,symbol,ISIN,series,instrument_type,status,listing_date,valid_from,valid_to,announcement/version availability,scope completeness",
+      "scope": "All candidate ordinary EQ securities;2010-2023; includes exits",
+      "source_url": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "local_status": "UNAVAILABLE_AS_DATED_COMPLETE_VERSIONED_SCOPE",
+      "smallest_request": "Fourteen explicit Jan/Jul2017-2023 master snapshots and change/exit evidence first"
+    },
+    {
+      "dataset": "Raw daily CM bars and turnover",
+      "required_fields": "date,symbol,series,ISIN,OHLC,actual shares,turnoverINR,trades,source/member hash,release/version evidence",
+      "scope": "2010-2023 actual sessions for complete candidate pool",
+      "source_url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "local_status": "3058587 source-content rows2017-2023; not complete qualified2010-2023 vintage",
+      "smallest_request": "Bind current annual snapshots; no repeated special-session download; obtain missing early scope only after master pilot"
+    },
+    {
+      "dataset": "Dated actions and cashflows",
+      "required_fields": "security_id,type,announcement_at,effective/ex_date,ratio,cash,currency,revision,complete_scope,source_hash",
+      "scope": "Price/total-return lookbacks and20-session outcomes; no absence inferred",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "local_status": "150 positive pilot facts; incomplete broader universe scope",
+      "smallest_request": "Dated raw filings for splits/bonuses/dividends/rights/mergers; source availability and complete export scope"
+    },
+    {
+      "dataset": "Exit/delist/suspension outcomes",
+      "required_fields": "security_id,event_date,announcement_at,cash/share conversion,payoff entitlement,source_version",
+      "scope": "All securities selected before later disappearance",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "local_status": "UNAVAILABLE_AS_COMPLETE_PAYOFF_HISTORY",
+      "smallest_request": "At least independently identified disappeared issuers in master pilot; never a survivor-only sample"
+    },
+    {
+      "dataset": "Actual session calendar and source-version availability",
+      "required_fields": "session,open,close,special_session,release/completion clock,bound documentation,revision policy,exact bytes/hash",
+      "scope": "2010-2023; same time basis as every feature and fit cutoff",
+      "source_url": "https://www.nseindia.com/all-reports",
+      "local_status": "1733-session2017-2023 calendar and eight authenticated files; historical vintage/earlier scope incomplete",
+      "smallest_request": "Retain special sessions; seek independently supported original-version bounds rather than assume lag"
+    },
+    {
+      "dataset": "Cost and risk diagnostics",
+      "required_fields": "dated fees,spread/fill/borrow if needed,NIFTY50 historical index,dated sector IDs if available",
+      "scope": "Each economic evaluation and risk diagnostic date",
+      "source_url": "https://www.niftyindices.com/reports/historical-data",
+      "local_status": "Historical full economic certification not acquired; no claimed realistic net alpha",
+      "smallest_request": "Public dated official tariff/benchmark routes; use only labeled cost scenarios if fill/spread evidence absent"
+    }
+  ],
+  "pilot_dates": [
+    "2017-01-02",
+    "2017-07-03",
+    "2018-01-01",
+    "2018-07-02",
+    "2019-01-01",
+    "2019-07-01",
+    "2020-01-01",
+    "2020-07-01",
+    "2021-01-01",
+    "2021-07-01",
+    "2022-01-03",
+    "2022-07-01",
+    "2023-01-02",
+    "2023-07-03"
+  ],
+  "downloads_this_mission": 0,
+  "purchases_authorized": false,
+  "contacts_or_messages_sent": false,
+  "bulk_acquisition_authorized": false,
+  "free_route_not_free_complete_delivery_guarantee": true,
+  "stop_if_free_historical_versioned_scope_unavailable": true
+}

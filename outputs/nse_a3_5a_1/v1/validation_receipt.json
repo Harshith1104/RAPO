@@ -1,0 +1,50 @@
+{
+  "tests": [
+    {
+      "name": "python_tests",
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "341 passed, 30 warnings in 41.69s"
+      ]
+    },
+    {
+      "name": "cpp_build",
+      "command": [
+        "cmake",
+        "--build",
+        "hft_engine/build-release",
+        "-j2"
+      ],
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "name": "cpp_tests",
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "100% tests passed out of 5"
+      ]
+    }
+  ],
+  "protected_files_unchanged": 845,
+  "code_sha256": {
+    "research/nse_return_bridge/__init__.py": "8746cb016c208caa3d153c57d2d607ee67c8ab2e9d46ce00339433d749f1e98e",
+    "research/nse_return_bridge/reporting.py": "ea9edb790c36d30ce1d1c8f0f76354da607c22fa34f2d23ad020065db383d480",
+    "research/nse_return_bridge/bridge.py": "f13995ad9182f12a27be41e006e1e9c1477cdc72c837bef1d252c7f12ebc29b3",
+    "research/nse_return_bridge/workflow.py": "6ed9fc2a75d9d8efebd6ea86e28cd5f8d4790b6dc49f18a71796d6e8b02cc0a5",
+    "research/nse_return_bridge/tests/test_bridge.py": "53b77ca017a9224822dd4ae0b149c5c0b73b58b867a6f3e10a20817b4652beea"
+  },
+  "runner_sha256": "0220984f06277f33b4fd257997068334346ff1ce81ea882e200fea91f376ebef"
+}

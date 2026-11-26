@@ -1,0 +1,17 @@
+{
+  "symbol": "INDUSINDBK",
+  "instrument_key": "NSE_EQ|INE095A01012",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:14:02.341166+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE095A01012/corporate-actions",
+  "retrieved_at": "2026-10-31T06:14:02.966508+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/dfa308dad2ff80017250022754a2e8c50ab9baa82c442c0695ef1fa2b2fdfb09.json",
+  "sha256": "dfa308dad2ff80017250022754a2e8c50ab9baa82c442c0695ef1fa2b2fdfb09",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "records": 1
+}

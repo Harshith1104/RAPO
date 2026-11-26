@@ -1,0 +1,44 @@
+{
+  "selected_source": "Direct official NSE security-wise CSV, same source for all621HDFCBANKcloses",
+  "conversion_route_status": "UNQUALIFIED_NOT_USED",
+  "vendor": {
+    "file": {
+      "path": "research_data/normalized/daily/aswinv90/HDFCBANK.parquet",
+      "sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e"
+    },
+    "raw_close": 766.125,
+    "adjusted_close": 733.5910034179688,
+    "quantity": 33475006,
+    "raw_label_not_unadjusted_proof": true,
+    "qualified_for_replacement": false
+  },
+  "local_actions": {
+    "file": {
+      "path": "research_data/raw/indian_daily/CORPORATE_ACTIONS/corporate_actions.parquet",
+      "sha256": "684115d17ef7620cad2935501452a26c343aaab5f4c0b5a324d322fc3bfc4341"
+    },
+    "observed_in_window_ISINs": [
+      "INE040A01018"
+    ],
+    "expected_ISIN": "INE040A01034",
+    "wrong_identity_field": true,
+    "used_for_admission": false
+  },
+  "archived_exchange_panel": {
+    "file": {
+      "path": "outputs/b4_3/v2/screened_returns.parquet",
+      "sha256": "6baa70385059b8c27fe172d093a162b393b80d9d132db9b7475a84402addfcef"
+    },
+    "last_date": "2023-12-29",
+    "before_required_current_window": true,
+    "joined_to_current": false
+  },
+  "post_bonus_only": {
+    "observed_close_slots": 292,
+    "upper_bound_possible_returns": 291,
+    "enough_for600": false,
+    "does_not_solve_pre_bonus_gate": true
+  },
+  "no_sixteenth_stock": true,
+  "no_source_value_changed": true
+}

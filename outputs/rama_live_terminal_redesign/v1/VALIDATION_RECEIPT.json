@@ -1,0 +1,29 @@
+{
+  "api_python_passed": 91,
+  "api_python_failed": 0,
+  "frontend_passed": 107,
+  "browser_passed": 38,
+  "browser_failed": 0,
+  "typescript": "PASS",
+  "production_build": "PASS",
+  "screenshots": 45,
+  "screenshot_viewports": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "visual_inspection_performed": true,
+  "actual_account_copied_to_isolated_validation_database": true,
+  "credentials_loaded": false,
+  "new_quotes": 0,
+  "orders": 0
+}

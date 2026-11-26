@@ -1,0 +1,38 @@
+{
+  "source_sha256": "f0bdc1286267e7263e9c94b1f5d3b88adb119c433c5602f1638c843c47a5a16e",
+  "retrieved_at": "2026-11-01T14:41:38.999328+00:00",
+  "rows": 82,
+  "distinct_dates": 82,
+  "first": "2024-01-01",
+  "last": "2024-04-30",
+  "ohlcv_integrity_errors": [],
+  "duplicate_conflicts": [],
+  "current_identity": {
+    "symbol": "ADANIPORTS",
+    "research_isin": "INE742F01042",
+    "research_identity_as_of": null,
+    "mapping_status": "MAPPING_VERIFIED",
+    "current_identity": {
+      "symbol": "ADANIPORTS",
+      "trading_symbol": "ADANIPORTS",
+      "isin": "INE742F01042",
+      "instrument_key": "NSE_EQ|INE742F01042",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "tick_size": 10.0,
+      "name": "ADANI PORT & SEZ LTD",
+      "eligible": true,
+      "cas_eligible": true
+    },
+    "identity_relationship": "SAME_ISIN"
+  },
+  "historical_identity_qualified": false,
+  "adjustment_convention_independently_qualified": false,
+  "complete_action_scope_qualified": false,
+  "publication_vintage_qualified": false,
+  "admitted_returns": 0,
+  "classification": "BLOCKED_PENDING_EXTERNAL_SOURCE",
+  "new_source_conflicts_resolved": 0
+}

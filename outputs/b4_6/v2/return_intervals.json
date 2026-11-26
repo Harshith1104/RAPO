@@ -1,0 +1,664 @@
+{
+  "ICICIBANK": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-31",
+      "returns": 141,
+      "closes": 142
+    },
+    {
+      "anchor": "2026-08-04",
+      "end": "2026-10-22",
+      "returns": 54,
+      "closes": 55
+    }
+  ],
+  "INFY": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-09",
+      "returns": 104,
+      "closes": 105
+    },
+    {
+      "anchor": "2026-06-11",
+      "end": "2026-10-22",
+      "returns": 91,
+      "closes": 92
+    }
+  ],
+  "ADANIPORTS": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-11",
+      "returns": 106,
+      "closes": 107
+    },
+    {
+      "anchor": "2026-06-15",
+      "end": "2026-10-22",
+      "returns": 89,
+      "closes": 90
+    }
+  ],
+  "APOLLOHOSP": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-13",
+      "returns": 29,
+      "closes": 30
+    },
+    {
+      "anchor": "2026-02-17",
+      "end": "2026-08-13",
+      "returns": 119,
+      "closes": 120
+    },
+    {
+      "anchor": "2026-08-17",
+      "end": "2026-10-22",
+      "returns": 45,
+      "closes": 46
+    }
+  ],
+  "ASIANPAINT": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-22",
+      "returns": 113,
+      "closes": 114
+    },
+    {
+      "anchor": "2026-06-24",
+      "end": "2026-10-22",
+      "returns": 82,
+      "closes": 83
+    }
+  ],
+  "AXISBANK": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-09",
+      "returns": 125,
+      "closes": 126
+    },
+    {
+      "anchor": "2026-07-13",
+      "end": "2026-10-22",
+      "returns": 70,
+      "closes": 71
+    }
+  ],
+  "BAJAJ-AUTO": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-05-27",
+      "returns": 96,
+      "closes": 97
+    },
+    {
+      "anchor": "2026-06-01",
+      "end": "2026-10-22",
+      "returns": 99,
+      "closes": 100
+    }
+  ],
+  "BAJAJFINSV": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-29",
+      "returns": 117,
+      "closes": 118
+    },
+    {
+      "anchor": "2026-07-01",
+      "end": "2026-10-22",
+      "returns": 78,
+      "closes": 79
+    }
+  ],
+  "BAJFINANCE": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-29",
+      "returns": 117,
+      "closes": 118
+    },
+    {
+      "anchor": "2026-07-01",
+      "end": "2026-10-22",
+      "returns": 78,
+      "closes": 79
+    }
+  ],
+  "BHARTIARTL": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-23",
+      "returns": 135,
+      "closes": 136
+    },
+    {
+      "anchor": "2026-07-27",
+      "end": "2026-10-22",
+      "returns": 60,
+      "closes": 61
+    }
+  ],
+  "BRITANNIA": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-30",
+      "returns": 140,
+      "closes": 141
+    },
+    {
+      "anchor": "2026-08-03",
+      "end": "2026-10-22",
+      "returns": 55,
+      "closes": 56
+    }
+  ],
+  "CIPLA": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-04",
+      "returns": 101,
+      "closes": 102
+    },
+    {
+      "anchor": "2026-06-08",
+      "end": "2026-10-22",
+      "returns": 94,
+      "closes": 95
+    }
+  ],
+  "COALINDIA": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-17",
+      "returns": 31,
+      "closes": 32
+    },
+    {
+      "anchor": "2026-02-19",
+      "end": "2026-07-30",
+      "returns": 107,
+      "closes": 108
+    },
+    {
+      "anchor": "2026-08-03",
+      "end": "2026-09-03",
+      "returns": 23,
+      "closes": 24
+    },
+    {
+      "anchor": "2026-09-07",
+      "end": "2026-10-22",
+      "returns": 30,
+      "closes": 31
+    }
+  ],
+  "DIVISLAB": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-23",
+      "returns": 135,
+      "closes": 136
+    },
+    {
+      "anchor": "2026-07-27",
+      "end": "2026-10-22",
+      "returns": 60,
+      "closes": 61
+    }
+  ],
+  "DRREDDY": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-09",
+      "returns": 125,
+      "closes": 126
+    },
+    {
+      "anchor": "2026-07-13",
+      "end": "2026-10-22",
+      "returns": 70,
+      "closes": 71
+    }
+  ],
+  "EICHERMOT": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-30",
+      "returns": 140,
+      "closes": 141
+    },
+    {
+      "anchor": "2026-08-03",
+      "end": "2026-10-22",
+      "returns": 55,
+      "closes": 56
+    }
+  ],
+  "GRASIM": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-08-06",
+      "returns": 145,
+      "closes": 146
+    },
+    {
+      "anchor": "2026-08-10",
+      "end": "2026-10-22",
+      "returns": 50,
+      "closes": 51
+    }
+  ],
+  "HCLTECH": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-01-14",
+      "returns": 8,
+      "closes": 9
+    },
+    {
+      "anchor": "2026-01-19",
+      "end": "2026-04-23",
+      "returns": 63,
+      "closes": 64
+    },
+    {
+      "anchor": "2026-04-27",
+      "end": "2026-07-16",
+      "returns": 55,
+      "closes": 56
+    },
+    {
+      "anchor": "2026-07-20",
+      "end": "2026-10-15",
+      "returns": 61,
+      "closes": 62
+    },
+    {
+      "anchor": "2026-10-19",
+      "end": "2026-10-22",
+      "returns": 2,
+      "closes": 3
+    }
+  ],
+  "HDFCBANK": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-18",
+      "returns": 111,
+      "closes": 112
+    },
+    {
+      "anchor": "2026-06-22",
+      "end": "2026-10-22",
+      "returns": 84,
+      "closes": 85
+    }
+  ],
+  "HINDALCO": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-09",
+      "returns": 125,
+      "closes": 126
+    },
+    {
+      "anchor": "2026-07-13",
+      "end": "2026-10-22",
+      "returns": 70,
+      "closes": 71
+    }
+  ],
+  "HINDUNILVR": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-22",
+      "returns": 113,
+      "closes": 114
+    },
+    {
+      "anchor": "2026-06-24",
+      "end": "2026-10-22",
+      "returns": 82,
+      "closes": 83
+    }
+  ],
+  "INDUSINDBK": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-24",
+      "returns": 115,
+      "closes": 116
+    },
+    {
+      "anchor": "2026-06-29",
+      "end": "2026-10-22",
+      "returns": 80,
+      "closes": 81
+    }
+  ],
+  "ITC": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-03",
+      "returns": 21,
+      "closes": 22
+    },
+    {
+      "anchor": "2026-02-05",
+      "end": "2026-05-26",
+      "returns": 72,
+      "closes": 73
+    },
+    {
+      "anchor": "2026-05-29",
+      "end": "2026-10-22",
+      "returns": 100,
+      "closes": 101
+    }
+  ],
+  "JSWSTEEL": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-06",
+      "returns": 122,
+      "closes": 123
+    },
+    {
+      "anchor": "2026-07-08",
+      "end": "2026-10-22",
+      "returns": 73,
+      "closes": 74
+    }
+  ],
+  "KOTAKBANK": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-01-13",
+      "returns": 7,
+      "closes": 8
+    },
+    {
+      "anchor": "2026-01-16",
+      "end": "2026-07-16",
+      "returns": 121,
+      "closes": 122
+    },
+    {
+      "anchor": "2026-07-20",
+      "end": "2026-10-22",
+      "returns": 65,
+      "closes": 66
+    }
+  ],
+  "LT": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-05-21",
+      "returns": 92,
+      "closes": 93
+    },
+    {
+      "anchor": "2026-05-25",
+      "end": "2026-10-22",
+      "returns": 103,
+      "closes": 104
+    }
+  ],
+  "MARUTI": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-08-06",
+      "returns": 145,
+      "closes": 146
+    },
+    {
+      "anchor": "2026-08-10",
+      "end": "2026-10-22",
+      "returns": 50,
+      "closes": 51
+    }
+  ],
+  "NESTLEIND": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-05",
+      "returns": 23,
+      "closes": 24
+    },
+    {
+      "anchor": "2026-02-09",
+      "end": "2026-07-09",
+      "returns": 100,
+      "closes": 101
+    },
+    {
+      "anchor": "2026-07-13",
+      "end": "2026-10-22",
+      "returns": 70,
+      "closes": 71
+    }
+  ],
+  "NTPC": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-05",
+      "returns": 23,
+      "closes": 24
+    },
+    {
+      "anchor": "2026-02-09",
+      "end": "2026-09-01",
+      "returns": 138,
+      "closes": 139
+    },
+    {
+      "anchor": "2026-09-03",
+      "end": "2026-10-22",
+      "returns": 32,
+      "closes": 33
+    }
+  ],
+  "ONGC": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-17",
+      "returns": 31,
+      "closes": 32
+    },
+    {
+      "anchor": "2026-02-19",
+      "end": "2026-09-03",
+      "returns": 132,
+      "closes": 133
+    },
+    {
+      "anchor": "2026-09-07",
+      "end": "2026-10-22",
+      "returns": 30,
+      "closes": 31
+    }
+  ],
+  "POWERGRID": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-06",
+      "returns": 24,
+      "closes": 25
+    },
+    {
+      "anchor": "2026-02-10",
+      "end": "2026-08-12",
+      "returns": 123,
+      "closes": 124
+    },
+    {
+      "anchor": "2026-08-14",
+      "end": "2026-10-22",
+      "returns": 46,
+      "closes": 47
+    }
+  ],
+  "RELIANCE": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-04",
+      "returns": 101,
+      "closes": 102
+    },
+    {
+      "anchor": "2026-06-08",
+      "end": "2026-10-22",
+      "returns": 94,
+      "closes": 95
+    }
+  ],
+  "SBIN": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-05-14",
+      "returns": 87,
+      "closes": 88
+    },
+    {
+      "anchor": "2026-05-18",
+      "end": "2026-10-22",
+      "returns": 108,
+      "closes": 109
+    }
+  ],
+  "SUNPHARMA": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-02-04",
+      "returns": 22,
+      "closes": 23
+    },
+    {
+      "anchor": "2026-02-06",
+      "end": "2026-07-06",
+      "returns": 98,
+      "closes": 99
+    },
+    {
+      "anchor": "2026-07-08",
+      "end": "2026-10-22",
+      "returns": 73,
+      "closes": 74
+    }
+  ],
+  "TATASTEEL": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-06-11",
+      "returns": 106,
+      "closes": 107
+    },
+    {
+      "anchor": "2026-06-15",
+      "end": "2026-10-22",
+      "returns": 89,
+      "closes": 90
+    }
+  ],
+  "TCS": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-01-14",
+      "returns": 8,
+      "closes": 9
+    },
+    {
+      "anchor": "2026-01-19",
+      "end": "2026-05-22",
+      "returns": 83,
+      "closes": 84
+    },
+    {
+      "anchor": "2026-05-26",
+      "end": "2026-07-14",
+      "returns": 33,
+      "closes": 34
+    },
+    {
+      "anchor": "2026-07-16",
+      "end": "2026-10-13",
+      "returns": 61,
+      "closes": 62
+    },
+    {
+      "anchor": "2026-10-15",
+      "end": "2026-10-22",
+      "returns": 4,
+      "closes": 5
+    }
+  ],
+  "TECHM": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-02",
+      "returns": 120,
+      "closes": 121
+    },
+    {
+      "anchor": "2026-07-06",
+      "end": "2026-10-22",
+      "returns": 75,
+      "closes": 76
+    }
+  ],
+  "TITAN": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-08",
+      "returns": 124,
+      "closes": 125
+    },
+    {
+      "anchor": "2026-07-10",
+      "end": "2026-10-22",
+      "returns": 71,
+      "closes": 72
+    }
+  ],
+  "ULTRACEMCO": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-07-29",
+      "returns": 139,
+      "closes": 140
+    },
+    {
+      "anchor": "2026-07-31",
+      "end": "2026-10-22",
+      "returns": 56,
+      "closes": 57
+    }
+  ],
+  "WIPRO": [
+    {
+      "anchor": "2026-01-02",
+      "end": "2026-01-23",
+      "returns": 14,
+      "closes": 15
+    },
+    {
+      "anchor": "2026-01-28",
+      "end": "2026-07-24",
+      "returns": 120,
+      "closes": 121
+    },
+    {
+      "anchor": "2026-07-28",
+      "end": "2026-10-22",
+      "returns": 59,
+      "closes": 60
+    }
+  ]
+}

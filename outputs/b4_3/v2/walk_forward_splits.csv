@@ -1,0 +1,4 @@
+fold,train_first,train_last,training_label_last,validation_first,validation_label_last,calibration_first,calibration_label_last,outer_first,train_rows,train_dates,validation_rows,calibration_rows,outer_prediction_rows,refit
+2021,2017-07-21,2018-10-09,2018-11-06,2019-01-01,2019-12-31,2020-01-01,2020-11-13,2021-01-01,6520,257,4181,3798,7003,NONE: calibrated model remains frozen for the outer year
+2022,2017-07-21,2019-12-03,2019-12-31,2020-01-01,2020-11-13,2021-01-01,2021-11-03,2022-01-03,11121,422,3798,4638,6980,NONE: calibrated model remains frozen for the outer year
+2023,2017-07-21,2020-10-19,2020-11-13,2021-01-01,2021-11-03,2022-01-03,2022-12-30,2023-01-02,15579,600,4638,4400,6867,NONE: calibrated model remains frozen for the outer year

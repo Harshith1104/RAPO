@@ -1,0 +1,12 @@
+{
+  "classification": "B_AUDIT_RUNNER_EXCEPTION_SEMANTICS",
+  "source": "outputs/rama_rank_snapshot_repair/v1/harness_original.log",
+  "source_sha256": "599fe0a54a01f12f3c8749346e0153291748e92b4752170c253885549362d8ee",
+  "original_error": "PermissionError from old hook before occupied-file exclusive create raises FileExistsError",
+  "candidate8_defect": false,
+  "current_original_AX1_assertion_passed": true,
+  "current_protected_write_denials_passed": true,
+  "runner_byte_identical": true,
+  "original_sealed_evidence_preserved": true,
+  "conflict_unresolved": false
+}

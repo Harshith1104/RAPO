@@ -1,0 +1,76 @@
+INFO:     Started server process [16567]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:35536 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35536 - "GET /markowitz-assets/assets/live-markowitz-CwGN3IXl.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35548 - "GET /markowitz-assets/assets/live-markowitz-DrDDAmDd.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35548 - "GET /markowitz-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35548 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:35548 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35550 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35536 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35558 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35562 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35588 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:35550 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35558 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35562 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35548 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35536 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35572 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35550 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35558 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35536 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35572 - "GET /markowitz-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34488 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34488 - "GET /markowitz-assets/assets/live-markowitz-CwGN3IXl.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34494 - "GET /markowitz-assets/assets/live-markowitz-DrDDAmDd.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34494 - "GET /markowitz-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34494 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:34494 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34494 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34488 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34508 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34504 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34526 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:34504 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34494 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34508 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34488 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34524 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34520 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34504 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34494 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34488 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34488 - "GET /markowitz-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34488 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /markowitz-assets/assets/live-markowitz-GpetaJce.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40484 - "GET /markowitz-assets/assets/live-markowitz-DvC7bg7F.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40484 - "GET /markowitz-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40484 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:40484 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40500 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40512 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40520 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40536 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:40520 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40500 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40512 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40526 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40484 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40520 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40500 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /markowitz-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16567]

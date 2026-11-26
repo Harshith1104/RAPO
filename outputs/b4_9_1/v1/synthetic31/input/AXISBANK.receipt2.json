@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE238A01034",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31/input/AXISBANK.SYNTHETIC.json",
+  "payload_sha256": "ab013ceb16302acab6b71fb7a43bc49a126e7e8fe1712444e521f2e4799bf578",
+  "retrieved_at": "2026-10-30T17:00:06+05:30"
+}

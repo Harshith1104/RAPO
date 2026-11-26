@@ -1,0 +1,548 @@
+[
+  {
+    "symbol": "ADANIPORTS",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 185,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 607,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "AXISBANK",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 609,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "CIPLA",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "COALINDIA",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 183,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "GRASIM",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "HCLTECH",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 182,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [
+      "FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS"
+    ],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 607,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "HINDALCO",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 613,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "INFY",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 605,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "ITC",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 185,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "LT",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "MARUTI",
+    "status": "QUALIFIED_S2_CURRENT_HISTORY",
+    "scope": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "current_cutoff_valid": true,
+    "qualified_returns_in_retained_suffix": 611,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": true,
+    "source_claim": "S2final receipt"
+  },
+  {
+    "symbol": "NTPC",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 185,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "ONGC",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 185,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "POWERGRID",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 185,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "RELIANCE",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "SBIN",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 185,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "TCS",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 182,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [
+      "FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS"
+    ],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "TECHM",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 186,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [
+      "FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS"
+    ],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "TITAN",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 187,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  },
+  {
+    "symbol": "WIPRO",
+    "status": "QUALIFIED_ONLY_PRIOR_B48_SCOPE",
+    "scope": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "current_cutoff_valid": false,
+    "qualified_returns_in_retained_suffix": 183,
+    "original_frozen_universe": true,
+    "prior_data_qualified": true,
+    "prior_blockers": [],
+    "current_S2_investment_member": false,
+    "source_claim": "B48 V3 exact prior scope only"
+  }
+]

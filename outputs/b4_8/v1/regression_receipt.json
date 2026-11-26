@@ -1,0 +1,61 @@
+{
+  "python": {
+    "passed": 842,
+    "failed": 1,
+    "seconds": 141.69,
+    "new_cases": 43,
+    "known_failure": "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved: pre-B0 .gitignore mismatch retained for secret protection"
+  },
+  "frontend": {
+    "passed": 87,
+    "failed": 0,
+    "new_cases": 3,
+    "typescript": "PASSED",
+    "production_build": "PASSED_WITH_EXISTING_FRAMER_MOTION_USE_CLIENT_WARNINGS"
+  },
+  "cpp": {
+    "passed": 5,
+    "failed": 0,
+    "release": true
+  },
+  "firefox": {
+    "checks": [
+      "Firefox read-only prospective status, OFF/zero labels, exclusions, refresh, pagination, 375/768/1440px, dark/light, no research orders",
+      "Firefox synthetic BUY5/SELL2/mobile SELL1; exact paise/fees, balanced journal, authorized-account isolation",
+      "Backend restart preserves trading test account and exact read-only research status",
+      "Browser quote expiry/disconnection blocks order review"
+    ],
+    "headless_firefox": true,
+    "source": "Real research receipts; isolated DEMO_SYNTHETIC trades only",
+    "broker_orders": false,
+    "initial_cash_paise": 100000000,
+    "cash_after_desktop": 98748113,
+    "intentional_disconnect": true,
+    "console_error_events": 5,
+    "cors_untrusted_blocked": true
+  },
+  "qualification_ui": {
+    "actual_firefox": true,
+    "read_only": true,
+    "current_cutoff": true,
+    "correct36_stable_and33_numeric": true,
+    "abstain": true,
+    "recorder_off": true,
+    "filter_and_details": true,
+    "dark_light": true,
+    "mobile_landscape_no_overflow": true
+  },
+  "browser_runs": {
+    "v1": "PASSED",
+    "v2": "PASSED; added explicit DOM stage-count and official-link assertions"
+  },
+  "services_listening": {
+    "8010": false,
+    "5174": false,
+    "9232": false
+  },
+  "research_orders": false,
+  "existing_account_mutations": false,
+  "synthetic_qa_only": "Fresh isolated qualification-browser-v1/v2 databases; actual UI BUY5/SELL2/mobile SELL1, no strategy orders",
+  "scope": "Existing tests may exercise synthetic numerical fixtures; no new historical fitting/evaluation/optimization run"
+}

@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE280A01028/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:07:45.909010+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "TITAN",
+  "instrument_key": "NSE_EQ|INE280A01028",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/b4d6860aa26f64c2831dd0af8a6d5652252be6658fc25fe6ca4ba95cad44e600.json",
+  "sha256": "b4d6860aa26f64c2831dd0af8a6d5652252be6658fc25fe6ca4ba95cad44e600",
+  "started_at": "2026-10-24T08:07:45.774985+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

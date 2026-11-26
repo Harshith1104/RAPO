@@ -1,0 +1,164 @@
+{
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "sources": [
+    {
+      "id": "cal2017",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR33746.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/cal2017.json",
+      "capture_sha256": "f069290afa3627a5e227261cd6eeac52cd2b56161662df6fd101d13161ad2e0a",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "cal2018",
+      "url": "https://www.cse-india.com/upload/cse_notice/Muhurat_Trading_Session_on_account_of_Diwali1.htm",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/cal2018.json",
+      "capture_sha256": "28c2ff35fde8351ebf0310c4aa15306e6d5d505f753d5e8aac7591a9dc91b557",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "cal2019",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR39612.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/cal2019.json",
+      "capture_sha256": "9b22d47767c353e05494d9d05475ec1df01d72b7463f08cbde838bafa6544e4a",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "budget2020",
+      "url": "https://nsearchives.nseindia.com/corporate/SUPPETRO_16032020140431_Supreme.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/budget2020.json",
+      "capture_sha256": "83878f14ba33c619ac53d295f7de13fcb4a46bd0f1faecc35534f654a431f95d",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "cal2020",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR46230.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/cal2020.json",
+      "capture_sha256": "c9f2689d120d8a002861e80f9b52d882238f7cf0654c969520a2dae8e6b4e0fe",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "cal2021",
+      "url": "https://archives.nseindia.com/content/circulars/CMTR50050.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/cal2021.json",
+      "capture_sha256": "564b55b1c704f44a28aaae9ce8fd5cf8cc1d12eeb78a9850f64fd1c30e6537ca",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "cal2022",
+      "url": "https://archives.nseindia.com/content/circulars/CMTR54023.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/cal2022.json",
+      "capture_sha256": "5387dcc12111164e21037c86386fc95f8eadf2fe03aa9128e4112610227a9fb6",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "cal2023",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR59124.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/cal2023.json",
+      "capture_sha256": "aa59430686b99343815e8553b0715e223937a24f79175585813899a890b804e0",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "reports",
+      "url": "https://www.nseindia.com/all-reports",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/reports.json",
+      "capture_sha256": "983a5faefca923041b4dbd5f692b27bb7bd65fce08cc7b6e33c54dee02cd19e0",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "data_dictionary",
+      "url": "https://archives.nseindia.com/content/press/Data_details_CM.pdf",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/data_dictionary.json",
+      "capture_sha256": "e61ff9bfdcb57a5bcaee294e595534124f805376a21e227cb4fa048b57aa7392",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "subscription",
+      "url": "https://www.nseindia.com/static/market-data/eod-historical-data-subscription",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/subscription.json",
+      "capture_sha256": "a99843869736c94551dd2b935df7697e26c5a1e7faa27115d4e832a0fbe2dff6",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "provider",
+      "url": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/provider.json",
+      "capture_sha256": "5785c9dd28cc34d839384a9d2efe82b39df477163fe55fc356f30089da76b32b",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "actions",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/actions.json",
+      "capture_sha256": "5b0d62190abf725f1335c2f952a1f41a31401df9d5e4d76c5fc09d16aec25e65",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "announcements",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/announcements.json",
+      "capture_sha256": "8a38ee2fdde61cf3dc89303ae9862372e4a05263fc16e281ef55975ebcbc45b7",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    },
+    {
+      "id": "security_masters",
+      "url": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "capture_file": "research_data/rama_x_ax2_evidence/v1/security_masters.json",
+      "capture_sha256": "82802c268e7107ccafdabc9bd158620a0f774f7667cd6d206e92934d527bec44",
+      "original_file_sha256": null,
+      "original_file_sha256_reason": "Remote tool exposed text, not original bytes"
+    }
+  ],
+  "failed_retrievals": [
+    {
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR39216.pdf",
+      "status": "WEB_TOOL_INACCESSIBLE_NO_PAYLOAD",
+      "http_status_not_known": true
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR43290.pdf",
+      "status": "WEB_TOOL_INACCESSIBLE_NO_PAYLOAD",
+      "http_status_not_known": true
+    },
+    {
+      "url": "https://archives.nseindia.com/content/circulars/CMTR43290.pdf",
+      "status": "WEB_TOOL_INACCESSIBLE_NO_PAYLOAD",
+      "http_status_not_known": true
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/NOV/cm12NOV2023bhav.csv.zip",
+      "status": "WEB_TOOL_INACCESSIBLE_NO_PAYLOAD",
+      "http_status_not_known": true
+    },
+    {
+      "url": "https://archives.nseindia.com/products/content/sec_bhavdata_full_12112023.csv",
+      "status": "WEB_TOOL_INACCESSIBLE_NO_PAYLOAD",
+      "http_status_not_known": true
+    }
+  ],
+  "direct_download_probe": {
+    "url": "https://nsearchives.nseindia.com/content/circulars/CMTR59124.pdf",
+    "accessed_at": "2026-10-28T08:39:01.212100+00:00",
+    "method": "urllib.request HTTPS GET; default TLS verification; no authentication or bypass",
+    "error_type": "URLError",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "public_payload_downloads": 0,
+  "archive_link_claim": "The attempted payload URLs are unsuccessful probes, never asserted to be verified download links. Use verified historical UI and exact report identifiers.",
+  "no_access_control_bypass": true,
+  "no_bulk_download": true,
+  "source_terms": "No source rights upgraded; original private-use restrictions retained; no report redistribution or external communication"
+}

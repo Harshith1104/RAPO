@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-10-31T06:13:26.532626+00:00",
+  "cohort": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI"
+  ],
+  "maximum_new_logical_GETs": 42,
+  "existing_pilot": "ICICIBANK",
+  "secure_loader_only": true,
+  "publication_timestamps_inferred": false,
+  "private_local_read_only_scope": true,
+  "provider_permissions_modified": false
+}

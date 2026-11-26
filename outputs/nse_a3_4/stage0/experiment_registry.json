@@ -1,0 +1,53 @@
+{
+  "schema_version": "nse-a3.4-registry-v1",
+  "date": "2026-10-21",
+  "new_signal_trials": 0,
+  "new_hmm_models_fitted": 0,
+  "new_portfolio_backtests": 0,
+  "archive_diagnostic_runs": 3,
+  "historical_mode": "HISTORICAL_EXPLORATORY_RESEARCH",
+  "prior_a3_3_trial_count": "Exact executed count unavailable: report refresh repeats fits/backtests without append-only trial logging",
+  "prior_a3_3_unique_validation_candidate_lower_bound": 14,
+  "exposed_period": {
+    "start": "2024-01-01",
+    "end": "2025-12-31",
+    "label": "NON_PRISTINE_PREVIOUSLY_EXAMINED_2024_2025"
+  },
+  "new_final_holdout": null,
+  "candidates": [
+    {
+      "id": "H1_residual_reversion_3",
+      "origin": "User A3.4 H1: residual rebound hypothesis",
+      "status": "PLANNED_NOT_RUN_STAGE0_BLOCKED"
+    },
+    {
+      "id": "H1_residual_reversion_5",
+      "origin": "User A3.4 H1: residual rebound hypothesis",
+      "status": "PLANNED_NOT_RUN_STAGE0_BLOCKED"
+    },
+    {
+      "id": "H2_liquidity_reversion",
+      "origin": "User A3.4 H2: liquidity hypothesis",
+      "status": "PLANNED_NOT_RUN_STAGE0_BLOCKED"
+    },
+    {
+      "id": "H3_vol_adjusted_momentum_126",
+      "origin": "User A3.4 H3: NSE methodology inspiration",
+      "status": "PLANNED_NOT_RUN_STAGE0_BLOCKED"
+    },
+    {
+      "id": "H3_vol_adjusted_momentum_252",
+      "origin": "User A3.4 H3: NSE methodology inspiration",
+      "status": "PLANNED_NOT_RUN_STAGE0_BLOCKED"
+    },
+    {
+      "id": "H4_defensive_equal_factor",
+      "origin": "User A3.4 H4: equal factor baseline",
+      "status": "PLANNED_NOT_RUN_STAGE0_BLOCKED"
+    }
+  ],
+  "archive_diagnostics": {
+    "transition_calibration": "NOT_IDENTIFIABLE_FROM_UNOBSERVED_TRUE_STATES",
+    "forward_outcomes": "DESCRIPTIVE_ONLY_OVERLAPPING_FIVE_SESSION_LABELS_NO_SIGNIFICANCE_CLAIM"
+  }
+}

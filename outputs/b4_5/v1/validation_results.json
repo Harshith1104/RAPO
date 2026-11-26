@@ -1,0 +1,20 @@
+{
+  "schema_version": "B45_VALIDATION_V1",
+  "bar_observations": 28,
+  "distinct_observations": 14,
+  "completion_qualified": 14,
+  "model_eligible": 0,
+  "source_published_at": null,
+  "expected_but_not_returned": [
+    {
+      "symbol": "ICICIBANK",
+      "session": "2026-10-23",
+      "status": "MISSING_NO_SUBSTITUTION"
+    },
+    {
+      "symbol": "INFY",
+      "session": "2026-10-23",
+      "status": "MISSING_NO_SUBSTITUTION"
+    }
+  ]
+}

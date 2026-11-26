@@ -1,0 +1,34 @@
+{
+  "protected": {
+    "total": 1733,
+    "matched": 1733,
+    "mismatches": []
+  },
+  "runtime": {
+    "total": 126,
+    "matched": 126,
+    "mismatches": []
+  },
+  "runtime_file_set_unchanged": true,
+  "b48_v3_seal": {
+    "total": 89,
+    "matched": 89,
+    "mismatches": []
+  },
+  "env_metadata_unchanged": true,
+  "env_contents_not_read": true,
+  "model_file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "model_artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "model_unchanged": true,
+  "ledger_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+  "ledger_events": 47,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "recorder": "OFF",
+  "genuine_ledger_writes": false,
+  "account_writes": false,
+  "provider_requests": 0,
+  "broker_orders": false,
+  "original_evidence_files_preserved": true,
+  "old_protocols_and_seals_preserved": true
+}

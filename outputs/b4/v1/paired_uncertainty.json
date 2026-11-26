@@ -1,0 +1,218 @@
+[
+  {
+    "model": "ensemble",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 4.147820013984157e-08,
+      "low": -1.4343747505557064e-08,
+      "high": 9.932956552023502e-08,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": 0.004029614462776662,
+      "low": -0.012271916893446486,
+      "high": 0.019952267235281266,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "historical_mean",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 8.704882605129439e-07,
+      "low": 4.311127838977941e-07,
+      "high": 1.365326264215955e-06,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.0015738497344873442,
+      "low": -0.017652616196100156,
+      "high": 0.013593101630507603,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "hmm2_momentum",
+    "baseline": "momentum126",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 1.7791556810455016e-07,
+      "low": -8.791260170023451e-07,
+      "high": 1.2118993544669057e-06,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.01442727297626421,
+      "low": -0.03189723044365881,
+      "high": 0.0006293864853956563,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "hmm2_reversal",
+    "baseline": "reversal3",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 2.009383169893618e-07,
+      "low": -8.603180031131161e-07,
+      "high": 1.238217386090418e-06,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.0031155980814090165,
+      "low": -0.020796051177625993,
+      "high": 0.011603558838805796,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "hmm2_shrinkage",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 2.0212870194348636e-07,
+      "low": -8.549693104448255e-07,
+      "high": 1.2341358544201146e-06,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.013866257955413984,
+      "low": -0.03201999978283235,
+      "high": 0.0021312000965232063,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "hmm3_shrinkage",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 2.924652642216565e-07,
+      "low": -7.648962547029017e-07,
+      "high": 1.3461418028846958e-06,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.014371922139852082,
+      "low": -0.03335153272911001,
+      "high": 0.0017776599299010837,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "low_volatility",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": -2.5927959863053214e-09,
+      "low": -3.014463962681623e-08,
+      "high": 2.3418508437990508e-08,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.002032557287787743,
+      "low": -0.017797902393768772,
+      "high": 0.012379912218293638,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "momentum126",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 4.778738139493703e-08,
+      "low": -5.731360912498382e-09,
+      "high": 9.98965231414874e-08,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.007101813046041003,
+      "low": -0.022565611217472373,
+      "high": 0.008490673563060252,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "momentum63",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 4.737909748181634e-08,
+      "low": -1.0536712892412904e-08,
+      "high": 1.0630354783454773e-07,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.007942711037749859,
+      "low": -0.022866444344361466,
+      "high": 0.007347028681879674,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "pooled_shrinkage",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.0015738497344873442,
+      "low": -0.017652616196100156,
+      "high": 0.013593101630507603,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "reversal3",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 1.3305726285597506e-08,
+      "low": -8.303037771613772e-08,
+      "high": 1.0391404674300583e-07,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": 0.017346585968063984,
+      "low": 0.0028239631000548265,
+      "high": 0.032138591708462304,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  },
+  {
+    "model": "volatility_momentum",
+    "baseline": "pooled_shrinkage",
+    "loss_difference_ci": {
+      "n": 714,
+      "mean": 2.7437577818836787e-08,
+      "low": -4.946246247907202e-09,
+      "high": 5.947988872142278e-08,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "rank_ic_ci": {
+      "n": 714,
+      "mean": -0.003281196751488483,
+      "low": -0.018407455997054494,
+      "high": 0.011604004244155277,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    }
+  }
+]

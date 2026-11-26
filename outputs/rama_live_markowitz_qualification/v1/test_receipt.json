@@ -1,0 +1,29 @@
+{
+  "new_python": {
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "retained_python": {
+    "tests": 120,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python_passed": 156,
+  "frontend_passed": 100,
+  "browser_passed": 20,
+  "failed": 0,
+  "typescript": "PASS",
+  "production_build": "PASS",
+  "repeated_attempts_pooled": false,
+  "synthetic_numeric_tests_only": true,
+  "current_optimizer_calls": 0,
+  "current_covariance_estimation_calls": 0,
+  "provider_enabled_during_validation": false,
+  "credentials_loaded": false,
+  "original_runtime_accounts_used": false,
+  "orders": 0,
+  "validation_server_stopped": true
+}

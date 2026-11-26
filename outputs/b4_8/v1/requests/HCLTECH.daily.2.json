@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE860A01027/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:08:37.253049+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "HCLTECH",
+  "instrument_key": "NSE_EQ|INE860A01027",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/d9a6dbe55a4fb81835a8030477d759baf0c6d9fd8f0d42b53e16c2804c047416.json",
+  "sha256": "d9a6dbe55a4fb81835a8030477d759baf0c6d9fd8f0d42b53e16c2804c047416",
+  "started_at": "2026-10-24T08:08:37.125268+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

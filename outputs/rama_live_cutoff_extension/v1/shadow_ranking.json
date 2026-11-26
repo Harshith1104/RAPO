@@ -1,0 +1,102 @@
+{
+  "inference_at": "2026-10-31T06:20:01.902492+00:00",
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "rows": [
+    {
+      "rank": 1,
+      "symbol": "ASIANPAINT",
+      "score": 0.5359804692871344,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 2,
+      "symbol": "BRITANNIA",
+      "score": 0.5305440472452718,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 3,
+      "symbol": "HDFCBANK",
+      "score": 0.5287516967120447,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 4,
+      "symbol": "INDUSINDBK",
+      "score": 0.527376688640851,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 5,
+      "symbol": "MARUTI",
+      "score": 0.5270813512977838,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 6,
+      "symbol": "CIPLA",
+      "score": 0.5206686554487531,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 7,
+      "symbol": "HINDALCO",
+      "score": 0.5205886228953104,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 8,
+      "symbol": "ICICIBANK",
+      "score": 0.5196682775321739,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 9,
+      "symbol": "BAJAJ-AUTO",
+      "score": 0.517371642766228,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 10,
+      "symbol": "GRASIM",
+      "score": 0.5159260453350345,
+      "target_weight": 0.09
+    },
+    {
+      "rank": 11,
+      "symbol": "EICHERMOT",
+      "score": 0.5042553613979911,
+      "target_weight": 0.0
+    },
+    {
+      "rank": 12,
+      "symbol": "LT",
+      "score": 0.49778241213609914,
+      "target_weight": 0.0
+    },
+    {
+      "rank": 13,
+      "symbol": "JSWSTEEL",
+      "score": 0.4946140050433115,
+      "target_weight": 0.0
+    },
+    {
+      "rank": 14,
+      "symbol": "INFY",
+      "score": 0.4814248921315776,
+      "target_weight": 0.0
+    },
+    {
+      "rank": 15,
+      "symbol": "DIVISLAB",
+      "score": 0.47560119024077224,
+      "target_weight": 0.0
+    }
+  ],
+  "score_units": "Frozen20-session ranking scores, not expected monetary returns",
+  "shadow_only": true,
+  "genuine_ledger_admission": false,
+  "orders_enabled": false
+}

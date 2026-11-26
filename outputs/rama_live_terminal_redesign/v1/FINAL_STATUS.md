@@ -1,0 +1,11 @@
+# Native React Live Strategies redesign complete — PREVIEW_ONLY
+
+The actual QuantLab application now has a portfolio-first native React route with five interactive workspaces, prominent S1/S2 selection, exact target charts/ranks/weights, authorized cash and existing APOLLOHOSP holding, guarded valuation states, common-risk/distance comparisons, explicit rebalance preview and visual HMM/RAMA-X research. Source hashes and long diagnostics are expandable. No injected DOM panel is used in the redesigned page.
+
+S1/S2 controls update dependent views and preview context. Market display mode cannot substitute a synthetic strategy account. Historical Upstox verification is separate from current provider availability; the old WebSocket is never labeled connected. Current NAV/P&L/allocation and trade quantities are withheld without eligible references. The actual outside-universe holding remains visible and unchanged. No fictional returns, price movement, fees or fills appear.
+
+**107 frontend tests, 91 API/Python tests and 38 browser checks passed**. TypeScript and production build passed. **45 screenshots** cover all five primary tabs at **1920×1080, 1366×768 and 390×844**, with actual visual inspection and density/scroll corrections. No horizontal body overflow or JavaScript runtime error was found. Existing Markets, authorized Portfolio/Orders and native navigation pass interaction checks.
+
+Preservation: **7,386/7,388 inherited files unchanged**, two explicitly amended frontend source files preserved in original form, all 130 original runtime files unchanged at entry state. Research/model outputs, approvals and ledger remain unchanged: **47 events, 0 genuine predictions/outcomes, recorder OFF, candidate 9 inactive**. **0 virtual orders, 0 brokerage orders, 0 genuine writes, 0 fits/new inference, 0 new provider requests**. Supervised execution remains DISABLED. Scientific S3/S4 blockers and operational quote/session/account/turnover gates are unchanged.
+
+Start with `paper_trading.strategy_terminal_api:create_app` using the exact command in `FACULTY_DEMO_WALKTHROUGH.md`; page **http://127.0.0.1:8000/live-strategies**. No server was left running. This is UI implementation completion, not a new live-session qualification, current signal, execution approval or alpha claim.

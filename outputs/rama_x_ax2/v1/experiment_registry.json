@@ -1,0 +1,24 @@
+{
+  "schema_version": "AX2_REGISTRY_V1",
+  "protocol_hash": "a03b773d33f71cafad2470b83c898e52d29c2cd26e995aedae40ad200d06f07a",
+  "models": [
+    {
+      "model": "B2",
+      "kind": "NEW_EXPLORATORY_RIDGE_NOT_B1",
+      "execution": "BLOCKED",
+      "trained": false,
+      "model_artifact": null,
+      "predictions": 0
+    },
+    {
+      "model": "V1",
+      "kind": "NEW_EXPLORATORY_RIDGE_NOT_B1",
+      "execution": "BLOCKED",
+      "trained": false,
+      "model_artifact": null,
+      "predictions": 0
+    }
+  ],
+  "immutable": true,
+  "local_spec_not_production_registration": true
+}

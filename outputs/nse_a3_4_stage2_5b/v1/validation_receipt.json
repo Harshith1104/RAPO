@@ -1,0 +1,50 @@
+{
+  "protected_files_unchanged": 714,
+  "code_sha256": {
+    "research/nse_manual_bhavcopy/__init__.py": "3a5032039b7a1a9c56bd0e71cf6847355e9be76813b85748f7e23560b9b740c8",
+    "research/nse_manual_bhavcopy/importer.py": "9ad977192287d506ae0bbeba9a17c84cd587b1c5fcedcd924a3401e6688dbc8a",
+    "research/nse_manual_bhavcopy/workflow.py": "a45a1364ade640b536e22cc04376b201d55c0f8e6895193fc9ce2c45bfc43e1e",
+    "research/nse_manual_bhavcopy/parser.py": "49e63276f2b6c50597dd5fa8725ee93fd954d52b2c4ef0b99d9f050093b536df",
+    "research/nse_manual_bhavcopy/tests/test_import.py": "861803c663cf8ebe5d1bbef3b9a77a6d8e711bbe5ec966fa8346bd3f68b471c3"
+  },
+  "runner_sha256": "ac40ff559d2aa2f558b12fd0a695674e16a679f9b063e41a1d1ab406c8ec7715",
+  "tests": [
+    {
+      "name": "python_tests",
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "256 passed, 30 warnings in 12.44s"
+      ]
+    },
+    {
+      "name": "cpp_release_build",
+      "command": [
+        "cmake",
+        "--build",
+        "hft_engine/build-release",
+        "-j2"
+      ],
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "name": "cpp_release_tests",
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "100% tests passed out of 5"
+      ]
+    }
+  ]
+}

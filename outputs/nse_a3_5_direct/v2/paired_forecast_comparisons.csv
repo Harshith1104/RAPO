@@ -1,0 +1,3 @@
+model,matched_mse_dates,mean_mse_difference,relative_mse_reduction,defined_ic_dates,undefined_constant_or_missing_ic_dates,own_rank_ic_on_defined_pairs,baseline_rank_ic_on_same_pairs,inference
+pooled_shrinkage,34,-8.991136078324591e-07,0.004188833279890725,4,30,-0.17999505436830812,-0.2034871459812938,DESCRIPTIVE_NOT_SIGNIFICANCE_OR_ALPHA_PROMOTION
+signal_reversal3,34,-1.186224006970911e-06,0.0055264368757402815,34,0,0.010070388532546425,-0.008983789281085985,DESCRIPTIVE_NOT_SIGNIFICANCE_OR_ALPHA_PROMOTION

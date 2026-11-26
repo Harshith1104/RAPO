@@ -1,0 +1,35 @@
+{
+  "new": {
+    "file": "outputs/rama_x_accelerated_revision/v1/tests_sealed.xml",
+    "sha256": "3892bdbad163f4d78a068d0df764e55cbfa20b0fe8533402d333e670bedebab6",
+    "tests": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preserved_guard": {
+    "file": "outputs/rama_x_accelerated_revision/v1/preserved_guard.xml",
+    "sha256": "b6e27c3954a4fc71f259c914268682d2210d0897a0faa5faeeb1e47b5cafea05",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "total_unique_passed": 32,
+  "total_failed": 0,
+  "old_candidate_acceptance_not_relabelled": true,
+  "proposed_Rank_invocation": "COMPILED_ONLY_NEVER_INVOKED",
+  "commands": [
+    "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider research/rama_accelerated_revision/v1/test_revision.py --basetemp=outputs/rama_x_accelerated_revision/v1/scratch/tests_sealed --junitxml=outputs/rama_x_accelerated_revision/v1/tests_sealed.xml",
+    "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider research/rama_unblock/v1/test_guard.py -k 'correct_synthetic_approvals_do_not_cross or control_and_approval_replacement or candidate9_exact_binding or changed_processing_source_pin' --basetemp=outputs/rama_x_accelerated_revision/v1/scratch/preserved_guard --junitxml=outputs/rama_x_accelerated_revision/v1/preserved_guard.xml"
+  ],
+  "earlier_development_XMLs_retained_not_pooled": [
+    "tests.xml",
+    "tests_second.xml",
+    "tests_final.xml",
+    "tests_complete.xml"
+  ],
+  "scientific_performance_trials": 0,
+  "market_backtests": 0,
+  "genuine_records": 0
+}

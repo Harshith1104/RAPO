@@ -1,0 +1,30 @@
+{
+  "new": {
+    "tests": 59,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "retained": {
+    "tests": 72,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python_passed": 131,
+  "python_failed": 0,
+  "actual_browser_passed": 20,
+  "actual_browser_failed": 0,
+  "JS_syntax": "PASS",
+  "dashboard_build": "NOT_RUN_OR_NEEDED",
+  "current_HMM_filter_calls": 0,
+  "current_S3_allocator_calls": 0,
+  "new_S2_allocator_calls": 0,
+  "Ridge_or_HMM_fits": 0,
+  "orders": 0,
+  "credentials_loaded": false,
+  "provider_enabled_in_validation": false,
+  "original_runtime_accounts_used": false,
+  "validation_server_closed": true,
+  "repeated_attempts_not_pooled": true
+}

@@ -1,0 +1,14 @@
+{
+  "namespace": "REAL_OBSERVATION",
+  "source_url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2026-10-23/2026-01-02",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE090A01021",
+  "retrieved_at": "2026-10-23T16:59:52.954651+00:00",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_6/v1/private/00380cbec8161149089b92883231b542f075f8800d2f5fa40fce987707f46d54.json",
+  "payload_sha256": "00380cbec8161149089b92883231b542f075f8800d2f5fa40fce987707f46d54",
+  "original_receipt": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_6/v1/requests/ICICIBANK.daily.2.json",
+    "sha256": "a12a672722934d8f5d772887296fcd2b3a7fe8b9578f11f4ecd7d6d40e81828d"
+  },
+  "adaptation": "Schema wrapper only;original source bytes/timestamps unchanged"
+}

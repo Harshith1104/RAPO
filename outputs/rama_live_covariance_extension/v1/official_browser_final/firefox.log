@@ -1,0 +1,94 @@
+*** You are running in headless mode.
+WebDriver BiDi listening on ws://127.0.0.1:35211
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+1793430929897	RemoteAgent	INFO	Perform WebSocket upgrade for incoming connection from 127.0.0.1:52362
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3964: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3981: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: unreachable code after return statement
+JavaScript error: https://www.nseindia.com/companies-listing/corporate-filings-actions, line 132: TypeError: can't access property "undefined", selectElement.options is undefined
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WebGL context was lost.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript error: https://www.nseindia.com/dist/js/components/corporate-filing/csps/corporate-actions.js, line 13: ReferenceError: showCustomDateFilter is not defined
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+JavaScript error: https://www.nseindia.com/dist/js/components/corporate-filing/csps/corporate-actions.js, line 25: ReferenceError: applyCustomDateFilter is not defined
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WebGL context was lost.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+[Parent 21133, Main Thread] WARNING: g_object_get: assertion 'G_IS_OBJECT (object)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:200
+
+(firefox:21133): GLib-GObject-CRITICAL **: 12:46:17.362: g_object_get: assertion 'G_IS_OBJECT (object)' failed
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3964: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3981: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: unreachable code after return statement
+JavaScript error: https://www.nseindia.com/all-reports#cr_equity_archives, line 132: TypeError: can't access property "undefined", selectElement.options is undefined
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WebGL context was lost.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3964: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3981: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: unreachable code after return statement
+JavaScript error: https://www.nseindia.com/companies-listing/corporate-filings-application, line 132: TypeError: can't access property "undefined", selectElement.options is undefined
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WebGL context was lost.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3964: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/dist/js/static/public/assets/js/common.js?v=16102026, line 3981: unreachable code after return statement
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: unreachable code after return statement
+JavaScript error: https://www.nseindia.com/all-reports#cr_equity_archives, line 132: TypeError: can't access property "undefined", selectElement.options is undefined
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WebGL context was lost.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+[Parent 21133, Main Thread] WARNING: g_object_get: assertion 'G_IS_OBJECT (object)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:200
+
+(firefox:21133): GLib-GObject-CRITICAL **: 12:48:20.018: g_object_get: assertion 'G_IS_OBJECT (object)' failed
+[Parent 21133, Main Thread] WARNING: g_object_get: assertion 'G_IS_OBJECT (object)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:200
+
+(firefox:21133): GLib-GObject-CRITICAL **: 12:48:46.523: g_object_get: assertion 'G_IS_OBJECT (object)' failed
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WebGL context was lost.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.nseindia.com/STyD6bCWV/OiWTyp1H-/mffNFtufc/uYiEGpDVbLSmDNaiYz/XgtkODEzAw/SBhYVUMB/EAQ, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: chrome://remote/content/webdriver-bidi/modules/root/browsingContext.sys.mjs, line 2979: TypeError: WeakMap key null must be an object or an unregistered symbol
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.

@@ -1,0 +1,23 @@
+{
+  "schema_version": "B48_ACTION_DELTA_V1",
+  "provider_event_revisions": [],
+  "provider_revision_count": 0,
+  "distinction": "Source retrieval times changed; original event terms did not.",
+  "indusind": {
+    "ex_date": "2026-06-25",
+    "record_date": "2026-06-26",
+    "result": "Existing provider terms newly independently corroborated; NOT a provider record-date revision"
+  },
+  "techm": {
+    "ex_date": "2026-10-23",
+    "amount": 15,
+    "announcement_date": "2026-10-15",
+    "result": "Already in B46/B47; newly inside the later cutoff, NOT a newly discovered provider event"
+  },
+  "official_supplement": {
+    "symbol": "BAJAJ-AUTO",
+    "event_type": "BuyBack",
+    "ex_date": "2026-06-24",
+    "result": "Official event absent in both old and fresh provider payloads; supplemented in diagnostic mask"
+  }
+}

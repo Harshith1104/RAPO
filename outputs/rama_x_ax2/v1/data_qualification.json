@@ -1,0 +1,205 @@
+{
+  "schema_version": "AX2_LOCAL_DATA_QUALIFICATION_V1",
+  "pilot": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ],
+  "sessions": 1733,
+  "expected_pilot_slots": 27728,
+  "original_pilot_raw_rows": 27600,
+  "original40_missing_rows": 320,
+  "pilot_missing_original_rows": 128,
+  "archived_response_content_rows_all": 18,
+  "archived_response_content_rows_pilot": 12,
+  "pilot_content_still_missing": 116,
+  "new_downloads": 0,
+  "original_source_files_modified": 0,
+  "verified_historical_PIT_rows": 0,
+  "qualified_pilot_symbols": [],
+  "qualified_decision_dates": 0,
+  "no_sector_requirement": true,
+  "strict_return_certification_required": false,
+  "B49approval_required": false,
+  "existing_lower_trust_capability": "FREE_SOURCE_EXPLORATORY_RETURN",
+  "gate": "BLOCKED_HISTORICAL_AVAILABILITY_AND_SCOPE_EVIDENCE",
+  "historical_availability": "Current2026sourceobservationnotanearlierpublicationbound;scheduledEODclaimnotarevision/vintagecontract",
+  "action_policy": "Retrospectiveactionsusedonlyforconservativequalityexclusion,neverasfutureknownpredictivefeatures;absenceorunitcontinuitystillneedsdefinedscope",
+  "survivor_policy": "Predefined16survivingnames,notfullNSEmembershipordelistingcompleteuniverse",
+  "source_bindings": {
+    "research_data/free_sources/v1/normalized/raw_exchange_derived_EQ40.parquet": "2d93bef37cc30b2e18e5d206be324cf123f7a23b9fc3f6c0e3f0ef1132348659",
+    "research_data/free_sources/v1/actions/nse_2017_2023.parquet": "5aa08008be0baf64cfcafe22afc941e4742da19bc00fb6446c2ad489b914298e",
+    "outputs/nse_a3_5_direct/v2/ingress_receipt.json": "5b0a1c0d75404472b4210cedab1869a2c36b68e3d9454658eb03126f82757b18",
+    "outputs/b4_2/v2/acquisition.json": "77d881c9da157721e4f5d34da25121a102323dff29ad3642ddf7d86100f38bf7",
+    "outputs/nse_a3_5_direct/v1/publisher_README.md": "5aa6aeb4a59ee203ce1140d58261b04acbcab5c32b9bb6751705936816c7bf4d",
+    "outputs/nse_a3_5_data_recovery/v1/source_evidence/tej_code_pipeline_holidays.py.txt": "4117a0b46619c895bc0235db15a9c424829dcac6aac1ba56126ac13888186c07"
+  },
+  "authentic_receipts": [
+    {
+      "symbol": "ICICIBANK",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2023-12-31/2017-01-01",
+      "retrieved_at": "2026-10-23T10:23:46.320234+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_CERTIFIED",
+      "path": "outputs/b4_2/v1/private_provider/ICICIBANK_daily.json",
+      "sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4"
+    },
+    {
+      "symbol": "INFY",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE009A01021/days/1/2023-12-31/2017-01-01",
+      "retrieved_at": "2026-10-23T10:23:50.986208+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_CERTIFIED",
+      "path": "outputs/b4_2/v1/private_provider/INFY_daily.json",
+      "sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd"
+    },
+    {
+      "symbol": "TCS",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE467B01029/days/1/2023-12-31/2017-01-01",
+      "retrieved_at": "2026-10-23T10:23:52.331695+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_CERTIFIED",
+      "path": "outputs/b4_2/v1/private_provider/TCS_daily.json",
+      "sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc"
+    }
+  ],
+  "local_archives": [
+    {
+      "file": "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+      "sha256": "0e3cdf3275a5bd9d4303257f79ae5942996636b52709b3618b70cf6f1d7ce8c7",
+      "members": [
+        "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    },
+    {
+      "file": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv (1).zip",
+      "sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "members": [
+        "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    },
+    {
+      "file": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+      "sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "members": [
+        "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    },
+    {
+      "file": "BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+      "sha256": "009b57f15cb36e14fa956b2e585b69b23f279eb8532c2c63c0adf0aa2ed77689",
+      "members": [
+        "BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    },
+    {
+      "file": "cm14JUN2023bhav.csv.zip",
+      "sha256": "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+      "members": [
+        "cm14JUN2023bhav.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    },
+    {
+      "file": "cm15JUN2023bhav.csv.zip",
+      "sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "members": [
+        "cm15JUN2023bhav.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    },
+    {
+      "file": "cm16JAN2023bhav.csv.zip",
+      "sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "members": [
+        "cm16JAN2023bhav.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    },
+    {
+      "file": "cm16JUN2023bhav.csv.zip",
+      "sha256": "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b",
+      "members": [
+        "cm16JUN2023bhav.csv"
+      ],
+      "integrity": "PASS",
+      "name_matches_any_gap": false
+    }
+  ],
+  "source_fields": [
+    "date",
+    "symbol",
+    "series",
+    "isin",
+    "name",
+    "open",
+    "high",
+    "low",
+    "close",
+    "last",
+    "prev_close",
+    "volume",
+    "turnover",
+    "trades",
+    "year",
+    "month",
+    "source_sha256",
+    "source_file"
+  ],
+  "action_fields": [
+    "exchange",
+    "symbol",
+    "isin",
+    "company",
+    "ex_date",
+    "record_date",
+    "type",
+    "ratio_num",
+    "ratio_den",
+    "cash_amount",
+    "face_value_from",
+    "face_value_to",
+    "raw_subject",
+    "source_sha256"
+  ],
+  "old_evidence": {
+    "scope": "RETROSPECTIVE_FREE_SOURCE_EXPLORATORY_ONLY",
+    "source_hashes_verified": true,
+    "price_basis_supported": false,
+    "identity_scope_supported": false,
+    "actions_complete": false,
+    "action_publication_supported": false,
+    "bar_availability_supported": false,
+    "calendar_completion_supported": false,
+    "historical_sector_supported": false,
+    "volume_units_supported": false,
+    "volume_availability_supported": false
+  }
+}

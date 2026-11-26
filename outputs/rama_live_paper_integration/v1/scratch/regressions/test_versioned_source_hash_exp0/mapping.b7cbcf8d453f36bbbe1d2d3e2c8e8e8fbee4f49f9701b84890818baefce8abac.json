@@ -1,0 +1,86 @@
+{
+  "schema_version": "UPSTOX_RESEARCH_UNIVERSE_MAPPING_V1",
+  "source_url": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz",
+  "source_sha256": "f7f0e9a5792f367715dd9b9415801899cfc02f5cd12135895f68625fcc95da49",
+  "source_file": "NSE.f7f0e9a5792f367715dd9b9415801899cfc02f5cd12135895f68625fcc95da49.json.gz",
+  "retrieved_at": "2026-10-23T07:00:00+00:00",
+  "universe": [
+    "EQ0",
+    "EQ1"
+  ],
+  "mapping": {
+    "NSE_EQ|INE000000018": {
+      "symbol": "EQ0",
+      "trading_symbol": "EQ0",
+      "isin": "INE000000018",
+      "instrument_key": "NSE_EQ|INE000000018",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "tick_size": 5,
+      "name": "EQ0",
+      "eligible": true,
+      "cas_eligible": null
+    },
+    "NSE_EQ|INE000001018": {
+      "symbol": "EQ1",
+      "trading_symbol": "EQ1",
+      "isin": "INE000001018",
+      "instrument_key": "NSE_EQ|INE000001018",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "tick_size": 5,
+      "name": "EQ1",
+      "eligible": true,
+      "cas_eligible": null
+    }
+  },
+  "instruments": {
+    "EQ0": {
+      "symbol": "EQ0",
+      "research_isin": "INE000000018",
+      "research_identity_as_of": null,
+      "mapping_status": "MAPPING_VERIFIED",
+      "current_identity": {
+        "symbol": "EQ0",
+        "trading_symbol": "EQ0",
+        "isin": "INE000000018",
+        "instrument_key": "NSE_EQ|INE000000018",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 5,
+        "name": "EQ0",
+        "eligible": true,
+        "cas_eligible": null
+      },
+      "identity_relationship": "SAME_ISIN"
+    },
+    "EQ1": {
+      "symbol": "EQ1",
+      "research_isin": "INE000001018",
+      "research_identity_as_of": null,
+      "mapping_status": "MAPPING_VERIFIED",
+      "current_identity": {
+        "symbol": "EQ1",
+        "trading_symbol": "EQ1",
+        "isin": "INE000001018",
+        "instrument_key": "NSE_EQ|INE000001018",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 5,
+        "name": "EQ1",
+        "eligible": true,
+        "cas_eligible": null
+      },
+      "identity_relationship": "SAME_ISIN"
+    }
+  },
+  "usage": "Existing private local market-data display and virtual ledger; no redistribution or historical continuity certification"
+}

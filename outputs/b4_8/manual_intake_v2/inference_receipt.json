@@ -1,0 +1,15 @@
+{
+  "status": "ABSTAIN",
+  "scores": null,
+  "fully_qualified": 0,
+  "minimum_stocks": 15,
+  "cutoff": "2026-10-23",
+  "recorder": "OFF",
+  "model_unchanged": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "no_real_inference": true,
+  "no_prediction_commitment": true,
+  "no_backfill": true,
+  "protocol_status": "PREPARED_NOT_APPROVED_INPUT_GATES_FAILED"
+}

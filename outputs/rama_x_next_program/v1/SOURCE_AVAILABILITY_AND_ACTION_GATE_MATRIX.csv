@@ -1,0 +1,7 @@
+requirement,status,available_evidence,required_scope,historically_qualified_next_study_rows
+Complete historical NSE security/status master,BLOCKED_OR_PARTIAL,UNAVAILABLE_AS_DATED_COMPLETE_VERSIONED_SCOPE,All candidate ordinary EQ securities;2010-2023; includes exits,0
+Raw daily CM bars and turnover,BLOCKED_OR_PARTIAL,3058587 source-content rows2017-2023; not complete qualified2010-2023 vintage,2010-2023 actual sessions for complete candidate pool,0
+Dated actions and cashflows,BLOCKED_OR_PARTIAL,150 positive pilot facts; incomplete broader universe scope,Price/total-return lookbacks and20-session outcomes; no absence inferred,0
+Exit/delist/suspension outcomes,BLOCKED_OR_PARTIAL,UNAVAILABLE_AS_COMPLETE_PAYOFF_HISTORY,All securities selected before later disappearance,0
+Actual session calendar and source-version availability,BLOCKED_OR_PARTIAL,1733-session2017-2023 calendar and eight authenticated files; historical vintage/earlier scope incomplete,2010-2023; same time basis as every feature and fit cutoff,0
+Cost and risk diagnostics,BLOCKED_OR_PARTIAL,Historical full economic certification not acquired; no claimed realistic net alpha,Each economic evaluation and risk diagnostic date,0

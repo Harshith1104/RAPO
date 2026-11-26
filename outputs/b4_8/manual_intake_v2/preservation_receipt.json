@@ -1,0 +1,54 @@
+{
+  "checkpoint": {
+    "total": 1597,
+    "matched": 1597,
+    "mismatches": []
+  },
+  "original_downloaded_and_root_candidates": {
+    "total": 32,
+    "matched": 32,
+    "mismatches": []
+  },
+  "runtime": {
+    "total": 126,
+    "matched": 126,
+    "mismatches": []
+  },
+  "B48_v1_seal": {
+    "total": 333,
+    "matched": 333,
+    "mismatches": []
+  },
+  "older_seals": {
+    "B43": {
+      "total": 122,
+      "matched": 122,
+      "mismatches": []
+    },
+    "B44": {
+      "total": 58,
+      "matched": 58,
+      "mismatches": []
+    },
+    "B45": {
+      "total": 118,
+      "matched": 118,
+      "mismatches": []
+    },
+    "B46": {
+      "total": 134,
+      "matched": 134,
+      "mismatches": []
+    }
+  },
+  "env_metadata_unchanged": true,
+  "secrets_not_read_or_printed": true,
+  "genuine_ledger_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+  "pre_b0": {
+    "total": 1260,
+    "matched": 1259,
+    "mismatches": [
+      ".gitignore"
+    ]
+  }
+}

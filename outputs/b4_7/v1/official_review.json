@@ -1,0 +1,119 @@
+{
+  "schema_version": "B47_OFFICIAL_REVIEW_V1",
+  "representation": "REVIEWED_STRUCTURED_FACTS_FROM_OFFICIAL_WEB_EXTRACTIONS",
+  "reviewed_at": "2026-10-23T18:03:24.194363+00:00",
+  "source_bytes_sha256": null,
+  "facts_sha256": "12574fe3919b3daeced05152925374e8ed210e025d8f08b3f460b0dd39161e81",
+  "facts": [
+    {
+      "symbol": "TCS",
+      "ex_date": "2026-10-14",
+      "amount": 12.0,
+      "record_date": "2026-10-14",
+      "currency": "INR",
+      "units": "PER_SHARE",
+      "ordinary": true,
+      "status": "EX_AMOUNT_RECORD_CORROBORATED",
+      "sources": [
+        "https://www.nseindia.com/companies-listing/corporate-filings-actions?symbol=TCS",
+        "https://www.tcs.com/investor-relations/dividend-payment-details"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "ex_date": "2026-07-15",
+      "amount": 12.0,
+      "record_date": "2026-07-15",
+      "currency": "INR",
+      "units": "PER_SHARE",
+      "ordinary": true,
+      "status": "EX_AMOUNT_RECORD_CORROBORATED",
+      "sources": [
+        "https://www.nseindia.com/companies-listing/corporate-filings-actions?symbol=TCS",
+        "https://www.tcs.com/investor-relations/dividend-payment-details"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "ex_date": "2026-05-25",
+      "amount": 31.0,
+      "record_date": "2026-05-25",
+      "currency": "INR",
+      "units": "PER_SHARE",
+      "ordinary": true,
+      "status": "EX_AMOUNT_RECORD_CORROBORATED",
+      "sources": [
+        "https://www.nseindia.com/companies-listing/corporate-filings-actions?symbol=TCS",
+        "https://www.tcs.com/investor-relations/dividend-payment-details"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "ex_date": "2026-06-10",
+      "amount": 25.0,
+      "record_date": "2026-06-10",
+      "currency": "INR",
+      "units": "PER_SHARE",
+      "ordinary": true,
+      "status": "EX_AMOUNT_RECORD_CORROBORATED",
+      "sources": [
+        "https://www.nseindia.com/companies-listing/corporate-filings-actions?symbol=INFY&tabIndex=equity",
+        "https://www.infosys.com/investors/shareholder-services/dividend-tax.html"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "ex_date": null,
+      "provider_ex_date": "2026-01-16",
+      "amount": 11.0,
+      "record_date": "2026-01-17",
+      "currency": "INR",
+      "units": "PER_SHARE",
+      "ordinary": true,
+      "status": "AMOUNT_RECORD_ONLY_EX_DATE_NOT_INDEPENDENTLY_ESTABLISHED",
+      "sources": [
+        "https://www.tcs.com/investor-relations/dividend-payment-details"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "ex_date": null,
+      "provider_ex_date": "2026-01-16",
+      "amount": 46.0,
+      "record_date": "2026-01-17",
+      "currency": "INR",
+      "units": "PER_SHARE",
+      "ordinary": false,
+      "status": "AMOUNT_RECORD_ONLY_EX_DATE_NOT_INDEPENDENTLY_ESTABLISHED",
+      "sources": [
+        "https://www.tcs.com/investor-relations/dividend-payment-details"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "ex_date": null,
+      "provider_ex_date": "2026-06-19",
+      "amount": 13.0,
+      "record_date": "2026-06-19",
+      "board_date": "2026-04-18",
+      "currency": "INR",
+      "units": "PER_SHARE",
+      "ordinary": true,
+      "status": "AMOUNT_RECORD_ONLY_EX_DATE_NOT_INDEPENDENTLY_ESTABLISHED",
+      "sources": [
+        "https://nsearchives.nseindia.com/corporate/HDFCBANK_18042026150823_SEResultOutcome18042026.pdf"
+      ]
+    }
+  ],
+  "limitations": "Focused sample, not complete action coverage. Publication/announcement dates not inferred from record dates. Amount corroboration does not verify provider price basis.",
+  "documentation": [
+    {
+      "url": "https://upstox.com/developer/api-documentation/get-corporate-actions/",
+      "finding": "Describes action fields; no complete-absence guarantee found"
+    },
+    {
+      "url": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+      "finding": "OHLCV and timestamp schema documented; no dividend adjustment guarantee found"
+    }
+  ]
+}

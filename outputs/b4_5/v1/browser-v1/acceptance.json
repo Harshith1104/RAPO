@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Firefox read-only prospective status, OFF/zero labels, exclusions, refresh, pagination, 375/768/1440px, dark/light, no research orders",
+    "Firefox synthetic BUY5/SELL2/mobile SELL1; exact paise/fees, balanced journal, authorized-account isolation",
+    "Backend restart preserves trading test account and exact read-only research status",
+    "Browser quote expiry/disconnection blocks order review"
+  ],
+  "headless_firefox": true,
+  "source": "Real research receipts; isolated DEMO_SYNTHETIC trades only",
+  "broker_orders": false,
+  "initial_cash_paise": 100000000,
+  "cash_after_desktop": 98746555,
+  "intentional_disconnect": true,
+  "console_error_events": 7,
+  "cors_untrusted_blocked": true
+}

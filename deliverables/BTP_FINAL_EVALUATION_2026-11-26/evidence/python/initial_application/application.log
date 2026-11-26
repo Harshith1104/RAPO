@@ -1,0 +1,28 @@
+........................................................................ [ 22%]
+........................................................................ [ 44%]
+........................................................................ [ 66%]
+........................................................................ [ 88%]
+......................................F                                  [100%]
+=================================== FAILURES ===================================
+___________________ test_demo_does_not_expose_market_stream ____________________
+
+demo = <fastapi.applications.FastAPI object at 0x7f13d8793cb0>
+
+    def test_demo_does_not_expose_market_stream(demo):
+        with TestClient(demo) as client:
+>           with pytest.raises(WebSocketDisconnect,match="1008"):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E             Expected regex: '1008'
+E             Actual message: ''
+
+deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_release_guards.py:74: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_release_guards.py::test_demo_does_not_expose_market_stream
+1 failed, 326 passed, 1 deselected, 1 warning in 22.89s

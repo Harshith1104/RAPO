@@ -1,0 +1,16 @@
+completed fold 2021 predictions 112187
+completed fold 2022 predictions 224397
+completed fold 2023 predictions 334861
+              model  dates      mse      mae      bias   rank_ic
+           ensemble    714 0.000288 0.012078  0.000184  0.004030
+    historical_mean    714 0.000289 0.012096  0.000174 -0.001574
+      hmm2_momentum    714 0.000289 0.012063 -0.000075 -0.014427
+      hmm2_reversal    714 0.000289 0.012063 -0.000070 -0.003116
+     hmm2_shrinkage    714 0.000289 0.012063 -0.000079 -0.013866
+     hmm3_shrinkage    714 0.000289 0.012065 -0.000041 -0.014372
+     low_volatility    714 0.000288 0.012077  0.000172 -0.002033
+        momentum126    714 0.000288 0.012078  0.000178 -0.007102
+         momentum63    714 0.000288 0.012078  0.000178 -0.007943
+   pooled_shrinkage    714 0.000288 0.012077  0.000174 -0.001574
+          reversal3    714 0.000288 0.012077  0.000184  0.017347
+volatility_momentum    714 0.000288 0.012078  0.000177 -0.003281

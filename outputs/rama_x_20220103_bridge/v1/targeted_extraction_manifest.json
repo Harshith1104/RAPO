@@ -1,0 +1,16 @@
+[
+  {
+    "archive": "outputs/rama_x_20220103_bridge/v1/raw/SURV50857.zip",
+    "archive_sha256": "dc1317903a07f36223fa844c5544e1b7384bd78d01222c65903d113c50ed48e6",
+    "member": "Annexure.xlsx",
+    "file": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50857/Annexure.xlsx",
+    "sha256": "b4ffd12ea4f3144325242689e29a8bf812f8f6524ec19a55ef0fe7315dcfeb15"
+  },
+  {
+    "archive": "outputs/rama_x_20220103_bridge/v1/raw/SURV50857.zip",
+    "archive_sha256": "dc1317903a07f36223fa844c5544e1b7384bd78d01222c65903d113c50ed48e6",
+    "member": "SURV50857.pdf",
+    "file": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50857/SURV50857.pdf",
+    "sha256": "75f7b28191fc56f1ed09389dabb80ad04a32a8c4a2fee967ac161234c865b0f2"
+  }
+]

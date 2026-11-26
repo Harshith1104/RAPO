@@ -1,0 +1,25 @@
+{
+  "added_source_files": [
+    "research/rama_live_paper_operational_readiness/v1/probe.py",
+    "research/rama_live_paper_operational_readiness/v1/audit.py",
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py",
+    "research/rama_live_paper_operational_readiness/v1/serve_validation.py",
+    "research/rama_live_paper_operational_readiness/v1/browser.py",
+    "research/rama_live_paper_operational_readiness/v1/finalize.py",
+    "paper_trading/operational_review_guard.py",
+    "paper_trading/operational_readiness_api.py",
+    "paper_trading/frontend/src/operational-readiness.js"
+  ],
+  "existing_files_modified": [],
+  "sha256": {
+    "research/rama_live_paper_operational_readiness/v1/probe.py": "1d66dd89acccb315837d4e3c29e6a5779f6429171f297658d57c85d3b26ab08b",
+    "research/rama_live_paper_operational_readiness/v1/audit.py": "100b650dff24b81c2412af09a77b2a629ce26ba3f87347b2b2cc9eb3195c2672",
+    "research/rama_live_paper_operational_readiness/v1/test_operational.py": "7cb75052625ba2e64a3650d3fffaad2caf23193dd3b52681f0a118b300778dda",
+    "research/rama_live_paper_operational_readiness/v1/serve_validation.py": "e7360d712dbf3a16fdce00604a9aae2e510197932448490b0e077fdf91bf58a3",
+    "research/rama_live_paper_operational_readiness/v1/browser.py": "b45c310475b65e6fc5c9a83006f4525fe28f419094697564feb89da1d25649ca",
+    "research/rama_live_paper_operational_readiness/v1/finalize.py": "403636bd64c04648d7718f6c243a53bb47f59c9289d46cd443629289c390a40b",
+    "paper_trading/operational_review_guard.py": "b342032c1f84a5f1ef9ce0428d677f87c50b7320c92ae80577da4611507ff4ce",
+    "paper_trading/operational_readiness_api.py": "197917e559b4b8b2c69b92f2faba8af0cbb3a5be5d8fae3be8fdc0bfa6c047cf",
+    "paper_trading/frontend/src/operational-readiness.js": "0b4377134a1cccd6f0de2327b9ddd6c44c4509d3d9a7831ef72456d36735f79e"
+  }
+}

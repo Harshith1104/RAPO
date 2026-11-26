@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://www.nseindia.com/static/nse-terms-of-use",
+    "attempted_at_utc": "2026-10-30T05:49:29.111201+00:00",
+    "purpose": "Current data-access requirements review; no market acquisition",
+    "http_status": 200,
+    "file": "outputs/rama_x_prospective_program/v1/permissions/nse_terms.html",
+    "sha256": "77eea43ec784be15ba711739fe625b58eb502d574965b449ec5465ad156db768",
+    "bytes": 327488,
+    "retrieved_at_utc": "2026-10-30T05:49:29.906966+00:00",
+    "final_url": "https://www.nseindia.com/static/nse-terms-of-use"
+  },
+  {
+    "url": "https://www.nseindia.com/static/nse-disclaimer",
+    "attempted_at_utc": "2026-10-30T05:49:29.907031+00:00",
+    "purpose": "Current data-access requirements review; no market acquisition",
+    "http_status": 200,
+    "file": "outputs/rama_x_prospective_program/v1/permissions/nse_disclaimer.html",
+    "sha256": "2a356e10703520ec10dfed860ac4da76db2509d509987790cf11024eb11ca9b5",
+    "bytes": 308752,
+    "retrieved_at_utc": "2026-10-30T05:49:30.310848+00:00",
+    "final_url": "https://www.nseindia.com/static/nse-disclaimer"
+  }
+]

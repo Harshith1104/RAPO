@@ -1,0 +1,47 @@
+{
+  "comparisons": [
+    {
+      "old": "research/safety_b493/adapter.py",
+      "old_sha256": "47221722285dd943970f1e537ca8ebd6ab513115272b70d7bd464e8b29c3381b",
+      "new": "research/safety_b495/adapter.py",
+      "new_sha256": "0d6f1cb4f4517f898f67124137230e6ca4e2e430df5af72d4cb8bc767541481c",
+      "old_preserved": true
+    },
+    {
+      "old": "research/safety_b493/binding.py",
+      "old_sha256": "1457e7a22601afa1b35e1598289ee9120da9b0cb186cbe63f7702f0505fdee33",
+      "new": "research/safety_b495/binding.py",
+      "new_sha256": "0de0991cf856ee31d6e4c82c770f243cbbe20768efd299e8bc73120e92e50aee",
+      "old_preserved": true
+    },
+    {
+      "old": "research/safety_b493/commit.py",
+      "old_sha256": "b9a6c52fbd444c1a252e0712fbe60c7a78ec49829cdf7f574bbe09c679e16066",
+      "new": "research/safety_b495/commit.py",
+      "new_sha256": "06d64fccbc27cd2a0ab468d63ac5080be47a5db95d2646e9f7858c062ce4b235",
+      "old_preserved": true
+    },
+    {
+      "old": "research/safety_b493/evaluation.py",
+      "old_sha256": "a986a116c86d6cdbfb27e05a88b0691c993fcdbc69b6dafe570c8e4c61053550",
+      "new": "research/safety_b495/evaluation.py",
+      "new_sha256": "a9a625984afafb4e2dbb3a563c4fdec7a0a5e2bd6f66d52bcf69fa6f531ad0f6",
+      "old_preserved": true
+    },
+    {
+      "old": "research/safety_b493/lifecycle.py",
+      "old_sha256": "ae5c5651b9b40d168d1f67970f2a5570b96cb552a4eec58217302a5e191e3a62",
+      "new": "research/safety_b495/lifecycle.py",
+      "new_sha256": "f63faf057503e1b027a057aa40f3f6f3945c37ee96101afeb1bead3f551bdeb5",
+      "old_preserved": true
+    }
+  ],
+  "new_runtime_helpers": [
+    "finality.py",
+    "dependencies.py",
+    "operations.py"
+  ],
+  "report_not_runtime": true,
+  "old_implementation_tests_and_outputs_unchanged": true,
+  "git_metadata_usable": false
+}

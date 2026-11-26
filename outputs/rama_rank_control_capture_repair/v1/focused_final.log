@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.7, pytest-9.1.1, pluggy-1.7.0 -- /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python
+rootdir: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 15 items
+
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_exact_C8_adversary_unchanged PASSED [  6%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_prior_C7_evaluation_race PASSED [ 13%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_correction_during_source_check PASSED [ 20%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_control_change_during_calculation PASSED [ 26%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_terminal_sample_unchanged PASSED [ 33%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_prior_receipt_integrity PASSED [ 40%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_capture_reads_each_configuration_once_and_binds_effective_controls PASSED [ 46%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_atomic_replacement_after_capture_requires_retry[operator] PASSED [ 53%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_atomic_replacement_after_capture_requires_retry[protocol] PASSED [ 60%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_equal_timestamp_same_length_control_update_is_detected PASSED [ 66%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_unavailable_live_control_validation_returns_retry PASSED [ 73%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_repeated_reads_restart_and_changed_control_retry_are_not_cached PASSED [ 80%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_inconsistent_receipt_controls_reject_even_if_outer_hashes_recomputed[effective_controls] PASSED [ 86%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_inconsistent_receipt_controls_reject_even_if_outer_hashes_recomputed[captured_bytes] PASSED [ 93%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_inconsistent_receipt_controls_reject_even_if_outer_hashes_recomputed[configuration_hash] PASSED [100%]
+
+- generated xml file: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_control_capture_repair/v1/focused_final.xml -
+============================= 15 passed in 45.76s ==============================

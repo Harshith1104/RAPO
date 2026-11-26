@@ -1,0 +1,256 @@
+INFO:     Started server process [27605]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:41278 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "OPTIONS /api/v2/orders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "OPTIONS /api/v2/orders HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:32954 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32972 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32956 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32988 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32990 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33038 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33018 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33054 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:33000 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33034 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33040 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33028 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33008 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33102 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:33076 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33084 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33098 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33056 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33070 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33114 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33118 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33132 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33146 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33162 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33188 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33208 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33226 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:33174 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33192 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33186 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33206 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33224 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33242 - "POST /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33254 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33266 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45672 - "POST /api/v2/orders?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45684 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45696 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45702 - "POST /api/v2/orders?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45718 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45704 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45720 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45730 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45776 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45750 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45810 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45742 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45830 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:45764 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45788 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45770 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45794 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45826 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45838 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45854 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45860 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45862 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45900 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45870 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45926 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45944 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:45878 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45894 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45916 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45920 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45930 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45958 - "POST /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45968 - "POST /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45982 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45970 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45976 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46022 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45996 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45998 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46076 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:46052 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46002 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46030 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46018 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46044 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46060 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50374 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50380 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50452 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50396 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50398 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50408 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50504 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:50474 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50420 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50436 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50460 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50466 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50488 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50512 - "GET /api/v2/strategy/preview?method=equal_weight HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/strategy/preview?method=equal_weight HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50518 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50532 - "GET /api/v2/strategy/preview?method=equal_weight HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50544 - "GET /api/v2/strategy/preview?method=regularized_mvo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/strategy/preview?method=regularized_mvo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50560 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /api/v2/strategy/preview?method=equal_weight HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50588 - "GET /api/v2/strategy/preview?method=shrinkage_mvo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50576 - "GET /api/v2/strategy/preview?method=regularized_mvo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/strategy/preview?method=shrinkage_mvo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50602 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50628 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50616 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50642 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50630 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50656 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50680 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50686 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:50652 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50654 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50664 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50678 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50666 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50698 - "POST /api/v2/orders?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50716 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50710 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50722 - "POST /api/v2/orders?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50742 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50728 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45666 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50752 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50754 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50758 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50802 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50766 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50842 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:50772 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50784 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50800 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50840 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50830 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50818 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [27605]
+INFO:     Started server process [28239]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42230 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42236 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42250 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42252 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42260 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42286 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42270 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42328 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42354 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:42274 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42298 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42276 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42312 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42344 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60630 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60646 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60656 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60660 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60698 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60676 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60714 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60732 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:60688 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60700 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60704 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60722 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60692 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60748 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60758 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60764 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60778 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60786 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60848 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60818 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60874 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:60798 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60826 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60810 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60840 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60858 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60886 - "POST /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60894 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60910 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60912 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60918 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60930 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60940 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60948 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60960 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42230 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28239]

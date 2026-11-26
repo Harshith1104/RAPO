@@ -1,0 +1,137 @@
+{
+  "maximum_production_difference": 2.220446049250313e-16,
+  "models": {
+    "momentum": {
+      "n": 544,
+      "mean": -0.06470858613942232,
+      "median": -0.04582111436950147,
+      "sd": 0.21933022611295488,
+      "se_hac": 0.027912955582955673,
+      "p": 0.020436950683788258,
+      "low": -0.11628683705123176,
+      "high": -0.006617244524298219,
+      "approximate_effective_n": 61.74265827329175,
+      "approximate_mde_80pct_bonferroni4": 0.09321047807697094,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    },
+    "reversal": {
+      "n": 544,
+      "mean": 0.009273222050204383,
+      "median": 0.006016042780748663,
+      "sd": 0.2401989436684583,
+      "se_hac": 0.019211448582927296,
+      "p": 0.6293140928304501,
+      "low": -0.027756103066237593,
+      "high": 0.04589196766551914,
+      "approximate_effective_n": 156.3226687435449,
+      "approximate_mde_80pct_bonferroni4": 0.06415330335205524,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    },
+    "ridge": {
+      "n": 544,
+      "mean": 0.049566335969122806,
+      "median": 0.06785874943769682,
+      "sd": 0.22419529441473499,
+      "se_hac": 0.028110766784358202,
+      "p": 0.0778581756399357,
+      "low": -0.0024800546970622167,
+      "high": 0.10653813424083015,
+      "approximate_effective_n": 63.607393849461,
+      "approximate_mde_80pct_bonferroni4": 0.09387103430495307,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    },
+    "volmom": {
+      "n": 544,
+      "mean": -0.07725415142970882,
+      "median": -0.08970160164379232,
+      "sd": 0.223730995272596,
+      "se_hac": 0.02763511473535777,
+      "p": 0.005181841010852379,
+      "low": -0.1354128264018651,
+      "high": -0.023911361332879216,
+      "approximate_effective_n": 65.54352057477004,
+      "approximate_mde_80pct_bonferroni4": 0.09228267671401799,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    },
+    "xgb": {
+      "n": 544,
+      "mean": 0.0157487456627259,
+      "median": 0.021364505060157236,
+      "sd": 0.20795862874002685,
+      "se_hac": 0.028429817855236714,
+      "p": 0.579611907959078,
+      "low": -0.03715953099624675,
+      "high": 0.07265502703683503,
+      "approximate_effective_n": 53.50640046120586,
+      "approximate_mde_80pct_bonferroni4": 0.09493645006714899,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    }
+  },
+  "observation_weighted_ridge": 0.04794916451790259,
+  "nonoverlap": {
+    "momentum": {
+      "n": 26,
+      "mean": -0.03323091583170874
+    },
+    "reversal": {
+      "n": 26,
+      "mean": -0.00013728762241205228
+    },
+    "ridge": {
+      "n": 26,
+      "mean": 0.027359464160325753
+    },
+    "volmom": {
+      "n": 26,
+      "mean": -0.06336889700345097
+    },
+    "xgb": {
+      "n": 26,
+      "mean": 0.010376906102875217
+    }
+  },
+  "ridge_years": {
+    "2021": -0.00521299049922163,
+    "2022": 0.023132225489919066,
+    "2023": 0.14076020183654706
+  },
+  "stock_removal_means": {
+    "ADANIPORTS": 0.0445534892744293,
+    "APOLLOHOSP": 0.04596647624728086,
+    "ASIANPAINT": 0.05610232501651359,
+    "AXISBANK": 0.04618872544797694,
+    "BAJAJ-AUTO": 0.05614047706103499,
+    "BAJAJFINSV": 0.05073035244415996,
+    "BHARTIARTL": 0.0545488724458728,
+    "BRITANNIA": 0.047557650011447745,
+    "CIPLA": 0.0469791545003653,
+    "COALINDIA": 0.05532284972767392,
+    "DIVISLAB": 0.03721993443512034,
+    "EICHERMOT": 0.051952188694751565,
+    "GRASIM": 0.04572203607686896,
+    "HCLTECH": 0.049259765249820654,
+    "HDFCBANK": 0.05773181782061409,
+    "HINDALCO": 0.06675217139446632,
+    "HINDUNILVR": 0.05262979165697358,
+    "ICICIBANK": 0.051947952611983254,
+    "INDUSINDBK": 0.045561146525093306,
+    "INFY": 0.05219315555065251,
+    "ITC": 0.04315753493064421,
+    "JSWSTEEL": 0.047063129754666,
+    "LT": 0.050669710434327234,
+    "MARUTI": 0.0483412100395011,
+    "NTPC": 0.05053664550078071,
+    "ONGC": 0.051319274530276,
+    "POWERGRID": 0.0513457374862675,
+    "RELIANCE": 0.047418688702272845,
+    "SBIN": 0.04908337696770802,
+    "SUNPHARMA": 0.04850273127027694,
+    "TATASTEEL": 0.06118396970072142,
+    "TCS": 0.051477036663249244,
+    "TECHM": 0.03978344444862889,
+    "TITAN": 0.04897290838994994,
+    "ULTRACEMCO": 0.05433168655867518,
+    "WIPRO": 0.049691423004975234
+  },
+  "sector_removal": "NOT_ESTIMABLE: reliable point-in-time sector classification not established"
+}

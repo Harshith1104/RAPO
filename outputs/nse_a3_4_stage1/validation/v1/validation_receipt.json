@@ -1,0 +1,70 @@
+{
+  "schema_version": "stage1-validation-v1",
+  "timestamp_utc": "2026-10-20T19:16:39.193419+00:00",
+  "python": "3.14.7 (main, Aug 10 2026, 07:46:56) [GCC 16.1.1 20260728]",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.0",
+    "pandas-market-calendars": "5.5.0",
+    "pytest": "9.1.1"
+  },
+  "commands": [
+    {
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_4_stage1/validation/v1/pytest.xml"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "pytest": {
+    "tests": 160,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "archive_files_unchanged": 392,
+  "input_normalized_files_verified": 41,
+  "source_input_sha256": {
+    "research_data/raw/indian_daily/source/README.md": "4209dcf50df8d587d83e92099a1e96471e95e7296aff67de0b29c20a265039a8",
+    "research_data/raw/indian_daily/source/LICENSE": "16fdabca5e1adbe6ec075e951f4cb08cb660ba6f8661aabfb3412d37d5ada1da",
+    "research_data/raw/indian_daily/CORPORATE_ACTIONS/corporate_actions.parquet": "684115d17ef7620cad2935501452a26c343aaab5f4c0b5a324d322fc3bfc4341",
+    "research_data/manifests/indian_daily_download_receipt.json": "3d6a23fc69ec2d23161205ac2fe9d27486f378452dc0b90af8bc4295b34a74e9"
+  },
+  "code_sha256": {
+    "research/nse_alpha_stage1/provenance_check.py": "28726dcdd717d46dbfa99d8aa7da3fb9103cee264f99b1b09c5e7f054c2455a7",
+    "research/nse_alpha_stage1/__init__.py": "3c042591430ef3a03393b9b13d7cef38f4cbad890bfa1c421e1e8ac4d9768c88",
+    "research/nse_alpha_stage1/reference_controls.py": "a9b46c9b4926930033a128c76266bd1dfc52f2db4a23268a86707d6a9bc4d499",
+    "research/nse_alpha_stage1/signals.py": "6d523e7e2062ff5f3978b1721bea066ca8d7eaf674affb21a985d0cea4c54c31",
+    "research/nse_alpha_stage1/reporting.py": "d113cc86bad8039e708fdc2a63a580b841b30199a8acc439698e622fc40f47b6",
+    "research/nse_alpha_stage1/data.py": "3c18b55ff445cc1846bb122df2c0bca1b28c24ba1130487cecedc74b89b3167e",
+    "research/nse_alpha_stage1/statistics.py": "2d5c8f78d459c1319174cc16f972d81925c3f5db2220947c5925962e8d13c89f",
+    "research/nse_alpha_stage1/validation.py": "28a46f31a68ff0ef342ef3db482f1e7543065222aa32c8449fc69c0380261a1f",
+    "research/nse_alpha_stage1/secondary.py": "0124a011d385000fd9cf172b9ccef0cf6e7788e6e44ca5c01d99ad3474b8571e",
+    "research/nse_alpha_stage1/experiment.py": "0b66a49ec22ff007355384b02f147beec4955d05cbdb1635feb85706f0ab33b0",
+    "research/nse_alpha_stage1/tests/test_artifacts.py": "ce493d847c520092f169826660dc9d790625faeb0b6575399b788eda7785970b",
+    "research/nse_alpha_stage1/tests/__init__.py": "d038f3ea7ba55754a40b151cb988f06f6c9b3094194957474537effd5c0f278e",
+    "research/nse_alpha_stage1/tests/test_core.py": "9c1e8f02657d268c2f841411230e45331f13e0a329ecc8e92fc4f6add59d00ea",
+    "research/nse_alpha_stage1/tests/test_statistics.py": "549871be0ca08598f542a4255d7d9345d98229f092c442878f2eabea5879544c"
+  },
+  "git_commit": "not-a-git-worktree",
+  "source_repository_revision": "71cce270fbdcca7f94f360f41f3e423725c9734a",
+  "new_historical_hmm_fits": 0,
+  "execution": "BLOCKED",
+  "research_period": "2017-2023_ONLY",
+  "passed": true
+}

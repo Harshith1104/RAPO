@@ -1,0 +1,9 @@
+# Preservation checks: PASS
+
+All **6,824 task-entry protected files** match their SHA256 values. All **130 protected runtime files** and the full predecessor Rank/source/research seal chain verify. Existing models, AX1/AX2 panels, specifications, source data, credentials, approvals, genuine recorder, runtime accounts, historical reports and seals were not rewritten. Fourteen additive source files and their hashes are listed in `CHANGED_FILES.json`; outputs and the separate web build stay in this mission namespace. There is no Git repository metadata at this project root, so byte manifests are the preservation evidence.
+
+Frozen Ridge file SHA256: `e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1`. Candidate protocol hash: `02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4`. Genuine ledger: **47events**, head `4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b`, **0predictions/0outcomes**. Recorder is OFF/paused, candidate9inactive, registration and approvals unchanged.
+
+Private `.env` inode,size,mode and modification timestamp match the baseline; this mission did **not read credential values**, refresh tokens or change provider permissions. No credentials were printed. All consumed real observations were already saved. New provider requests0, new Rank inference0, market/model fits0, current covariance estimation0, current optimizer calls0, unattended collectors0, schedulers0, virtual orders0, brokerage orders0.
+
+Software tests use isolated databases and synthetic positive numerical fixtures; these are not current portfolio computations or source observations. The validation server/browser are closed. `preservation_receipt.json` contains the machine-readable check, and `completion_receipt.json` seals the new source/report/build evidence while excluding transient scratch databases/caches. The completion receipt does not mutate any predecessor seal.

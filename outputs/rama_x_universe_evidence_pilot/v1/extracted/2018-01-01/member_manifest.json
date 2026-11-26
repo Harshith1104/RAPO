@@ -1,0 +1,91 @@
+{
+  "archive": "outputs/rama_x_universe_evidence_pilot/v1/raw/PR010118.zip",
+  "archive_sha256": "a2aa95ea9af09a709561c999904e4b60e01f5865e306a302cf591ff7f9bd3b6b",
+  "members": [
+    {
+      "member": "An010118.txt",
+      "bytes": 737123,
+      "sha256": "4e92d83b399fe7849ec7738e42541ae6c3d525ce43d22c3c92057fc5c8bede1b"
+    },
+    {
+      "member": "Bc010118.csv",
+      "bytes": 7764,
+      "sha256": "e4e5d43e9714bbf36ebc8997e1ccb46bd7d82fab345d102f62d3e1118133ce2c"
+    },
+    {
+      "member": "bh010118.csv",
+      "bytes": 8450,
+      "sha256": "fc7bc1da847abcb4f991773188d6b41102ee2963b765975a517ad5f28f5278ce"
+    },
+    {
+      "member": "Bm010118.txt",
+      "bytes": 6304,
+      "sha256": "8ac1e7c393882185dae8a9fc21a05d07cb9dc45cb2329d3eddfe6a2803d6b5d7"
+    },
+    {
+      "member": "cd01012018.zip",
+      "bytes": 6260,
+      "sha256": "e9613f8da1377e6677a51906dafa62484b4447b994a0a010ebb12b31e87f167d"
+    },
+    {
+      "member": "corpbond010118.csv",
+      "bytes": 19527,
+      "sha256": "58bc21d5e3b8bcefbb3dd59656098b8ae6b3a17cf11b0922e65f6cd2847d30ca"
+    },
+    {
+      "member": "etf010118.csv",
+      "bytes": 10989,
+      "sha256": "a23c9ca232c47ae84f10410c24592216ff8bfd8cd17aeee565dde0a4d4339511"
+    },
+    {
+      "member": "fo01012018.zip",
+      "bytes": 134414,
+      "sha256": "86442a4e2626d265380d67ffcc35b5c37cd1de04f7f0f61ed71ac484d095e8e6"
+    },
+    {
+      "member": "Gl010118.csv",
+      "bytes": 8732,
+      "sha256": "f6b00b0c25d4a2504d858aa3fee0a2d07cb7badf753ceb794aff3983be365afb"
+    },
+    {
+      "member": "HL010118.csv",
+      "bytes": 3079,
+      "sha256": "a51f351b5202805e3958b12d25aa3a7cc79fb5d2f91dabe9005a173c1033ef3c"
+    },
+    {
+      "member": "nuver.txt",
+      "bytes": 1812,
+      "sha256": "61e9b241e2ab66832e257e372267541813f4f57b81b1cc4ee514716352f3ae68"
+    },
+    {
+      "member": "Pd010118.csv",
+      "bytes": 337221,
+      "sha256": "5e4bbcadfe0fb2782dbd02c2fe8b6a67f6bc0ef89d85d9645cfca90450e5f76d"
+    },
+    {
+      "member": "Pr010118.csv",
+      "bytes": 315605,
+      "sha256": "0be17672aa0463ac8cbc94fe55085cf898b5105b63aaa8178f1bab47e7cd16cd"
+    },
+    {
+      "member": "rdm.doc",
+      "bytes": 32256,
+      "sha256": "ec85d73a938871bdd8308d1b1678cc9ea013f34d324cd99c5a00f739c8fd7d99"
+    },
+    {
+      "member": "Readme.txt",
+      "bytes": 3070,
+      "sha256": "de0a1a270c2ec76b0c054179dfa25728d0a2bd39df6a6f38c88161ce6092e51b"
+    },
+    {
+      "member": "sme010118.csv",
+      "bytes": 13812,
+      "sha256": "8457e8812547bebdaa0267f5c30a20b21560a337c583481a885ccca03b2910f8"
+    },
+    {
+      "member": "Tt010118.csv",
+      "bytes": 2233,
+      "sha256": "7aac67875756c19c8fa4e39d9c5625afa51c57d78eb27d833cd82857a0b6048b"
+    }
+  ]
+}

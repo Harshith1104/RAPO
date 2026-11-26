@@ -1,0 +1,169 @@
+{
+  "source": "outputs/b4_2/v2/forecast_date_metrics.csv",
+  "sha256": "9c7b9a045432275ebe7fcf1a8a95c005f8a640df27d172ab30b530bf5f4daf73",
+  "units": "squared decimal daily residual returns; multiply by 1e8 for bp\u00b2",
+  "rows": [
+    {
+      "model": "B0",
+      "dates": 720,
+      "mse": 0.00021252129371092542,
+      "mse_bp_squared": 21252.129371092542,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.9464654922091316,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "B1",
+      "dates": 720,
+      "mse": 0.00021252129371092542,
+      "mse_bp_squared": 21252.129371092542,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.9464654922091316,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "B2",
+      "dates": 720,
+      "mse": 0.00021253089551492418,
+      "mse_bp_squared": 21253.08955149242,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 1.9066458920827731,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "B3",
+      "dates": 720,
+      "mse": 0.00021251974873204456,
+      "mse_bp_squared": 21251.974873204457,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.7919676041214547,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "B4",
+      "dates": 720,
+      "mse": 0.00021251182905600332,
+      "mse_bp_squared": 21251.182905600333,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.0,
+      "equal_daily_loss_to_B4": true,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "B5",
+      "dates": 720,
+      "mse": 0.00021251207315774263,
+      "mse_bp_squared": 21251.207315774263,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.024410173928906067,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "B6",
+      "dates": 720,
+      "mse": 0.00021251182905600332,
+      "mse_bp_squared": 21251.182905600333,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.0,
+      "equal_daily_loss_to_B4": true,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "B7",
+      "dates": 720,
+      "mse": 0.00021251182905600332,
+      "mse_bp_squared": 21251.182905600333,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.0,
+      "equal_daily_loss_to_B4": true,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "S_extra_session_delay",
+      "dates": 717,
+      "mse": 0.00021299045326391406,
+      "mse_bp_squared": 21299.045326391406,
+      "paired_B4_dates": 717,
+      "paired_delta_bp_squared": 18.6488205740555,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "S_strict_windows",
+      "dates": 124,
+      "mse": 0.0002737394480736425,
+      "mse_bp_squared": 27373.94480736425,
+      "paired_B4_dates": 124,
+      "paired_delta_bp_squared": 229.40850557782562,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "S_three_state",
+      "dates": 720,
+      "mse": 0.0002125120178204828,
+      "mse_bp_squared": 21251.20178204828,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.01887644794549988,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "X1",
+      "dates": 720,
+      "mse": 0.00021251182905600332,
+      "mse_bp_squared": 21251.182905600333,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.0,
+      "equal_daily_loss_to_B4": true,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "X2",
+      "dates": 720,
+      "mse": 0.00021251208466780062,
+      "mse_bp_squared": 21251.208466780063,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.02556117973007833,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "X3",
+      "dates": 720,
+      "mse": 0.0002125119001678093,
+      "mse_bp_squared": 21251.19001678093,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.007111180594044989,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "X4",
+      "dates": 720,
+      "mse": 0.00021251214236096673,
+      "mse_bp_squared": 21251.21423609667,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": 0.03133049634139538,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    },
+    {
+      "model": "X5",
+      "dates": 720,
+      "mse": 0.00021250306298462694,
+      "mse_bp_squared": 21250.306298462692,
+      "paired_B4_dates": 720,
+      "paired_delta_bp_squared": -0.8766071376384151,
+      "equal_daily_loss_to_B4": false,
+      "summary_denominator": "Equal-weight mean over date-level MSE; each date averages squared residual-return error over n common eligible stocks (n>=15)."
+    }
+  ],
+  "lower_is_better": true,
+  "no_realized_performance": true
+}

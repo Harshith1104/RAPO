@@ -1,0 +1,169 @@
+{
+  "schema_version": "B495_COMPLETION_V1",
+  "recorded_at": "2026-10-27T06:24:37.438434+00:00",
+  "engineering_verdict": {
+    "schema_version": "B495_ENGINEERING_VERDICT_V1",
+    "recorded_at": "2026-10-27T06:23:11.916473+00:00",
+    "findings": {
+      "F01": "FIXED",
+      "F02": "FIXED",
+      "F04": "FIXED",
+      "F06": "FIXED",
+      "F03": "REGRESSION VERIFIED",
+      "F05": "REGRESSION VERIFIED",
+      "F07": "REGRESSION VERIFIED"
+    },
+    "engineering": "TARGETED_REMEDIATION_TESTED",
+    "safety_acceptance": "PENDING_INDEPENDENT_RE_AUDIT",
+    "protocol_approval": "NOT_GRANTED",
+    "recorder": "OFF",
+    "paused": true,
+    "genuine_predictions": 0,
+    "genuine_outcomes": 0,
+    "prospective_operation": "BLOCKED",
+    "revision4": "UNAPPROVED_UNCHANGED",
+    "revision5": "INACTIVE_UNREGISTERED_UNCHANGED",
+    "revision6": "INACTIVE_UNREGISTERED_REQUIRES_NEW_REGISTRATION_AND_APPROVAL",
+    "next_step": "B4.9.6 independent adversarial re-audit;not started",
+    "focused": {
+      "passed": 56,
+      "failed": 0,
+      "expected_failures": 0,
+      "ordinary_skips": 0
+    },
+    "full_python": {
+      "passed": 1148,
+      "failed": 10,
+      "expected_failures": 7,
+      "ordinary_skips": 0
+    },
+    "cpp": {
+      "passed": 5,
+      "failed": 0
+    },
+    "prior_artifacts_and_runtime_unchanged": true,
+    "no_trading": true,
+    "no_fit": true,
+    "no_provider_requests": true
+  },
+  "protocol_hash": "9a1381839d4cc9831575d654350ef575308f58e4f7e3364ac24333864b105647",
+  "processing_hash": "1ee9dcab428e26f6288e4e8490b07aa3d1e6fee5f3cdd66b13e616752499d7de",
+  "preservation": {
+    "existing": {
+      "total": 5425,
+      "matched": 5425,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 130,
+      "matched": 130,
+      "mismatches": []
+    },
+    "prior_seals": {
+      "B491": {
+        "total": 1496,
+        "matched": 1496,
+        "mismatches": []
+      },
+      "B492": {
+        "total": 11,
+        "matched": 11,
+        "mismatches": []
+      },
+      "B493": {
+        "total": 41,
+        "matched": 41,
+        "mismatches": []
+      },
+      "B494": {
+        "total": 27,
+        "matched": 27,
+        "mismatches": []
+      }
+    },
+    "runtime_file_set_unchanged": true,
+    "env_metadata_unchanged": true,
+    "env_contents_not_read_or_hashed": true,
+    "genuine_ledger": {
+      "events": 47,
+      "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+      "types": {
+        "CALENDAR": 1,
+        "MODE": 3,
+        "FREEZE": 3,
+        "SOURCE": 7,
+        "IDENTITY": 2,
+        "ACTIONS": 2,
+        "BAR": 28,
+        "ABSTAIN": 1
+      },
+      "chain_valid": true,
+      "latest_mode": {
+        "mode": "OFF",
+        "reason": "new experiment requires explicit opt-in"
+      },
+      "genuine_predictions": 0,
+      "genuine_outcomes": 0
+    },
+    "no_genuine_or_account_writes": true
+  },
+  "sha256": {
+    "outputs/b4_9_5/v1/B4_9_5_BEFORE_AFTER_ADVERSARIES.md": "f2b9de25952c587d45a40b936fe35f86c93d953484c9ad0a1eb7e010934d987e",
+    "outputs/b4_9_5/v1/B4_9_5_CANDIDATE_BINDING_ASSESSMENT.md": "41448ebe5bf3b520bbcd9350d351ec5c467e8cbe228222544f9021b014b24f0c",
+    "outputs/b4_9_5/v1/B4_9_5_CROSS_FINDING_REGRESSION.md": "595cb0c48082c3dc9eb24232b5ae61d87e3dc78f34f30297b9a43e5c121a3dd1",
+    "outputs/b4_9_5/v1/B4_9_5_FINAL_ENGINEERING_VERDICT.md": "bb010d8d6204153ae6157c08ee8e472ed14e77d54f9e5bd957db4c39317ab64e",
+    "outputs/b4_9_5/v1/B4_9_5_IMPLEMENTATION_CHANGELOG.md": "41f530644ed81e274ed766889304df3ef598f735b689916173ca93e27a392f48",
+    "outputs/b4_9_5/v1/B4_9_5_PRESERVATION_AND_LEDGER.md": "6c7f725e53b11bda35dd29ab0a2676b73a959984c0a4442fcfb6300714cf0cab",
+    "outputs/b4_9_5/v1/B4_9_5_ROOT_CAUSE_AND_REPAIR_MATRIX.md": "7561e7b880aad6d2de46e35309ccbfd68b01f7dae37e6639d111b140a5d5c654",
+    "outputs/b4_9_5/v1/B4_9_5_TEST_AND_VALIDATION_REPORT.md": "fcd2617d023085292bf9c475618e93d23362e06f62405eae9afa68d629085021",
+    "outputs/b4_9_5/v1/archived_failure_reconciliation.json": "f3afc9733ef080ccf92ffbcadda5964e586ccb397d12f695749c4a80df915b80",
+    "outputs/b4_9_5/v1/before.json": "7aee1ff9c6b0a9220a7ef3fd126000a52632c9bff3c7b365f8644eda0c615eb7",
+    "outputs/b4_9_5/v1/before_adversaries.log": "25f6bab366b97e142b4c021b23be53841e444f9857ffede5e873fdd115773176",
+    "outputs/b4_9_5/v1/before_adversaries.xml": "e67b00a0a929ed714d0787422d54d7f16aa541cc129eed7af595dd0c97515800",
+    "outputs/b4_9_5/v1/before_after_witnesses.json": "6c35355e640d928dfb356a6255820ef092498c4744ec991369b7e43d92002faa",
+    "outputs/b4_9_5/v1/candidate_binding_receipt.json": "3e7d3356498f67590a7629d8ad937854b4bd6891ce21f6f4cf0cef1b15aef63c",
+    "outputs/b4_9_5/v1/candidate_protocol_revision6.json": "7b6e4e903bd914394f8d7027e54611ea12c7a2b2fc273519f740e2a1d5f48860",
+    "outputs/b4_9_5/v1/candidate_recorder_OFF.json": "1d33c1c6a3b8b812f0fd116af72483ae38d6decfee8dc9fcf6c3eb41ed7841f5",
+    "outputs/b4_9_5/v1/close_receipt.py": "31b0c4f02c8a191a7df2bc8e438a47ba03e597dd10e4c6b9a232b4c39a466cd5",
+    "outputs/b4_9_5/v1/cpp_release.log": "041d5212f417e7e3d49fc6f0db882dde150482ee15413dcaaad904944f85e934",
+    "outputs/b4_9_5/v1/final_engineering_verdict.json": "ee2f38d79160ce79dda01876eeecc806e7e2efd306aff7166374f148bdcf2a9e",
+    "outputs/b4_9_5/v1/implementation_vs_sealed_candidate5.diff": "db48a688558e48378786d89232fca1e3ca2d902bbfeebbc0caa01ba0caa085c1",
+    "outputs/b4_9_5/v1/preservation_and_OFF_receipt.json": "909062609fbd8dec0d2536a5b87c47339b44fc9727e7e131ac8b5f455575a9bc",
+    "outputs/b4_9_5/v1/protocol_and_binding_review.json": "b3b3056f2845f65c66394a8b3e6de39ed83b6b69d2f4505e93b8d1e05f7d827d",
+    "outputs/b4_9_5/v1/publication.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/b4_9_5/v1/python_full.log": "743d3ade423b4f27177188656a0a8e77bd71b9403cee035ae127f831f60bdb90",
+    "outputs/b4_9_5/v1/python_full.xml": "fa43ce276e26d93b629e212b6094ce567346c63d6dab761566038d10ea9dead3",
+    "outputs/b4_9_5/v1/regression_receipt.json": "cd0319b11a995456485da58ca75c52d1e60b86ec49acb11b069c7ff46ac195ad",
+    "outputs/b4_9_5/v1/seven_finding_engineering_matrix.json": "b2031e691e734dd5f72ce0dfc745f9b135e4a1db99fe9238564c7b6832c167b6",
+    "outputs/b4_9_5/v1/source_change_index.json": "d571eeb42844c1d2a4f0a118c240f22ccd87b225316c447df525edb123eb0452",
+    "outputs/b4_9_5/v1/targeted_attempt1.log": "bb68a5a69a2b2a043045ee69dd34199b1731d3626f812fdb73abeacfc59edefe",
+    "outputs/b4_9_5/v1/targeted_attempt1.xml": "6dfee9b8e77d4b845a37c44e3641553ca0e86c9f08788753a4234d6760babb3f",
+    "outputs/b4_9_5/v1/targeted_attempt2.log": "cf9f2b2ca9dffb5e69d331c6573dfcfae02258f23e2b077b6be2e06b5dbeb3b3",
+    "outputs/b4_9_5/v1/targeted_attempt2.xml": "2953c9b0e8d3b5eb2ce33a25933f2c55aa3ed3500b5073fe9d2bfcdb8d7de164",
+    "outputs/b4_9_5/v1/targeted_attempt3.log": "d5feca16e939df30156680c912fef45693c56b2a43bae620a813ec591c14b54e",
+    "outputs/b4_9_5/v1/targeted_attempt3.xml": "34c451021e5cb2b30df76348d6a7ddcc68f73adcabae1945b5f0a7622f8ac4f3",
+    "outputs/b4_9_5/v1/targeted_attempt4.log": "5492fc5237bcca51dcc514db36c38a2e93b497723c5eac0a8822a6edeed9c8e7",
+    "outputs/b4_9_5/v1/targeted_attempt4.xml": "a8fba8498763a0c80d1ed008322278552f7e0379f544a3cfccdbd42ec996ede5",
+    "outputs/b4_9_5/v1/targeted_attempt5.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/b4_9_5/v1/targeted_attempt6.log": "983464a094eb59778173864f261ffee4cb511c1b2372156345c24dd7b48f83ea",
+    "outputs/b4_9_5/v1/targeted_attempt6.xml": "83167fd8ad6e0dbda3845ad37e0d8565fc7c8375dcaf9166305138ba3b3ee4e3",
+    "outputs/b4_9_5/v1/targeted_final.log": "83acbeaa145ac74a11ecf654359ee67d6a56f2cf4b9af2ed3defa3bcf400ad5e",
+    "outputs/b4_9_5/v1/targeted_final.xml": "0e15fc85124690596b571f811127b7381d42531cb7e6c581569023c1153e26c4",
+    "research/safety_b495/__init__.py": "52b348968474b4bdd9cdfa3baa51fe6b4b0d3c82244946f7865674283cd53d06",
+    "research/safety_b495/adapter.py": "0d6f1cb4f4517f898f67124137230e6ca4e2e430df5af72d4cb8bc767541481c",
+    "research/safety_b495/binding.py": "0de0991cf856ee31d6e4c82c770f243cbbe20768efd299e8bc73120e92e50aee",
+    "research/safety_b495/commit.py": "06d64fccbc27cd2a0ab468d63ac5080be47a5db95d2646e9f7858c062ce4b235",
+    "research/safety_b495/dependencies.py": "bd914968c563906a7976e431946db93e1280f516e28c251c28306e439cb899d1",
+    "research/safety_b495/evaluation.py": "a9a625984afafb4e2dbb3a563c4fdec7a0a5e2bd6f66d52bcf69fa6f531ad0f6",
+    "research/safety_b495/finality.py": "67458f8d8429844f1be63d07633142258a04aa95ae69e55e2f3e2a1e3ce53508",
+    "research/safety_b495/lifecycle.py": "f63faf057503e1b027a057aa40f3f6f3945c37ee96101afeb1bead3f551bdeb5",
+    "research/safety_b495/operations.py": "b6d31a655b7b0613052f1b13628b73e87fa8fe0a7115f036e6071a1214d77c50",
+    "research/safety_b495/report.py": "73e39177a8ae41cd7408a26944c81e33008a739d1c3c42ba7f761543b4efb54d",
+    "tests/test_safety_b495.py": "42e81b2438505eb452b1ab7ed34f5367acad5f84a442ef6574e1b6a7eb19fd6f"
+  },
+  "self_hash_excluded": true,
+  "no_genuine_or_account_writes": true,
+  "no_trading": true,
+  "no_fit": true,
+  "no_provider_requests": true
+}

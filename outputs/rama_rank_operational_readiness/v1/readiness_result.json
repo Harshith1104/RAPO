@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-10-30T04:37:15.479774+00:00",
+  "package_identity": "PASS",
+  "engineering_acceptance": "PASS_RETAINED_SCOPED",
+  "operational_decision": "NO_GO",
+  "registration": "FAIL_NOT_REGISTERED",
+  "design_approval": "FAIL_ABSENT",
+  "genuine_write_path": "FAIL_INACTIVE_GUARD",
+  "operator_authorization": "FAIL_ABSENT",
+  "activation": "FAIL_OFF",
+  "live_data_readiness": "UNKNOWN",
+  "accepted_code_changed": false,
+  "minimal_repair_plan_only": true,
+  "no_implementation_or_acceptance_cycle_started": true
+}

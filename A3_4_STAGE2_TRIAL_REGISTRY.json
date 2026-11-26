@@ -1,0 +1,957 @@
+{
+  "schema_version": "stage2-trials-v1",
+  "status": "COMPLETED",
+  "protocol_sha256": "fc761ded725d9eb1f40177aee2d2c6d0459031208721d58141bf1bc6774f2203",
+  "baseline_gate_completed_at": "2026-10-20T19:31:50.493476+00:00",
+  "H3": "NOT_SCHEDULED",
+  "GARCH": "NOT_SCHEDULED",
+  "optimizer_restarts_per_model_fold": 1,
+  "planned_historical_HMM_fits": 6,
+  "historical_HMM_fit_attempts": 6,
+  "planned_paired_tests": [
+    {
+      "hmm": "H1",
+      "baseline": "historical",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "rolling21",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "ewma94",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "vix_calibrated",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "historical",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "rolling21",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "ewma94",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "vix_calibrated",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "historical",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "rolling21",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "ewma94",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "vix_calibrated",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "event_logistic",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "historical",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "rolling21",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "ewma94",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "vix_calibrated",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H1",
+      "baseline": "event_logistic",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "historical",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "rolling21",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "ewma94",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "vix_calibrated",
+      "target": "variance_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "historical",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "rolling21",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "ewma94",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "vix_calibrated",
+      "target": "variance_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "historical",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "rolling21",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "ewma94",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "vix_calibrated",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "event_logistic",
+      "target": "event_1"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "historical",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "rolling21",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "ewma94",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "vix_calibrated",
+      "target": "event_5"
+    },
+    {
+      "hmm": "H2",
+      "baseline": "event_logistic",
+      "target": "event_5"
+    }
+  ],
+  "model_fold_trials": [
+    {
+      "trial_id": "historical:2021",
+      "model": "historical",
+      "fold": 2021,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:2021",
+      "model": "rolling21",
+      "fold": 2021,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:2021",
+      "model": "ewma94",
+      "fold": 2021,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:2021",
+      "model": "vix_calibrated",
+      "fold": 2021,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:2021",
+      "model": "event_logistic",
+      "fold": 2021,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "historical:2022",
+      "model": "historical",
+      "fold": 2022,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:2022",
+      "model": "rolling21",
+      "fold": 2022,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:2022",
+      "model": "ewma94",
+      "fold": 2022,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:2022",
+      "model": "vix_calibrated",
+      "fold": 2022,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:2022",
+      "model": "event_logistic",
+      "fold": 2022,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "historical:2023",
+      "model": "historical",
+      "fold": 2023,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:2023",
+      "model": "rolling21",
+      "fold": 2023,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:2023",
+      "model": "ewma94",
+      "fold": 2023,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:2023",
+      "model": "vix_calibrated",
+      "fold": 2023,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:2023",
+      "model": "event_logistic",
+      "fold": 2023,
+      "status": "BASELINE_GATE_COMPLETED"
+    },
+    {
+      "trial_id": "H1:2021",
+      "model": "H1",
+      "fold": 2021,
+      "status": "CONVERGED",
+      "training_end": "2020-12-31"
+    },
+    {
+      "trial_id": "H2:2021",
+      "model": "H2",
+      "fold": 2021,
+      "status": "CONVERGED",
+      "training_end": "2020-12-31"
+    },
+    {
+      "trial_id": "H1:2022",
+      "model": "H1",
+      "fold": 2022,
+      "status": "CONVERGED",
+      "training_end": "2021-12-31"
+    },
+    {
+      "trial_id": "H2:2022",
+      "model": "H2",
+      "fold": 2022,
+      "status": "CONVERGED",
+      "training_end": "2021-12-31"
+    },
+    {
+      "trial_id": "H1:2023",
+      "model": "H1",
+      "fold": 2023,
+      "status": "CONVERGED",
+      "training_end": "2022-12-31"
+    },
+    {
+      "trial_id": "H2:2023",
+      "model": "H2",
+      "fold": 2023,
+      "status": "CONVERGED",
+      "training_end": "2022-12-31"
+    }
+  ],
+  "target_fold_evaluations": [
+    {
+      "trial_id": "historical:variance_1:2021",
+      "model": "historical",
+      "target": "variance_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:variance_1:2021",
+      "model": "rolling21",
+      "target": "variance_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:variance_1:2021",
+      "model": "ewma94",
+      "target": "variance_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:variance_1:2021",
+      "model": "vix_calibrated",
+      "target": "variance_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:variance_1:2021",
+      "model": "H1",
+      "target": "variance_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:variance_1:2021",
+      "model": "H2",
+      "target": "variance_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:variance_1:2022",
+      "model": "historical",
+      "target": "variance_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:variance_1:2022",
+      "model": "rolling21",
+      "target": "variance_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:variance_1:2022",
+      "model": "ewma94",
+      "target": "variance_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:variance_1:2022",
+      "model": "vix_calibrated",
+      "target": "variance_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:variance_1:2022",
+      "model": "H1",
+      "target": "variance_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:variance_1:2022",
+      "model": "H2",
+      "target": "variance_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:variance_1:2023",
+      "model": "historical",
+      "target": "variance_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:variance_1:2023",
+      "model": "rolling21",
+      "target": "variance_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:variance_1:2023",
+      "model": "ewma94",
+      "target": "variance_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:variance_1:2023",
+      "model": "vix_calibrated",
+      "target": "variance_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:variance_1:2023",
+      "model": "H1",
+      "target": "variance_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:variance_1:2023",
+      "model": "H2",
+      "target": "variance_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:variance_5:2021",
+      "model": "historical",
+      "target": "variance_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:variance_5:2021",
+      "model": "rolling21",
+      "target": "variance_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:variance_5:2021",
+      "model": "ewma94",
+      "target": "variance_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:variance_5:2021",
+      "model": "vix_calibrated",
+      "target": "variance_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:variance_5:2021",
+      "model": "H1",
+      "target": "variance_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:variance_5:2021",
+      "model": "H2",
+      "target": "variance_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:variance_5:2022",
+      "model": "historical",
+      "target": "variance_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:variance_5:2022",
+      "model": "rolling21",
+      "target": "variance_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:variance_5:2022",
+      "model": "ewma94",
+      "target": "variance_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:variance_5:2022",
+      "model": "vix_calibrated",
+      "target": "variance_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:variance_5:2022",
+      "model": "H1",
+      "target": "variance_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:variance_5:2022",
+      "model": "H2",
+      "target": "variance_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:variance_5:2023",
+      "model": "historical",
+      "target": "variance_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:variance_5:2023",
+      "model": "rolling21",
+      "target": "variance_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:variance_5:2023",
+      "model": "ewma94",
+      "target": "variance_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:variance_5:2023",
+      "model": "vix_calibrated",
+      "target": "variance_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:variance_5:2023",
+      "model": "H1",
+      "target": "variance_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:variance_5:2023",
+      "model": "H2",
+      "target": "variance_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:event_1:2021",
+      "model": "historical",
+      "target": "event_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:event_1:2021",
+      "model": "rolling21",
+      "target": "event_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:event_1:2021",
+      "model": "ewma94",
+      "target": "event_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:event_1:2021",
+      "model": "vix_calibrated",
+      "target": "event_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:event_1:2021",
+      "model": "event_logistic",
+      "target": "event_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:event_1:2021",
+      "model": "H1",
+      "target": "event_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:event_1:2021",
+      "model": "H2",
+      "target": "event_1",
+      "fold": 2021,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:event_1:2022",
+      "model": "historical",
+      "target": "event_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:event_1:2022",
+      "model": "rolling21",
+      "target": "event_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:event_1:2022",
+      "model": "ewma94",
+      "target": "event_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:event_1:2022",
+      "model": "vix_calibrated",
+      "target": "event_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:event_1:2022",
+      "model": "event_logistic",
+      "target": "event_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:event_1:2022",
+      "model": "H1",
+      "target": "event_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:event_1:2022",
+      "model": "H2",
+      "target": "event_1",
+      "fold": 2022,
+      "n": 247,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:event_1:2023",
+      "model": "historical",
+      "target": "event_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:event_1:2023",
+      "model": "rolling21",
+      "target": "event_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:event_1:2023",
+      "model": "ewma94",
+      "target": "event_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:event_1:2023",
+      "model": "vix_calibrated",
+      "target": "event_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:event_1:2023",
+      "model": "event_logistic",
+      "target": "event_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:event_1:2023",
+      "model": "H1",
+      "target": "event_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:event_1:2023",
+      "model": "H2",
+      "target": "event_1",
+      "fold": 2023,
+      "n": 244,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:event_5:2021",
+      "model": "historical",
+      "target": "event_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:event_5:2021",
+      "model": "rolling21",
+      "target": "event_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:event_5:2021",
+      "model": "ewma94",
+      "target": "event_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:event_5:2021",
+      "model": "vix_calibrated",
+      "target": "event_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:event_5:2021",
+      "model": "event_logistic",
+      "target": "event_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:event_5:2021",
+      "model": "H1",
+      "target": "event_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:event_5:2021",
+      "model": "H2",
+      "target": "event_5",
+      "fold": 2021,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:event_5:2022",
+      "model": "historical",
+      "target": "event_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:event_5:2022",
+      "model": "rolling21",
+      "target": "event_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:event_5:2022",
+      "model": "ewma94",
+      "target": "event_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:event_5:2022",
+      "model": "vix_calibrated",
+      "target": "event_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:event_5:2022",
+      "model": "event_logistic",
+      "target": "event_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:event_5:2022",
+      "model": "H1",
+      "target": "event_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:event_5:2022",
+      "model": "H2",
+      "target": "event_5",
+      "fold": 2022,
+      "n": 243,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "historical:event_5:2023",
+      "model": "historical",
+      "target": "event_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "rolling21:event_5:2023",
+      "model": "rolling21",
+      "target": "event_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "ewma94:event_5:2023",
+      "model": "ewma94",
+      "target": "event_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "vix_calibrated:event_5:2023",
+      "model": "vix_calibrated",
+      "target": "event_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "event_logistic:event_5:2023",
+      "model": "event_logistic",
+      "target": "event_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H1:event_5:2023",
+      "model": "H1",
+      "target": "event_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    },
+    {
+      "trial_id": "H2:event_5:2023",
+      "model": "H2",
+      "target": "event_5",
+      "fold": 2023,
+      "n": 240,
+      "status": "COMPLETED"
+    }
+  ],
+  "selection_or_posthoc_variants": "NONE",
+  "model_fold_trial_count": 21,
+  "target_fold_evaluation_count": 78,
+  "paired_test_count": 36
+}

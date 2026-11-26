@@ -1,0 +1,30 @@
+{
+  "added_source_files": [
+    "research/rama_live_hmm_qualification/v1/core.py",
+    "research/rama_live_hmm_qualification/v1/audit.py",
+    "research/rama_live_hmm_qualification/v1/test_hmm.py",
+    "research/rama_live_hmm_qualification/v1/test_api.py",
+    "research/rama_live_hmm_qualification/v1/serve_validation.py",
+    "research/rama_live_hmm_qualification/v1/verify_browser.py",
+    "research/rama_live_hmm_qualification/v1/preserve.py",
+    "research/rama_live_hmm_qualification/v1/finalize.py",
+    "paper_trading/live_hmm_api.py",
+    "paper_trading/frontend/src/current-hmm.js"
+  ],
+  "existing_files_modified": [],
+  "added_source_sha256": {
+    "research/rama_live_hmm_qualification/v1/core.py": "849c9f551fdb3737fc6c832e5e8e432da1979821daa336b7be2a591f6d7ae6eb",
+    "research/rama_live_hmm_qualification/v1/audit.py": "940aa7b06b995e4336212d38ea7e5aae036d9d53d655dd856597d89c03a4be7f",
+    "research/rama_live_hmm_qualification/v1/test_hmm.py": "187341fc6c1fb12ffc535d8ed58e3fa58f5bae090903ca37c47f1c07e0b2fe9f",
+    "research/rama_live_hmm_qualification/v1/test_api.py": "1834ae0a37edd4f00bad5279ce4f83ac126ea2b89d29d8d9cd71e232eb3d678f",
+    "research/rama_live_hmm_qualification/v1/serve_validation.py": "9fe932cd1f50aec588512be2cf0da1d64c09fbfc04a07eb5e00c82a4bc655524",
+    "research/rama_live_hmm_qualification/v1/verify_browser.py": "f618fb79aeb047f67390330e8bc06e40a57dd6258c6f35991c5a3b15ed03b456",
+    "research/rama_live_hmm_qualification/v1/preserve.py": "d012a821582c69c474ae2c519cdae2c2962c0da53659c857ffae69f6ec7716d7",
+    "research/rama_live_hmm_qualification/v1/finalize.py": "f2bf824ac1d61cd315f0eb1f10f10f8429d988d2def396823b48e9649f9a1a2a",
+    "paper_trading/live_hmm_api.py": "c17d3f678733b35d1db6bf32e375210d91e4f1138d85003263998e46acdd642e",
+    "paper_trading/frontend/src/current-hmm.js": "93ede74a0336d0e5e6fb8c6a896b1303d485cae895ad478788251f6f26bf0a75"
+  },
+  "output_namespace": "outputs/rama_live_hmm_qualification/v1",
+  "preserved_S2_weights_and_receipt": true,
+  "preserved_existing_dashboard_bundles": true
+}

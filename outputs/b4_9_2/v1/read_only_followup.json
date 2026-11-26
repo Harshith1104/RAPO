@@ -1,0 +1,40 @@
+{
+  "schema_version": "B492_READ_ONLY_FOLLOWUP_V1",
+  "recorded_at": "2026-10-25T16:27:10.121611+00:00",
+  "method": "Original source AST functions only, existing calendar and genuine event list; no imports of repository modules, no scoring, no events generated",
+  "calendar_only_function_results": {
+    "2026-11-02": {
+      "accepted_by_actual_calendar_only_function": true,
+      "anchor": "2026-10-30",
+      "first": "2026-11-02",
+      "horizon_count": 20,
+      "endpoint": "2026-11-30"
+    },
+    "2026-12-01": {
+      "accepted_by_actual_calendar_only_function": true,
+      "anchor": "2026-11-30",
+      "first": "2026-12-01",
+      "horizon_count": 20,
+      "endpoint": "2026-12-29"
+    }
+  },
+  "not_monthly_rejections": {
+    "2026-10-26": "NOT_MONTHLY_DECISION_NO_CATCH_UP",
+    "2026-11-03": "NOT_MONTHLY_DECISION_NO_CATCH_UP"
+  },
+  "current_genuine_evaluation": {
+    "namespace": "REAL_OBSERVATION",
+    "genuine_predictions": 0,
+    "mean_ridge_ic": null,
+    "mean_momentum_ic": null,
+    "mean_delta_ic": null,
+    "formal_inference": null,
+    "primary_decision": "INSUFFICIENT_EVIDENCE",
+    "trading": false,
+    "pnl": null,
+    "status": "NO_GENUINE_PREDICTIONS",
+    "dates": [],
+    "matched_months": 0
+  },
+  "empty_evaluation_has_scheduled_slot_count": false
+}

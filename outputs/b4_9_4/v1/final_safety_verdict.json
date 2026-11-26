@@ -1,0 +1,30 @@
+{
+  "schema_version": "B494_SAFETY_ACCEPTANCE_V1",
+  "verdict": "FAIL",
+  "reason": "Two HIGH and two MEDIUM residual issues independently reproduced",
+  "closure": {
+    "B492-F01": "PARTIALLY CLOSED",
+    "B492-F02": "OPEN",
+    "B492-F03": "CLOSED",
+    "B492-F04": "PARTIALLY CLOSED",
+    "B492-F05": "CLOSED",
+    "B492-F06": "PARTIALLY CLOSED",
+    "B492-F07": "CLOSED"
+  },
+  "protocol_approval": "NOT_GRANTED",
+  "revision4": "UNAPPROVED_UNCHANGED",
+  "revision5": "INACTIVE_UNREGISTERED_CANDIDATE_UNCHANGED",
+  "recorder": "OFF",
+  "paused": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "trading": "DISABLED_NO_AUDIT_ORDER_PATH",
+  "November2_operation": "BLOCKED",
+  "repairs_performed": false,
+  "independent_adversarial_counts": {
+    "passed": 22,
+    "failed": 5,
+    "expected_failures": 0,
+    "ordinary_skips": 0
+  }
+}

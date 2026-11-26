@@ -1,0 +1,41 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______________ test_registry_input_hashes_and_namespace_isolation ______________
+
+tmp_path = PosixPath('/tmp/rama_acceptance_harness_original/test_registry_input_hashes_and0')
+
+    def test_registry_input_hashes_and_namespace_isolation(tmp_path):
+        spec=validate_spec();registry=read(OUT/'experiment_registry.json');freeze=read(OUT/'protocol_freeze_receipt.json')
+        assert canonical(spec)==freeze['protocol_hash'] and all(q['fit_count']==0 for q in registry['entries'])
+        with pytest.raises(PermissionError):write_json(tmp_path/'not_ax1.json',dict(approval=True))
+>       with pytest.raises(FileExistsError):write_json(OUT/'research_protocol.json',spec)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_rama_x_ax1.py:267: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/rama_x_ax1/integrity.py:22: in write_json
+    with path.open('x') as f:json.dump(value,f,indent=2,allow_nan=False);f.write('\n')
+         ^^^^^^^^^^^^^^
+/usr/lib/python3.14/pathlib/__init__.py:771: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+event = 'open'
+args = ('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_ax1/v1/research_protocol.json', 'x', 524481)
+
+    def hook(event,args):
+        if event=='open':
+            path,mode,flags=args
+            if isinstance(path,(str,bytes,os.PathLike)):
+                name=Path(os.fsdecode(path)).name
+                if name.startswith('.env') and Path(os.fsdecode(path)).absolute().is_relative_to(ROOT):raise PermissionError('MISSION_FORBIDS_SECRET_READ')
+            write=bool(flags&(os.O_WRONLY|os.O_RDWR|os.O_CREAT|os.O_TRUNC|os.O_APPEND))
+>           if write and forbidden(path):raise PermissionError('MISSION_FORBIDS_PROTECTED_WRITE:'+str(path))
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           PermissionError: MISSION_FORBIDS_PROTECTED_WRITE:/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_ax1/v1/research_protocol.json
+
+outputs/rama_dual_mission/v1/safe_suite.py:72: PermissionError
+=========================== short test summary info ============================
+FAILED tests/test_rama_x_ax1.py::test_registry_input_hashes_and_namespace_isolation
+1 failed, 53 deselected in 4.07s

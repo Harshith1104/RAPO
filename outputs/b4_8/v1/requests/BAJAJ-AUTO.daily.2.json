@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE917I01010/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:04:56.532515+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BAJAJ-AUTO",
+  "instrument_key": "NSE_EQ|INE917I01010",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/ba924540e93cf84efb17e5cbe4c28a80f9cb8623ba295f6d371787f3a8565bc4.json",
+  "sha256": "ba924540e93cf84efb17e5cbe4c28a80f9cb8623ba295f6d371787f3a8565bc4",
+  "started_at": "2026-10-24T08:04:56.408992+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

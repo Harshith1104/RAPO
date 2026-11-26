@@ -1,0 +1,445 @@
+{
+  "status": "PASS_LOCAL_SYNTHETIC",
+  "checks": [
+    {
+      "check": "stock_search_page_chart_watchlist"
+    },
+    {
+      "check": "genuine_server_synthetic_updates",
+      "observed_prices": [
+        "\u20b92,801.29",
+        "\u20b92,801.27",
+        "\u20b92,801.22"
+      ]
+    },
+    {
+      "check": "price_change_requires_explicit_requote"
+    },
+    {
+      "check": "desktop_buy5_browser",
+      "order": {
+        "id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "epoch": 1,
+        "idempotency_key": "56187439-2a15-4f6b-bfbe-2e7478a53892",
+        "fingerprint": "7122c55a00633067d987186b63ce9dbacf7375d7bfc5a3b2e6468c49b524e421",
+        "symbol": "RELIANCE",
+        "side": "BUY",
+        "quantity": 5,
+        "quote_id": "04799dba-0e3c-4249-8c49-132ab2f8bc33",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280656,
+        "fee_paise": 1404,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-22T14:06:20.051184+00:00",
+        "filled_at": "2026-10-22T14:06:20.051184+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      "cash": 98595316
+    },
+    {
+      "check": "desktop_sell2_browser",
+      "order": {
+        "id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "epoch": 1,
+        "idempotency_key": "8e23d890-c0aa-42a5-9623-c8466277612a",
+        "fingerprint": "eb44de9f52d0b772b31d8a683ec5d2e6d0e27cc6de7d7e1f2522638b197d1bb6",
+        "symbol": "RELIANCE",
+        "side": "SELL",
+        "quantity": 2,
+        "quote_id": "04799dba-0e3c-4249-8c49-132ab2f8bc33",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280656,
+        "fee_paise": 562,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-22T14:06:20.643874+00:00",
+        "filled_at": "2026-10-22T14:06:20.643874+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      "cash": 99156066,
+      "remaining": 3
+    },
+    {
+      "check": "hmm_mvo_historical_preview_never_orders"
+    },
+    {
+      "check": "actual_backend_restart_persistence_and_stream_reconnect"
+    },
+    {
+      "check": "mobile_browser_buy1_sell1_no_net_quantity_change"
+    },
+    {
+      "check": "historical_candles_timeframe_and_stock_quant_tabs"
+    },
+    {
+      "check": "authorized_mode_unconfigured_no_synthetic_price_or_balance_fallback"
+    }
+  ],
+  "account": {
+    "initialized": true,
+    "epoch": 1,
+    "initial_paise": 100000000,
+    "cash_paise": 99155504,
+    "reserved_paise": 0,
+    "available_paise": 99155504,
+    "fee_bps": 10,
+    "positions": [
+      {
+        "symbol": "RELIANCE",
+        "quantity": 3,
+        "cost_paise": 841800,
+        "mark_paise": 280431,
+        "market_value_paise": 841293,
+        "unrealized_paise": -507,
+        "mark_status": "FRESH_SYNTHETIC"
+      }
+    ],
+    "valuation_paise": 99996797,
+    "realized_net_fees_paise": -2696,
+    "unrealized_paise": -507,
+    "total_pnl_paise": -3203,
+    "label": "SYNTHETIC_DEMONSTRATION_PNL_NOT_STRATEGY_PERFORMANCE",
+    "revision": 16
+  },
+  "ledger": {
+    "orders": [
+      {
+        "id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "epoch": 1,
+        "idempotency_key": "8d277bfc-9459-49d6-a4da-92031af579a1",
+        "fingerprint": "5d3c8df8e4da1782af4ad235b59970a8f32821072405c985c3f3ee0f5e573ce6",
+        "symbol": "RELIANCE",
+        "side": "SELL",
+        "quantity": 1,
+        "quote_id": "0db436fe-9699-4c03-b325-b64d87434282",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280431,
+        "fee_paise": 281,
+        "gross_realized_paise": -168,
+        "created_at": "2026-10-22T14:06:24.297221+00:00",
+        "filled_at": "2026-10-22T14:06:24.297221+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      {
+        "id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "epoch": 1,
+        "idempotency_key": "e146ab61-1bd2-4d17-935f-828eecb9ef1f",
+        "fingerprint": "06f5f8769530df1f6a3402e69a1436fc3ffc7942421531d822cc5624ea6860f9",
+        "symbol": "RELIANCE",
+        "side": "BUY",
+        "quantity": 1,
+        "quote_id": "0db436fe-9699-4c03-b325-b64d87434282",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280431,
+        "fee_paise": 281,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-22T14:06:23.995861+00:00",
+        "filled_at": "2026-10-22T14:06:23.995861+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      {
+        "id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "epoch": 1,
+        "idempotency_key": "8e23d890-c0aa-42a5-9623-c8466277612a",
+        "fingerprint": "eb44de9f52d0b772b31d8a683ec5d2e6d0e27cc6de7d7e1f2522638b197d1bb6",
+        "symbol": "RELIANCE",
+        "side": "SELL",
+        "quantity": 2,
+        "quote_id": "04799dba-0e3c-4249-8c49-132ab2f8bc33",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280656,
+        "fee_paise": 562,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-22T14:06:20.643874+00:00",
+        "filled_at": "2026-10-22T14:06:20.643874+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      {
+        "id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "epoch": 1,
+        "idempotency_key": "56187439-2a15-4f6b-bfbe-2e7478a53892",
+        "fingerprint": "7122c55a00633067d987186b63ce9dbacf7375d7bfc5a3b2e6468c49b524e421",
+        "symbol": "RELIANCE",
+        "side": "BUY",
+        "quantity": 5,
+        "quote_id": "04799dba-0e3c-4249-8c49-132ab2f8bc33",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280656,
+        "fee_paise": 1404,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-22T14:06:20.051184+00:00",
+        "filled_at": "2026-10-22T14:06:20.051184+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      }
+    ],
+    "journal": [
+      {
+        "id": 16,
+        "epoch": 1,
+        "transaction_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "order_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "bucket": "REALIZED_GAIN",
+        "amount_paise": 168,
+        "timestamp": "2026-10-22T14:06:24.297786+00:00"
+      },
+      {
+        "id": 15,
+        "epoch": 1,
+        "transaction_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "order_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "bucket": "FEES",
+        "amount_paise": 281,
+        "timestamp": "2026-10-22T14:06:24.297780+00:00"
+      },
+      {
+        "id": 14,
+        "epoch": 1,
+        "transaction_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "order_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "bucket": "INVENTORY",
+        "amount_paise": -280599,
+        "timestamp": "2026-10-22T14:06:24.297774+00:00"
+      },
+      {
+        "id": 13,
+        "epoch": 1,
+        "transaction_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "order_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "bucket": "CASH",
+        "amount_paise": 280150,
+        "timestamp": "2026-10-22T14:06:24.297749+00:00"
+      },
+      {
+        "id": 12,
+        "epoch": 1,
+        "transaction_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "order_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "bucket": "FEES",
+        "amount_paise": 281,
+        "timestamp": "2026-10-22T14:06:23.996305+00:00"
+      },
+      {
+        "id": 11,
+        "epoch": 1,
+        "transaction_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "order_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "bucket": "INVENTORY",
+        "amount_paise": 280431,
+        "timestamp": "2026-10-22T14:06:23.996301+00:00"
+      },
+      {
+        "id": 10,
+        "epoch": 1,
+        "transaction_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "order_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "bucket": "CASH",
+        "amount_paise": -280712,
+        "timestamp": "2026-10-22T14:06:23.996288+00:00"
+      },
+      {
+        "id": 9,
+        "epoch": 1,
+        "transaction_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "order_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "bucket": "REALIZED_GAIN",
+        "amount_paise": 0,
+        "timestamp": "2026-10-22T14:06:20.644372+00:00"
+      },
+      {
+        "id": 8,
+        "epoch": 1,
+        "transaction_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "order_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "bucket": "FEES",
+        "amount_paise": 562,
+        "timestamp": "2026-10-22T14:06:20.644367+00:00"
+      },
+      {
+        "id": 7,
+        "epoch": 1,
+        "transaction_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "order_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "bucket": "INVENTORY",
+        "amount_paise": -561312,
+        "timestamp": "2026-10-22T14:06:20.644363+00:00"
+      },
+      {
+        "id": 6,
+        "epoch": 1,
+        "transaction_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "order_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "bucket": "CASH",
+        "amount_paise": 560750,
+        "timestamp": "2026-10-22T14:06:20.644347+00:00"
+      },
+      {
+        "id": 5,
+        "epoch": 1,
+        "transaction_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "order_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "bucket": "FEES",
+        "amount_paise": 1404,
+        "timestamp": "2026-10-22T14:06:20.051934+00:00"
+      },
+      {
+        "id": 4,
+        "epoch": 1,
+        "transaction_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "order_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "bucket": "INVENTORY",
+        "amount_paise": 1403280,
+        "timestamp": "2026-10-22T14:06:20.051931+00:00"
+      },
+      {
+        "id": 3,
+        "epoch": 1,
+        "transaction_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "order_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "bucket": "CASH",
+        "amount_paise": -1404684,
+        "timestamp": "2026-10-22T14:06:20.051917+00:00"
+      },
+      {
+        "id": 2,
+        "epoch": 1,
+        "transaction_id": "eb953c8a-80bd-480e-a56f-d4ffedc55542",
+        "order_id": null,
+        "bucket": "CAPITAL",
+        "amount_paise": -100000000,
+        "timestamp": "2026-10-22T14:06:07.424230+00:00"
+      },
+      {
+        "id": 1,
+        "epoch": 1,
+        "transaction_id": "eb953c8a-80bd-480e-a56f-d4ffedc55542",
+        "order_id": null,
+        "bucket": "CASH",
+        "amount_paise": 100000000,
+        "timestamp": "2026-10-22T14:06:07.424218+00:00"
+      }
+    ],
+    "order_events": [
+      {
+        "id": 8,
+        "order_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "event": "FILLED_RESERVATION_RELEASED",
+        "reserved_paise": 0,
+        "timestamp": "2026-10-22T14:06:24.297221+00:00"
+      },
+      {
+        "id": 7,
+        "order_id": "15d0fcb7-12ac-455d-8677-0c1177157712",
+        "event": "RESERVED",
+        "reserved_paise": 0,
+        "timestamp": "2026-10-22T14:06:24.297221+00:00"
+      },
+      {
+        "id": 6,
+        "order_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "event": "FILLED_RESERVATION_RELEASED",
+        "reserved_paise": 0,
+        "timestamp": "2026-10-22T14:06:23.995861+00:00"
+      },
+      {
+        "id": 5,
+        "order_id": "fb96577d-d6f7-43e3-af8c-82d67b33d4f2",
+        "event": "RESERVED",
+        "reserved_paise": 280712,
+        "timestamp": "2026-10-22T14:06:23.995861+00:00"
+      },
+      {
+        "id": 4,
+        "order_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "event": "FILLED_RESERVATION_RELEASED",
+        "reserved_paise": 0,
+        "timestamp": "2026-10-22T14:06:20.643874+00:00"
+      },
+      {
+        "id": 3,
+        "order_id": "3fce6fe8-7253-4630-8d3f-23690c65c914",
+        "event": "RESERVED",
+        "reserved_paise": 0,
+        "timestamp": "2026-10-22T14:06:20.643874+00:00"
+      },
+      {
+        "id": 2,
+        "order_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "event": "FILLED_RESERVATION_RELEASED",
+        "reserved_paise": 0,
+        "timestamp": "2026-10-22T14:06:20.051184+00:00"
+      },
+      {
+        "id": 1,
+        "order_id": "e09bd407-66d7-414f-b85c-4a651fbf6e52",
+        "event": "RESERVED",
+        "reserved_paise": 1404684,
+        "timestamp": "2026-10-22T14:06:20.051184+00:00"
+      }
+    ],
+    "resets": []
+  },
+  "browser": {
+    "sessionId": "8e297098-846c-4e80-ba63-387794eb3e6e",
+    "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "firefox",
+      "browserVersion": "156.0.1",
+      "platformName": "linux",
+      "setWindowRect": true,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+      "moz:buildID": "20260923055157",
+      "moz:headless": true,
+      "moz:platformVersion": "7.2.6-arch2-1",
+      "moz:processID": 23330,
+      "moz:profile": "/tmp/b2-firefox-3p4_839t",
+      "moz:shutdownTimeout": 60000
+    }
+  },
+  "console_errors": [
+    {
+      "type": "event",
+      "method": "log.entryAdded",
+      "params": {
+        "type": "javascript",
+        "level": "error",
+        "source": {
+          "realm": "4cde8143-9d2e-4efb-a6a9-452b780fcdc6",
+          "context": "6be64414-a34d-4a52-9264-b8de341bbbe5",
+          "userContext": "default"
+        },
+        "text": "Firefox can\u2019t establish a connection to the server at ws://127.0.0.1:5174/api/v2/stream.",
+        "timestamp": 1792677982488
+      }
+    }
+  ],
+  "expected_restart_disconnects": [
+    {
+      "type": "event",
+      "method": "log.entryAdded",
+      "params": {
+        "type": "javascript",
+        "level": "error",
+        "source": {
+          "realm": "4cde8143-9d2e-4efb-a6a9-452b780fcdc6",
+          "context": "6be64414-a34d-4a52-9264-b8de341bbbe5",
+          "userContext": "default"
+        },
+        "text": "Firefox can\u2019t establish a connection to the server at ws://127.0.0.1:5174/api/v2/stream.",
+        "timestamp": 1792677982488
+      }
+    }
+  ],
+  "javascript_errors": [],
+  "real_provider_connected": false
+}

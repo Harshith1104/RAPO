@@ -1,0 +1,34 @@
+[
+  {
+    "symbol": "ICICIBANK",
+    "session_slots": 62,
+    "missing_close": 0,
+    "screened_invalid_return_sessions": [],
+    "known_actions": [],
+    "decision": "NO_EXECUTION: known excluded intervals plus unverified completeness/publication/unit conventions; zero invented fills"
+  },
+  {
+    "symbol": "INFY",
+    "session_slots": 62,
+    "missing_close": 0,
+    "screened_invalid_return_sessions": [],
+    "known_actions": [],
+    "decision": "NO_EXECUTION: known excluded intervals plus unverified completeness/publication/unit conventions; zero invented fills"
+  },
+  {
+    "symbol": "TCS",
+    "session_slots": 62,
+    "missing_close": 0,
+    "screened_invalid_return_sessions": [
+      "2023-01-16",
+      "2023-01-17"
+    ],
+    "known_actions": [
+      {
+        "ex_date": "2023-01-16",
+        "type": "dividend"
+      }
+    ],
+    "decision": "NO_EXECUTION: known excluded intervals plus unverified completeness/publication/unit conventions; zero invented fills"
+  }
+]

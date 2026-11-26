@@ -1,0 +1,32 @@
+{
+  "primary_configurations": [
+    "universe",
+    "A_momentum",
+    "reversal",
+    "volmom",
+    "B_ridge",
+    "C_xgb",
+    "signal_weighted",
+    "minimum_variance",
+    "D_plain",
+    "E_cost",
+    "F_hmm2",
+    "G_vol",
+    "F3_sensitivity",
+    "uncertainty_sensitivity"
+  ],
+  "primary_count": 14,
+  "supervised_training_fits": 15,
+  "hmm_fits_attempted": 6,
+  "hmm_fits_accepted": 6,
+  "ranking_dates": 544,
+  "allocation_attempts": 462,
+  "successful_allocations": 438,
+  "risk_paired_dates": 387,
+  "previous_incomplete_attempt": "v1: five supervised training fits, one outer year generated but not scored/published; retained, not hidden",
+  "post_result_trials": 0,
+  "optional_ranker": false,
+  "rf_branch": false,
+  "executed_trades": 0,
+  "pnl": null
+}

@@ -1,0 +1,11 @@
+{
+  "required_S2_covariance_rows": 537,
+  "earliest_required_risk_date": "2024-05-06",
+  "latest_required_risk_date": "2026-10-30",
+  "risk_dates_with_at_least30_currently_admitted_returns": 163,
+  "risk_dates_lacking30": 374,
+  "causal_state_weights_qualified": 0,
+  "full_feature_sequence_required": true,
+  "probabilities": null,
+  "covariance": null
+}

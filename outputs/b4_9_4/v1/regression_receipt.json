@@ -1,0 +1,962 @@
+{
+  "suites": {
+    "independent": {
+      "xml": "adversarial.xml",
+      "counts": {
+        "passed": 22,
+        "failed": 5,
+        "expected_failures": 0,
+        "ordinary_skips": 0
+      },
+      "cases": [
+        {
+          "id": "tests.test_adversarial_b494::test_independent_40_stock_positive_control",
+          "status": "passed",
+          "witness": {
+            "eligible": 40,
+            "metrics": {
+              "ridge": 0.08480300187617261,
+              "momentum": 0.08217636022514073,
+              "delta_ic": 0.00262664165103188,
+              "n": 40
+            }
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[custom_provenance]",
+          "status": "passed",
+          "witness": {
+            "status": "PENDING",
+            "reasons": {
+              "BAJAJFINSV": [
+                "AUDITOR_SOURCE_AUTHENTICATION_REVOKED"
+              ]
+            },
+            "affected": "BAJAJFINSV"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[missing_identity_refs]",
+          "status": "passed",
+          "witness": {
+            "status": "ASSESSMENT_REJECTED",
+            "reasons": null,
+            "affected": "BAJAJFINSV"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[basis_false]",
+          "status": "passed",
+          "witness": {
+            "status": "ASSESSMENT_REJECTED",
+            "reasons": null,
+            "affected": "BAJAJFINSV"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[unknown_structural_action]",
+          "status": "passed",
+          "witness": {
+            "status": "PENDING",
+            "reasons": {
+              "BAJAJFINSV": [
+                "UNRESOLVED_CORPORATE_ACTION"
+              ]
+            },
+            "affected": "BAJAJFINSV"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[mixed_cutoff]",
+          "status": "passed",
+          "witness": {
+            "status": "PENDING",
+            "reasons": {
+              "BAJAJFINSV": [
+                "MIXED_CUTOFF_REVIEW"
+              ]
+            },
+            "affected": "BAJAJFINSV"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F01_final_source_review_cannot_predate_the_source_session",
+          "status": "failed",
+          "witness": {
+            "claimed_review": "2026-10-28",
+            "actual_endpoint": "2026-11-30",
+            "accepted": {
+              "ridge": 0.08480300187617261,
+              "momentum": 0.08217636022514073,
+              "delta_ic": 0.00262664165103188,
+              "n": 40
+            },
+            "status": "MATURED"
+          },
+          "failure_message": "AssertionError: Final daily-close and complete endpoint action review was accepted before the endpoint existed\nassert {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} is None\n +  where {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} = <built-in method get of dict object at 0x7f1aa2e10300>('metrics')\n +    where <built-in method get of dict object at 0x7f1aa2e10300> = {'status': 'MATURED', 'returns': {'ICICIBANK': -0.00294960138899103, 'INFY': 0.005332011145890325, 'ADANIPORTS': 0.01333401613798868, 'APOLLOHOSP': 0.016174065903489243, ...}, 'censored': {}, 'pending': {}, ...}.get"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+          "status": "failed",
+          "witness": {
+            "assessment": {
+              "changed": true,
+              "affected": {
+                "ICICIBANK": [
+                  "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                  "EVENTS_REVISED_OR_UNSUPPORTED"
+                ],
+                "INFY": [
+                  "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                  "RAW_BARS_REVISED_OR_UNSUPPORTED"
+                ]
+              },
+              "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+              "new_fingerprint": "3769088cbdf157765d5ad72af955fb670d5997507a032dbe1d277dbda4df8db1",
+              "consequence": "INVALIDATE_SHARED_INPUT_BASKET",
+              "incomplete": true
+            },
+            "matched_after": 1,
+            "invalidations": [],
+            "raw_bytes_identical": true
+          },
+          "failure_message": "AssertionError: Known mask correction lost when any consumed raw dependency was missing\nassert (1 == 0)"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+          "status": "failed",
+          "witness": {
+            "assessment": {
+              "changed": true,
+              "affected": {
+                "ICICIBANK": [
+                  "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                  "EVENTS_REVISED_OR_UNSUPPORTED",
+                  "RAW_BARS_REVISED_OR_UNSUPPORTED"
+                ]
+              },
+              "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+              "new_fingerprint": "5b03e83bd522b260d5d5a0c20ccfce1b2f1dab5759d70eada242af467fe9e7c8",
+              "consequence": "INVALIDATE_SHARED_INPUT_BASKET",
+              "incomplete": true
+            },
+            "matched_after": 1,
+            "invalidations": [],
+            "raw_bytes_identical": true
+          },
+          "failure_message": "AssertionError: Known mask correction lost when any consumed raw dependency was missing\nassert (1 == 0)"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F02_action_amount_outside_scope_does_not_invalidate_an_unrelated_signal",
+          "status": "passed",
+          "witness": {
+            "assessment": {
+              "changed": false,
+              "affected": {},
+              "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+              "new_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+              "consequence": "NO_RELEVANT_INPUT_CHANGE",
+              "incomplete": false
+            }
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F03_only_deadline_dependency_damage_still_blocks[deadline_barrier_missing]",
+          "status": "passed",
+          "witness": {
+            "rejection": "CALENDAR_MECHANISM_OR_SESSION_CHANGED"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F03_only_deadline_dependency_damage_still_blocks[deadline_month_missing]",
+          "status": "passed",
+          "witness": {
+            "rejection": "CALENDAR_VERSION_OR_MONTH_COVERAGE_CHANGED"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F03_only_deadline_dependency_damage_still_blocks[closure_day_added]",
+          "status": "passed",
+          "witness": {
+            "rejection": "CALENDAR_SESSION_SET_CHANGED"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F03_independent_session_index_and_actual_December_counterexample",
+          "status": "passed",
+          "witness": {
+            "December_endpoint": "2026-12-29",
+            "remaining_after_endpoint": 2
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+          "status": "failed",
+          "witness": {
+            "kinds": [],
+            "predictions": 0
+          },
+          "failure_message": "AssertionError: Authorized attempted slot vanished on append-time source rejection\nassert False\n +  where False = any(<generator object test_F04_source_rejection_just_before_commit_must_leave_durable_reason.<locals>.<genexpr> at 0x7f1aa1ec9ff0>)"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F04_failure_after_abstention_commit_recovers_single_receipt",
+          "status": "passed",
+          "witness": {
+            "receipt_count": 1,
+            "receipt_hash": "39a3bf279048ff62ef792ddf100ff725e409817b66f8195708f1ab481089d93a"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[179]",
+          "status": "passed",
+          "witness": {
+            "actual": {
+              "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+              "scheduled_slots": 179,
+              "current_slot_number": 179,
+              "attempted_slots": 1,
+              "abstained_slots": 1,
+              "missed_slots": 177,
+              "eligible_decisions": 0,
+              "elapsed_closed_slots": 178,
+              "collection_cap_closed": false,
+              "consecutive_monthly_abstentions": 0,
+              "review_required": false
+            },
+            "expected_months": 179
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[180]",
+          "status": "passed",
+          "witness": {
+            "actual": {
+              "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+              "scheduled_slots": 180,
+              "current_slot_number": 180,
+              "attempted_slots": 1,
+              "abstained_slots": 1,
+              "missed_slots": 178,
+              "eligible_decisions": 0,
+              "elapsed_closed_slots": 179,
+              "collection_cap_closed": false,
+              "consecutive_monthly_abstentions": 0,
+              "review_required": false
+            },
+            "expected_months": 180
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[181]",
+          "status": "passed",
+          "witness": {
+            "actual": {
+              "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+              "scheduled_slots": 180,
+              "current_slot_number": 181,
+              "attempted_slots": 1,
+              "abstained_slots": 1,
+              "missed_slots": 179,
+              "eligible_decisions": 0,
+              "elapsed_closed_slots": 180,
+              "collection_cap_closed": true,
+              "consecutive_monthly_abstentions": 0,
+              "review_required": false
+            },
+            "expected_months": 180
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F05_slot180_opening_is_inclusive_and_not_reopened",
+          "status": "passed",
+          "witness": {
+            "before": {
+              "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+              "scheduled_slots": 180,
+              "current_slot_number": 180,
+              "attempted_slots": 0,
+              "abstained_slots": 0,
+              "missed_slots": 179,
+              "eligible_decisions": 0,
+              "elapsed_closed_slots": 179,
+              "collection_cap_closed": false,
+              "consecutive_monthly_abstentions": 0,
+              "review_required": false
+            },
+            "after": {
+              "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+              "scheduled_slots": 180,
+              "current_slot_number": 180,
+              "attempted_slots": 0,
+              "abstained_slots": 0,
+              "missed_slots": 180,
+              "eligible_decisions": 0,
+              "elapsed_closed_slots": 180,
+              "collection_cap_closed": true,
+              "consecutive_monthly_abstentions": 0,
+              "review_required": false
+            }
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome",
+          "status": "failed",
+          "witness": {
+            "event_kinds": [
+              "B493_START",
+              "B491_PREDICTION",
+              "B493_INVALIDATION",
+              "B493_CHECKPOINT"
+            ],
+            "cap_closed": true,
+            "terminal": null
+          },
+          "failure_message": "AssertionError: Invalidated/no-outcome prediction prevents terminal freeze indefinitely at180cap\nassert None is not None\n +  where None = terminal_event([{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}])\n +    where [{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}] = _own()\n +      where _own = <research.safety_b493.adapter.SafetyRecorder object at 0x7f1aa2270290>._own"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F06_empty_terminal_primary_rejects_later_prediction_atomically",
+          "status": "passed",
+          "witness": {
+            "result": {
+              "status": "ABSTAIN",
+              "reason": "TERMINAL_PRIMARY_FROZEN",
+              "recorded": false
+            },
+            "terminal_hash": "f996b543f688af0e930b25d157d13e4419889d241262644585d92dedc701d2d8"
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/prospective_b45/data.py]",
+          "status": "passed",
+          "witness": {
+            "changed_copy": "research/prospective_b45/data.py",
+            "rejected": "RUNTIME_DEPENDENCY_HASH_CHANGED",
+            "original_unchanged": true
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/nse_data_recovery/controls.py]",
+          "status": "passed",
+          "witness": {
+            "changed_copy": "research/nse_data_recovery/controls.py",
+            "rejected": "RUNTIME_DEPENDENCY_HASH_CHANGED",
+            "original_unchanged": true
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/rama_rank/core.py]",
+          "status": "passed",
+          "witness": {
+            "changed_copy": "research/rama_rank/core.py",
+            "rejected": "RUNTIME_DEPENDENCY_HASH_CHANGED",
+            "original_unchanged": true
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F07_missing_pin_and_timestamp_only_changes_are_distinguished",
+          "status": "passed",
+          "witness": {
+            "omitted_pin_rejected": true,
+            "mtime_only_change_accepted": true
+          },
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_OFF_guard_never_reaches_any_writer",
+          "status": "passed",
+          "witness": {
+            "writer_reached": false,
+            "real_ledger_referenced": false
+          },
+          "failure_message": null
+        }
+      ]
+    },
+    "repeat": {
+      "xml": "counterexample_repeat.xml",
+      "counts": {
+        "passed": 0,
+        "failed": 5,
+        "expected_failures": 0,
+        "ordinary_skips": 0
+      },
+      "cases": [
+        {
+          "id": "tests.test_adversarial_b494::test_F01_final_source_review_cannot_predate_the_source_session",
+          "status": "failed",
+          "witness": {
+            "claimed_review": "2026-10-28",
+            "actual_endpoint": "2026-11-30",
+            "accepted": {
+              "ridge": 0.08480300187617261,
+              "momentum": 0.08217636022514073,
+              "delta_ic": 0.00262664165103188,
+              "n": 40
+            },
+            "status": "MATURED"
+          },
+          "failure_message": "AssertionError: Final daily-close and complete endpoint action review was accepted before the endpoint existed\nassert {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} is None\n +  where {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} = <built-in method get of dict object at 0x7f9cbc41c740>('metrics')\n +    where <built-in method get of dict object at 0x7f9cbc41c740> = {'status': 'MATURED', 'returns': {'ICICIBANK': -0.00294960138899103, 'INFY': 0.005332011145890325, 'ADANIPORTS': 0.01333401613798868, 'APOLLOHOSP': 0.016174065903489243, ...}, 'censored': {}, 'pending': {}, ...}.get"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+          "status": "failed",
+          "witness": {
+            "assessment": {
+              "changed": true,
+              "affected": {
+                "ICICIBANK": [
+                  "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                  "EVENTS_REVISED_OR_UNSUPPORTED"
+                ],
+                "INFY": [
+                  "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                  "RAW_BARS_REVISED_OR_UNSUPPORTED"
+                ]
+              },
+              "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+              "new_fingerprint": "3769088cbdf157765d5ad72af955fb670d5997507a032dbe1d277dbda4df8db1",
+              "consequence": "INVALIDATE_SHARED_INPUT_BASKET",
+              "incomplete": true
+            },
+            "matched_after": 1,
+            "invalidations": [],
+            "raw_bytes_identical": true
+          },
+          "failure_message": "AssertionError: Known mask correction lost when any consumed raw dependency was missing\nassert (1 == 0)"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+          "status": "failed",
+          "witness": {
+            "assessment": {
+              "changed": true,
+              "affected": {
+                "ICICIBANK": [
+                  "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                  "EVENTS_REVISED_OR_UNSUPPORTED",
+                  "RAW_BARS_REVISED_OR_UNSUPPORTED"
+                ]
+              },
+              "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+              "new_fingerprint": "5b03e83bd522b260d5d5a0c20ccfce1b2f1dab5759d70eada242af467fe9e7c8",
+              "consequence": "INVALIDATE_SHARED_INPUT_BASKET",
+              "incomplete": true
+            },
+            "matched_after": 1,
+            "invalidations": [],
+            "raw_bytes_identical": true
+          },
+          "failure_message": "AssertionError: Known mask correction lost when any consumed raw dependency was missing\nassert (1 == 0)"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+          "status": "failed",
+          "witness": {
+            "kinds": [],
+            "predictions": 0
+          },
+          "failure_message": "AssertionError: Authorized attempted slot vanished on append-time source rejection\nassert False\n +  where False = any(<generator object test_F04_source_rejection_just_before_commit_must_leave_durable_reason.<locals>.<genexpr> at 0x7f9cbcc69630>)"
+        },
+        {
+          "id": "tests.test_adversarial_b494::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome",
+          "status": "failed",
+          "witness": {
+            "event_kinds": [
+              "B493_START",
+              "B491_PREDICTION",
+              "B493_INVALIDATION",
+              "B493_CHECKPOINT"
+            ],
+            "cap_closed": true,
+            "terminal": null
+          },
+          "failure_message": "AssertionError: Invalidated/no-outcome prediction prevents terminal freeze indefinitely at180cap\nassert None is not None\n +  where None = terminal_event([{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}])\n +    where [{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}] = _own()\n +      where _own = <research.safety_b493.adapter.SafetyRecorder object at 0x7f9d1135cb90>._own"
+        }
+      ]
+    },
+    "author": {
+      "xml": "author_regression.xml",
+      "counts": {
+        "passed": 59,
+        "failed": 0,
+        "expected_failures": 7,
+        "ordinary_skips": 0
+      },
+      "cases": [
+        {
+          "id": "tests.test_safety_b493::test_positive_dynamic_record_mature_and_replay",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[provenance]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[cutoff]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[identity_ref]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[basis_ref]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[action_ref]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[identity_support]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[basis_support]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[action_support]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[wrong_key]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_all_rejections_propagate_without_accepted_labels[combo]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_one_rejected_stock_pending_then_censored_with_reasons",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F01_global_missing_source_has_durable_rejection",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[dividend]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[buyback]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[identity]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[basis]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[unit]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[scoped_revision]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[combo]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_security]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[future_effective]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[coverage_extension]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_interval]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F02_matured_evaluation_invalidated_by_new_review_without_overwrite",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[december]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[truncate]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[month_unreviewed]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[special_removed]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F03_missing_or_changed_authority_blocks_horizon[holiday_added]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F03_supported_deadline_and_loss_at_maturity",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F04_abstain_durable_dedup_restart_and_no_fake_signal",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F04_three_month_receipts_trigger_review_not_retuning",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_empty_experiment_cap_independent_of_predictions[2044-09-01-179-False]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_empty_experiment_cap_independent_of_predictions[2044-10-01-180-False]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_empty_experiment_cap_independent_of_predictions[2044-11-01-180-True]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_inclusive_month180_boundary[0-True]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_inclusive_month180_boundary[178-True]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_inclusive_month180_boundary[179-True]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_inclusive_month180_boundary[180-False]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_inclusive_month180_boundary[181-False]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_inclusive_month180_boundary[-1-False]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F05_attempts_missed_abstained_and_eligible_are_distinct",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F06_terminal_sample_immutable_despite_later_correction_or_source_loss",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F06_historical_threshold_latches_after_crash_before_marker",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F06_atomic_terminal_rollback_and_retry",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F06_cap_without_predictions_freezes_durably",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/prospective_b45/data.py]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/protocol_b49/registry.py]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/nse_data_recovery/controls.py]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/safety_b493/adapter.py]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[outputs/b4_6/v2/official/CMTR71775.json]",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F07_no_hash_gaps_cycles_or_runtime_evidence_in_code_closure",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_default_off_wrong_binding_and_runtime_namespace_refuse",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_atomic_crash_duplicate_and_concurrent_restart_receipts",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_conflicting_historical_subinterval_support_cannot_enter_prediction",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_review_ack_must_follow_actual_abstention_receipts",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F06_no_formal_primary_until_terminal_marker_is_durable",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493::test_F04_abstention_crash_rolls_back_and_retry_is_durable",
+          "status": "passed",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F01_legacy_rejected_outcome_must_not_score",
+          "status": "expected_failures",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F02_legacy_historical_action_correction_must_invalidate",
+          "status": "expected_failures",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F03_legacy_requires_deadline",
+          "status": "expected_failures",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F04_legacy_abstention_must_be_durable",
+          "status": "expected_failures",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F05_legacy_empty_cap_count",
+          "status": "expected_failures",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F06_legacy_terminal_must_survive_source_loss",
+          "status": "expected_failures",
+          "witness": null,
+          "failure_message": null
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F07_legacy_dependency_closure",
+          "status": "expected_failures",
+          "witness": null,
+          "failure_message": null
+        }
+      ]
+    },
+    "legacy_markers_disabled": {
+      "xml": "legacy_unmarked.xml",
+      "counts": {
+        "passed": 0,
+        "failed": 7,
+        "expected_failures": 0,
+        "ordinary_skips": 0
+      },
+      "cases": [
+        {
+          "id": "tests.test_safety_b493_legacy::test_F01_legacy_rejected_outcome_must_not_score",
+          "status": "failed",
+          "witness": null,
+          "failure_message": "AssertionError: assert {'ridge': -0.1731283422459893, 'momentum': -0.8509358288770055, 'delta_ic': 0.6778074866310162, 'n': 33} is None"
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F02_legacy_historical_action_correction_must_invalidate",
+          "status": "failed",
+          "witness": null,
+          "failure_message": "assert False"
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F03_legacy_requires_deadline",
+          "status": "failed",
+          "witness": null,
+          "failure_message": "AssertionError: assert (244 + 5) < 247\n +  where 244 = <built-in method index of list object at 0x7f9ccdd16a40>('2026-12-29')\n +    where <built-in method index of list object at 0x7f9ccdd16a40> = ['2026-01-01', '2026-01-02', '2026-01-05', '2026-01-06', '2026-01-07', '2026-01-08', ...].index\n +  and   247 = len(['2026-01-01', '2026-01-02', '2026-01-05', '2026-01-06', '2026-01-07', '2026-01-08', ...])"
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F04_legacy_abstention_must_be_durable",
+          "status": "failed",
+          "witness": null,
+          "failure_message": "assert False\n +  where False = any(<generator object test_F04_legacy_abstention_must_be_durable.<locals>.<genexpr> at 0x7f9cceda9a80>)"
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F05_legacy_empty_cap_count",
+          "status": "failed",
+          "witness": null,
+          "failure_message": "KeyError: 'scheduled_month_slots'"
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F06_legacy_terminal_must_survive_source_loss",
+          "status": "failed",
+          "witness": null,
+          "failure_message": "assert 0 == 126"
+        },
+        {
+          "id": "tests.test_safety_b493_legacy::test_F07_legacy_dependency_closure",
+          "status": "failed",
+          "witness": null,
+          "failure_message": "AssertionError: assert '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py' in {'/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/calendar.py': '9a686e7030f9f18404ccd5947fb...BTP_Eval_NEW/research/monthly_b491/commit.py': '20cc098c79c5e30414ebdd88a8932b3c230fe1b4641523c7113c8cf936e2a22a', ...}\n +  where '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py' = str(PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py'))\n +    where PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py') = resolve()\n +      where resolve = PosixPath('research/prospective_b45/data.py').resolve\n +        where PosixPath('research/prospective_b45/data.py') = Path('research/prospective_b45/data.py')"
+        }
+      ]
+    }
+  },
+  "new_failures_are_unmarked": true,
+  "implementation_fixes_performed": false,
+  "prior_full_suite": "Historical only:1070passed/5failed/7xfail;not rerun by B494",
+  "fresh_full_python_frontend_cpp_browser": "NOT_RUN_NO_IMPLEMENTATION_UI_API_CHANGE;bounded safe audit suites only"
+}

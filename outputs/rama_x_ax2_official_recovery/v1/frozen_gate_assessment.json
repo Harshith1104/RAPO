@@ -1,0 +1,119 @@
+{
+  "frozen_functions": [
+    "research/rama_x_ax2/core.py:qualified_observation",
+    "research/rama_x_ax2/core.py:preserve_positive_corrections",
+    "research/rama_x_ax1/qualification.py:require_inputs"
+  ],
+  "evidence": {
+    "scope": "AX1_PIT_EXPLORATORY",
+    "source_hashes_verified": true,
+    "price_basis_supported": false,
+    "identity_scope_supported": false,
+    "actions_complete": false,
+    "action_publication_supported": false,
+    "bar_availability_supported": false,
+    "calendar_completion_supported": false,
+    "volume_units_supported": false,
+    "volume_availability_supported": false
+  },
+  "require_inputs_rejection": "AX1_INPUT_QUALIFICATION_BLOCKED:price_basis_supported,identity_scope_supported,actions_complete,action_publication_supported,bar_availability_supported,calendar_completion_supported,volume_units_supported,volume_availability_supported",
+  "source_content": {
+    "passed": true,
+    "positions": 27728,
+    "missing": 0
+  },
+  "source_origin": {
+    "independent_transport_verified": false,
+    "staged_user_assertion": true
+  },
+  "historical_publication": {
+    "passed": false,
+    "qualified_positions": 0,
+    "missing": "Direct historical observation OR documented conservative availability bound tied to contemporaneous report version/revision policy"
+  },
+  "correction_completeness": {
+    "passed": false,
+    "existing_positive_action_rows": 150,
+    "new_dated_split_facts": 5,
+    "positive_facts": {
+      "state": "KNOWN_CORRECTION",
+      "confirmed": [
+        {
+          "type": "split",
+          "effective_date": "2017-01-04",
+          "symbol": "JSWSTEEL",
+          "source_url": "https://www.msei.in/SX-Content/Circulars/2017/January/Circular-4824.pdf",
+          "shares_per_old": 10
+        },
+        {
+          "type": "split",
+          "effective_date": "2018-11-29",
+          "symbol": "BRITANNIA",
+          "source_url": "https://nsearchives.nseindia.com/content/circulars/CMPT39438.pdf",
+          "shares_per_old": 2
+        },
+        {
+          "type": "split",
+          "effective_date": "2019-09-19",
+          "symbol": "HDFCBANK",
+          "source_url": "https://nsearchives.nseindia.com/content/circulars/CMPT42091.pdf",
+          "shares_per_old": 2
+        },
+        {
+          "type": "split",
+          "effective_date": "2020-08-24",
+          "symbol": "EICHERMOT",
+          "source_url": "https://archives.nseindia.com/content/circulars/CMPT45406.pdf",
+          "shares_per_old": 10
+        },
+        {
+          "type": "split",
+          "effective_date": "2022-07-28",
+          "symbol": "TATASTEEL",
+          "source_url": "https://archives.nseindia.com/content/circulars/CML53019.pdf",
+          "shares_per_old": 10
+        }
+      ],
+      "unknown": [],
+      "complete_export": false,
+      "requires_exclusion": true,
+      "absence_established": false
+    },
+    "missing": "Complete scoped action/announcement/revision export, including dividends and corporate reorganizations; no absence inference"
+  },
+  "identity_continuity": {
+    "passed": false,
+    "all128_gap_neighbor_isins_agree": true,
+    "dated_split_boundaries": 5,
+    "action_table_isin_mismatches": 63,
+    "missing": "Full dated mapping and effective unit scope; action ISIN cannot substitute for historical security master"
+  },
+  "volume_units": {
+    "passed": false,
+    "individual_official_row_unit": "Shares as traded, per official general CM schema",
+    "continuity": "Not certified across all action/identity intervals or provider adjustments",
+    "provider_hdfc_conflicts": 6
+  },
+  "completion": {
+    "passed": false,
+    "genuine_special_sessions": 8,
+    "missing": "Historical completed-bar availability bound and cutoff mapping; live session notice is not proof of historical final source-version availability"
+  },
+  "feature_qualification": {
+    "passed": false,
+    "qualified_dates": 0,
+    "warmup_closes": 190,
+    "volume_slots": 21,
+    "shifts": 1,
+    "imputation_or_interpolation": false
+  },
+  "outcome_qualification": {
+    "passed": false,
+    "qualified_dates": 0,
+    "horizon_slots": 20
+  },
+  "per_observation_checker": "Executed on all 27728 rows. An illustrative next-calendar-day midnight cutoff, not a fabricated registered decision time, is already too early for the observed 2026 bytes; completion/other scope unknown. No historical cutoff qualification asserted.",
+  "experiment_specification_sha256": "6ae0a1266ca06d0355424934bdc2cc6d9f4647323ff0bef8417a6fcbc89b449c",
+  "methodology_changed": false,
+  "model_fits": 0
+}

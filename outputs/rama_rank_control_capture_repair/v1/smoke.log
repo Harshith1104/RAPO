@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.7, pytest-9.1.1, pluggy-1.7.0 -- /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python
+rootdir: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 15 items / 13 deselected / 2 selected
+
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_exact_C8_adversary_unchanged PASSED [ 50%]
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_capture_reads_each_configuration_once_and_binds_effective_controls PASSED [100%]
+
+- generated xml file: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_control_capture_repair/v1/smoke.xml -
+======================= 2 passed, 13 deselected in 8.92s =======================

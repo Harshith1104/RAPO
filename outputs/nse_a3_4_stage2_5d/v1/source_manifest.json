@@ -1,0 +1,40 @@
+[
+  {
+    "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+    "sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "bytes": 91812,
+    "file_mtime_ns": 1792649026496677515,
+    "mtime_scope": "filesystem only, not publication/download proof",
+    "schema": "NSE_CM_LEGACY_CSV_v1",
+    "session": "2023-06-15",
+    "status": "VALIDATED",
+    "provenance": {
+      "accepted": true,
+      "scope": "USER_IDENTIFIED_NSE_ORIGIN_HASH_BOUND_STAGE25C_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "download_date": null,
+      "evidence_reference": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_4_stage2_5c/v1/certification_manifest.json",
+      "evidence_sha256": "7e803743fcbbcf3a881025930eda901355854c10e4301752d8278a24de0b397e"
+    },
+    "missing_pilots": []
+  },
+  {
+    "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+    "sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "bytes": 88815,
+    "file_mtime_ns": 1792648986389430786,
+    "mtime_scope": "filesystem only, not publication/download proof",
+    "schema": "NSE_CM_LEGACY_CSV_v1",
+    "session": "2023-01-16",
+    "status": "VALIDATED",
+    "provenance": {
+      "accepted": true,
+      "scope": "USER_IDENTIFIED_NSE_ORIGIN_HASH_BOUND_STAGE25C_NOT_INDEPENDENT_DOWNLOAD_AUTHENTICATION",
+      "source_url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "download_date": null,
+      "evidence_reference": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_4_stage2_5c/v1/certification_manifest.json",
+      "evidence_sha256": "7e803743fcbbcf3a881025930eda901355854c10e4301752d8278a24de0b397e"
+    },
+    "missing_pilots": []
+  }
+]

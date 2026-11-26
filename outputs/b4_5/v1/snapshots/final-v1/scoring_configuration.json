@@ -1,0 +1,13 @@
+{
+  "hac_lags": 40,
+  "bootstrap_block": 40,
+  "bootstrap_repeats": 1000,
+  "seed": 45,
+  "holm_family": [
+    "ridge_vs_momentum"
+  ],
+  "alpha": 0.05,
+  "nonoverlap_stride": 20,
+  "interim": "counts and descriptive metrics only; no early promotion",
+  "criteria": "126 matched scored dates; paired mean>0, lower95%block>0 and Holm p<.05; per-quarter and nonoverlap stability for manual review, never automatic promotion"
+}

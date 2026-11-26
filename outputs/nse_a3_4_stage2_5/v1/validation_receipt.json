@@ -1,0 +1,41 @@
+{
+  "schema_version": "stage25-validation-v1",
+  "tests": [
+    {
+      "name": "all_python_tests",
+      "command": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python -m pytest -q",
+      "exit_code": 0,
+      "summary": "224 passed, 30 warnings in 32.00s",
+      "executed_at_utc": "2026-10-21T09:44:15.706798+00:00"
+    },
+    {
+      "name": "cpp_release_build",
+      "command": "cmake --build hft_engine/build-release -j2",
+      "exit_code": 0,
+      "summary": "",
+      "executed_at_utc": "2026-10-21T09:44:15.819015+00:00"
+    },
+    {
+      "name": "cpp_release_tests",
+      "command": "ctest --test-dir hft_engine/build-release --output-on-failure",
+      "exit_code": 0,
+      "summary": "100% tests passed out of 5",
+      "executed_at_utc": "2026-10-21T09:44:15.901442+00:00"
+    }
+  ],
+  "protected_files_unchanged": 674,
+  "code_sha256": {
+    "research/nse_provenance_stage25/publication.py": "29aa994502cd18fee4c00fc4f929eeef837267f7f34246da951bcdda5d42922c",
+    "research/nse_provenance_stage25/__init__.py": "4c8d62b75c44c843b7abccf5d5a0d08a487a1664990701b6a3de88bdd0155aac",
+    "research/nse_provenance_stage25/reporting.py": "65b1c1d04d1437a76c92580fda384762d68eb3159bc4160ec3c545b2f77d14cd",
+    "research/nse_provenance_stage25/pipeline.py": "a93a96622aa0780961cb16433492ef222167437e1f24c6a15459b18706aff981",
+    "research/nse_provenance_stage25/controls.py": "e05eec1d40f3476f541887e794d5e324e56c6ec1333c68676a3429d70c4972bf",
+    "research/nse_provenance_stage25/evidence.json": "8f381b95ff3736ba44f08c1a77e56a754ab02c851f1f5aaa5d11b0086a179311",
+    "research/nse_provenance_stage25/tests/test_controls.py": "257f03331cd7b2805d57f179cd00b7ae6875847e2f886ace869163bffd735b7f"
+  },
+  "runner_sha256": "1d1ab42503ed5df5ab2bc889adee6786b35738e93bab3af16a6d6de237c33389",
+  "no_model_fits": true,
+  "no_execution_simulation": true,
+  "stage2_gate_E": "FAIL_PRESERVED",
+  "scope": "five-stock provenance audit only"
+}

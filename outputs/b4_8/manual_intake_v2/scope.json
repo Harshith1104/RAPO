@@ -1,0 +1,29 @@
+{
+  "schema_version": "B48_MANUAL_INTAKE_V2",
+  "recorded_at": "2026-10-24T09:56:44.632183+00:00",
+  "no_provider_calls": true,
+  "no_env_read": true,
+  "no_account_write": true,
+  "origin_checks_bound": 13,
+  "per_url_attempts": 1,
+  "timeout_seconds": 10,
+  "stop_nse_after_two_transfer_failures": true,
+  "fixed_cohort": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ]
+}

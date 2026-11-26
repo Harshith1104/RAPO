@@ -1,0 +1,98 @@
+{
+  "recorded_at_utc": "2026-10-30T07:07:01.724991+00:00",
+  "command": "PYTHONPATH=. .venv/bin/python -B research/rama_human_review/v1/review_checks.py",
+  "checks": [
+    {
+      "check": "exact_candidate9_dependency_closure_validates",
+      "result": "PASS"
+    },
+    {
+      "check": "candidate9_parent_and_frozen_definitions_equal",
+      "result": "PASS"
+    },
+    {
+      "check": "registered_science_and_recorder_equal",
+      "result": "PASS"
+    },
+    {
+      "check": "existing_inactive_proposal_read_only_validation",
+      "result": "PASS"
+    },
+    {
+      "check": "external_preview_pins_match_accepted_subject",
+      "result": "PASS"
+    },
+    {
+      "check": "preview_grants_no_authority",
+      "result": "PASS"
+    },
+    {
+      "check": "active_registry_is_immutable_subject_pin",
+      "result": "PASS"
+    },
+    {
+      "check": "acceptance_exact_subject_PASS",
+      "result": "PASS"
+    },
+    {
+      "check": "inherited_genuine_flag_denies",
+      "result": "PASS"
+    },
+    {
+      "check": "synthetic_base_proofs_pass",
+      "result": "PASS"
+    },
+    {
+      "check": "OFF_denies",
+      "result": "PASS"
+    },
+    {
+      "check": "wrong_processing_denies",
+      "result": "PASS"
+    },
+    {
+      "check": "expired_denies",
+      "result": "PASS"
+    },
+    {
+      "check": "exact_intentional_genuine_barrier",
+      "result": "PASS"
+    },
+    {
+      "check": "proposed_external_registration_target_absent",
+      "result": "PASS"
+    },
+    {
+      "check": "independent_power_MDE_reconstructs_prior_scenarios",
+      "result": "PASS"
+    },
+    {
+      "check": "005_power_below_12pct_all_scenarios",
+      "result": "PASS"
+    },
+    {
+      "check": "conservative_coverage_fails",
+      "result": "PASS"
+    },
+    {
+      "check": "long_runway_independently_matches_saved",
+      "result": "PASS"
+    },
+    {
+      "check": "daily_liquidity_contract_witness",
+      "result": "PASS"
+    },
+    {
+      "check": "same_date_action_basis_contract_witness",
+      "result": "PASS"
+    }
+  ],
+  "passed": 21,
+  "failed": 0,
+  "scope": "Read-only exact bindings, five synthetic in-memory guard cases, independent arithmetic and two fictional pure-function contract witnesses; no performance backtest",
+  "accepted_recorder_constructors": 0,
+  "genuine_records": 0,
+  "market_backtests": 0,
+  "market_data_requests": 0,
+  "implementation_repairs": 0
+}

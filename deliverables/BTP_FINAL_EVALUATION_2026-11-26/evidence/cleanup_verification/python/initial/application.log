@@ -1,0 +1,110 @@
+........................................................................ [ 22%]
+........................................................................ [ 44%]
+........................................................................ [ 66%]
+........................................................................ [ 88%]
+............................FF.........                                  [100%]
+=================================== FAILURES ===================================
+______ test_candidate9_real_controls_deny_append_before_ledger_io[record] ______
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fea483d2dd0>
+operation = 'record'
+
+    @pytest.mark.parametrize("operation", ["record","outcome"])
+    def test_candidate9_real_controls_deny_append_before_ledger_io(monkeypatch,operation):
+        def forbidden(*_args,**_kwargs):
+            pytest.fail("Unauthorized recorder touched the ledger port")
+>       recorder=SafetyRecorder(CONTROL)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+
+deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_release_guards.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_control_capture/adapter.py:43: in _settings
+    c,p,_,_=self.capture_settings()
+            ^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_control_capture/adapter.py:28: in capture_settings
+    c,raw,control_hash=read(self.path)
+                       ^^^^^^^^^^^^^^^
+research/safety_control_capture/adapter.py:17: in read
+    raw=path.read_bytes()
+        ^^^^^^^^^^^^^^^^^
+/usr/lib/python3.14/pathlib/__init__.py:777: in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/outputs/rama_rank_control_capture_repair/v1/candidate_recorder_OFF.json')
+mode = 'rb', buffering = 0, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/outputs/rama_rank_control_capture_repair/v1/candidate_recorder_OFF.json'
+
+/usr/lib/python3.14/pathlib/__init__.py:771: FileNotFoundError
+_____ test_candidate9_real_controls_deny_append_before_ledger_io[outcome] ______
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fea4ca2a270>
+operation = 'outcome'
+
+    @pytest.mark.parametrize("operation", ["record","outcome"])
+    def test_candidate9_real_controls_deny_append_before_ledger_io(monkeypatch,operation):
+        def forbidden(*_args,**_kwargs):
+            pytest.fail("Unauthorized recorder touched the ledger port")
+>       recorder=SafetyRecorder(CONTROL)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+
+deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_release_guards.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_control_capture/adapter.py:43: in _settings
+    c,p,_,_=self.capture_settings()
+            ^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_control_capture/adapter.py:28: in capture_settings
+    c,raw,control_hash=read(self.path)
+                       ^^^^^^^^^^^^^^^
+research/safety_control_capture/adapter.py:17: in read
+    raw=path.read_bytes()
+        ^^^^^^^^^^^^^^^^^
+/usr/lib/python3.14/pathlib/__init__.py:777: in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/outputs/rama_rank_control_capture_repair/v1/candidate_recorder_OFF.json')
+mode = 'rb', buffering = 0, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/outputs/rama_rank_control_capture_repair/v1/candidate_recorder_OFF.json'
+
+/usr/lib/python3.14/pathlib/__init__.py:771: FileNotFoundError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_release_guards.py::test_candidate9_real_controls_deny_append_before_ledger_io[record]
+FAILED deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/cleanup_verification/python/test_release_guards.py::test_candidate9_real_controls_deny_append_before_ledger_io[outcome]
+2 failed, 325 passed, 1 deselected, 1 warning in 50.78s

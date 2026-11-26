@@ -1,0 +1,61 @@
+{
+  "archive_manifest": {
+    "file": "outputs/rama_x_ax2_official_recovery/v1/archive_manifest.json",
+    "sha256": "bb6be236ddc63d0b7bfd1b04c5d66afe902161942c72d9ae699d7a0abd590e8f"
+  },
+  "public_evidence": {
+    "file": "outputs/rama_x_ax2_official_recovery/v1/public_source_observations.json",
+    "sha256": "25d435c3f92889b1146a9c3760c44e3e7d9cf6de8b2f72c6d12b9ca90582edcc"
+  },
+  "observations": [
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/official_gap_source_rows_128.csv",
+      "sha256": "dec39592c336d816520ead0318c304e661c679aa5b697094f1e057c16f305a98"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/source_recovery_fact_panel_27728.csv",
+      "sha256": "7c35736276440a17eee08d1724e39ec1efb1b27ef85e834391dae7b15a626534"
+    }
+  ],
+  "preserved_raw_archives": [
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm19OCT2017bhav.csv.zip",
+      "sha256": "6d7e502b7abe4e3cb39d52eed41e14515bf7e09db28cf2774d6ffbdfca307d86"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm07NOV2018bhav.csv.zip",
+      "sha256": "34cb7742d962b69efaf6da9606dbd0386a0361c884bddfc63c3248a4d9c2b939"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm27OCT2019bhav.csv.zip",
+      "sha256": "b881a41ca300bb9c91d3e532e85cfa6e4f0b79b52840bfee5b921f19e6b38481"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm01FEB2020bhav.csv.zip",
+      "sha256": "ebed0938cc885e7f450c19d751fc70dcb8f905384fc96617bec889b9004ffd90"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm14NOV2020bhav.csv.zip",
+      "sha256": "652f8a54ba1481baa92032062aec5d3aa00a9db9e919001fec624d69771f1610"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm04NOV2021bhav.csv.zip",
+      "sha256": "3c6b0e631b0ff18946537ba98dd78a4307a9fbc60d70c85e8e529e8acd1de1d8"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm24OCT2022bhav.csv.zip",
+      "sha256": "c8aa044e671cdb4dd8d2f312d3894a30a3201d8bc17287963a88c937fcb8c208"
+    },
+    {
+      "file": "research_data/rama_x_ax2_official_recovery/v1/raw/cm12NOV2023bhav.csv.zip",
+      "sha256": "5c19dae327d0290f55dab56e09d481f654950b5804407b075000b98335141dc3"
+    }
+  ],
+  "provider_evidence": {
+    "file": "research_data/rama_x_ax2_evidence/v1/recovered_gap_content_18.csv",
+    "sha256": "45024fc4a0b22b8c2e887617fad8bd89ba42ff6a0085fa593b32dc2e0f009046"
+  },
+  "source_version_timestamps_not_backdated": true,
+  "no_silent_overwrite": true,
+  "no_source_value_rescaling": true
+}

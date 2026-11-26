@@ -1,0 +1,91 @@
+{
+  "archive": "outputs/rama_x_universe_evidence_pilot/v1/raw/PR030717.zip",
+  "archive_sha256": "b6ae9603d2a13c13d79a950ad0653b206b5d95c809beb3d58c8b71962dc1edb8",
+  "members": [
+    {
+      "member": "Bc030717.csv",
+      "bytes": 57060,
+      "sha256": "dbe7b3b5eb11ba247d39679f75130930501661d0307c62f3d7aee8ebaefac0f2"
+    },
+    {
+      "member": "bh030717.csv",
+      "bytes": 4479,
+      "sha256": "fb4bec5cad0cc3ea8b43a8a2c8462b51695a4eb749fea4f93541f4d8736a9093"
+    },
+    {
+      "member": "Bm030717.txt",
+      "bytes": 5492,
+      "sha256": "afb50928f4cafdba45445fe6a64313b3c10dc384dfe1079e247436e2c3f6e6b3"
+    },
+    {
+      "member": "corpbond030717.csv",
+      "bytes": 20985,
+      "sha256": "0e8ba91de4562c93d6f5c2db2942a94c72f0c58837ee64a6bffd29b9b6b175c9"
+    },
+    {
+      "member": "etf030717.csv",
+      "bytes": 9488,
+      "sha256": "ac6ef2fe1874fbfa13b3534fdfecd485a14f93b6f53b530268c0de62b860b274"
+    },
+    {
+      "member": "fo03072017.zip",
+      "bytes": 128993,
+      "sha256": "34e5d7425bf3699fa19f456a79c35fb8e48812daa4efc4711c6e85de5cc7dd42"
+    },
+    {
+      "member": "Gl030717.csv",
+      "bytes": 5767,
+      "sha256": "5a0d3356f4298108a42f56672c71fd989739bcde7a3efa700fc1ba117d9ddc56"
+    },
+    {
+      "member": "HL030717.csv",
+      "bytes": 1701,
+      "sha256": "8385a401ad62695901909860665fc6d4267e2485357c87c0436dacf400b0d586"
+    },
+    {
+      "member": "nuver.txt",
+      "bytes": 1812,
+      "sha256": "61e9b241e2ab66832e257e372267541813f4f57b81b1cc4ee514716352f3ae68"
+    },
+    {
+      "member": "Pd030717.csv",
+      "bytes": 317389,
+      "sha256": "a3a0f6834090f57fe4842c9bb18b8f216ae5a0585100262de21b132d927ea773"
+    },
+    {
+      "member": "Pr030717.csv",
+      "bytes": 296953,
+      "sha256": "3a4b414bfa56dae04ab0bdea0043782a6db35faa6e1be25df166fc2739f826dd"
+    },
+    {
+      "member": "rdm.doc",
+      "bytes": 32768,
+      "sha256": "99ea3a3e3eed13c1d3a16d4a52b7593b6b6efe60abc31db227779c0298bd9224"
+    },
+    {
+      "member": "Readme.txt",
+      "bytes": 3070,
+      "sha256": "de0a1a270c2ec76b0c054179dfa25728d0a2bd39df6a6f38c88161ce6092e51b"
+    },
+    {
+      "member": "sme030717.csv",
+      "bytes": 2986,
+      "sha256": "9816c1cd76b3f22e088ad7723db9d3c070ba1329b27282270790c3bd7d19f565"
+    },
+    {
+      "member": "Tt030717.csv",
+      "bytes": 2213,
+      "sha256": "5c6936dc8eec5f42c25c1d31f6944cda09c761ca5441fdc4934ec40d4ee17f84"
+    },
+    {
+      "member": "cd03072017.zip",
+      "bytes": 6417,
+      "sha256": "14a1603b89f1bcdff11ef5bd78373166c45532a313d9b21e1f124b8e29413d95"
+    },
+    {
+      "member": "An030717.txt",
+      "bytes": 1194112,
+      "sha256": "ee84befd94143e75f73ee3b73a83380bace3674f296643a96eec83a680850510"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "model": "historical_variance",
+    "baseline": "ewma_variance",
+    "loss_difference": {
+      "n": 732,
+      "mean": 0.12435580194445627,
+      "low": 0.053091846370376866,
+      "high": 0.19762849871387742,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 732,
+      "mean": 0.12435580194445627,
+      "se": 0.036363958885024854,
+      "p_value": 0.0006267773666359856
+    },
+    "holm_p_3_risk_comparisons": 0.0018803320999079567
+  },
+  {
+    "model": "hmm2_variance",
+    "baseline": "ewma_variance",
+    "loss_difference": {
+      "n": 732,
+      "mean": 0.0974138827932202,
+      "low": 0.03275098419636258,
+      "high": 0.1646617918418295,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 732,
+      "mean": 0.0974138827932202,
+      "se": 0.03175161058174974,
+      "p_value": 0.002154979460145914
+    },
+    "holm_p_3_risk_comparisons": 0.004309958920291828
+  },
+  {
+    "model": "hmm3_variance",
+    "baseline": "ewma_variance",
+    "loss_difference": {
+      "n": 732,
+      "mean": 0.07686448082865546,
+      "low": 0.02644161923627905,
+      "high": 0.12931639994066865,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 732,
+      "mean": 0.07686448082865546,
+      "se": 0.025805332954519068,
+      "p_value": 0.0028954230274782313
+    },
+    "holm_p_3_risk_comparisons": 0.004309958920291828
+  }
+]

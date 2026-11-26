@@ -1,0 +1,45 @@
+{
+  "candidate7": {
+    "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_candidate8_acceptance/v1/original7.xml",
+    "sha256": "e0445cde0c792641eff65d9dba8d72ab7ff7074c1efd3c8872ac0ca33768805a",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "cases": [
+      {
+        "id": "outputs.rama_rank_acceptance.v1.test_independent_acceptance::test_independent_correction_committed_during_evaluation_is_not_unmarked_current",
+        "state": "failed",
+        "witness": {
+          "snapshot_head": "2a15d5e4ef9b5aa4a2825b5c4d6330182827f297b9a8205c6b5ea4c6db020645",
+          "committed_head": "e6544121cf177211c0cfeaae5a5e087df67e2b6770d859ba4c57a4dd2308c611",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": 0.9390243902439026,
+          "returned_as_of_head": null,
+          "returned_view": null,
+          "next_read_mean_delta_ic": null
+        }
+      }
+    ]
+  },
+  "candidate8": {
+    "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_original_race_unchanged",
+    "state": "passed",
+    "witness": {
+      "snapshot_head": "fd62029608802b5a28821bd34f568bfe07cc6362823fca54871e0ac05c96eeba",
+      "committed_head": "61c70de30d59e3aa5103253377a2825c7af346c5bf4fb00597901ef5b251468d",
+      "invalidation_committed": true,
+      "returned_mean_delta_ic": null,
+      "returned_as_of_head": "fd62029608802b5a28821bd34f568bfe07cc6362823fca54871e0ac05c96eeba",
+      "returned_view": "STALE_OR_INVALID_REQUIRES_RETRY",
+      "next_read_mean_delta_ic": null
+    }
+  },
+  "same_original_function_body": true,
+  "fixture_and_binding_only_routed_to8": true,
+  "source": "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py",
+  "source_sha256": "5cd77d69cf51278d311bb1c322d90e6b488bf7f9f032db7bf0fc8edf01f2fd6a"
+}

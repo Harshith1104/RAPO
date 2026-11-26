@@ -1,0 +1,53 @@
+{
+  "tests": [
+    {
+      "name": "all_python_tests",
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "325 passed, 30 warnings in 84.58s (0:01:24)"
+      ]
+    },
+    {
+      "name": "cpp_release_build",
+      "command": [
+        "cmake",
+        "--build",
+        "hft_engine/build-release",
+        "-j2"
+      ],
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "name": "cpp_release_tests",
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "100% tests passed out of 5"
+      ]
+    }
+  ],
+  "protected_files_unchanged": 814,
+  "code_sha256": {
+    "research/nse_forecast_a35/__init__.py": "85179ec6934ea22ca95a7728d612a5a04c333fd96822f364982cc43925784385",
+    "research/nse_forecast_a35/return_forecasts.py": "060bcf91316f5f6ae53123ba15f4fed4860d37e24e75e2862116c800be4988e2",
+    "research/nse_forecast_a35/reporting.py": "937f612308c94a1f9bfc35376b23fd113ae83e8da6ac52e2d366ce420162604e",
+    "research/nse_forecast_a35/workflow.py": "96c75e0a6dc00bc37c4716ec71e3311dfe128a4bf064a8fceb2d7e61ac26c793",
+    "research/nse_forecast_a35/protocol.json": "eded8f3d36302708e720952352b6f87e0d02ec2c3accc00a1720e0f9dab1fc0e",
+    "research/nse_forecast_a35/gates.py": "adbbb22b17618a0ef73aa23686669d6d3547a52fab2969f18db9a532b8b35f05",
+    "research/nse_forecast_a35/tests/test_stageA.py": "b681f8cc5548f70ec90c67cf77a69764d354902349cc3f86064067485e629849"
+  },
+  "runner_sha256": "fa5eae7bc67a37a8daec4965a4d2b8467a54de6ff60e0775a7c2a88d156fad8e",
+  "historical_evaluation": "NOT_RUN_INPUT_GATE_BLOCKED"
+}

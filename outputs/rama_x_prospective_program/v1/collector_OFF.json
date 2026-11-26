@@ -1,0 +1,30 @@
+{
+  "schema": "RAMA_INACTIVE_COLLECTOR_CONFIG_V1",
+  "mode": "OFF",
+  "forward_enabled": false,
+  "allowed_capture_classes": [
+    "SYNTHETIC_QA",
+    "RETROSPECTIVE_EXPOSED"
+  ],
+  "destination_scope": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_prospective_program/v1/scratch",
+  "network_transport_implemented": false,
+  "prediction_recording_implemented": false,
+  "scheduler_implemented": false,
+  "max_fixture_raw_bytes_per_file": 2000000,
+  "max_fixture_archive_bytes": 64000000,
+  "max_recovery_intents_per_call": 64,
+  "proposed_future_limits": {
+    "requests_per_session": 100,
+    "aggregate_bytes_per_session": 32000000,
+    "aggregate_program_bytes": 2000000000,
+    "retries_on429": 0,
+    "purchases_INR": 0,
+    "policy": "Unapproved planning caps, not entitlement; deny or seek separately reviewed permission change before reaching any bound"
+  },
+  "approvals": {
+    "data_permission": null,
+    "capture": null,
+    "predictions": null,
+    "scheduling": null
+  }
+}

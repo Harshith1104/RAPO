@@ -1,0 +1,18 @@
+{
+  "schema_version": "nse-research-gate-v2",
+  "engine_version": "nse-correctness-v2.0.0",
+  "correctness_validation": "PASS",
+  "python_passed": 133,
+  "expected_failures": 0,
+  "skipped_tests": 0,
+  "cpp_release_targets_passed": 5,
+  "archive_integrity": "PASS",
+  "realistic_historical_execution": "BLOCKED_PRICE_PROVENANCE",
+  "supported_missing_valuation_policy": "FAIL_BY_DEFAULT_OR_EXPLICIT_BOUNDED_STALE",
+  "new_historical_strategy_trials": 0,
+  "new_historical_hmm_fits": 0,
+  "new_final_holdout_evaluations": 0,
+  "stage1_started": false,
+  "holdout_2024_2025": "NON_PRISTINE_PREVIOUSLY_EXAMINED",
+  "validation_run_id": "correctness-ee01f61cf7fa46c5afa089f5c403d0b5"
+}

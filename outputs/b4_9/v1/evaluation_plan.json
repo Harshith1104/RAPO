@@ -1,0 +1,32 @@
+{
+  "primary": "Paired monthly DELTA_IC = Spearman(Ridge,label)-Spearman(momentum,label)",
+  "valid_set": "Same committed eligible names with valid matured labels for BOTH scores;>=15;equal weight across decision dates,not pooled stock observations",
+  "secondary": [
+    "Absolute Ridge IC versus0(descriptive)",
+    "Fixed16 subgroup IC if>=15 valid same-date names(descriptive)",
+    "Coverage,censoring,monthly/year/quarter stability",
+    "Top10 target-weight non-executable20-session price-return diagnostic",
+    "Target-to-target turnover,not realized turnover",
+    "Sector concentration only if independently mapped;otherwise unavailable"
+  ],
+  "subgroup": "Subset of primary committed scores;do not recompute a favorable alternate-basket model;never promote to primary",
+  "statistics": {
+    "minimum_matched_months": 126,
+    "max_scheduled_months": 180,
+    "hac_lags_months": 2,
+    "bootstrap_block_months": 3,
+    "bootstrap_repetitions": 1000,
+    "seed": 49,
+    "primary_family": [
+      "ridge_vs_momentum"
+    ],
+    "alpha": 0.05,
+    "two_sided": true,
+    "gaps": "Keep scheduled missing months asNaN;no compression;bootstrap contiguous complete3-month windows",
+    "limitations": "2-month HAC/3-month blocks are newly registered monthly methods,not40 monthly lags. Residual longer dependence,changing survivor basket and censoring remain limitations.",
+    "interim": "Descriptive only;no early significance/promotion;one formal terminal analysis at first126matched months or180scheduled-month cap",
+    "conclusion": "INSUFFICIENT_EVIDENCE below126matched dates;positive mean and lower95%CI>0 and primary p<.05 only permits manual predictive review,never trading promotion"
+  },
+  "stopping": "Pause on tamper,source/basis/calendar conflicts,model changes or explicit operator request;3consecutive monthly abstentions trigger operational review not retuning;retain all missing/negative months",
+  "amendment": "New immutable protocol hash and separate experiment for any material change;old predictions/results retained;no post-outcome comparator/universe retuning"
+}

@@ -1,0 +1,3377 @@
+{
+  "source": "outputs/rama_x_20220103_bridge/v1/extracted/SURV50857/Annexure.xlsx",
+  "sha256": "b4ffd12ea4f3144325242689e29a8bf812f8f6524ec19a55ef0fe7315dcfeb15",
+  "sheets": [
+    {
+      "sheet": "Annexure I-A",
+      "row": 1,
+      "cells": {
+        "A1": "List of securities shortlisted in Long - Term ASM Framework Stage - I w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 3,
+      "cells": {
+        "A3": "Sr. No.",
+        "B3": "Symbol",
+        "C3": "Security Name",
+        "D3": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 4,
+      "cells": {
+        "A4": "1",
+        "B4": "VIKASWSP",
+        "C4": "Vikas WSP Limited",
+        "D4": "INE706A01022"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 5,
+      "cells": {
+        "A5": "2",
+        "B5": "LYPSAGEMS",
+        "C5": "Lypsa Gems & Jewellery Limited",
+        "D5": "INE142K01011"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 6,
+      "cells": {
+        "A6": "3",
+        "B6": "RSSOFTWARE",
+        "C6": "R. S. Software (India) Limited",
+        "D6": "INE165B01029"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 7,
+      "cells": {
+        "A7": "4",
+        "B7": "MITCON",
+        "C7": "MITCON Consultancy & Engineering Services Limited",
+        "D7": "INE828O01033"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 8,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 9,
+      "cells": {
+        "A9": "List of securities shortlisted in Long - Term ASM Framework Stage - IV ^ w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 10,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 11,
+      "cells": {
+        "A11": "Sr. No.",
+        "B11": "Symbol",
+        "C11": "Security Name",
+        "D11": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 12,
+      "cells": {
+        "C12": "Nil"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 13,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 14,
+      "cells": {
+        "A14": "List of securities shortlisted to move from Long - Term ASM Framework Stage - I to Stage - II w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 15,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 16,
+      "cells": {
+        "A16": "Sr. No.",
+        "B16": "Symbol",
+        "C16": "Security Name",
+        "D16": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 17,
+      "cells": {
+        "A17": "1",
+        "B17": "SUZLON",
+        "C17": "Suzlon Energy Limited",
+        "D17": "INE040H01021"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 18,
+      "cells": {
+        "A18": "2",
+        "B18": "PRAKASHSTL",
+        "C18": "Prakash Steelage Limited",
+        "D18": "INE696K01024"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 19,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 20,
+      "cells": {
+        "A20": "List of securities shortlisted to move from Long - Term ASM Framework Stage - II to Stage - III w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 22,
+      "cells": {
+        "A22": "Sr. No.",
+        "B22": "Symbol",
+        "C22": "Security Name",
+        "D22": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 23,
+      "cells": {
+        "C23": "Nil"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 24,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 25,
+      "cells": {
+        "A25": "List of securities shortlisted to move from Long - Term ASM Framework Stage - I to Stage - IV ^ w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 26,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 27,
+      "cells": {
+        "A27": "Sr. No.",
+        "B27": "Symbol",
+        "C27": "Security Name",
+        "D27": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 28,
+      "cells": {
+        "C28": "Nil"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 29,
+      "cells": {
+        "A29": "^ Scrips shortlisted as per Crtieria VII shall be shifted  from Rolling Settlement (Series : EQ) to Trade for Trade (Series : BE) on a T+3 basis (T- day being date of issuance of circular)"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 30,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 31,
+      "cells": {
+        "A31": "List of securities shortlisted to move from Long - Term ASM Framework Stage - II to Stage - IV ^ w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 32,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 33,
+      "cells": {
+        "A33": "Sr. No.",
+        "B33": "Symbol",
+        "C33": "Security Name",
+        "D33": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 34,
+      "cells": {
+        "C34": "Nil"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 35,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 36,
+      "cells": {
+        "A36": "List of securities shortlisted to move from Long - Term ASM Framework Stage - III to Stage - IV ^ w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 37,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 38,
+      "cells": {
+        "A38": "Sr. No.",
+        "B38": "Symbol",
+        "C38": "Security Name",
+        "D38": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 39,
+      "cells": {
+        "C39": "Nil"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 41,
+      "cells": {
+        "A41": "List of securities shortlisted to move from Long - Term ASM Framework Stage - IV to Stage - III w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 42,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 43,
+      "cells": {
+        "A43": "Sr. No.",
+        "B43": "Symbol",
+        "C43": "Security Name",
+        "D43": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 44,
+      "cells": {
+        "A44": "1",
+        "B44": "GULPOLY",
+        "C44": "Gulshan Polyols Limited*",
+        "D44": "INE255D01024"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 45,
+      "cells": {
+        "A45": "*Series change from BE to EQ w.e.f. January 03, 2022"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 46,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 47,
+      "cells": {
+        "A47": "List of securities shortlisted to move from Long - Term ASM Framework Stage - III to Stage - II w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 49,
+      "cells": {
+        "A49": "Sr. No.",
+        "B49": "Symbol",
+        "C49": "Security Name",
+        "D49": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 50,
+      "cells": {
+        "A50": "1",
+        "B50": "PRAJIND",
+        "C50": "Praj Industries Limited",
+        "D50": "INE074A01025"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 51,
+      "cells": {
+        "A51": "2",
+        "B51": "INFOBEAN",
+        "C51": "InfoBeans Technologies Limited",
+        "D51": "INE344S01016"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 52,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 53,
+      "cells": {
+        "A53": "List of securities shortlisted to move from Long - Term ASM Framework Stage - II to Stage - I w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 55,
+      "cells": {
+        "A55": "Sr. No.",
+        "B55": "Symbol",
+        "C55": "Security Name",
+        "D55": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 56,
+      "cells": {
+        "A56": "1",
+        "B56": "MANALIPETC",
+        "C56": "Manali Petrochemicals Limited",
+        "D56": "INE201A01024"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 57,
+      "cells": {
+        "A57": "2",
+        "B57": "SSWL",
+        "C57": "Steel Strips Wheels Limited",
+        "D57": "INE802C01025"
+      }
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 142,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 143,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 144,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 145,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 146,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 147,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 148,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 149,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 150,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-A",
+      "row": 151,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 1,
+      "cells": {
+        "A1": "List of securities shortlisted in ASM for Companies relating to the Insolvency Resolution Process (IRP) as per Insolvency and Bankruptcy Code (IBC) w.e.f January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 2,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 3,
+      "cells": {
+        "A3": "Sr. No.",
+        "B3": "Symbol",
+        "C3": "Security Name",
+        "D3": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 4,
+      "cells": {
+        "C4": "Nil"
+      }
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 176,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 177,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 178,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 179,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 180,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 181,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 182,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 183,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 184,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure I-B",
+      "row": 185,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 1,
+      "cells": {
+        "A1": "List of securities to be excluded from ASM Framework w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 2,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 3,
+      "cells": {
+        "A3": "Sr. No.",
+        "B3": "Symbol",
+        "C3": "Security Name",
+        "D3": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 4,
+      "cells": {
+        "A4": "1",
+        "B4": "BOHRA",
+        "C4": "BOHRA INDUSTRIES LIMITED",
+        "D4": "INE802W01015"
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 5,
+      "cells": {
+        "A5": "2",
+        "B5": "HINDOILEXP",
+        "C5": "Hindustan Oil Exploration Company Limited",
+        "D5": "INE345A01011"
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 6,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 7,
+      "cells": {
+        "A7": "List of securities to be excluded from ASM for Companies relating to the Insolvency Resolution Process (IRP) as per Insolvency and Bankruptcy Code (IBC) w.e.f. January 03, 2022."
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 8,
+      "cells": {}
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 9,
+      "cells": {
+        "A9": "Sr. No.",
+        "B9": "Symbol",
+        "C9": "Security Name",
+        "D9": "ISIN"
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 10,
+      "cells": {
+        "A10": "1",
+        "B10": "BARTRONICS",
+        "C10": "Bartronics India Limited",
+        "D10": "INE855F01034"
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 11,
+      "cells": {
+        "A11": "2",
+        "B11": "ROHITFERRO",
+        "C11": "Rohit Ferro-Tech Limited",
+        "D11": "INE248H01012"
+      }
+    },
+    {
+      "sheet": "Annexure II",
+      "row": 12,
+      "cells": {
+        "A12": "3",
+        "B12": "MICEL",
+        "C12": "MIC Electronics Limited",
+        "D12": "INE287C01037"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 1,
+      "cells": {
+        "A1": "Consolidated list of securities shortlisted in ASM Framework"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 2,
+      "cells": {}
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 3,
+      "cells": {
+        "A3": "Sr. No.",
+        "B3": "Symbol",
+        "C3": "Security Name",
+        "D3": "ISIN",
+        "E3": "Stage"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 4,
+      "cells": {
+        "A4": "1",
+        "B4": "ATGL",
+        "C4": "Adani Total Gas Limited",
+        "D4": "INE399L01023",
+        "E4": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 5,
+      "cells": {
+        "A5": "2",
+        "B5": "SHIL",
+        "C5": "Somany Home Innovation Limited",
+        "D5": "INE05AN01011",
+        "E5": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 6,
+      "cells": {
+        "A6": "3",
+        "B6": "ANANTRAJ",
+        "C6": "Anant Raj Limited",
+        "D6": "INE242C01024",
+        "E6": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 7,
+      "cells": {
+        "A7": "4",
+        "B7": "IIFL",
+        "C7": "IIFL Finance Limited",
+        "D7": "INE530B01024",
+        "E7": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 8,
+      "cells": {
+        "A8": "5",
+        "B8": "ADANITRANS",
+        "C8": "Adani Transmission Limited",
+        "D8": "INE931S01010",
+        "E8": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 9,
+      "cells": {
+        "A9": "6",
+        "B9": "JAYNECOIND",
+        "C9": "Jayaswal Neco Industries Limited",
+        "D9": "INE854B01010",
+        "E9": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 10,
+      "cells": {
+        "A10": "7",
+        "B10": "SAREGAMA",
+        "C10": "Saregama India Limited",
+        "D10": "INE979A01017",
+        "E10": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 11,
+      "cells": {
+        "A11": "8",
+        "B11": "APOLLOPIPE",
+        "C11": "Apollo Pipes Limited",
+        "D11": "INE126J01016",
+        "E11": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 12,
+      "cells": {
+        "A12": "9",
+        "B12": "PDSMFL",
+        "C12": "PDS Multinational Fashions Limited",
+        "D12": "INE111Q01013",
+        "E12": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 13,
+      "cells": {
+        "A13": "10",
+        "B13": "KPITTECH",
+        "C13": "KPIT Technologies Limited",
+        "D13": "INE04I401011",
+        "E13": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 14,
+      "cells": {
+        "A14": "11",
+        "B14": "GULPOLY",
+        "C14": "Gulshan Polyols Limited",
+        "D14": "INE255D01024",
+        "E14": "III"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 15,
+      "cells": {
+        "A15": "12",
+        "B15": "TATAELXSI",
+        "C15": "Tata Elxsi Limited",
+        "D15": "INE670A01012",
+        "E15": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 16,
+      "cells": {
+        "A16": "13",
+        "B16": "CDSL",
+        "C16": "Central Depository Services (India) Limited",
+        "D16": "INE736A01011",
+        "E16": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 17,
+      "cells": {
+        "A17": "14",
+        "B17": "DEEPAKFERT",
+        "C17": "Deepak Fertilizers and Petrochemicals Corporation Limited",
+        "D17": "INE501A01019",
+        "E17": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 18,
+      "cells": {
+        "A18": "15",
+        "B18": "DALMIASUG",
+        "C18": "Dalmia Bharat Sugar and Industries Limited",
+        "D18": "INE495A01022",
+        "E18": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 19,
+      "cells": {
+        "A19": "16",
+        "B19": "HGS",
+        "C19": "Hinduja Global Solutions Limited",
+        "D19": "INE170I01016",
+        "E19": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 20,
+      "cells": {
+        "A20": "17",
+        "B20": "DIGISPICE",
+        "C20": "DiGiSPICE Technologies Limited",
+        "D20": "INE927C01020",
+        "E20": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 21,
+      "cells": {
+        "A21": "18",
+        "B21": "KANORICHEM",
+        "C21": "Kanoria Chemicals & Industries Limited",
+        "D21": "INE138C01024",
+        "E21": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 22,
+      "cells": {
+        "A22": "19",
+        "B22": "VISHNU",
+        "C22": "Vishnu Chemicals Limited",
+        "D22": "INE270I01014",
+        "E22": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 23,
+      "cells": {
+        "A23": "20",
+        "B23": "TIPSINDLTD",
+        "C23": "TIPS Industries Limited",
+        "D23": "INE716B01011",
+        "E23": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 24,
+      "cells": {
+        "A24": "21",
+        "B24": "BALAMINES",
+        "C24": "Balaji Amines Limited",
+        "D24": "INE050E01027",
+        "E24": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 25,
+      "cells": {
+        "A25": "22",
+        "B25": "KPRMILL",
+        "C25": "K.P.R. Mill Limited",
+        "D25": "INE930H01031",
+        "E25": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 26,
+      "cells": {
+        "A26": "23",
+        "B26": "USHAMART",
+        "C26": "Usha Martin Limited",
+        "D26": "INE228A01035",
+        "E26": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 27,
+      "cells": {
+        "A27": "24",
+        "B27": "PRAJIND",
+        "C27": "Praj Industries Limited",
+        "D27": "INE074A01025",
+        "E27": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 28,
+      "cells": {
+        "A28": "25",
+        "B28": "RPOWER",
+        "C28": "Reliance Power Limited",
+        "D28": "INE614G01033",
+        "E28": "III"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 29,
+      "cells": {
+        "A29": "26",
+        "B29": "BAJAJHIND",
+        "C29": "Bajaj Hindusthan Sugar Limited",
+        "D29": "INE306A01021",
+        "E29": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 30,
+      "cells": {
+        "A30": "27",
+        "B30": "HEXATRADEX",
+        "C30": "Hexa Tradex Limited",
+        "D30": "INE750M01017",
+        "E30": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 31,
+      "cells": {
+        "A31": "28",
+        "B31": "KIRLOSBROS",
+        "C31": "Kirloskar Brothers Limited",
+        "D31": "INE732A01036",
+        "E31": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 32,
+      "cells": {
+        "A32": "29",
+        "B32": "RAJRATAN",
+        "C32": "Rajratan Global Wire Limited",
+        "D32": "INE451D01011",
+        "E32": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 33,
+      "cells": {
+        "A33": "30",
+        "B33": "IMFA",
+        "C33": "Indian Metals & Ferro Alloys Limited",
+        "D33": "INE919H01018",
+        "E33": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 34,
+      "cells": {
+        "A34": "31",
+        "B34": "JSWENERGY",
+        "C34": "JSW Energy Limited",
+        "D34": "INE121E01018",
+        "E34": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 35,
+      "cells": {
+        "A35": "32",
+        "B35": "FLUOROCHEM",
+        "C35": "Gujarat Fluorochemicals Limited",
+        "D35": "INE09N301011",
+        "E35": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 36,
+      "cells": {
+        "A36": "33",
+        "B36": "MANALIPETC",
+        "C36": "Manali Petrochemicals Limited",
+        "D36": "INE201A01024",
+        "E36": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 37,
+      "cells": {
+        "A37": "34",
+        "B37": "TEJASNET",
+        "C37": "Tejas Networks Limited",
+        "D37": "INE010J01012",
+        "E37": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 38,
+      "cells": {
+        "A38": "35",
+        "B38": "THEMISMED",
+        "C38": "Themis Medicare Limited",
+        "D38": "INE083B01016",
+        "E38": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 39,
+      "cells": {
+        "A39": "36",
+        "B39": "DVL",
+        "C39": "Dhunseri Ventures Limited",
+        "D39": "INE477B01010",
+        "E39": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 40,
+      "cells": {
+        "A40": "37",
+        "B40": "INFOBEAN",
+        "C40": "InfoBeans Technologies Limited",
+        "D40": "INE344S01016",
+        "E40": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 41,
+      "cells": {
+        "A41": "38",
+        "B41": "POKARNA",
+        "C41": "Pokarna Limited",
+        "D41": "INE637C01025",
+        "E41": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 42,
+      "cells": {
+        "A42": "39",
+        "B42": "GOKULAGRO",
+        "C42": "Gokul Agro Resources Limited",
+        "D42": "INE314T01025",
+        "E42": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 43,
+      "cells": {
+        "A43": "40",
+        "B43": "MANINFRA",
+        "C43": "Man Infraconstruction Limited",
+        "D43": "INE949H01023",
+        "E43": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 44,
+      "cells": {
+        "A44": "41",
+        "B44": "GPIL",
+        "C44": "Godawari Power And Ispat limited",
+        "D44": "INE177H01021",
+        "E44": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 45,
+      "cells": {
+        "A45": "42",
+        "B45": "HIKAL",
+        "C45": "Hikal Limited",
+        "D45": "INE475B01022",
+        "E45": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 46,
+      "cells": {
+        "A46": "43",
+        "B46": "AJMERA",
+        "C46": "Ajmera Realty & Infra India Limited",
+        "D46": "INE298G01027",
+        "E46": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 47,
+      "cells": {
+        "A47": "44",
+        "B47": "ORCHPHARMA",
+        "C47": "Orchid Pharma Limited",
+        "D47": "INE191A01027",
+        "E47": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 48,
+      "cells": {
+        "A48": "45",
+        "B48": "VLSFINANCE",
+        "C48": "VLS Finance Limited",
+        "D48": "INE709A01018",
+        "E48": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 49,
+      "cells": {
+        "A49": "46",
+        "B49": "ADORWELD",
+        "C49": "Ador Welding Limited",
+        "D49": "INE045A01017",
+        "E49": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 50,
+      "cells": {
+        "A50": "47",
+        "B50": "NAHARSPING",
+        "C50": "Nahar Spinning Mills Limited",
+        "D50": "INE290A01027",
+        "E50": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 51,
+      "cells": {
+        "A51": "48",
+        "B51": "NELCO",
+        "C51": "NELCO Limited",
+        "D51": "INE045B01015",
+        "E51": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 52,
+      "cells": {
+        "A52": "49",
+        "B52": "HAPPSTMNDS",
+        "C52": "Happiest Minds Technologies Limited",
+        "D52": "INE419U01012",
+        "E52": "III"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 53,
+      "cells": {
+        "A53": "50",
+        "B53": "GOODLUCK",
+        "C53": "Goodluck India Limited",
+        "D53": "INE127I01024",
+        "E53": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 54,
+      "cells": {
+        "A54": "51",
+        "B54": "SSWL",
+        "C54": "Steel Strips Wheels Limited",
+        "D54": "INE802C01025",
+        "E54": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 55,
+      "cells": {
+        "A55": "52",
+        "B55": "NITINSPIN",
+        "C55": "Nitin Spinners Limited",
+        "D55": "INE229H01012",
+        "E55": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 56,
+      "cells": {
+        "A56": "53",
+        "B56": "DCMSHRIRAM",
+        "C56": "DCM Shriram Limited",
+        "D56": "INE499A01024",
+        "E56": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 57,
+      "cells": {
+        "A57": "54",
+        "B57": "XPROINDIA",
+        "C57": "Xpro India Limited",
+        "D57": "INE445C01015",
+        "E57": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 58,
+      "cells": {
+        "A58": "55",
+        "B58": "MASTEK",
+        "C58": "Mastek Limited",
+        "D58": "INE759A01021",
+        "E58": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 59,
+      "cells": {
+        "A59": "56",
+        "B59": "GNA",
+        "C59": "GNA Axles Limited",
+        "D59": "INE934S01014",
+        "E59": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 60,
+      "cells": {
+        "A60": "57",
+        "B60": "PRIVISCL",
+        "C60": "Privi Speciality Chemicals Limited",
+        "D60": "INE959A01019",
+        "E60": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 61,
+      "cells": {
+        "A61": "58",
+        "B61": "RGL",
+        "C61": "Renaissance Global Limited",
+        "D61": "INE722H01016",
+        "E61": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 62,
+      "cells": {
+        "A62": "59",
+        "B62": "HGINFRA",
+        "C62": "H.G. Infra Engineering Limited",
+        "D62": "INE926X01010",
+        "E62": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 63,
+      "cells": {
+        "A63": "60",
+        "B63": "ARIHANTSUP",
+        "C63": "Arihant Superstructures Limited",
+        "D63": "INE643K01018",
+        "E63": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 64,
+      "cells": {
+        "A64": "61",
+        "B64": "JINDALPHOT",
+        "C64": "Jindal Photo Limited",
+        "D64": "INE796G01012",
+        "E64": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 65,
+      "cells": {
+        "A65": "62",
+        "B65": "JSLHISAR",
+        "C65": "Jindal Stainless (Hisar) Limited",
+        "D65": "INE455T01018",
+        "E65": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 66,
+      "cells": {
+        "A66": "63",
+        "B66": "TDPOWERSYS",
+        "C66": "TD Power Systems Limited",
+        "D66": "INE419M01019",
+        "E66": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 67,
+      "cells": {
+        "A67": "64",
+        "B67": "ZENTEC",
+        "C67": "Zen Technologies Limited",
+        "D67": "INE251B01027",
+        "E67": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 68,
+      "cells": {
+        "A68": "65",
+        "B68": "BLS",
+        "C68": "BLS International Services Limited",
+        "D68": "INE153T01027",
+        "E68": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 69,
+      "cells": {
+        "A69": "66",
+        "B69": "VIDHIING",
+        "C69": "Vidhi Specialty Food Ingredients Limited",
+        "D69": "INE632C01026",
+        "E69": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 70,
+      "cells": {
+        "A70": "67",
+        "B70": "MARATHON",
+        "C70": "Marathon Nextgen Realty Limited",
+        "D70": "INE182D01020",
+        "E70": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 71,
+      "cells": {
+        "A71": "68",
+        "B71": "EIFFL",
+        "C71": "Euro India Fresh Foods Limited",
+        "D71": "INE546V01010",
+        "E71": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 72,
+      "cells": {
+        "A72": "69",
+        "B72": "ROLLT",
+        "C72": "Rollatainers Limited",
+        "D72": "INE927A01040",
+        "E72": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 73,
+      "cells": {
+        "A73": "70",
+        "B73": "LXCHEM",
+        "C73": "Laxmi Organic Industries Limited",
+        "D73": "INE576O01020",
+        "E73": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 74,
+      "cells": {
+        "A74": "71",
+        "B74": "INDIAGLYCO",
+        "C74": "India Glycols Limited",
+        "D74": "INE560A01015",
+        "E74": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 75,
+      "cells": {
+        "A75": "72",
+        "B75": "ALKALI",
+        "C75": "Alkali Metals Limited",
+        "D75": "INE773I01017",
+        "E75": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 76,
+      "cells": {
+        "A76": "73",
+        "B76": "SUZLON",
+        "C76": "Suzlon Energy Limited",
+        "D76": "INE040H01021",
+        "E76": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 77,
+      "cells": {
+        "A77": "74",
+        "B77": "ARVINDFASN",
+        "C77": "Arvind Fashions Limited",
+        "D77": "INE955V01021",
+        "E77": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 78,
+      "cells": {
+        "A78": "75",
+        "B78": "VINYLINDIA",
+        "C78": "Vinyl Chemicals (India) Limited",
+        "D78": "INE250B01029",
+        "E78": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 79,
+      "cells": {
+        "A79": "76",
+        "B79": "GHCL",
+        "C79": "GHCL Limited",
+        "D79": "INE539A01019",
+        "E79": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 80,
+      "cells": {
+        "A80": "77",
+        "B80": "CAMS",
+        "C80": "Computer Age Management Services Limited",
+        "D80": "INE596I01012",
+        "E80": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 81,
+      "cells": {
+        "A81": "78",
+        "B81": "BLKASHYAP",
+        "C81": "B. L. Kashyap and Sons Limited",
+        "D81": "INE350H01032",
+        "E81": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 82,
+      "cells": {
+        "A82": "79",
+        "B82": "FMNL",
+        "C82": "Future Market Networks Limited",
+        "D82": "INE360L01017",
+        "E82": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 83,
+      "cells": {
+        "A83": "80",
+        "B83": "MAXVIL",
+        "C83": "Max Ventures and Industries Limited",
+        "D83": "INE154U01015",
+        "E83": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 84,
+      "cells": {
+        "A84": "81",
+        "B84": "NOIDATOLL",
+        "C84": "Noida Toll Bridge Company Limited",
+        "D84": "INE781B01015",
+        "E84": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 85,
+      "cells": {
+        "A85": "82",
+        "B85": "ZENITHEXPO",
+        "C85": "Zenith Exports Limited",
+        "D85": "INE058B01018",
+        "E85": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 86,
+      "cells": {
+        "A86": "83",
+        "B86": "SPTL",
+        "C86": "Sintex Plastics Technology Limited",
+        "D86": "INE501W01021",
+        "E86": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 87,
+      "cells": {
+        "A87": "84",
+        "B87": "MFL",
+        "C87": "Meghmani Finechem Limited",
+        "D87": "INE071N01016",
+        "E87": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 88,
+      "cells": {
+        "A88": "85",
+        "B88": "BYKE",
+        "C88": "The Byke Hospitality Ltd",
+        "D88": "INE319B01014",
+        "E88": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 89,
+      "cells": {
+        "A89": "86",
+        "B89": "PALASHSECU",
+        "C89": "Palash Securities Limited",
+        "D89": "INE471W01019",
+        "E89": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 90,
+      "cells": {
+        "A90": "87",
+        "B90": "KAMATHOTEL",
+        "C90": "Kamat Hotels (I) Limited",
+        "D90": "INE967C01018",
+        "E90": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 91,
+      "cells": {
+        "A91": "88",
+        "B91": "RVHL",
+        "C91": "Ravinder Heights Limited",
+        "D91": "INE09E501017",
+        "E91": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 92,
+      "cells": {
+        "A92": "89",
+        "B92": "FSC",
+        "C92": "Future Supply Chain Solutions Limited",
+        "D92": "INE935Q01015",
+        "E92": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 93,
+      "cells": {
+        "A93": "90",
+        "B93": "TRANSWIND",
+        "C93": "Transwind Infrastructures Limited",
+        "D93": "INE792X01016",
+        "E93": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 94,
+      "cells": {
+        "A94": "91",
+        "B94": "KRIDHANINF",
+        "C94": "Kridhan Infra Limited",
+        "D94": "INE524L01026",
+        "E94": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 95,
+      "cells": {
+        "A95": "92",
+        "B95": "OPTIEMUS",
+        "C95": "Optiemus Infracom Limited",
+        "D95": "INE350C01017",
+        "E95": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 96,
+      "cells": {
+        "A96": "93",
+        "B96": "ANDHRACEMT",
+        "C96": "Andhra Cements Limited",
+        "D96": "INE666E01012",
+        "E96": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 97,
+      "cells": {
+        "A97": "94",
+        "B97": "TIL",
+        "C97": "TIL Limited",
+        "D97": "INE806C01018",
+        "E97": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 98,
+      "cells": {
+        "A98": "95",
+        "B98": "LSIL",
+        "C98": "Lloyds Steels Industries Limited",
+        "D98": "INE093R01011",
+        "E98": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 99,
+      "cells": {
+        "A99": "96",
+        "B99": "INDSWFTLTD",
+        "C99": "Ind-Swift Limited",
+        "D99": "INE788B01028",
+        "E99": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 100,
+      "cells": {
+        "A100": "97",
+        "B100": "URJA",
+        "C100": "Urja Global Limited",
+        "D100": "INE550C01020",
+        "E100": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 101,
+      "cells": {
+        "A101": "98",
+        "B101": "LPDC",
+        "C101": "Landmark Property Development Company Limited",
+        "D101": "INE197J01017",
+        "E101": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 102,
+      "cells": {
+        "A102": "99",
+        "B102": "GILLANDERS",
+        "C102": "Gillanders Arbuthnot & Company Limited",
+        "D102": "INE047B01011",
+        "E102": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 103,
+      "cells": {
+        "A103": "100",
+        "B103": "ESSARSHPNG",
+        "C103": "Essar Shipping Limited",
+        "D103": "INE122M01019",
+        "E103": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 104,
+      "cells": {
+        "A104": "101",
+        "B104": "IWEL",
+        "C104": "Inox Wind Energy Limited",
+        "D104": "INE0FLR01028",
+        "E104": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 105,
+      "cells": {
+        "A105": "102",
+        "B105": "JPINFRATEC",
+        "C105": "Jaypee Infratech Limited",
+        "D105": "INE099J01015",
+        "E105": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 106,
+      "cells": {
+        "A106": "103",
+        "B106": "TRIDENT",
+        "C106": "Trident Limited",
+        "D106": "INE064C01022",
+        "E106": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 107,
+      "cells": {
+        "A107": "104",
+        "B107": "LEXUS",
+        "C107": "Lexus Granito (India) Limited",
+        "D107": "INE500X01013",
+        "E107": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 108,
+      "cells": {
+        "A108": "105",
+        "B108": "EROSMEDIA",
+        "C108": "Eros International Media Limited",
+        "D108": "INE416L01017",
+        "E108": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 109,
+      "cells": {
+        "A109": "106",
+        "B109": "DBREALTY",
+        "C109": "D B Realty Limited",
+        "D109": "INE879I01012",
+        "E109": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 110,
+      "cells": {
+        "A110": "107",
+        "B110": "DOLLAR",
+        "C110": "Dollar Industries Limited",
+        "D110": "INE325C01035",
+        "E110": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 111,
+      "cells": {
+        "A111": "108",
+        "B111": "INEOSSTYRO",
+        "C111": "INEOS Styrolution India Limited",
+        "D111": "INE189B01011",
+        "E111": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 112,
+      "cells": {
+        "A112": "109",
+        "B112": "AJOONI",
+        "C112": "Ajooni Biotech Limited",
+        "D112": "INE820Y01013",
+        "E112": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 113,
+      "cells": {
+        "A113": "110",
+        "B113": "CINELINE",
+        "C113": "Cineline India Limited",
+        "D113": "INE704H01022",
+        "E113": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 114,
+      "cells": {
+        "A114": "111",
+        "B114": "GANGAFORGE",
+        "C114": "Ganga Forging Limited",
+        "D114": "INE691Z01023",
+        "E114": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 115,
+      "cells": {
+        "A115": "112",
+        "B115": "SHRENIK",
+        "C115": "Shrenik Limited",
+        "D115": "INE632X01030",
+        "E115": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 116,
+      "cells": {
+        "A116": "113",
+        "B116": "TTL",
+        "C116": "T T Limited",
+        "D116": "INE592B01016",
+        "E116": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 117,
+      "cells": {
+        "A117": "114",
+        "B117": "HUBTOWN",
+        "C117": "Hubtown Limited",
+        "D117": "INE703H01016",
+        "E117": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 118,
+      "cells": {
+        "A118": "115",
+        "B118": "BCG",
+        "C118": "Brightcom Group Limited",
+        "D118": "INE425B01027",
+        "E118": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 119,
+      "cells": {
+        "A119": "116",
+        "B119": "SPECIALITY",
+        "C119": "Speciality Restaurants Limited",
+        "D119": "INE247M01014",
+        "E119": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 120,
+      "cells": {
+        "A120": "117",
+        "B120": "VIKASLIFE",
+        "C120": "Vikas Lifecare Limited",
+        "D120": "INE161L01027",
+        "E120": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 121,
+      "cells": {
+        "A121": "118",
+        "B121": "TMRVL",
+        "C121": "The Mandhana Retail Ventures Limited",
+        "D121": "INE759V01019",
+        "E121": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 122,
+      "cells": {
+        "A122": "119",
+        "B122": "TI",
+        "C122": "Tilaknagar Industries Limited",
+        "D122": "INE133E01013",
+        "E122": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 123,
+      "cells": {
+        "A123": "120",
+        "B123": "IRB",
+        "C123": "IRB Infrastructure Developers Limited",
+        "D123": "INE821I01014",
+        "E123": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 124,
+      "cells": {
+        "A124": "121",
+        "B124": "JINDWORLD",
+        "C124": "Jindal Worldwide Limited",
+        "D124": "INE247D01039",
+        "E124": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 125,
+      "cells": {
+        "A125": "122",
+        "B125": "PATINTLOG",
+        "C125": "Patel Integrated Logistics Limited",
+        "D125": "INE529D01014",
+        "E125": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 126,
+      "cells": {
+        "A126": "123",
+        "B126": "KARMAENG",
+        "C126": "Karma Energy Limited",
+        "D126": "INE725L01011",
+        "E126": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 127,
+      "cells": {
+        "A127": "124",
+        "B127": "SUULD",
+        "C127": "Suumaya Industries Limited",
+        "D127": "INE591Q01016",
+        "E127": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 128,
+      "cells": {
+        "A128": "125",
+        "B128": "MIRCELECTR",
+        "C128": "MIRC Electronics Limited",
+        "D128": "INE831A01028",
+        "E128": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 129,
+      "cells": {
+        "A129": "126",
+        "B129": "SECL",
+        "C129": "Salasar Exteriors and Contour Limited",
+        "D129": "INE00Y701018",
+        "E129": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 130,
+      "cells": {
+        "A130": "127",
+        "B130": "PNC",
+        "C130": "Pritish Nandy Communications Limited",
+        "D130": "INE392B01011",
+        "E130": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 131,
+      "cells": {
+        "A131": "128",
+        "B131": "GTNTEX",
+        "C131": "GTN Textiles Limited",
+        "D131": "INE302H01017",
+        "E131": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 132,
+      "cells": {
+        "A132": "129",
+        "B132": "HLEGLAS",
+        "C132": "HLE Glascoat Limited",
+        "D132": "INE461D01010",
+        "E132": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 133,
+      "cells": {
+        "A133": "130",
+        "B133": "PURVA",
+        "C133": "Puravankara Limited",
+        "D133": "INE323I01011",
+        "E133": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 134,
+      "cells": {
+        "A134": "131",
+        "B134": "DPABHUSHAN",
+        "C134": "D. P. Abhushan Limited",
+        "D134": "INE266Y01019",
+        "E134": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 135,
+      "cells": {
+        "A135": "132",
+        "B135": "AMBIKCO",
+        "C135": "Ambika Cotton Mills Limited",
+        "D135": "INE540G01014",
+        "E135": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 136,
+      "cells": {
+        "A136": "133",
+        "B136": "FLEXITUFF",
+        "C136": "Flexituff Ventures International Limited",
+        "D136": "INE060J01017",
+        "E136": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 137,
+      "cells": {
+        "A137": "134",
+        "B137": "VRLLOG",
+        "C137": "VRL Logistics Limited",
+        "D137": "INE366I01010",
+        "E137": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 138,
+      "cells": {
+        "A138": "135",
+        "B138": "SARLAPOLY",
+        "C138": "Sarla Performance Fibers Limited",
+        "D138": "INE453D01025",
+        "E138": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 139,
+      "cells": {
+        "A139": "136",
+        "B139": "PRINCEPIPE",
+        "C139": "Prince Pipes And Fittings Limited",
+        "D139": "INE689W01016",
+        "E139": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 140,
+      "cells": {
+        "A140": "137",
+        "B140": "ALLCARGO",
+        "C140": "Allcargo Logistics Limited",
+        "D140": "INE418H01029",
+        "E140": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 141,
+      "cells": {
+        "A141": "138",
+        "B141": "ADSL",
+        "C141": "Allied Digital Services Limited",
+        "D141": "INE102I01027",
+        "E141": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 142,
+      "cells": {
+        "A142": "139",
+        "B142": "APTECHT",
+        "C142": "Aptech Limited",
+        "D142": "INE266F01018",
+        "E142": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 143,
+      "cells": {
+        "A143": "140",
+        "B143": "MUKTAARTS",
+        "C143": "Mukta Arts Limited",
+        "D143": "INE374B01019",
+        "E143": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 144,
+      "cells": {
+        "A144": "141",
+        "B144": "SUBEXLTD",
+        "C144": "Subex Limited",
+        "D144": "INE754A01055",
+        "E144": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 145,
+      "cells": {
+        "A145": "142",
+        "B145": "GRINDWELL",
+        "C145": "Grindwell Norton Limited",
+        "D145": "INE536A01023",
+        "E145": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 146,
+      "cells": {
+        "A146": "143",
+        "B146": "FOCUS",
+        "C146": "Focus Lighting and Fixtures Limited",
+        "D146": "INE593W01010",
+        "E146": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 147,
+      "cells": {
+        "A147": "144",
+        "B147": "INNOVATIVE",
+        "C147": "Innovative Tyres and Tubes Limited",
+        "D147": "INE070Y01015",
+        "E147": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 148,
+      "cells": {
+        "A148": "145",
+        "B148": "MONTECARLO",
+        "C148": "Monte Carlo Fashions Limited",
+        "D148": "INE950M01013",
+        "E148": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 149,
+      "cells": {
+        "A149": "146",
+        "B149": "VIPCLOTHNG",
+        "C149": "VIP Clothing Limited",
+        "D149": "INE450G01024",
+        "E149": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 150,
+      "cells": {
+        "A150": "147",
+        "B150": "TTML",
+        "C150": "Tata Teleservices (Maharashtra) Limited",
+        "D150": "INE517B01013",
+        "E150": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 151,
+      "cells": {
+        "A151": "148",
+        "B151": "AURUM",
+        "C151": "Aurum Proptech Limited",
+        "D151": "INE898S01029",
+        "E151": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 152,
+      "cells": {
+        "A152": "149",
+        "B152": "TATAMTRDVR",
+        "C152": "Tata Motors Limited",
+        "D152": "IN9155A01020",
+        "E152": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 153,
+      "cells": {
+        "A153": "150",
+        "B153": "3IINFOLTD",
+        "C153": "3i Infotech Limited",
+        "D153": "INE748C01038",
+        "E153": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 154,
+      "cells": {
+        "A154": "151",
+        "B154": "JBMA",
+        "C154": "JBM Auto Limited",
+        "D154": "INE927D01028",
+        "E154": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 155,
+      "cells": {
+        "A155": "152",
+        "B155": "AVG",
+        "C155": "AVG Logistics Limited",
+        "D155": "INE680Z01018",
+        "E155": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 156,
+      "cells": {
+        "A156": "153",
+        "B156": "GENESYS",
+        "C156": "Genesys International Corporation Limited",
+        "D156": "INE727B01026",
+        "E156": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 157,
+      "cells": {
+        "A157": "154",
+        "B157": "SUTLEJTEX",
+        "C157": "Sutlej Textiles and Industries Limited",
+        "D157": "INE645H01027",
+        "E157": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 158,
+      "cells": {
+        "A158": "155",
+        "B158": "LCCINFOTEC",
+        "C158": "LCC Infotech Limited",
+        "D158": "INE938A01021",
+        "E158": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 159,
+      "cells": {
+        "A159": "156",
+        "B159": "SBC",
+        "C159": "SBC Exports Limited",
+        "D159": "INE04AK01010",
+        "E159": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 160,
+      "cells": {
+        "A160": "157",
+        "B160": "DUDIGITAL",
+        "C160": "DU Digital Technologies Limited",
+        "D160": "INE0HPK01012",
+        "E160": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 161,
+      "cells": {
+        "A161": "158",
+        "B161": "RSYSTEMS",
+        "C161": "R Systems International Limited",
+        "D161": "INE411H01032",
+        "E161": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 162,
+      "cells": {
+        "A162": "159",
+        "B162": "UNIINFO",
+        "C162": "Uniinfo Telecom Services Limited",
+        "D162": "INE481Z01011",
+        "E162": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 163,
+      "cells": {
+        "A163": "160",
+        "B163": "PRAKASHSTL",
+        "C163": "Prakash Steelage Limited",
+        "D163": "INE696K01024",
+        "E163": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 164,
+      "cells": {
+        "A164": "161",
+        "B164": "KPIGLOBAL",
+        "C164": "K.P.I. Global Infrastructure Limited",
+        "D164": "INE542W01017",
+        "E164": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 165,
+      "cells": {
+        "A165": "162",
+        "B165": "KDDL",
+        "C165": "KDDL Limited",
+        "D165": "INE291D01011",
+        "E165": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 166,
+      "cells": {
+        "A166": "163",
+        "B166": "SIMPLEXINF",
+        "C166": "Simplex Infrastructures Limited",
+        "D166": "INE059B01024",
+        "E166": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 167,
+      "cells": {
+        "A167": "164",
+        "B167": "UNIVPHOTO",
+        "C167": "Universus Photo Imagings Limited",
+        "D167": "INE03V001013",
+        "E167": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 168,
+      "cells": {
+        "A168": "165",
+        "B168": "TALBROAUTO",
+        "C168": "Talbros Automotive Components Limited",
+        "D168": "INE187D01011",
+        "E168": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 169,
+      "cells": {
+        "A169": "166",
+        "B169": "IVC",
+        "C169": "IL&FS Investment Managers Limited",
+        "D169": "INE050B01023",
+        "E169": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 170,
+      "cells": {
+        "A170": "167",
+        "B170": "BIGBLOC",
+        "C170": "Bigbloc Construction Limited",
+        "D170": "INE412U01025",
+        "E170": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 171,
+      "cells": {
+        "A171": "168",
+        "B171": "ALICON",
+        "C171": "Alicon Castalloy Limited",
+        "D171": "INE062D01024",
+        "E171": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 172,
+      "cells": {
+        "A172": "169",
+        "B172": "SHREERAMA",
+        "C172": "Shree Rama Multi-Tech Limited",
+        "D172": "INE879A01019",
+        "E172": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 173,
+      "cells": {
+        "A173": "170",
+        "B173": "UTTAMSTL",
+        "C173": "Uttam Galva Steels Limited",
+        "D173": "INE699A01011",
+        "E173": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 174,
+      "cells": {
+        "A174": "171",
+        "B174": "NETWORK18",
+        "C174": "Network18 Media & Investments Limited",
+        "D174": "INE870H01013",
+        "E174": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 175,
+      "cells": {
+        "A175": "172",
+        "B175": "BEDMUTHA",
+        "C175": "Bedmutha Industries Limited",
+        "D175": "INE844K01012",
+        "E175": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 176,
+      "cells": {
+        "A176": "173",
+        "B176": "MIRZAINT",
+        "C176": "Mirza International Limited",
+        "D176": "INE771A01026",
+        "E176": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 177,
+      "cells": {
+        "A177": "174",
+        "B177": "CAPTRUST",
+        "C177": "Capital Trust Limited",
+        "D177": "INE707C01018",
+        "E177": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 178,
+      "cells": {
+        "A178": "175",
+        "B178": "WINPRO",
+        "C178": "WinPro Industries Limited",
+        "D178": "INE974C01022",
+        "E178": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 179,
+      "cells": {
+        "A179": "176",
+        "B179": "INDOTHAI",
+        "C179": "Indo Thai Securities Limited",
+        "D179": "INE337M01013",
+        "E179": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 180,
+      "cells": {
+        "A180": "177",
+        "B180": "MOLDTKPAC",
+        "C180": "Mold-Tek Packaging Limited",
+        "D180": "INE893J01029",
+        "E180": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 181,
+      "cells": {
+        "A181": "178",
+        "B181": "INDLMETER",
+        "C181": "IMP Powers Limited",
+        "D181": "INE065B01013",
+        "E181": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 182,
+      "cells": {
+        "A182": "179",
+        "B182": "KANANIIND",
+        "C182": "Kanani Industries Limited",
+        "D182": "INE879E01037",
+        "E182": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 183,
+      "cells": {
+        "A183": "180",
+        "B183": "63MOONS",
+        "C183": "63 moons technologies limited",
+        "D183": "INE111B01023",
+        "E183": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 184,
+      "cells": {
+        "A184": "181",
+        "B184": "MTEDUCARE",
+        "C184": "MT Educare Limited",
+        "D184": "INE472M01018",
+        "E184": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 185,
+      "cells": {
+        "A185": "182",
+        "B185": "CCHHL",
+        "C185": "Country Club Hospitality & Holidays Limited",
+        "D185": "INE652F01027",
+        "E185": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 186,
+      "cells": {
+        "A186": "183",
+        "B186": "TREEHOUSE",
+        "C186": "Tree House Education & Accessories Limited",
+        "D186": "INE040M01013",
+        "E186": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 187,
+      "cells": {
+        "A187": "184",
+        "B187": "ISMTLTD",
+        "C187": "ISMT Limited",
+        "D187": "INE732F01019",
+        "E187": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 188,
+      "cells": {
+        "A188": "185",
+        "B188": "GLOBE",
+        "C188": "Globe Textiles (India) Limited",
+        "D188": "INE581X01021",
+        "E188": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 189,
+      "cells": {
+        "A189": "186",
+        "B189": "ENERGYDEV",
+        "C189": "Energy Development Company Limited",
+        "D189": "INE306C01019",
+        "E189": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 190,
+      "cells": {
+        "A190": "187",
+        "B190": "BSL",
+        "C190": "BSL Limited",
+        "D190": "INE594B01012",
+        "E190": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 191,
+      "cells": {
+        "A191": "188",
+        "B191": "OSWALAGRO",
+        "C191": "Oswal Agro Mills Limited",
+        "D191": "INE142A01012",
+        "E191": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 192,
+      "cells": {
+        "A192": "189",
+        "B192": "PGEL",
+        "C192": "PG Electroplast Limited",
+        "D192": "INE457L01011",
+        "E192": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 193,
+      "cells": {
+        "A193": "190",
+        "B193": "JAIPURKURT",
+        "C193": "Nandani Creation Limited",
+        "D193": "INE696V01013",
+        "E193": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 194,
+      "cells": {
+        "A194": "191",
+        "B194": "OMAXAUTO",
+        "C194": "Omax Autos Limited",
+        "D194": "INE090B01011",
+        "E194": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 195,
+      "cells": {
+        "A195": "192",
+        "B195": "NITCO",
+        "C195": "Nitco Limited",
+        "D195": "INE858F01012",
+        "E195": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 196,
+      "cells": {
+        "A196": "193",
+        "B196": "LGBFORGE",
+        "C196": "LGB Forge Limited",
+        "D196": "INE201J01017",
+        "E196": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 197,
+      "cells": {
+        "A197": "194",
+        "B197": "AKSHOPTFBR",
+        "C197": "Aksh Optifibre Limited",
+        "D197": "INE523B01011",
+        "E197": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 198,
+      "cells": {
+        "A198": "195",
+        "B198": "BHANDARI",
+        "C198": "Bhandari Hosiery Exports Limited",
+        "D198": "INE474E01029",
+        "E198": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 199,
+      "cells": {
+        "A199": "196",
+        "B199": "AJRINFRA",
+        "C199": "AJR INFRA AND TOLLING LIMITED",
+        "D199": "INE181G01025",
+        "E199": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 200,
+      "cells": {
+        "A200": "197",
+        "B200": "RHFL",
+        "C200": "Reliance Home Finance Limited",
+        "D200": "INE217K01011",
+        "E200": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 201,
+      "cells": {
+        "A201": "198",
+        "B201": "SERVOTECH",
+        "C201": "Servotech Power Systems Limited",
+        "D201": "INE782X01017",
+        "E201": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 202,
+      "cells": {
+        "A202": "199",
+        "B202": "LYKALABS",
+        "C202": "Lyka Labs Limited",
+        "D202": "INE933A01014",
+        "E202": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 203,
+      "cells": {
+        "A203": "200",
+        "B203": "SUVIDHAA",
+        "C203": "Suvidhaa Infoserve Limited",
+        "D203": "INE018401013",
+        "E203": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 204,
+      "cells": {
+        "A204": "201",
+        "B204": "MORARJEE",
+        "C204": "Morarjee Textiles Limited",
+        "D204": "INE161G01027",
+        "E204": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 205,
+      "cells": {
+        "A205": "202",
+        "B205": "GTLINFRA",
+        "C205": "GTL Infrastructure Limited",
+        "D205": "INE221H01019",
+        "E205": "IV"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 206,
+      "cells": {
+        "A206": "203",
+        "B206": "GLOBALVECT",
+        "C206": "Global Vectra Helicorp Limited",
+        "D206": "INE792H01019",
+        "E206": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 207,
+      "cells": {
+        "A207": "204",
+        "B207": "KAPSTON",
+        "C207": "Kapston Facilities Management Limited",
+        "D207": "INE542Z01010",
+        "E207": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 208,
+      "cells": {
+        "A208": "205",
+        "B208": "BOROLTD",
+        "C208": "Borosil Limited",
+        "D208": "INE02PY01013",
+        "E208": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 209,
+      "cells": {
+        "A209": "206",
+        "B209": "MINDTECK",
+        "C209": "Mindteck (India) Limited",
+        "D209": "INE110B01017",
+        "E209": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 210,
+      "cells": {
+        "A210": "207",
+        "B210": "FELDVR",
+        "C210": "Future Enterprises Limited",
+        "D210": "IN9623B01058",
+        "E210": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 211,
+      "cells": {
+        "A211": "208",
+        "B211": "AXISCADES",
+        "C211": "AXISCADES Technologies Limited",
+        "D211": "INE555B01013",
+        "E211": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 212,
+      "cells": {
+        "A212": "209",
+        "B212": "BURNPUR",
+        "C212": "Burnpur Cement Limited",
+        "D212": "INE817H01014",
+        "E212": "II"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 213,
+      "cells": {
+        "A213": "210",
+        "B213": "STEELXIND",
+        "C213": "STEEL EXCHANGE INDIA LIMITED",
+        "D213": "INE503B01013",
+        "E213": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 214,
+      "cells": {
+        "A214": "211",
+        "B214": "KILITCH",
+        "C214": "Kilitch Drugs (India) Limited",
+        "D214": "INE729D01010",
+        "E214": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 215,
+      "cells": {
+        "A215": "212",
+        "B215": "TCIEXP",
+        "C215": "TCI Express Limited",
+        "D215": "INE586V01016",
+        "E215": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 216,
+      "cells": {
+        "A216": "213",
+        "B216": "MANAKCOAT",
+        "C216": "Manaksia Coated Metals & Industries Limited",
+        "D216": "INE830Q01018",
+        "E216": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 217,
+      "cells": {
+        "A217": "214",
+        "B217": "MARSHALL",
+        "C217": "Marshall Machines Limited",
+        "D217": "INE00SZ01018",
+        "E217": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 218,
+      "cells": {
+        "A218": "215",
+        "B218": "FEL",
+        "C218": "Future Enterprises Limited",
+        "D218": "INE623B01027",
+        "E218": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 219,
+      "cells": {
+        "A219": "216",
+        "B219": "MITTAL",
+        "C219": "Mittal Life Style Limited",
+        "D219": "INE997Y01019",
+        "E219": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 220,
+      "cells": {
+        "A220": "217",
+        "B220": "SHAREINDIA",
+        "C220": "Share India Securities Limited",
+        "D220": "INE932X01018",
+        "E220": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 221,
+      "cells": {
+        "A221": "218",
+        "B221": "SELMC",
+        "C221": "SEL Manufacturing Company Limited",
+        "D221": "INE105I01020",
+        "E221": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 222,
+      "cells": {
+        "A222": "219",
+        "B222": "EMAMIREAL",
+        "C222": "Emami Realty Limited",
+        "D222": "INE778K01012",
+        "E222": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 223,
+      "cells": {
+        "A223": "220",
+        "B223": "PRAENG",
+        "C223": "Prajay Engineers Syndicate Limited",
+        "D223": "INE505C01016",
+        "E223": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 224,
+      "cells": {
+        "A224": "221",
+        "B224": "INDIANCARD",
+        "C224": "Indian Card Clothing Company Limited",
+        "D224": "INE061A01014",
+        "E224": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 225,
+      "cells": {
+        "A225": "222",
+        "B225": "AARVEEDEN",
+        "C225": "Aarvee Denims & Exports Limited",
+        "D225": "INE273D01019",
+        "E225": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 226,
+      "cells": {
+        "A226": "223",
+        "B226": "DBSTOCKBRO",
+        "C226": "DB (International) Stock Brokers Limited",
+        "D226": "INE921B01025",
+        "E226": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 227,
+      "cells": {
+        "A227": "224",
+        "B227": "E2E",
+        "C227": "E2E Networks Limited",
+        "D227": "INE255Z01019",
+        "E227": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 228,
+      "cells": {
+        "A228": "225",
+        "B228": "VIKASPROP",
+        "C228": "Vikas Proppant & Granite Limited",
+        "D228": "INE767B01022",
+        "E228": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 229,
+      "cells": {
+        "A229": "226",
+        "B229": "DIGJAMLMTD",
+        "C229": "Digjam Limited",
+        "D229": "INE731U01028",
+        "E229": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 230,
+      "cells": {
+        "A230": "227",
+        "B230": "BCP",
+        "C230": "B.C. Power Controls Ltd",
+        "D230": "INE905P01028",
+        "E230": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 231,
+      "cells": {
+        "A231": "228",
+        "B231": "KAUSHALYA",
+        "C231": "Kaushalya Infrastructure Development Corporation Limited",
+        "D231": "INE234I01010",
+        "E231": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 232,
+      "cells": {
+        "A232": "229",
+        "B232": "BLBLIMITED",
+        "C232": "BLB Limited",
+        "D232": "INE791A01024",
+        "E232": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 233,
+      "cells": {
+        "A233": "230",
+        "B233": "WEBELSOLAR",
+        "C233": "Websol Energy System Limited",
+        "D233": "INE855C01015",
+        "E233": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 234,
+      "cells": {
+        "A234": "231",
+        "B234": "BALKRISHNA",
+        "C234": "Balkrishna Paper Mills Limited",
+        "D234": "INE875R01011",
+        "E234": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 235,
+      "cells": {
+        "A235": "232",
+        "B235": "AAKASH",
+        "C235": "Aakash Exploration Services Limited",
+        "D235": "INE087Z01016",
+        "E235": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 236,
+      "cells": {
+        "A236": "233",
+        "B236": "EASTSILK",
+        "C236": "Eastern Silk Industries Limited",
+        "D236": "INE962C01027",
+        "E236": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 237,
+      "cells": {
+        "A237": "234",
+        "B237": "KHANDSE",
+        "C237": "Khandwala Securities Limited",
+        "D237": "INE060B01014",
+        "E237": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 238,
+      "cells": {
+        "A238": "235",
+        "B238": "ORIENTALTL",
+        "C238": "Oriental Trimex Limited",
+        "D238": "INE998H01012",
+        "E238": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 239,
+      "cells": {
+        "A239": "236",
+        "B239": "VIKASWSP",
+        "C239": "Vikas WSP Limited",
+        "D239": "INE706A01022",
+        "E239": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 240,
+      "cells": {
+        "A240": "237",
+        "B240": "LYPSAGEMS",
+        "C240": "Lypsa Gems & Jewellery Limited",
+        "D240": "INE142K01011",
+        "E240": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 241,
+      "cells": {
+        "A241": "238",
+        "B241": "RSSOFTWARE",
+        "C241": "R. S. Software (India) Limited",
+        "D241": "INE165B01029",
+        "E241": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM",
+      "row": 242,
+      "cells": {
+        "A242": "239",
+        "B242": "MITCON",
+        "C242": "MITCON Consultancy & Engineering Services Limited",
+        "D242": "INE828O01033",
+        "E242": "I"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 1,
+      "cells": {
+        "A1": "Consolidated list of securities shortlisted in ASM for Companies relating to the Insolvency Resolution Process (IRP) as per Insolvency and Bankruptcy Code (IBC)"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 2,
+      "cells": {}
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 3,
+      "cells": {
+        "A3": "Sr. No.",
+        "B3": "Symbol",
+        "C3": "Security Name",
+        "D3": "ISIN"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 4,
+      "cells": {
+        "A4": "1",
+        "B4": "SINTEX",
+        "C4": "Sintex Industries Limited",
+        "D4": "INE429C01035"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 5,
+      "cells": {
+        "A5": "2",
+        "B5": "SANWARIA",
+        "C5": "Sanwaria Consumer Limited",
+        "D5": "INE890C01046"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 6,
+      "cells": {
+        "A6": "3",
+        "B6": "CCCL",
+        "C6": "Consolidated Construction Consortium Limited",
+        "D6": "INE429I01024"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 7,
+      "cells": {
+        "A7": "4",
+        "B7": "BKMINDST",
+        "C7": "Bkm Industries Limited",
+        "D7": "INE831Q01016"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 8,
+      "cells": {
+        "A8": "5",
+        "B8": "SEJALLTD",
+        "C8": "Sejal Glass Limited",
+        "D8": "INE955I01044"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 9,
+      "cells": {
+        "A9": "6",
+        "B9": "MERCATOR",
+        "C9": "Mercator Limited",
+        "D9": "INE934B01028"
+      }
+    },
+    {
+      "sheet": "Consolidated - ASM (IBC)",
+      "row": 10,
+      "cells": {
+        "A10": "7",
+        "B10": "UJAAS",
+        "C10": "Ujaas Energy Limited",
+        "D10": "INE899L01022"
+      }
+    }
+  ]
+}

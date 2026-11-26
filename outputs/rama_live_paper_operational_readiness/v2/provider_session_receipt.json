@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-01T13:44:06.626759+00:00",
+  "source_url": "https://api.upstox.com/v2/market/status/NSE",
+  "authentication": "SUCCESS",
+  "exchange_status": "CLOSING_END",
+  "session_independently_confirmed": false,
+  "http_requests": 1,
+  "quote_observations": 0,
+  "eligible_quotes": 0,
+  "websocket_connections": 0,
+  "requested_keys": [],
+  "retries": 0,
+  "http_status": 200,
+  "received_at": "2026-11-01T13:44:07.122205+00:00"
+}

@@ -1,0 +1,66 @@
+{
+  "recorded_at": "2026-10-28T10:25:08.206098+00:00",
+  "attempt_date_utc": "2026-10-28",
+  "direct_https": {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/OCT/cm19OCT2017bhav.csv.zip",
+    "status": "URL_ERROR_DNS_FAILURE",
+    "error": "Temporary failure in name resolution",
+    "response_bytes_saved": false,
+    "http_status": null
+  },
+  "web_archive_probes": [
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/OCT/cm19OCT2017bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/NOV/cm07NOV2018bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/OCT/cm27OCT2019bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/FEB/cm01FEB2020bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/NOV/cm14NOV2020bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/NOV/cm04NOV2021bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/OCT/cm24OCT2022bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/NOV/cm12NOV2023bhav.csv.zip",
+      "status": "TOOL_INACCESSIBLE",
+      "http_status": null,
+      "response_bytes_saved": false
+    }
+  ],
+  "credential_or_purchase_used": false,
+  "publication_timestamp_inferred": false,
+  "original_download_receipts_present": false,
+  "original_retrieval_date": null,
+  "explanation": "The supplied ZIPs are verified local evidence. No successful new remote ZIP retrieval occurred in this run. The actual original download date is not known."
+}

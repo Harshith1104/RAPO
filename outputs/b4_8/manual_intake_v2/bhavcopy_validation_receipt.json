@@ -1,0 +1,2768 @@
+{
+  "archives": [
+    {
+      "filename": "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+      "sha256": "0e3cdf3275a5bd9d4303257f79ae5942996636b52709b3618b70cf6f1d7ce8c7",
+      "session": "2026-01-16",
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "member": "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv",
+      "integrity": "CRC_PASSED",
+      "file_rows": 3276,
+      "independently_authenticated": false,
+      "comparisons": [
+        {
+          "symbol": "ADANIPORTS",
+          "session": "2026-01-16",
+          "isin": "INE742F01042",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1421.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "session": "2026-01-16",
+          "isin": "INE437A01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7235.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ASIANPAINT",
+          "session": "2026-01-16",
+          "isin": "INE021A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2756.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "AXISBANK",
+          "session": "2026-01-16",
+          "isin": "INE238A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1294.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "session": "2026-01-16",
+          "isin": "INE917I01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 9489.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "session": "2026-01-16",
+          "isin": "INE296A01032",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 950.25,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "session": "2026-01-16",
+          "isin": "INE918I01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2002.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "session": "2026-01-16",
+          "isin": "INE397D01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2016.4,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BRITANNIA",
+          "session": "2026-01-16",
+          "isin": "INE216A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 5898.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "CIPLA",
+          "session": "2026-01-16",
+          "isin": "INE059A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1397.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "COALINDIA",
+          "session": "2026-01-16",
+          "isin": "INE522F01014",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 431.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DIVISLAB",
+          "session": "2026-01-16",
+          "isin": "INE361B01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 6236.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DRREDDY",
+          "session": "2026-01-16",
+          "isin": "INE089A01031",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1175.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "EICHERMOT",
+          "session": "2026-01-16",
+          "isin": "INE066A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7315.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "GRASIM",
+          "session": "2026-01-16",
+          "isin": "INE047A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2809.6,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HCLTECH",
+          "session": "2026-01-16",
+          "isin": "INE860A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1698.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HDFCBANK",
+          "session": "2026-01-16",
+          "isin": "INE040A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 931.1,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDALCO",
+          "session": "2026-01-16",
+          "isin": "INE038A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 934.65,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "session": "2026-01-16",
+          "isin": "INE030A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2360.4,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "session": "2026-01-16",
+          "isin": "INE090A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1410.8,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INDUSINDBK",
+          "session": "2026-01-16",
+          "isin": "INE095A01012",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 953.85,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INFY",
+          "session": "2026-01-16",
+          "isin": "INE009A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1689.8,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ITC",
+          "session": "2026-01-16",
+          "isin": "INE154A01025",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 329.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "session": "2026-01-16",
+          "isin": "INE019A01038",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1187.3,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "session": "2026-01-16",
+          "isin": "INE237A01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 418.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "LT",
+          "session": "2026-01-16",
+          "isin": "INE018A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 3856.4,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "MARUTI",
+          "session": "2026-01-16",
+          "isin": "INE585B01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 15859.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NESTLEIND",
+          "session": "2026-01-16",
+          "isin": "INE239A01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1315.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NTPC",
+          "session": "2026-01-16",
+          "isin": "INE733E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 346.35,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ONGC",
+          "session": "2026-01-16",
+          "isin": "INE213A01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 247.17,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "POWERGRID",
+          "session": "2026-01-16",
+          "isin": "INE752E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 257.3,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "RELIANCE",
+          "session": "2026-01-16",
+          "isin": "INE002A01018",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1457.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SBIN",
+          "session": "2026-01-16",
+          "isin": "INE062A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1042.3,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "session": "2026-01-16",
+          "isin": "INE044A01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1668.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TCS",
+          "session": "2026-01-16",
+          "isin": "INE467B01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 3206.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TATASTEEL",
+          "session": "2026-01-16",
+          "isin": "INE081A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 188.21,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TECHM",
+          "session": "2026-01-16",
+          "isin": "INE669C01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1670.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TITAN",
+          "session": "2026-01-16",
+          "isin": "INE280A01028",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 4196.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "session": "2026-01-16",
+          "isin": "INE481G01011",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 12378.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "WIPRO",
+          "session": "2026-01-16",
+          "isin": "INE075A01022",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 267.45,
+          "independently_authenticated": false
+        }
+      ]
+    },
+    {
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv (1).zip",
+      "sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "session": "2026-10-19",
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "member": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv",
+      "integrity": "CRC_PASSED",
+      "file_rows": 3668,
+      "independently_authenticated": false,
+      "comparisons": [
+        {
+          "symbol": "ADANIPORTS",
+          "session": "2026-10-19",
+          "isin": "INE742F01042",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1766.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "session": "2026-10-19",
+          "isin": "INE437A01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7700.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ASIANPAINT",
+          "session": "2026-10-19",
+          "isin": "INE021A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2330.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "AXISBANK",
+          "session": "2026-10-19",
+          "isin": "INE238A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1236.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "session": "2026-10-19",
+          "isin": "INE917I01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 10287.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "session": "2026-10-19",
+          "isin": "INE296A01032",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 957.35,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "session": "2026-10-19",
+          "isin": "INE918I01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1700.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "session": "2026-10-19",
+          "isin": "INE397D01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1875.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BRITANNIA",
+          "session": "2026-10-19",
+          "isin": "INE216A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 4705.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "CIPLA",
+          "session": "2026-10-19",
+          "isin": "INE059A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1324.1,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "COALINDIA",
+          "session": "2026-10-19",
+          "isin": "INE522F01014",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 411.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DIVISLAB",
+          "session": "2026-10-19",
+          "isin": "INE361B01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 9087.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DRREDDY",
+          "session": "2026-10-19",
+          "isin": "INE089A01031",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1242.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "EICHERMOT",
+          "session": "2026-10-19",
+          "isin": "INE066A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7349.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "GRASIM",
+          "session": "2026-10-19",
+          "isin": "INE047A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2879.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HCLTECH",
+          "session": "2026-10-19",
+          "isin": "INE860A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1379.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HDFCBANK",
+          "session": "2026-10-19",
+          "isin": "INE040A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 712.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDALCO",
+          "session": "2026-10-19",
+          "isin": "INE038A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 900.45,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "session": "2026-10-19",
+          "isin": "INE030A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1853.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "session": "2026-10-19",
+          "isin": "INE090A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1381.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INDUSINDBK",
+          "session": "2026-10-19",
+          "isin": "INE095A01012",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 863.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INFY",
+          "session": "2026-10-19",
+          "isin": "INE009A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1130.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ITC",
+          "session": "2026-10-19",
+          "isin": "INE154A01025",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 260.8,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "session": "2026-10-19",
+          "isin": "INE019A01038",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1241.3,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "session": "2026-10-19",
+          "isin": "INE237A01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 442.3,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "LT",
+          "session": "2026-10-19",
+          "isin": "INE018A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 3661.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "MARUTI",
+          "session": "2026-10-19",
+          "isin": "INE585B01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 11475.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NESTLEIND",
+          "session": "2026-10-19",
+          "isin": "INE239A01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1242.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NTPC",
+          "session": "2026-10-19",
+          "isin": "INE733E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 309.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ONGC",
+          "session": "2026-10-19",
+          "isin": "INE213A01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 225.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "POWERGRID",
+          "session": "2026-10-19",
+          "isin": "INE752E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 250.35,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "RELIANCE",
+          "session": "2026-10-19",
+          "isin": "INE002A01018",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1202.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SBIN",
+          "session": "2026-10-19",
+          "isin": "INE062A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 973.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "session": "2026-10-19",
+          "isin": "INE044A01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1743.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TCS",
+          "session": "2026-10-19",
+          "isin": "INE467B01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2460.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TATASTEEL",
+          "session": "2026-10-19",
+          "isin": "INE081A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 174.04,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TECHM",
+          "session": "2026-10-19",
+          "isin": "INE669C01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1779.1,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TITAN",
+          "session": "2026-10-19",
+          "isin": "INE280A01028",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 4424.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "session": "2026-10-19",
+          "isin": "INE481G01011",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 10650.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "WIPRO",
+          "session": "2026-10-19",
+          "isin": "INE075A01022",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 182.14,
+          "independently_authenticated": false
+        }
+      ]
+    },
+    {
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+      "sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "session": "2026-10-19",
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "member": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv",
+      "integrity": "CRC_PASSED",
+      "file_rows": 3668,
+      "independently_authenticated": false,
+      "comparisons": [
+        {
+          "symbol": "ADANIPORTS",
+          "session": "2026-10-19",
+          "isin": "INE742F01042",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1766.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "session": "2026-10-19",
+          "isin": "INE437A01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7700.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ASIANPAINT",
+          "session": "2026-10-19",
+          "isin": "INE021A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2330.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "AXISBANK",
+          "session": "2026-10-19",
+          "isin": "INE238A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1236.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "session": "2026-10-19",
+          "isin": "INE917I01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 10287.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "session": "2026-10-19",
+          "isin": "INE296A01032",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 957.35,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "session": "2026-10-19",
+          "isin": "INE918I01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1700.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "session": "2026-10-19",
+          "isin": "INE397D01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1875.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BRITANNIA",
+          "session": "2026-10-19",
+          "isin": "INE216A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 4705.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "CIPLA",
+          "session": "2026-10-19",
+          "isin": "INE059A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1324.1,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "COALINDIA",
+          "session": "2026-10-19",
+          "isin": "INE522F01014",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 411.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DIVISLAB",
+          "session": "2026-10-19",
+          "isin": "INE361B01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 9087.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DRREDDY",
+          "session": "2026-10-19",
+          "isin": "INE089A01031",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1242.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "EICHERMOT",
+          "session": "2026-10-19",
+          "isin": "INE066A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7349.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "GRASIM",
+          "session": "2026-10-19",
+          "isin": "INE047A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2879.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HCLTECH",
+          "session": "2026-10-19",
+          "isin": "INE860A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1379.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HDFCBANK",
+          "session": "2026-10-19",
+          "isin": "INE040A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 712.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDALCO",
+          "session": "2026-10-19",
+          "isin": "INE038A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 900.45,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "session": "2026-10-19",
+          "isin": "INE030A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1853.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "session": "2026-10-19",
+          "isin": "INE090A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1381.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INDUSINDBK",
+          "session": "2026-10-19",
+          "isin": "INE095A01012",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 863.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INFY",
+          "session": "2026-10-19",
+          "isin": "INE009A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1130.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ITC",
+          "session": "2026-10-19",
+          "isin": "INE154A01025",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 260.8,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "session": "2026-10-19",
+          "isin": "INE019A01038",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1241.3,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "session": "2026-10-19",
+          "isin": "INE237A01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 442.3,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "LT",
+          "session": "2026-10-19",
+          "isin": "INE018A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 3661.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "MARUTI",
+          "session": "2026-10-19",
+          "isin": "INE585B01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 11475.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NESTLEIND",
+          "session": "2026-10-19",
+          "isin": "INE239A01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1242.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NTPC",
+          "session": "2026-10-19",
+          "isin": "INE733E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 309.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ONGC",
+          "session": "2026-10-19",
+          "isin": "INE213A01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 225.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "POWERGRID",
+          "session": "2026-10-19",
+          "isin": "INE752E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 250.35,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "RELIANCE",
+          "session": "2026-10-19",
+          "isin": "INE002A01018",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1202.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SBIN",
+          "session": "2026-10-19",
+          "isin": "INE062A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 973.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "session": "2026-10-19",
+          "isin": "INE044A01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1743.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TCS",
+          "session": "2026-10-19",
+          "isin": "INE467B01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2460.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TATASTEEL",
+          "session": "2026-10-19",
+          "isin": "INE081A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 174.04,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TECHM",
+          "session": "2026-10-19",
+          "isin": "INE669C01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1779.1,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TITAN",
+          "session": "2026-10-19",
+          "isin": "INE280A01028",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 4424.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "session": "2026-10-19",
+          "isin": "INE481G01011",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 10650.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "WIPRO",
+          "session": "2026-10-19",
+          "isin": "INE075A01022",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 182.14,
+          "independently_authenticated": false
+        }
+      ]
+    },
+    {
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+      "sha256": "009b57f15cb36e14fa956b2e585b69b23f279eb8532c2c63c0adf0aa2ed77689",
+      "session": "2026-10-23",
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "member": "BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv",
+      "integrity": "CRC_PASSED",
+      "file_rows": 3730,
+      "independently_authenticated": false,
+      "comparisons": [
+        {
+          "symbol": "ADANIPORTS",
+          "session": "2026-10-23",
+          "isin": "INE742F01042",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1702.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "session": "2026-10-23",
+          "isin": "INE437A01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7730.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ASIANPAINT",
+          "session": "2026-10-23",
+          "isin": "INE021A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2307.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "AXISBANK",
+          "session": "2026-10-23",
+          "isin": "INE238A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1217.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "session": "2026-10-23",
+          "isin": "INE917I01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 10072.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "session": "2026-10-23",
+          "isin": "INE296A01032",
+          "isin_matches": true,
+          "ohlc_difference": null,
+          "ratio": null,
+          "provider_present": false,
+          "exact_match": false,
+          "official_content_close": 928.95,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "session": "2026-10-23",
+          "isin": "INE918I01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1655.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "session": "2026-10-23",
+          "isin": "INE397D01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1892.1,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "BRITANNIA",
+          "session": "2026-10-23",
+          "isin": "INE216A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 4537.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "CIPLA",
+          "session": "2026-10-23",
+          "isin": "INE059A01026",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1338.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "COALINDIA",
+          "session": "2026-10-23",
+          "isin": "INE522F01014",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 397.45,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DIVISLAB",
+          "session": "2026-10-23",
+          "isin": "INE361B01024",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 8950.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "DRREDDY",
+          "session": "2026-10-23",
+          "isin": "INE089A01031",
+          "isin_matches": true,
+          "ohlc_difference": null,
+          "ratio": null,
+          "provider_present": false,
+          "exact_match": false,
+          "official_content_close": 1229.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "EICHERMOT",
+          "session": "2026-10-23",
+          "isin": "INE066A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 7066.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "GRASIM",
+          "session": "2026-10-23",
+          "isin": "INE047A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2894.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HCLTECH",
+          "session": "2026-10-23",
+          "isin": "INE860A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1422.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HDFCBANK",
+          "session": "2026-10-23",
+          "isin": "INE040A01034",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 692.8,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDALCO",
+          "session": "2026-10-23",
+          "isin": "INE038A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 869.85,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "session": "2026-10-23",
+          "isin": "INE030A01027",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1814.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ICICIBANK",
+          "session": "2026-10-23",
+          "isin": "INE090A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1394.2,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INDUSINDBK",
+          "session": "2026-10-23",
+          "isin": "INE095A01012",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 835.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "INFY",
+          "session": "2026-10-23",
+          "isin": "INE009A01021",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1153.8,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ITC",
+          "session": "2026-10-23",
+          "isin": "INE154A01025",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 257.9,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "session": "2026-10-23",
+          "isin": "INE019A01038",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1185.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "session": "2026-10-23",
+          "isin": "INE237A01036",
+          "isin_matches": true,
+          "ohlc_difference": null,
+          "ratio": null,
+          "provider_present": false,
+          "exact_match": false,
+          "official_content_close": 430.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "LT",
+          "session": "2026-10-23",
+          "isin": "INE018A01030",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 3647.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "MARUTI",
+          "session": "2026-10-23",
+          "isin": "INE585B01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 11230.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NESTLEIND",
+          "session": "2026-10-23",
+          "isin": "INE239A01024",
+          "isin_matches": true,
+          "ohlc_difference": null,
+          "ratio": null,
+          "provider_present": false,
+          "exact_match": false,
+          "official_content_close": 1175.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "NTPC",
+          "session": "2026-10-23",
+          "isin": "INE733E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 298.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ONGC",
+          "session": "2026-10-23",
+          "isin": "INE213A01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 227.5,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "POWERGRID",
+          "session": "2026-10-23",
+          "isin": "INE752E01010",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 247.4,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "RELIANCE",
+          "session": "2026-10-23",
+          "isin": "INE002A01018",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1190.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SBIN",
+          "session": "2026-10-23",
+          "isin": "INE062A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 958.6,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "session": "2026-10-23",
+          "isin": "INE044A01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1748.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TCS",
+          "session": "2026-10-23",
+          "isin": "INE467B01029",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 2530.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TATASTEEL",
+          "session": "2026-10-23",
+          "isin": "INE081A01020",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 167.67,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TECHM",
+          "session": "2026-10-23",
+          "isin": "INE669C01036",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 1790.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "TITAN",
+          "session": "2026-10-23",
+          "isin": "INE280A01028",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 4299.7,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "session": "2026-10-23",
+          "isin": "INE481G01011",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 11050.0,
+          "independently_authenticated": false
+        },
+        {
+          "symbol": "WIPRO",
+          "session": "2026-10-23",
+          "isin": "INE075A01022",
+          "isin_matches": true,
+          "ohlc_difference": {
+            "open": 0.0,
+            "high": 0.0,
+            "low": 0.0,
+            "close": 0.0
+          },
+          "ratio": 1.0,
+          "provider_present": true,
+          "exact_match": true,
+          "official_content_close": 189.84,
+          "independently_authenticated": false
+        }
+      ]
+    }
+  ],
+  "unique_sessions": 3,
+  "unique_archive_hashes": 3,
+  "old_october19_hash_unchanged": true,
+  "new_october19_byte_identical": true,
+  "content_comparisons_unique_sessions": 120,
+  "exact_ohlc_matches": 116,
+  "provider_missing": 4,
+  "missing_provider_symbols": [
+    "BAJFINANCE",
+    "DRREDDY",
+    "KOTAKBANK",
+    "NESTLEIND"
+  ],
+  "missing_is_not_price_conflict": true,
+  "independently_verified_archive_origins": 0,
+  "no_historical_certification_upgrade": true
+}

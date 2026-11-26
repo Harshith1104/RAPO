@@ -1,0 +1,18 @@
+{
+  "old_observations": 68099,
+  "new_observations": 67336,
+  "net_change": -763,
+  "membership_counts": {
+    "BOTH": 67175,
+    "NEITHER": 1060,
+    "OLD_ONLY": 924,
+    "NEW_ONLY": 161
+  },
+  "first_date": "2017-01-02",
+  "last_date": "2023-12-29",
+  "securities": 40,
+  "session_slots": 1733,
+  "return_definitions": "old adjusted vendor vs new screened unadjusted price ratios; not dividend-inclusive total returns",
+  "old_panel_sha256": "f45ca1d1b71a2d9d5028c83fcfe65886a7d90cfaa7a45335988541ebaf99b6c4",
+  "new_panel_sha256": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29"
+}

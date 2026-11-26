@@ -1,0 +1,31 @@
+{
+  "initialized": true,
+  "account_id": "AUTHORIZED_LIVE",
+  "account_file": "paper_trading/runtime/b0-authorized.sqlite3",
+  "holdings": {
+    "APOLLOHOSP": 50
+  },
+  "positions": [
+    {
+      "symbol": "APOLLOHOSP",
+      "quantity": 50,
+      "cost_paise": 38572500
+    }
+  ],
+  "existing_orders": 1,
+  "revision": 5,
+  "id": 1,
+  "epoch": 1,
+  "initial_paise": 100000000,
+  "cash_paise": 61388927,
+  "reserved_paise": 0,
+  "fee_bps": 10,
+  "created_at": "2026-10-23T07:51:50.007039+00:00",
+  "available_paise": 61388927,
+  "sha256": "8b6453eb8032975e41c13ef302b793e0ff25e6f65129c85ee82e1186510587e5",
+  "equity_valuation_paise": null,
+  "total_nav_paise": null,
+  "valuation_reason": "No eligible current quote for existing APOLLOHOSP holding; cost basis is not a current mark",
+  "read_only": true,
+  "orders_created": 0
+}

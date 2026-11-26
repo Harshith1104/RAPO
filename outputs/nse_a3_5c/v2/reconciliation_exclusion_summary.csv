@@ -1,0 +1,8 @@
+membership,opposite_source_exclusion_reason,observations
+OLD_ONLY,following_rejected_interval,364
+OLD_ONLY,extreme_or_nonfinite_return;following_rejected_interval,320
+OLD_ONLY,missing_source;invalid_bar;invalid_volume;invalid_identity;extreme_or_nonfinite_return,240
+NEW_ONLY,missing_observation;invalid_return,80
+NEW_ONLY,invalid_return,79
+NEW_ONLY,corporate_action;unverified_factor_transition,1
+NEW_ONLY,event_or_transition_following_session,1

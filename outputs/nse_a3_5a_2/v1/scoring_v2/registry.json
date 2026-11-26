@@ -1,0 +1,23 @@
+{
+  "schema_version": "a352-scoring-v2",
+  "status": "COMPLETED_SAVED_FORECASTS_ONLY",
+  "definition": "pair-specific identical-date/asset scoring, no change to model forecasts or source qualification",
+  "reserved_tests": 12,
+  "estimable_tests": 10,
+  "nonestimable_comparisons": [
+    {
+      "model": "signal_volmom126",
+      "metric": "mse",
+      "paired_n": 0,
+      "inference_status": "NOT_ESTIMABLE_FEWER_THAN_30_MATCHED_SESSIONS"
+    },
+    {
+      "model": "signal_volmom126",
+      "metric": "rank_ic",
+      "paired_n": 0,
+      "inference_status": "NOT_ESTIMABLE_FEWER_THAN_30_MATCHED_SESSIONS"
+    }
+  ],
+  "forecast_model_fits_added": 0,
+  "prior_v1_retained": true
+}

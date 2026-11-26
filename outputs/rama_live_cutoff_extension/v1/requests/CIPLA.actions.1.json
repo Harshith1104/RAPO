@@ -1,0 +1,17 @@
+{
+  "symbol": "CIPLA",
+  "instrument_key": "NSE_EQ|INE059A01026",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:13:45.796586+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE059A01026/corporate-actions",
+  "retrieved_at": "2026-10-31T06:13:46.312035+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/35c0187b44609419e42152c07f606712ea14419f556447f4799f22f5f8218ae7.json",
+  "sha256": "35c0187b44609419e42152c07f606712ea14419f556447f4799f22f5f8218ae7",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "records": 1
+}

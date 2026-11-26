@@ -1,0 +1,38 @@
+{
+  "schema_version": "B48_BOUNDED_ACQUISITION_V1",
+  "provider_calls": 109,
+  "provider_attempts": 109,
+  "provider_http200": 109,
+  "master_calls": 1,
+  "daily_calls": 72,
+  "action_calls": 36,
+  "first_provider_retrieval": "2026-10-24T08:00:16.565923+00:00",
+  "last_provider_retrieval": "2026-10-24T08:08:44.753806+00:00",
+  "official_direct_gets": 3,
+  "official_archives_acquired": 0,
+  "official_direct_outcomes": [
+    {
+      "kind": "cutoff_bhavcopy",
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+      "status": "UNAVAILABLE_TIMEOUT_OR_TRANSFER_VALIDATION"
+    },
+    {
+      "kind": "equity_master",
+      "url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+      "status": "UNAVAILABLE_TIMEOUT_OR_TRANSFER_VALIDATION"
+    },
+    {
+      "kind": "window_anchor_bhavcopy",
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+      "status": "UNAVAILABLE_TIMEOUT_OR_TRANSFER_VALIDATION"
+    }
+  ],
+  "official_search_queries": 32,
+  "official_document_reads": 16,
+  "new_stable_session": "2026-10-23",
+  "new_distinct_bars": 36,
+  "no_additional_requests_planned": true,
+  "no_bypass": true,
+  "ordinary_provider_gets_only": true,
+  "broker_orders": false
+}

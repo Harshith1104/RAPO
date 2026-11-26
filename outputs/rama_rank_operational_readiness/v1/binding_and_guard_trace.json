@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-10-30T04:37:15.478403+00:00",
+  "acceptance_seal": {
+    "file": "outputs/rama_rank_candidate9_acceptance/v1/completion_receipt.json",
+    "sha256": "d4a872e02db8325cc0a1b56fba8a3dbcf976dab6ce05707918db8f71b9b035ca",
+    "files_matched": 23,
+    "mismatches": []
+  },
+  "candidate_protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "candidate_processing_hash": "a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed",
+  "candidate_protocol_file_sha256": "430ccc664e383f1ba3f932c6716b4556b493e28bf3be0067081c7abe190c3781",
+  "code_pins": 95,
+  "data_pins": 13,
+  "parent_code_pins_unchanged": 91,
+  "new_modules": [
+    "research/safety_control_capture/__init__.py",
+    "research/safety_control_capture/adapter.py",
+    "research/safety_control_capture/binding.py",
+    "research/safety_control_capture/evaluation.py"
+  ],
+  "scientific_sections_equal": {
+    "question": true,
+    "population": true,
+    "robustness_cohort": true,
+    "model": true,
+    "eligibility": true,
+    "schedule": true,
+    "outcome": true,
+    "ranking": true,
+    "analysis": true,
+    "top10": true
+  },
+  "recorder_definition_equal": true,
+  "mro": [
+    "research.safety_control_capture.adapter.SafetyRecorder",
+    "research.safety_snapshot.adapter.SafetyRecorder",
+    "research.safety_stabilization.adapter.SafetyRecorder",
+    "research.safety_b493.adapter.SafetyRecorder",
+    "research.monthly_b491.adapter.MonthlyRecorder",
+    "builtins.object"
+  ],
+  "approval_method": {
+    "class_owner": "research.safety_b493.adapter.SafetyRecorder",
+    "file": "research/safety_b493/adapter.py",
+    "first_line": 36,
+    "exact_source": "    def _approved(self,signal=None):\n        proof=super()._approved(signal)\n        activation=load_ref(self.config['passive_approval'],{})\n        if activation.get('first_signal')!=self.config.get('first_signal'):raise PermissionError('EXPERIMENT_START_MUST_MATCH_ACTIVATION_SCOPE')\n        if not self.qa:raise PermissionError('UNREGISTERED_B493_CANDIDATE_REAL_WRITES_FORBIDDEN')\n        return proof\n",
+    "sha256": "47221722285dd943970f1e537ca8ebd6ab513115272b70d7bd464e8b29c3381b",
+    "nonmutating_inspection": true
+  },
+  "registry_sha256": "3e1a96de89ad5110635e9b3a17942c24d51e9eabe35f3bd3075619f18ebe76af",
+  "current_registered_protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+  "mode": "OFF",
+  "paused": true,
+  "registration_performed": false,
+  "recording_performed": false
+}

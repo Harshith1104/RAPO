@@ -1,0 +1,33 @@
+{
+  "verified_at_utc": "2026-10-30T04:51:46.316453+00:00",
+  "cached_source_files": 36,
+  "reused_official_special_archives": 8,
+  "PR_members_verified": 196,
+  "candidate9_identity": "PASS",
+  "prior_seals": [
+    {
+      "file": "outputs/rama_rank_candidate9_acceptance/v1/completion_receipt.json",
+      "sha256": "d4a872e02db8325cc0a1b56fba8a3dbcf976dab6ce05707918db8f71b9b035ca",
+      "files_matched": 23,
+      "mismatches": []
+    },
+    {
+      "file": "outputs/rama_x_next_program/v1/completion_receipt.json",
+      "sha256": "8881668207da994cc0395897c5fe0a884ffb99a8e947ad64425c413685536d1e",
+      "files_matched": 23,
+      "mismatches": []
+    },
+    {
+      "file": "outputs/rama_x_exploratory_b2_v1/v1/completion_receipt.json",
+      "sha256": "63432fc8bd8ddf122f242029a03b7a0b0a5f56a31bc4d164021fe89fd0aad9ef",
+      "files_matched": 78,
+      "mismatches": []
+    }
+  ],
+  "pilot_dates_unchanged": true,
+  "network_requests": 0,
+  "writes": 0,
+  "full_expansion_authorized": false,
+  "qualification": "FAIL",
+  "operational_readiness": "NO_GO"
+}

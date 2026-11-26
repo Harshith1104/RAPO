@@ -1,0 +1,178 @@
+{
+  "schema_version": "recovery-return-review-v1",
+  "observations": [
+    {
+      "symbol": "RELIANCE",
+      "previous_session": "2023-06-14",
+      "session": "2023-06-15",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "previous_session": "2023-06-14",
+      "session": "2023-06-15",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "previous_session": "2023-06-14",
+      "session": "2023-06-15",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "INFY",
+      "previous_session": "2023-06-14",
+      "session": "2023-06-15",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "TCS",
+      "previous_session": "2023-06-14",
+      "session": "2023-06-15",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "RELIANCE",
+      "previous_session": "2023-06-15",
+      "session": "2023-06-16",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+        "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "previous_session": "2023-06-15",
+      "session": "2023-06-16",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+        "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "previous_session": "2023-06-15",
+      "session": "2023-06-16",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+        "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "INFY",
+      "previous_session": "2023-06-15",
+      "session": "2023-06-16",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+        "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    },
+    {
+      "symbol": "TCS",
+      "previous_session": "2023-06-15",
+      "session": "2023-06-16",
+      "identity_same": true,
+      "endpoint_hashes": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+        "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b"
+      ],
+      "endpoint_provenance_accepted": false,
+      "status": "BLOCKED_COMPLETE_INDEPENDENT_ACTION_REVIEW_AND_ENDPOINT_PROVENANCE_MISSING",
+      "price_return": null,
+      "total_return": null,
+      "capabilities": [],
+      "publication_timestamp": null,
+      "publication_convention": "not before next canonical session close, or later evidenced release; no vintage proof"
+    }
+  ],
+  "certified_price_returns": 0,
+  "certified_total_returns": 0,
+  "warning": "No numeric return calculated without complete independent action/identity review; TCS vendor action master flags 2023-06-15 dividend INR24, not independent certification."
+}

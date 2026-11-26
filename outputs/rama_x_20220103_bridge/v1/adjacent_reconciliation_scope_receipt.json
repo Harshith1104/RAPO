@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "session": "2021-12-30",
+      "official_file": "outputs/rama_x_20220103_bridge/v1/raw/cm30DEC2021bhav.csv.zip",
+      "official_sha256": "e255569491d79ca9fc6b6ae5df1d54aa98fda93650e59c0d481b22738f52d165",
+      "provider_file": "research_data/free_sources/v1/raw/tejhq/nse/year=2021/nse_2021.parquet",
+      "provider_sha256": "3f5be5d8f684cd531786ebf95aa078642842572e17d83240073b45d79372b18d",
+      "official_EQ_keys": 1663,
+      "provider_EQ_keys": 1663,
+      "compared_keys": 1663,
+      "official_only": [],
+      "provider_only": [],
+      "duplicate_provider_symbols": 0,
+      "conflicting_OHLCV_turnover_ISIN_positions": 0,
+      "purpose": "Content reconciliation only;31Dec/3Jan excluded from liquidity"
+    },
+    {
+      "session": "2021-12-31",
+      "official_file": "outputs/rama_x_20220103_bridge/v1/raw/cm31DEC2021bhav.csv.zip",
+      "official_sha256": "2fe78bf6119e569626dc046d05dfe979ccf8047c4d0178fad2615d3a33366604",
+      "provider_file": "research_data/free_sources/v1/raw/tejhq/nse/year=2021/nse_2021.parquet",
+      "provider_sha256": "3f5be5d8f684cd531786ebf95aa078642842572e17d83240073b45d79372b18d",
+      "official_EQ_keys": 1664,
+      "provider_EQ_keys": 1664,
+      "compared_keys": 1664,
+      "official_only": [],
+      "provider_only": [],
+      "duplicate_provider_symbols": 0,
+      "conflicting_OHLCV_turnover_ISIN_positions": 0,
+      "purpose": "Content reconciliation only;31Dec/3Jan excluded from liquidity"
+    },
+    {
+      "session": "2022-01-03",
+      "official_file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm03JAN2022bhav.csv.zip",
+      "official_sha256": "3dd80fd92447a313fc50dec9fac8021013b4037717fdbba8f6c3a4700b2b7e5a",
+      "provider_file": "research_data/free_sources/v1/raw/tejhq/nse/year=2022/nse_2022.parquet",
+      "provider_sha256": "23c40086ca1936f86957708c092b4a3ca777735522030060f20770925b6f143e",
+      "official_EQ_keys": 1666,
+      "provider_EQ_keys": 1666,
+      "compared_keys": 1666,
+      "official_only": [],
+      "provider_only": [],
+      "duplicate_provider_symbols": 0,
+      "conflicting_OHLCV_turnover_ISIN_positions": 0,
+      "purpose": "Content reconciliation only;31Dec/3Jan excluded from liquidity"
+    }
+  ],
+  "source_values_overwritten": 0
+}

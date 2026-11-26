@@ -1,0 +1,18 @@
+# Candidate 9 registration-readiness and operator handoff — draft only
+
+Independent scope verdict is PASS. `proposed_registration_record_DRAFT.json` identifies exact protocol, processing, source, OFF-config and acceptance identities and the expected old-registry hash. `source_binding_and_reuse.json` enumerates every code/data pin and the exact difference from registered revision 4. Registered scientific sections, frozen Ridge/model weights, population, eligibility, calendar rules, outcome horizon, ranking, analysis, top 10 and recorder definitions are unchanged.
+
+Candidate 9 adds the cumulative reviewed processing repairs since revision 4: finality, correction preservation, truthful durable intent/recovery, namespace/batch lifecycle, bounded event-prefix evaluation, and same-buffer control capture/receipt verification. Candidate 9's own delta from candidate 8 is four additive modules; none of the parent 91 code pins changes. Existing revision 4 controls or approvals cannot authorize the different processing/protocol identity.
+
+Operator review sequence:
+
+1. Check independent PASS scope, negative-control witnesses, all95/13 pins, library versions, model/scientific equality and latest preservation receipt.
+2. Review the exact draft registration record and expected current registry hash. Obtain separate explicit registration authorization. Keep OFF/paused and preserve the existing registry/approvals; use a new versioned registration artifact only through an approved mechanism.
+3. Resolve deployment routing explicitly: selecting a JSON pointer alone does not change the executing adapter. Verify the intended entrypoint and processing closure. The inherited `safety_b493.adapter._approved` deliberately refuses genuine writes for inactive candidates. This mission did not authorize removing it. Any pinned code change needs a new content identity and validation; do not silently treat changed code as accepted candidate 9.
+4. Separately review/approve the frozen scientific design, including the real data/calendar/action/identity readiness that this synthetic safety acceptance does not certify. Candidate 9 safety PASS does not prove alpha, power or data qualification.
+5. Only after separate passive-activation authorization, bind fresh dated approval records to exact protocol, processing, model, ledger/namespace, future first signal, expiry and non-trading scope. Never reuse QA approvals or backdate a start. Review acknowledgement and stop conditions must be operationally supported.
+6. GO only with all identities/data/calendar/approvals/start/guard/routing checks satisfied and independently reviewable. Otherwise NO-GO; OFF/paused and no genuine appends. No registration, approval or activation was performed here.
+
+Safe-disable and rollback plan: keep current immutable OFF configurations and registry identities recorded. If an authorized future deployment becomes inconsistent, stop prospective append capability and set the authorized configuration OFF/paused through the operator-controlled process; preserve all evidence and ledger events. Restore only a reviewed previous inactive routing/configuration reference. Never rewrite/delete the ledger, terminal sample or historical approvals, and never automatically reactivate an older candidate. A restored binary does not inherit a newer approval. Revalidate hashes and require explicit review before any restart.
+
+The next operational milestone is one separate registration-and-design review of this exact package. Collection readiness is intentionally NO-GO today; a new broad audit campaign is not recommended.

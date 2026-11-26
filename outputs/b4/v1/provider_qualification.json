@@ -1,0 +1,115 @@
+{
+  "schema_version": "B4_PROVIDER_AUDIT_V1",
+  "coverage": [
+    {
+      "symbol": "HDFCBANK",
+      "rows": 1731,
+      "start": "2017-01-02",
+      "end": "2023-12-29",
+      "missing_sessions": [
+        "2017-10-19",
+        "2018-11-07"
+      ],
+      "source_sha256": "332b31ce6afd362afdba55806f71d3d10c1a42ceea349be7683d629edef3e17c",
+      "adjustment_basis": "UNKNOWN_PENDING_RECONCILIATION"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "rows": 1731,
+      "start": "2017-01-02",
+      "end": "2023-12-29",
+      "missing_sessions": [
+        "2017-10-19",
+        "2018-11-07"
+      ],
+      "source_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "adjustment_basis": "UNKNOWN_PENDING_RECONCILIATION"
+    },
+    {
+      "symbol": "INFY",
+      "rows": 1731,
+      "start": "2017-01-02",
+      "end": "2023-12-29",
+      "missing_sessions": [
+        "2017-10-19",
+        "2018-11-07"
+      ],
+      "source_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "adjustment_basis": "UNKNOWN_PENDING_RECONCILIATION"
+    },
+    {
+      "symbol": "TCS",
+      "rows": 1731,
+      "start": "2017-01-02",
+      "end": "2023-12-29",
+      "missing_sessions": [
+        "2017-10-19",
+        "2018-11-07"
+      ],
+      "source_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc",
+      "adjustment_basis": "UNKNOWN_PENDING_RECONCILIATION"
+    }
+  ],
+  "corporate_actions": [
+    {
+      "symbol": "RELIANCE",
+      "events": 1,
+      "development_period_events": 0,
+      "min_effective": "2026-06-05",
+      "max_effective": "2026-06-05",
+      "establishes_complete_development_history": false,
+      "source_sha256": "65f915126d15e933fd56db0c05f59afbaa5bbc90b6175d3dd65ae4b83b55065a"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "events": 1,
+      "development_period_events": 0,
+      "min_effective": "2026-06-19",
+      "max_effective": "2026-06-19",
+      "establishes_complete_development_history": false,
+      "source_sha256": "b58840040c99249817ebe75813ed5cec2c8fb5707b422d11c8a6a18f23ed4dc1"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "events": 1,
+      "development_period_events": 0,
+      "min_effective": "2026-08-03",
+      "max_effective": "2026-08-03",
+      "establishes_complete_development_history": false,
+      "source_sha256": "f9d6046db7b3a471224ad7dfe55e06a9cab9162e74a457e7a407df07f9d20f66"
+    },
+    {
+      "symbol": "INFY",
+      "events": 2,
+      "development_period_events": 0,
+      "min_effective": "2025-10-27",
+      "max_effective": "2026-06-10",
+      "establishes_complete_development_history": false,
+      "source_sha256": "46b8d4730a1cf5692c429f724b2b80180441911d3a3404e9b569cf608ab58b6a"
+    },
+    {
+      "symbol": "TCS",
+      "events": 5,
+      "development_period_events": 0,
+      "min_effective": "2026-01-16",
+      "max_effective": "2026-10-14",
+      "establishes_complete_development_history": false,
+      "source_sha256": "55c90b056451f7420261b7a621e001a15250b09650a8e9d8a2a08303e16be493"
+    }
+  ],
+  "acquisition_requests": 10,
+  "received_originals": 9,
+  "failed_requests": 1,
+  "comparison_rows": 16,
+  "exact_ohlc_rows": 12,
+  "exact_observations_do_not_certify_whole_series": true,
+  "original_reference_sha256": "94ec3cfcc5ce8f6158aa7b4f2fb8db95721b2d0963c1945c766d9a9606cf403d",
+  "historical_execution": false,
+  "blockers": [
+    "HDFCBANK acquired 2023 OHLC are scaled relative to authentic NSE units",
+    "Action endpoint returned zero 2017\u20132023 events; absence is not evidence of no corporate actions",
+    "Four contemporary ISIN changes do not establish historical continuity",
+    "No independently supported historical availability/vintage"
+  ],
+  "empirical_research_scope": "Existing screened analytical returns only; no new raw/trading/total-return permissions"
+}

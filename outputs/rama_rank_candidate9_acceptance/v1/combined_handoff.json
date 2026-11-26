@@ -1,0 +1,24 @@
+{
+  "recorded_at_utc": "2026-10-30T04:28:25.455915+00:00",
+  "trackA": {
+    "verdict": "PASS",
+    "candidate9_passed": 15,
+    "negative_controls_reproduced": 2,
+    "retained82_verified_not_rerun": true,
+    "readiness": "Ready for separate registration/design review; collection NO-GO",
+    "next_milestone": "Operator registration-and-design review of the exact immutable package; no activation"
+  },
+  "trackB": {
+    "V1": "Retired from active tuning; completed null/negative result preserved",
+    "next_hypothesis": "One skipped-month12-2 momentum feature added to matched baseline on dated liquid100-name NSE universe",
+    "status": "PROPOSED_ONLY_DATA_BLOCKED",
+    "diagnostic_tests": 22,
+    "new_model_fits": 0,
+    "next_milestone": "Fourteen-date historical master/version/exit evidence feasibility pilot"
+  },
+  "protected_files_unchanged": 7133,
+  "runtime_files_unchanged": 130,
+  "registration_performed": false,
+  "approvals_granted": false,
+  "recording_started": false
+}

@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE361B01024/corporate-actions",
+  "retrieved_at": "2026-10-24T08:05:24.677701+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "DIVISLAB",
+  "instrument_key": "NSE_EQ|INE361B01024",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/b1b6e0d4c70688c9eb7ef5938c02ee001e32e42df6d7bdcc8f7d8d257104dc89.json",
+  "sha256": "b1b6e0d4c70688c9eb7ef5938c02ee001e32e42df6d7bdcc8f7d8d257104dc89",
+  "started_at": "2026-10-24T08:05:24.539915+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

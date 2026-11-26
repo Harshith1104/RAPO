@@ -1,0 +1,18 @@
+{
+  "accepted_entrypoint": "research.safety_control_capture.adapter.SafetyRecorder",
+  "mro": [
+    "research.safety_control_capture.adapter.SafetyRecorder",
+    "research.safety_snapshot.adapter.SafetyRecorder",
+    "research.safety_stabilization.adapter.SafetyRecorder",
+    "research.safety_b493.adapter.SafetyRecorder",
+    "research.monthly_b491.adapter.MonthlyRecorder",
+    "builtins.object"
+  ],
+  "genuine_approval_method_owner": "research.safety_b493.adapter.SafetyRecorder",
+  "file": "research/safety_b493/adapter.py",
+  "line": 36,
+  "file_sha256": "47221722285dd943970f1e537ca8ebd6ab513115272b70d7bd464e8b29c3381b",
+  "source": "    def _approved(self,signal=None):\n        proof=super()._approved(signal)\n        activation=load_ref(self.config['passive_approval'],{})\n        if activation.get('first_signal')!=self.config.get('first_signal'):raise PermissionError('EXPERIMENT_START_MUST_MATCH_ACTIVATION_SCOPE')\n        if not self.qa:raise PermissionError('UNREGISTERED_B493_CANDIDATE_REAL_WRITES_FORBIDDEN')\n        return proof\n",
+  "review_cli_is_production_entrypoint": false,
+  "accepted_candidate_modified": false
+}

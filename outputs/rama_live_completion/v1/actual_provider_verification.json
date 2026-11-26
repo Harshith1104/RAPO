@@ -1,0 +1,44 @@
+{
+  "started_at": "2026-11-01T14:41:36.954524+00:00",
+  "provider": "Upstox",
+  "authentication": "SUCCESS",
+  "exchange_status": "CLOSING_END",
+  "session_confirmed": false,
+  "http_requests": 1,
+  "websocket_connections": 0,
+  "requested_keys": [],
+  "observations_received": 0,
+  "eligible_quotes_at_observation": 0,
+  "retries": 0,
+  "maximum_keys": 16,
+  "maximum_frames": 32,
+  "maximum_receive_seconds": 10,
+  "maximum_total_seconds": 55,
+  "connected_now": false,
+  "quotes": [],
+  "sources": [
+    {
+      "file": "status.json",
+      "sha256": "396471706b31789ef69940ee63384c2d443c1c0fc8d140c83758a080f8757663",
+      "received_at": "2026-11-01T14:41:37.404905+00:00",
+      "url": "https://api.upstox.com/v2/market/status/NSE"
+    }
+  ],
+  "execution_enabled": false,
+  "mode": "PREVIEW_ONLY",
+  "account_id": "AUTHORIZED_LIVE",
+  "epoch": 1,
+  "revision": 5,
+  "account_mutation": false,
+  "virtual_orders": 0,
+  "brokerage_orders": 0,
+  "status_http": 200,
+  "status_observed_at": "2026-11-01T14:41:37.404527+00:00",
+  "session_reasons": [
+    "BEFORE_INTENDED_SESSION"
+  ],
+  "finished_at": "2026-11-01T14:41:37.404967+00:00",
+  "current_eligible_quotes": 0,
+  "classification": "BLOCKED_PENDING_SESSION",
+  "connection_note": "Bounded check is closed. Observation-time eligibility never represents a currently connected provider."
+}

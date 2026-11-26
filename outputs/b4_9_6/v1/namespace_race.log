@@ -1,0 +1,49 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______ test_F04_namespace_initialization_race_is_explicitly_unresolved ________
+
+lab = namespace(a=<research.safety_b495.adapter.SafetyRecorder object at 0x7f52aba9c830>, cal={'version': 'B491_NSE_2026_MEC...2-F07'], 'revision5_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-9/test_F04_namespace_initializat0'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f52aba5afd0>
+request = <FixtureRequest for <Function test_F04_namespace_initialization_race_is_explicitly_unresolved>>
+
+    def test_F04_namespace_initialization_race_is_explicitly_unresolved(lab,monkeypatch,request):
+        """Force the real DDL/namespace gap seen by the duplicate-attempt probe."""
+        reader=SafetyRecorder(lab.a.path,qa=True,now=lambda:lab.clock.value)
+        passed_initial=Event();schema_ready=Event();reader_done=Event();paused=[False]
+        own=reader._own;connect=Ledger.connect
+        def initial_read():
+            value=own()
+            if not passed_initial.is_set():
+                passed_initial.set();assert schema_ready.wait(20),'SYNTHETIC_BARRIER_TIMEOUT'
+            return value
+        monkeypatch.setattr(reader,'_own',initial_read)
+        class Proxy:
+            def __init__(self,c):self.c=c
+            def __getattr__(self,n):return getattr(self.c,n)
+            def __enter__(self):self.c.__enter__();return self
+            def __exit__(self,*a):return self.c.__exit__(*a)
+            def execute(self,sql,*a,**kw):
+                if sql.startswith('INSERT OR IGNORE INTO namespace') and not paused[0]:
+                    paused[0]=True;schema_ready.set()
+                    assert reader_done.wait(20),'SYNTHETIC_BARRIER_TIMEOUT'
+                return self.c.execute(sql,*a,**kw)
+        monkeypatch.setattr(Ledger,'connect',lambda obj:Proxy(connect(obj)))
+        def read_attempt():
+            try:return reader.record(lab.cal,lab.start,'2026-11-03')
+            except Exception as ex:return ex
+            finally:reader_done.set()
+        with ThreadPoolExecutor(2) as pool:
+            pending=pool.submit(read_attempt);assert passed_initial.wait(20)
+            writer=pool.submit(decision,lab);rejected=pending.result(timeout=30);accepted=writer.result(timeout=30)
+        note(request,writer_kind=accepted.get('kind'),reader_result=type(rejected).__name__,
+            explicit_unresolved=isinstance(rejected,PersistenceUnresolved),reader_message=str(rejected),
+            kinds=[e['kind'] for e in lab.a._own()])
+>       assert isinstance(rejected,PersistenceUnresolved),'Concurrent namespace initialization leaked a bare exception before an attributed intent or explicit unresolved state'
+E       AssertionError: Concurrent namespace initialization leaked a bare exception before an attributed intent or explicit unresolved state
+E       assert False
+E        +  where False = isinstance(TypeError("'NoneType' object is not subscriptable"), PersistenceUnresolved)
+
+tests/test_adversarial_b496.py:332: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_adversarial_b496.py::test_F04_namespace_initialization_race_is_explicitly_unresolved
+1 failed, 41 deselected in 4.64s

@@ -1,0 +1,7 @@
+{
+  "status": "ISOLATED_SYNTHETIC_CHECK",
+  "stdout": "Synthetic exchange only -- not historical execution evidence\nBest bid/ask: 10007/10010\nMarket-maker inventory: -10\nCash: 1000100052, net liquidation: 1000000002, fees: -2\nTrades recorded: 1\n",
+  "journal_sha256": "e03d39753c97c759c3ceacc2831faf6c3ea288b2c42a62027a0b866ed12645a1",
+  "used_for_paper_fills": false,
+  "exchange_rewritten": false
+}

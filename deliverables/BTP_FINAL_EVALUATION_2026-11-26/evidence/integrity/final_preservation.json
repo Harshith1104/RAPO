@@ -1,0 +1,12 @@
+{
+  "verified_archived_submission_pins": 152,
+  "archive_sha256": "ee56b3e511a69d1c50e95c8845148658757824801c55a2079e1925101dc6d5f7",
+  "archived_evaluation_manifest_sha256": "617bc9acef7e5a06ef6bf653d8402a28047c452fd36decd62a66405928f1d26f",
+  "candidate_9_acceptance_seal_additional_pins": 23,
+  "candidate_9_acceptance_receipt_sha256": "d4a872e02db8325cc0a1b56fba8a3dbcf976dab6ce05707918db8f71b9b035ca",
+  "final_state_sha256": "c8843100ef3145a9fc1a86a2856279ae5ca7f8f47823e39fbc0f31302a99cd4f",
+  "before_after_and_final_identical": true,
+  "runtime_matched": 130,
+  "configured_live_and_AX2_receipt_pins_matched": 202,
+  "credential_metadata_mode": "0600"
+}

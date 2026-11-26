@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE059A01026/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:00:28.555975+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "CIPLA",
+  "instrument_key": "NSE_EQ|INE059A01026",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:00:28.282311+00:00",
+  "sha256": "b33571c20f69217f8c63b81afce7f0af44cd56d8abfd3101f40791f011e5060c",
+  "file": "private/b33571c20f69217f8c63b81afce7f0af44cd56d8abfd3101f40791f011e5060c.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

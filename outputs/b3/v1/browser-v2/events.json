@@ -1,0 +1,3389 @@
+[
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": "8eb0c5c7-3c4f-40a1-873f-b325e6e7a824",
+      "redirectCount": 0,
+      "request": {
+        "request": "7-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/settings",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 446,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Upgrade-Insecure-Requests",
+            "value": {
+              "type": "string",
+              "value": "1"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "document"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "navigate"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "none"
+            }
+          },
+          {
+            "name": "Sec-Fetch-User",
+            "value": {
+              "type": "string",
+              "value": "?1"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0, i"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "document",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736204486.189,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1792736204527.764,
+          "dnsStart": 1792736204527.764,
+          "dnsEnd": 1792736204560.041,
+          "connectStart": 1792736204560.609,
+          "connectEnd": 1792736204560.932,
+          "tlsStart": 0,
+          "tlsEnd": 1792736204560.932,
+          "requestStart": 1792736204599.204,
+          "responseStart": 1792736204628.351,
+          "responseEnd": 1792736204628.71
+        }
+      },
+      "timestamp": 1792736204769,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/settings",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin, Sec-Fetch-Dest"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/html"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"1e8-WRGuVPkkJptygEV29y5I799GPsc\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:44 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "488"
+            }
+          }
+        ],
+        "mimeType": "text/html",
+        "bytesReceived": 741,
+        "headersSize": 247,
+        "bodySize": 488,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "8-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/@vite/client",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 364,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/settings"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736204897.336,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736204935.992,
+          "responseStart": 1792736205015.713,
+          "responseEnd": 1792736205016.621
+        }
+      },
+      "timestamp": 1792736205032,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/@vite/client",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"a5b9-6UqtfImO9ZpAFlEqoU0dpT4wGL0\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:44 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "224032"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 224273,
+        "headersSize": 241,
+        "bodySize": 224032,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "9-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 380,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/settings"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736204915.04,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1792736204918.715,
+          "dnsStart": 1792736204918.715,
+          "dnsEnd": 1792736204923.241,
+          "connectStart": 1792736204936.555,
+          "connectEnd": 1792736204936.773,
+          "tlsStart": 0,
+          "tlsEnd": 1792736204936.773,
+          "requestStart": 1792736204936.933,
+          "responseStart": 1792736205023.126,
+          "responseEnd": 1792736205023.818
+        }
+      },
+      "timestamp": 1792736205042,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"137cc-zegzvc2nLb/LpDmtb9YivkNr7sk\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "137499"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 137741,
+        "headersSize": 242,
+        "bodySize": 137499,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "11-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react.js?v=e9cff4a9",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 415,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205087.667,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205115.635,
+          "responseStart": 1792736205119,
+          "responseEnd": 1792736205119.259
+        }
+      },
+      "timestamp": 1792736205127,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react.js?v=e9cff4a9",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "max-age=31536000,immutable"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"7c-Wx8Iv7Qxta9OHlJtmX1pxVq3WOs\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "755"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 1009,
+        "headersSize": 254,
+        "bodySize": 755,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "15-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/QuantTerminal.tsx?t=1792736190848",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 409,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205100.134,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1792736205104.538,
+          "dnsStart": 1792736205104.538,
+          "dnsEnd": 1792736205110.414,
+          "connectStart": 1792736205120.049,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205120.469,
+          "responseStart": 1792736205191.834,
+          "responseEnd": 1792736205192.569
+        }
+      },
+      "timestamp": 1792736205216,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/QuantTerminal.tsx?t=1792736190848",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"1d6bf-2aQGR8Dm2tbpcAsG2L5Ne3PmRu8\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "214706"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 214948,
+        "headersSize": 242,
+        "bodySize": 214706,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "13-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/api.ts",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 382,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205088.334,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1792736205096.773,
+          "dnsStart": 1792736205096.773,
+          "dnsEnd": 1792736205099.655,
+          "connectStart": 1792736205117.189,
+          "connectEnd": 1792736205117.683,
+          "tlsStart": 0,
+          "tlsEnd": 1792736205117.683,
+          "requestStart": 1792736205118.112,
+          "responseStart": 1792736205205.281,
+          "responseEnd": 1792736205205.611
+        }
+      },
+      "timestamp": 1792736205234,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/api.ts",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"365-avHAFg2cxv1bH0HNr0bO6q3owSI\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "5972"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 6210,
+        "headersSize": 238,
+        "bodySize": 5972,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "18-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react-DgVJeC5g.js?v=5af94f12",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 439,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/node_modules/.vite/deps/react.js?v=e9cff4a9"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205135.33,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205192.91,
+          "responseStart": 1792736205210.449,
+          "responseEnd": 1792736205211.232
+        }
+      },
+      "timestamp": 1792736205242,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react-DgVJeC5g.js?v=5af94f12",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "max-age=31536000,immutable"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"9b8a-O8FI3kjYL4Z7KHFhUtDC7uoVLYQ\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "135349"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 135608,
+        "headersSize": 259,
+        "bodySize": 135349,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "14-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/orderFlow.ts",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 388,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205099.809,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1792736205101.067,
+          "dnsStart": 1792736205101.067,
+          "dnsEnd": 1792736205107.215,
+          "connectStart": 1792736205118.624,
+          "connectEnd": 1792736205119.46,
+          "tlsStart": 0,
+          "tlsEnd": 1792736205119.46,
+          "requestStart": 1792736205119.849,
+          "responseStart": 1792736205213.275,
+          "responseEnd": 1792736205213.71
+        }
+      },
+      "timestamp": 1792736205251,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/orderFlow.ts",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"f5f-cfI0zt+CHiK4RuwcX+HrCE8k3VI\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "11882"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 12121,
+        "headersSize": 239,
+        "bodySize": 11882,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "16-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=837f4d71",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 431,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205100.508,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1792736205107.7,
+          "dnsStart": 1792736205107.7,
+          "dnsEnd": 1792736205110.545,
+          "connectStart": 1792736205120.711,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205121.216,
+          "responseStart": 1792736205216.616,
+          "responseEnd": 1792736205217.164
+        }
+      },
+      "timestamp": 1792736205258,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=837f4d71",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "max-age=31536000,immutable"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"2a0a-kKA9Et6EGk6m2UGYzG1SBa2jP0s\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "35641"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 35899,
+        "headersSize": 258,
+        "bodySize": 35641,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "17-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/node_modules/vite/dist/client/env.mjs",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 393,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/@vite/client"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205110.804,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205121.706,
+          "responseStart": 1792736205222.729,
+          "responseEnd": 1792736205223.032
+        }
+      },
+      "timestamp": 1792736205266,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/node_modules/vite/dist/client/env.mjs",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"25b-NXvTQjekUxXmNQLgbD2IPIxHeBM\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "3478"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 3716,
+        "headersSize": 238,
+        "bodySize": 3478,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "19-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/marketState.ts",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 399,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/QuantTerminal.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205311.233,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205333.082,
+          "responseStart": 1792736205335.394,
+          "responseEnd": 1792736205335.854
+        }
+      },
+      "timestamp": 1792736205341,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/marketState.ts",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"850-Q+Ep8ageXQUsN2xy2BBaTinfQvk\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "7287"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 7525,
+        "headersSize": 238,
+        "bodySize": 7287,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "20-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/useMarketStream.ts",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 403,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/QuantTerminal.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205311.886,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205333.572,
+          "responseStart": 1792736205337.65,
+          "responseEnd": 1792736205337.924
+        }
+      },
+      "timestamp": 1792736205348,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/useMarketStream.ts",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"8fc-qaciHSxGf2oifDVL2S5A2xxhT1c\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "7167"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 7405,
+        "headersSize": 238,
+        "bodySize": 7167,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "21-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/TradingChart.tsx?t=1792736190848",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 417,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/QuantTerminal.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205320.646,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205333.943,
+          "responseStart": 1792736205339.951,
+          "responseEnd": 1792736205340.26
+        }
+      },
+      "timestamp": 1792736205354,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/TradingChart.tsx?t=1792736190848",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"17c2-JiZCrVsvA5kXkin4/8N5H62rmYo\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "16361"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 16601,
+        "headersSize": 240,
+        "bodySize": 16361,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "log.entryAdded",
+    "params": {
+      "type": "console",
+      "method": "debug",
+      "source": {
+        "realm": "e821c9eb-4a12-4049-8d09-4e792f39c204",
+        "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+        "userContext": "default"
+      },
+      "args": [
+        {
+          "type": "string",
+          "value": "[vite] connecting..."
+        }
+      ],
+      "level": "debug",
+      "text": "[vite] connecting...",
+      "timestamp": 1792736205272,
+      "stackTrace": {
+        "callFrames": [
+          {
+            "columnNumber": 8,
+            "functionName": "",
+            "lineNumber": 945,
+            "url": "http://127.0.0.1:5174/@vite/client"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "22-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/src/quant.css",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 394,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/QuantTerminal.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205320.985,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205334.175,
+          "responseStart": 1792736205341.89,
+          "responseEnd": 1792736205342.21
+        }
+      },
+      "timestamp": 1792736205363,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/src/quant.css",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"4a60-sot7s3uXXeCnvm3oxj5h7XeitZo\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "19040"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 19280,
+        "headersSize": 240,
+        "bodySize": 19040,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "12-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react-dom_client.js?v=0d4a6c97",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 426,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/main.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205088.057,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205116.085,
+          "responseStart": 1792736205178.531,
+          "responseEnd": 1792736205304.523
+        }
+      },
+      "timestamp": 1792736205375,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/react-dom_client.js?v=0d4a6c97",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "max-age=31536000,immutable"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"e23fc-V/jbEKOygC5KQbO9rbKKUrzDmf0\""
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Keep-Alive",
+            "value": {
+              "type": "string",
+              "value": "timeout=5"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "3182471"
+            }
+          }
+        ],
+        "mimeType": "text/javascript",
+        "bytesReceived": 3182732,
+        "headersSize": 261,
+        "bodySize": 3182471,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "23-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/?token=3r0-otvIrdgw",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 577,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Version",
+            "value": {
+              "type": "string",
+              "value": "13"
+            }
+          },
+          {
+            "name": "Origin",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Protocol",
+            "value": {
+              "type": "string",
+              "value": "vite-hmr"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Extensions",
+            "value": {
+              "type": "string",
+              "value": "permessage-deflate"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Key",
+            "value": {
+              "type": "string",
+              "value": "ttGj3peEF4gmTvzQi/kALg=="
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "Upgrade"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "websocket"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Pragma",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Upgrade",
+            "value": {
+              "type": "string",
+              "value": "websocket"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205378.351,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1792736205379.713,
+          "dnsStart": 1792736205379.713,
+          "dnsEnd": 1792736205382.662,
+          "connectStart": 1792736205383.12,
+          "connectEnd": 1792736205383.531,
+          "tlsStart": 0,
+          "tlsEnd": 1792736205383.531,
+          "requestStart": 1792736205383.943,
+          "responseStart": 1792736205387.284,
+          "responseEnd": 1792736205387.509
+        }
+      },
+      "timestamp": 1792736205394,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/?token=3r0-otvIrdgw",
+        "protocol": "http/1.1",
+        "status": 101,
+        "statusText": "Switching Protocols",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Upgrade",
+            "value": {
+              "type": "string",
+              "value": "websocket"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "Upgrade"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Accept",
+            "value": {
+              "type": "string",
+              "value": "PP0W8Swb3jbkf4xPi3T1o7MBvnA="
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Protocol",
+            "value": {
+              "type": "string",
+              "value": "vite-hmr"
+            }
+          }
+        ],
+        "mimeType": "text/plain",
+        "bytesReceived": 163,
+        "headersSize": 163,
+        "bodySize": 0,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "log.entryAdded",
+    "params": {
+      "type": "console",
+      "method": "debug",
+      "source": {
+        "realm": "e821c9eb-4a12-4049-8d09-4e792f39c204",
+        "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+        "userContext": "default"
+      },
+      "args": [
+        {
+          "type": "string",
+          "value": "[vite] connected."
+        }
+      ],
+      "level": "debug",
+      "text": "[vite] connected.",
+      "timestamp": 1792736205403,
+      "stackTrace": {
+        "callFrames": [
+          {
+            "columnNumber": 11,
+            "functionName": "handleMessage",
+            "lineNumber": 1054,
+            "url": "http://127.0.0.1:5174/@vite/client"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.fetchError",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "25-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/favicon.ico",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 0,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/settings"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "image",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 0,
+          "responseStart": 0,
+          "responseEnd": 0
+        }
+      },
+      "timestamp": 1792736205440,
+      "userContext": "default",
+      "errorText": "NS_BINDING_ABORTED"
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.fetchError",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "24-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/node_modules/.vite/deps/lightweight-charts.js?v=40690449",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 436,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:5174/src/TradingChart.tsx?t=1792736190848"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205383.342,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205391.017,
+          "responseStart": 0,
+          "responseEnd": 0
+        }
+      },
+      "timestamp": 1792736205445,
+      "userContext": "default",
+      "errorText": "NS_BINDING_ABORTED"
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "9be34f9c-3fca-41b9-858a-7e4be37a1298",
+      "isBlocked": false,
+      "navigation": "8eb0c5c7-3c4f-40a1-873f-b325e6e7a824",
+      "redirectCount": 0,
+      "request": {
+        "request": "26-82b0b07d-ecfb-4369-b835-4c05515113b2",
+        "url": "http://127.0.0.1:5174/settings",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 478,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:5174"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Upgrade-Insecure-Requests",
+            "value": {
+              "type": "string",
+              "value": "1"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "document"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "navigate"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "none"
+            }
+          },
+          {
+            "name": "If-None-Match",
+            "value": {
+              "type": "string",
+              "value": "W/\"1e8-WRGuVPkkJptygEV29y5I799GPsc\""
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0, i"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "document",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1792736205438.127,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1792736205526.347,
+          "responseStart": 1792736205542.917,
+          "responseEnd": 1792736205543.094
+        }
+      },
+      "timestamp": 1792736205625,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:5174/settings",
+        "protocol": "http/1.1",
+        "status": 304,
+        "statusText": "Not Modified",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "text/html"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Etag",
+            "value": {
+              "type": "string",
+              "value": "W/\"1e8-WRGuVPkkJptygEV29y5I799GPsc\""
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "488"
+            }
+          },
+          {
+            "name": "Vary",
+            "value": {
+              "type": "string",
+              "value": "Origin, Sec-Fetch-Dest"
+            }
+          },
+          {
+            "name": "Date",
+            "value": {
+              "type": "string",
+              "value": "Fri, 23 Oct 2026 06:16:45 GMT"
+            }
+          }
+        ],
+        "mimeType": "text/html",
+        "bytesReceived": 149,
+        "headersSize": 143,
+        "bodySize": 488,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  }
+]

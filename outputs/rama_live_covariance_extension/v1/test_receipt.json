@@ -1,0 +1,26 @@
+{
+  "new": {
+    "tests": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "retained": {
+    "tests": 156,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "total_passed": 213,
+  "total_failed": 0,
+  "repeats_pooled": false,
+  "positive_numeric_fixtures": "Synthetic only; covariance estimator mocked, no fits",
+  "no_current_estimation_or_optimization": true,
+  "real_Upstox_requests_during_tests": 0,
+  "credentials_loaded_by_tests": false,
+  "orders": 0,
+  "frontend_unchanged": true,
+  "no_new_UI_or_CPP_build_required": true,
+  "whole_repository_pass_claimed": false,
+  "prior_failed_attempts_retained": true
+}

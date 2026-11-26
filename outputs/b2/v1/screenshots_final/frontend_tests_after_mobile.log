@@ -1,0 +1,42 @@
+✔ stream reducer accepts correct source and chronological order (2.348057ms)
+✔ synthetic/authorized/historical quote maps are never interchangeable (0.814518ms)
+✔ malformed quote ignored {"symbol":"TCS"} (0.157181ms)
+✔ malformed quote ignored {"price_paise":null} (0.107118ms)
+✔ malformed quote ignored {"price_paise":0} (0.099331ms)
+✔ malformed quote ignored {"price_paise":12.5} (0.093882ms)
+✔ malformed quote ignored {"market_timestamp":"bad"} (0.099329ms)
+✔ malformed quote ignored {"market_timestamp":"2026-10-22T14:09:33.813Z"} (0.088999ms)
+✔ late stream frames cannot roll back cash after settlement (1.124606ms)
+✔ marks expire without losing cash or fabricating portfolio accuracy (0.541442ms)
+✔ mode changes cannot briefly display synthetic balances as authorized (0.17944ms)
+✔ no quote is unavailable, not a misleading zero-price trade (1.378811ms)
+✔ valid quote gives exact integer amounts and enables acknowledged buy (0.187029ms)
+✔ acknowledgment remains required even after quote arrives (0.239065ms)
+✔ uninitialized account explains required setup (0.175929ms)
+✔ quantity 0 is rejected with guidance (0.177251ms)
+✔ quantity -1 is rejected with guidance (1.203797ms)
+✔ quantity 1.5 is rejected with guidance (0.190514ms)
+✔ quantity NaN is rejected with guidance (0.130399ms)
+✔ quantity Infinity is rejected with guidance (0.132588ms)
+✔ quantity 1000001 is rejected with guidance (0.244564ms)
+✔ wrong symbol or ISIN never creates a valid preview (0.285025ms)
+✔ ineligible quote {"price_paise":0} (0.151563ms)
+✔ ineligible quote {"price_paise":1.5} (0.059856ms)
+✔ ineligible quote {"source_type":"HISTORICAL_EXPLORATORY"} (0.086066ms)
+✔ ineligible quote {"source_type":"MANUAL_TEST_QUOTE"} (0.087818ms)
+✔ ineligible quote {"eligible_for_demo":false} (0.095463ms)
+✔ freshness includes market and receive timestamps, including invalid/future values (0.206742ms)
+✔ cash checks include fees, zero-fee quotes remain supported (0.157208ms)
+✔ sell net proceeds and naked-short prohibition (0.157872ms)
+✔ busy and invalid side do not submit (0.185509ms)
+✔ uncertain retries preserve original instruction even after quote expires (0.176393ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 126.526655
+npm notice run btp-paper-terminal@0.1.0 test
+npm notice run node --test tests/*.test.mjs

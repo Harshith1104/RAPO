@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2017/nse_2017.parquet",
+      "sha256": "2f8f620f4087ca92085e2bf2e07761654e009b5f34c985dfdef6367bad7b0c59",
+      "observed_sessions": 247
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2018/nse_2018.parquet",
+      "sha256": "5107b627a08681514aa2597a7798e756f27daf849960cb5ae4bae44c257c5f66",
+      "observed_sessions": 245
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2019/nse_2019.parquet",
+      "sha256": "0f650f62021d4e95e1728b665c42940d3de58cae7f9d9c9cff85141ed96fcf29",
+      "observed_sessions": 244
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2020/nse_2020.parquet",
+      "sha256": "082b50730767c7c316fccb3d849d0d2b29a1864fe0769307be7baaa3bd30397d",
+      "observed_sessions": 250
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2021/nse_2021.parquet",
+      "sha256": "3f5be5d8f684cd531786ebf95aa078642842572e17d83240073b45d79372b18d",
+      "observed_sessions": 247
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2022/nse_2022.parquet",
+      "sha256": "23c40086ca1936f86957708c092b4a3ca777735522030060f20770925b6f143e",
+      "observed_sessions": 247
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2023/nse_2023.parquet",
+      "sha256": "b83d4a68ea1a8a8e5a277fccb5802c2535371c903a7dbc88bf6f0054c2f5e887",
+      "observed_sessions": 245
+    }
+  ],
+  "calendar_sessions": 1733,
+  "annual_content_sessions": 1725,
+  "missing_canonical_sessions": [
+    "2017-10-19",
+    "2018-11-07",
+    "2019-10-27",
+    "2020-02-01",
+    "2020-11-14",
+    "2021-11-04",
+    "2022-10-24",
+    "2023-11-12"
+  ],
+  "missing_scope_not_imputed": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "stage1-completion-v1",
+  "completed_at_utc": "2026-10-20T19:11:09.840415+00:00",
+  "version": "nse-predictive-stage1-v1",
+  "protocol_sha256": "574d26430cb9d726afb1d5bd2737db180e3d30bdc3e4a9b873020ca1d09d80a5",
+  "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY",
+  "research_dates": [
+    "2017-01-02",
+    "2023-12-31"
+  ],
+  "trials": 180,
+  "protected_files_unchanged": 392,
+  "historical_execution": "BLOCKED",
+  "new_hmm_fits": 0,
+  "output_sha256": {
+    "label_end_sessions_1.csv": "4eaf5b0b6bb3547f14e89e40b1b22afa29a95fa40cd2a5ad56bff8c0afa5808a",
+    "protocol_frozen.json": "2470dfd2e1fb10f8ef4c8a5a9ff8020d9d99fea161d772c4fd970cdfdf96dd28",
+    "paired_signal_control_IC_comparisons.csv": "fb87e11257d34d92b6cfb73427b70a37e969ded1a22f2afa48c1644f9ad38405",
+    "forward_return_labels_1_NON_EXECUTABLE.parquet": "3f3ea0d38deb4bb912e1875fc1d605f80309e56fba26d254029c3e4b1a12ccd6",
+    "trial_registry.json": "1c2fea0add1560b1285231614c14a4d1a1286f428241d0d2dd174f2ee21c544b",
+    "daily_predictive_diagnostics_NON_EXECUTABLE.parquet": "cf6135e52184ac7a04c893d13a0ae93c46c98a753d767a10cd3fd12f3eb84d4a",
+    "data_provenance.csv": "5b556a44b1cc63f29739bc3191276870a9d21405c134f53b43b04d0c3b3ddd21",
+    "residual_estimation_diagnostics.parquet": "851943829ff021cb1fbf2a29e4dcdaabd397c89b94939cbf7485343c92e789b7",
+    "data_quality.csv": "01ba70cbd8b81efaef8340d821e7aea1fd09183d9737c51d7e08fbc6d6789e40",
+    "signal_observations_NON_EXECUTABLE.parquet": "d011ef52f62690f2107cf02cf2786aedeff5d5cdee7ac7efc7394285b4fcf4ff",
+    "forward_return_labels_5_NON_EXECUTABLE.parquet": "22b70416fd48fe33bb0916222d1e0413c7f6eab039d15f3a15675ab959d80324",
+    "label_end_sessions_5.csv": "ff858c6e35f6d3b5b34bc601e3b4778b38b16566e9c7a090af3ab68779c3cade",
+    "monthly_ic_consistency.csv": "e08eb661bbae2b23e7ddd17c6ebaad3de52c171342b10a748fbcd55549329168",
+    "pooled_predictive_summary.csv": "b029172c0f3a940970bbe9dfee67cc913b060b151610a674a2755a346d2edb00",
+    "observation_quality_flags.parquet": "4fd7320f9e24fde8f92d9d7b79121760e24e183d70acb0b00c81a28e47a71237",
+    "validated_vendor_adjusted_returns.parquet": "715d8e23da008ea9ed24b1258c90d4586f78ae985912b494d3f8b11b63c1c1cf",
+    "market_price_index_returns.parquet": "845a7cb31d8c7455cd4e3d5620e42b3dd69242dc6323548aecf031f46e3574d7",
+    "chronological_fold_statistics.csv": "75427b8f36053ba5cbb8e5bf096755cc677528067cae33e640a487b53824b142",
+    "training_only_activity_thresholds.csv": "68c30ca1c391b2c553119f7a647bf1f9dd0d20c187c9bd8943c91064494d6ab3"
+  }
+}

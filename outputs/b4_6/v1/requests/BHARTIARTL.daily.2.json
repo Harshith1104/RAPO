@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE397D01024/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:00:21.878775+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BHARTIARTL",
+  "instrument_key": "NSE_EQ|INE397D01024",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:00:21.733373+00:00",
+  "sha256": "024a331a4d2d951183b0a0a6d4d20fe1a52d02261cf7b3cc47539c751f9fa891",
+  "file": "private/024a331a4d2d951183b0a0a6d4d20fe1a52d02261cf7b3cc47539c751f9fa891.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

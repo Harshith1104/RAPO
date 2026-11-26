@@ -1,0 +1,19 @@
+.......................................................F                 [100%]
+=================================== FAILURES ===================================
+_______________ test_real_source_dry_run_and_global_preservation _______________
+
+    def test_real_source_dry_run_and_global_preservation():
+        # One-shot receipt may not exist until QA generation;actual equality is
+        # checked in that generator and again when the receipt has been created.
+        f=OUT/'historical_real_input_dry_run.json'
+        if f.exists():
+            r=read(f);assert r['classification']=='HISTORICAL_REAL_INPUT_DRY_RUN' and r['two_equal'] and r['original_preview_equal']
+            assert not r['prospective_statistical_sample_inclusion']
+>       b=read(OUT/'before.json');assert not compare(b['files'])['mismatches'] and not compare(b['runtime'])['mismatches']
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert (not [] and not ['paper_trading/runtime/b0.sqlite3'])
+
+tests/test_monthly_b491.py:371: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation
+1 failed, 55 passed in 102.89s (0:01:42)

@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE522F01014/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:08:32.156611+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "COALINDIA",
+  "instrument_key": "NSE_EQ|INE522F01014",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/189fb103d14c01efb15e1070090aad3cbdf2f975fc9b9c130560312cb6e8ecec.json",
+  "sha256": "189fb103d14c01efb15e1070090aad3cbdf2f975fc9b9c130560312cb6e8ecec",
+  "started_at": "2026-10-24T08:08:32.036017+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

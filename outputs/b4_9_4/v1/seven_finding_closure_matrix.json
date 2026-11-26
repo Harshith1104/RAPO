@@ -1,0 +1,423 @@
+[
+  {
+    "id": "B492-F01",
+    "verdict": "PARTIALLY CLOSED",
+    "reason": "Original rejection flags propagate;stale source/finality review remains admissible",
+    "residual": "B494-N01",
+    "independent_cases": [
+      {
+        "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[custom_provenance]",
+        "status": "passed",
+        "witness": {
+          "status": "PENDING",
+          "reasons": {
+            "BAJAJFINSV": [
+              "AUDITOR_SOURCE_AUTHENTICATION_REVOKED"
+            ]
+          },
+          "affected": "BAJAJFINSV"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[missing_identity_refs]",
+        "status": "passed",
+        "witness": {
+          "status": "ASSESSMENT_REJECTED",
+          "reasons": null,
+          "affected": "BAJAJFINSV"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[basis_false]",
+        "status": "passed",
+        "witness": {
+          "status": "ASSESSMENT_REJECTED",
+          "reasons": null,
+          "affected": "BAJAJFINSV"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[unknown_structural_action]",
+        "status": "passed",
+        "witness": {
+          "status": "PENDING",
+          "reasons": {
+            "BAJAJFINSV": [
+              "UNRESOLVED_CORPORATE_ACTION"
+            ]
+          },
+          "affected": "BAJAJFINSV"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F01_single_row_rejection_cannot_leak_into_partial_outcome[mixed_cutoff]",
+        "status": "passed",
+        "witness": {
+          "status": "PENDING",
+          "reasons": {
+            "BAJAJFINSV": [
+              "MIXED_CUTOFF_REVIEW"
+            ]
+          },
+          "affected": "BAJAJFINSV"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F01_final_source_review_cannot_predate_the_source_session",
+        "status": "failed",
+        "witness": {
+          "claimed_review": "2026-10-28",
+          "actual_endpoint": "2026-11-30",
+          "accepted": {
+            "ridge": 0.08480300187617261,
+            "momentum": 0.08217636022514073,
+            "delta_ic": 0.00262664165103188,
+            "n": 40
+          },
+          "status": "MATURED"
+        },
+        "failure_message": "AssertionError: Final daily-close and complete endpoint action review was accepted before the endpoint existed\nassert {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} is None\n +  where {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} = <built-in method get of dict object at 0x7f1aa2e10300>('metrics')\n +    where <built-in method get of dict object at 0x7f1aa2e10300> = {'status': 'MATURED', 'returns': {'ICICIBANK': -0.00294960138899103, 'INFY': 0.005332011145890325, 'ADANIPORTS': 0.01333401613798868, 'APOLLOHOSP': 0.016174065903489243, ...}, 'censored': {}, 'pending': {}, ...}.get"
+      }
+    ],
+    "scope": "Bounded candidate/source-graph and isolated synthetic paths;not live operational certification"
+  },
+  {
+    "id": "B492-F02",
+    "verdict": "OPEN",
+    "reason": "Known corrections are lost when any consumed dependency is missing",
+    "residual": "B494-N02",
+    "independent_cases": [
+      {
+        "id": "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+        "status": "failed",
+        "witness": {
+          "assessment": {
+            "changed": true,
+            "affected": {
+              "ICICIBANK": [
+                "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                "EVENTS_REVISED_OR_UNSUPPORTED"
+              ],
+              "INFY": [
+                "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                "RAW_BARS_REVISED_OR_UNSUPPORTED"
+              ]
+            },
+            "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+            "new_fingerprint": "3769088cbdf157765d5ad72af955fb670d5997507a032dbe1d277dbda4df8db1",
+            "consequence": "INVALIDATE_SHARED_INPUT_BASKET",
+            "incomplete": true
+          },
+          "matched_after": 1,
+          "invalidations": [],
+          "raw_bytes_identical": true
+        },
+        "failure_message": "AssertionError: Known mask correction lost when any consumed raw dependency was missing\nassert (1 == 0)"
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+        "status": "failed",
+        "witness": {
+          "assessment": {
+            "changed": true,
+            "affected": {
+              "ICICIBANK": [
+                "ADMITTED_MASK_REVISED_OR_UNSUPPORTED",
+                "EVENTS_REVISED_OR_UNSUPPORTED",
+                "RAW_BARS_REVISED_OR_UNSUPPORTED"
+              ]
+            },
+            "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+            "new_fingerprint": "5b03e83bd522b260d5d5a0c20ccfce1b2f1dab5759d70eada242af467fe9e7c8",
+            "consequence": "INVALIDATE_SHARED_INPUT_BASKET",
+            "incomplete": true
+          },
+          "matched_after": 1,
+          "invalidations": [],
+          "raw_bytes_identical": true
+        },
+        "failure_message": "AssertionError: Known mask correction lost when any consumed raw dependency was missing\nassert (1 == 0)"
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F02_action_amount_outside_scope_does_not_invalidate_an_unrelated_signal",
+        "status": "passed",
+        "witness": {
+          "assessment": {
+            "changed": false,
+            "affected": {},
+            "old_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+            "new_fingerprint": "9508db01a2614a107cebc4c1f8c6dd8542872986b8a13b6ec841b5619ca526d7",
+            "consequence": "NO_RELEVANT_INPUT_CHANGE",
+            "incomplete": false
+          }
+        },
+        "failure_message": null
+      }
+    ],
+    "scope": "Bounded candidate/source-graph and isolated synthetic paths;not live operational certification"
+  },
+  {
+    "id": "B492-F03",
+    "verdict": "CLOSED",
+    "reason": "Reviewed20+5coverage enforced;December1/December29case rejects;2027not invented",
+    "residual": null,
+    "independent_cases": [
+      {
+        "id": "tests.test_adversarial_b494::test_F03_only_deadline_dependency_damage_still_blocks[deadline_barrier_missing]",
+        "status": "passed",
+        "witness": {
+          "rejection": "CALENDAR_MECHANISM_OR_SESSION_CHANGED"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F03_only_deadline_dependency_damage_still_blocks[deadline_month_missing]",
+        "status": "passed",
+        "witness": {
+          "rejection": "CALENDAR_VERSION_OR_MONTH_COVERAGE_CHANGED"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F03_only_deadline_dependency_damage_still_blocks[closure_day_added]",
+        "status": "passed",
+        "witness": {
+          "rejection": "CALENDAR_SESSION_SET_CHANGED"
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F03_independent_session_index_and_actual_December_counterexample",
+        "status": "passed",
+        "witness": {
+          "December_endpoint": "2026-12-29",
+          "remaining_after_endpoint": 2
+        },
+        "failure_message": null
+      }
+    ],
+    "scope": "Bounded candidate/source-graph and isolated synthetic paths;not live operational certification"
+  },
+  {
+    "id": "B492-F04",
+    "verdict": "PARTIALLY CLOSED",
+    "reason": "Ordinary receipts/recovery work;append-time rejection leaves no durable history",
+    "residual": "B494-N03",
+    "independent_cases": [
+      {
+        "id": "tests.test_adversarial_b494::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+        "status": "failed",
+        "witness": {
+          "kinds": [],
+          "predictions": 0
+        },
+        "failure_message": "AssertionError: Authorized attempted slot vanished on append-time source rejection\nassert False\n +  where False = any(<generator object test_F04_source_rejection_just_before_commit_must_leave_durable_reason.<locals>.<genexpr> at 0x7f1aa1ec9ff0>)"
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F04_failure_after_abstention_commit_recovers_single_receipt",
+        "status": "passed",
+        "witness": {
+          "receipt_count": 1,
+          "receipt_hash": "39a3bf279048ff62ef792ddf100ff725e409817b66f8195708f1ab481089d93a"
+        },
+        "failure_message": null
+      }
+    ],
+    "scope": "Bounded candidate/source-graph and isolated synthetic paths;not live operational certification"
+  },
+  {
+    "id": "B492-F05",
+    "verdict": "CLOSED",
+    "reason": "Independent start/counters and inclusive180boundary supported in bounded tests",
+    "residual": null,
+    "independent_cases": [
+      {
+        "id": "tests.test_adversarial_b494::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[179]",
+        "status": "passed",
+        "witness": {
+          "actual": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 179,
+            "current_slot_number": 179,
+            "attempted_slots": 1,
+            "abstained_slots": 1,
+            "missed_slots": 177,
+            "eligible_decisions": 0,
+            "elapsed_closed_slots": 178,
+            "collection_cap_closed": false,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          },
+          "expected_months": 179
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[180]",
+        "status": "passed",
+        "witness": {
+          "actual": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 180,
+            "current_slot_number": 180,
+            "attempted_slots": 1,
+            "abstained_slots": 1,
+            "missed_slots": 178,
+            "eligible_decisions": 0,
+            "elapsed_closed_slots": 179,
+            "collection_cap_closed": false,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          },
+          "expected_months": 180
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F05_independent_month_counter_with_missed_and_duplicate_attempts[181]",
+        "status": "passed",
+        "witness": {
+          "actual": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 180,
+            "current_slot_number": 181,
+            "attempted_slots": 1,
+            "abstained_slots": 1,
+            "missed_slots": 179,
+            "eligible_decisions": 0,
+            "elapsed_closed_slots": 180,
+            "collection_cap_closed": true,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          },
+          "expected_months": 180
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F05_slot180_opening_is_inclusive_and_not_reopened",
+        "status": "passed",
+        "witness": {
+          "before": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 180,
+            "current_slot_number": 180,
+            "attempted_slots": 0,
+            "abstained_slots": 0,
+            "missed_slots": 179,
+            "eligible_decisions": 0,
+            "elapsed_closed_slots": 179,
+            "collection_cap_closed": false,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          },
+          "after": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 180,
+            "current_slot_number": 180,
+            "attempted_slots": 0,
+            "abstained_slots": 0,
+            "missed_slots": 180,
+            "eligible_decisions": 0,
+            "elapsed_closed_slots": 180,
+            "collection_cap_closed": true,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          }
+        },
+        "failure_message": null
+      }
+    ],
+    "scope": "Bounded candidate/source-graph and isolated synthetic paths;not live operational certification"
+  },
+  {
+    "id": "B492-F06",
+    "verdict": "PARTIALLY CLOSED",
+    "reason": "Ordinary freeze/stop works;invalidated-unmatured case prevents cap latch",
+    "residual": "B494-N04",
+    "independent_cases": [
+      {
+        "id": "tests.test_adversarial_b494::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome",
+        "status": "failed",
+        "witness": {
+          "event_kinds": [
+            "B493_START",
+            "B491_PREDICTION",
+            "B493_INVALIDATION",
+            "B493_CHECKPOINT"
+          ],
+          "cap_closed": true,
+          "terminal": null
+        },
+        "failure_message": "AssertionError: Invalidated/no-outcome prediction prevents terminal freeze indefinitely at180cap\nassert None is not None\n +  where None = terminal_event([{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}])\n +    where [{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}] = _own()\n +      where _own = <research.safety_b493.adapter.SafetyRecorder object at 0x7f1aa2270290>._own"
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F06_empty_terminal_primary_rejects_later_prediction_atomically",
+        "status": "passed",
+        "witness": {
+          "result": {
+            "status": "ABSTAIN",
+            "reason": "TERMINAL_PRIMARY_FROZEN",
+            "recorded": false
+          },
+          "terminal_hash": "f996b543f688af0e930b25d157d13e4419889d241262644585d92dedc701d2d8"
+        },
+        "failure_message": null
+      }
+    ],
+    "scope": "Bounded candidate/source-graph and isolated synthetic paths;not live operational certification"
+  },
+  {
+    "id": "B492-F07",
+    "verdict": "CLOSED",
+    "reason": "Independent75file graph and9data pins match;actual copied-helper changes reject",
+    "residual": null,
+    "independent_cases": [
+      {
+        "id": "tests.test_adversarial_b494::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/prospective_b45/data.py]",
+        "status": "passed",
+        "witness": {
+          "changed_copy": "research/prospective_b45/data.py",
+          "rejected": "RUNTIME_DEPENDENCY_HASH_CHANGED",
+          "original_unchanged": true
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/nse_data_recovery/controls.py]",
+        "status": "passed",
+        "witness": {
+          "changed_copy": "research/nse_data_recovery/controls.py",
+          "rejected": "RUNTIME_DEPENDENCY_HASH_CHANGED",
+          "original_unchanged": true
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F07_real_transitive_file_change_in_copied_tree_rejected[research/rama_rank/core.py]",
+        "status": "passed",
+        "witness": {
+          "changed_copy": "research/rama_rank/core.py",
+          "rejected": "RUNTIME_DEPENDENCY_HASH_CHANGED",
+          "original_unchanged": true
+        },
+        "failure_message": null
+      },
+      {
+        "id": "tests.test_adversarial_b494::test_F07_missing_pin_and_timestamp_only_changes_are_distinguished",
+        "status": "passed",
+        "witness": {
+          "omitted_pin_rejected": true,
+          "mtime_only_change_accepted": true
+        },
+        "failure_message": null
+      }
+    ],
+    "scope": "Bounded candidate/source-graph and isolated synthetic paths;not live operational certification"
+  }
+]

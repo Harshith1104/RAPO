@@ -1,0 +1,30 @@
+{
+  "schema_version": "nse-a3.4-verification-v1",
+  "date": "2026-10-21",
+  "python_command": ".venv/bin/python -m pytest -q -rx",
+  "python_passed": 72,
+  "python_unexpected_failures": 0,
+  "python_expected_failures_unresolved": 4,
+  "python_elapsed_seconds": 22.48,
+  "new_stage0_tests_passed": 11,
+  "existing_preservation_tests_passed": 61,
+  "known_legacy_failures": [
+    "Missing feature rows do not advance the Markov distribution",
+    "Refits do not initialize from the historical terminal filtered posterior",
+    "Report refresh evaluates the final-period portfolio again",
+    "Missing held prices do not reject the simulation interval"
+  ],
+  "cpp_command": "ctest --test-dir hft_engine/build-release --output-on-failure",
+  "cpp_targets_passed": 5,
+  "cpp_targets_failed": 0,
+  "stage1_guard_executed": true,
+  "stage1_guard_result": "STAGE_1_BLOCKED",
+  "a3_3_files_verified_unchanged": 69,
+  "normalized_input_files_hashed": 42,
+  "reports_created": 11,
+  "new_historical_signal_trials": 0,
+  "new_historical_hmm_fits": 0,
+  "new_historical_portfolio_backtests": 0,
+  "synthetic_fixture_executions_are_research_trials": false,
+  "overall_research_gate": "STOP_CORRECTNESS_FINDINGS"
+}

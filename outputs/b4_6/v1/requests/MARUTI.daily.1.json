@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE585B01010/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:15.264153+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "MARUTI",
+  "instrument_key": "NSE_EQ|INE585B01010",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:14.751993+00:00",
+  "sha256": "3dd10363efeb47eb3fad789900afd94a790d0a3b69145e2b487b2db1b40f1f15",
+  "file": "private/3dd10363efeb47eb3fad789900afd94a790d0a3b69145e2b487b2db1b40f1f15.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

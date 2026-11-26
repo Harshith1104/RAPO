@@ -1,0 +1,409 @@
+{
+  "archived_dates": 33,
+  "associations": {
+    "covariance_relative_frobenius_vs_l1_weight_distance": {
+      "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+      "n": 33,
+      "pearson": 0.04609007490841673,
+      "spearman": 0.27941176470588236
+    },
+    "covariance_relative_frobenius_vs_plain_risk_delta_bp": {
+      "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+      "n": 33,
+      "pearson": -0.03403096296415821,
+      "spearman": 0.16310160427807488
+    },
+    "filtered_higher_probability_vs_l1_weight_distance": {
+      "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+      "n": 33,
+      "pearson": -0.7234601637864231,
+      "spearman": -0.6537433155080214
+    },
+    "filtered_higher_probability_vs_plain_risk_delta_bp": {
+      "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+      "n": 33,
+      "pearson": -0.7816277598136963,
+      "spearman": -0.7346256684491979
+    },
+    "filtered_normalized_entropy_vs_l1_weight_distance": {
+      "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+      "n": 33,
+      "pearson": -0.5315078002363349,
+      "spearman": -0.295788770053476
+    },
+    "filtered_normalized_entropy_vs_plain_risk_delta_bp": {
+      "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+      "n": 33,
+      "pearson": -0.49081091628504775,
+      "spearman": -0.32787433155080214
+    }
+  },
+  "baseline_comparisons": {
+    "C_EW": {
+      "fraction_s3_lower_hmm": 1.0,
+      "fraction_s3_lower_plain": 1.0,
+      "mean_s3_minus_control_hmm_bp": -20.631403316114305,
+      "mean_s3_minus_control_plain_bp": -21.075401789009142,
+      "n": 33
+    },
+    "C_MINVAR": {
+      "fraction_s3_lower_hmm": 1.0,
+      "fraction_s3_lower_plain": 0.0,
+      "mean_s3_minus_control_hmm_bp": -0.6704794393900682,
+      "mean_s3_minus_control_plain_bp": 0.7651769233326094,
+      "n": 33
+    }
+  },
+  "binding_frequencies": {
+    "binding_lower2": 33,
+    "binding_lower3": 33,
+    "binding_upper2": 33,
+    "binding_upper3": 33,
+    "initial_turnover_cap_binding": 33,
+    "stock_budget_and_cash_binding": 33
+  },
+  "changed_allocation_dates": 33,
+  "concentration": {
+    "effective_holdings3_minus2": {
+      "maximum": 2.118689879671459,
+      "mean": 0.2701154061458857,
+      "median": 0.146658448720272,
+      "minimum": -1.4486016962099342,
+      "n": 33,
+      "q25": -0.5723015270265783,
+      "q75": 1.4284439070818244,
+      "sample_sd": 1.1500221971808504
+    },
+    "hhi3_minus_hhi2": {
+      "maximum": 0.011545923308483433,
+      "mean": -0.001232330704250063,
+      "median": -0.0012454645335452513,
+      "minimum": -0.01360233399306944,
+      "n": 33,
+      "q25": -0.00874200566619135,
+      "q75": 0.004683256156395005,
+      "sample_sd": 0.007699458352206486
+    }
+  },
+  "date_range": [
+    "2021-01-01",
+    "2023-11-01"
+  ],
+  "dependence": "33 monthly decisions may be dependent and span changing fit parameters/universes;no IID significance or outperformance inference",
+  "fixed_reference_pure_covariance_term_pairs": 0,
+  "fraction_lower_hmm": 1.0,
+  "fraction_lower_plain": 0.0,
+  "illustrative_costs": {
+    "10": {
+      "maximum": 3.5487314857983403,
+      "mean": 2.1279020628382024,
+      "median": 2.272699557720938,
+      "minimum": 0.6785844569946718,
+      "n": 33,
+      "q25": 1.4317353980014371,
+      "q75": 2.772156734699005,
+      "sample_sd": 0.7621104766371342
+    },
+    "25": {
+      "maximum": 8.871828714495852,
+      "mean": 5.319755157095507,
+      "median": 5.681748894302345,
+      "minimum": 1.6964611424866796,
+      "n": 33,
+      "q25": 3.579338495003593,
+      "q75": 6.930391836747512,
+      "sample_sd": 1.9052761915928356
+    },
+    "50": {
+      "maximum": 17.743657428991703,
+      "mean": 10.639510314191014,
+      "median": 11.36349778860469,
+      "minimum": 3.392922284973359,
+      "n": 33,
+      "q25": 7.158676990007186,
+      "q75": 13.860783673495025,
+      "sample_sd": 3.810552383185671
+    }
+  },
+  "independent_realized_risk_reduction": "NOT_ESTIMABLE",
+  "independent_risk": {
+    "reason": "No independently sourced,held-out admissible risk estimate for these paired holdings;stored volatility covariance derives from the same data/plain estimate",
+    "status": "NOT_ESTIMABLE"
+  },
+  "invalid_pairs": [],
+  "largest_three": [
+    {
+      "date": "2023-02-01",
+      "l1_weight_distance": 0.35487314857983404
+    },
+    {
+      "date": "2023-08-01",
+      "l1_weight_distance": 0.32828771108523325
+    },
+    {
+      "date": "2022-08-01",
+      "l1_weight_distance": 0.32511570873114054
+    }
+  ],
+  "metrics": {
+    "anchor_l1_distance": {
+      "maximum": 0.3551080907901792,
+      "mean": 0.2126605249982483,
+      "median": 0.228290528992648,
+      "minimum": 0.06797487681610846,
+      "n": 33,
+      "q25": 0.14363991900584316,
+      "q75": 0.2759046241001033,
+      "sample_sd": 0.0762589063614755
+    },
+    "covariance_relative_frobenius": {
+      "maximum": 0.8875454964661779,
+      "mean": 0.4086860890732151,
+      "median": 0.3929862388162875,
+      "minimum": 0.14909202223825543,
+      "n": 33,
+      "q25": 0.3426756054189402,
+      "q75": 0.4356097136876355,
+      "sample_sd": 0.13025965531425146
+    },
+    "expected_daily_active_return_delta_bp": {
+      "maximum": 0.02145662746267464,
+      "mean": -0.003229013791758002,
+      "median": -0.0002474871844243468,
+      "minimum": -0.025445454863400895,
+      "n": 33,
+      "q25": -0.006396220584179854,
+      "q75": 0.002855597238581697,
+      "sample_sd": 0.011253221741072919
+    },
+    "filtered_normalized_entropy": {
+      "maximum": 0.8060665247491633,
+      "mean": 0.12173605095427575,
+      "median": 0.013383342591553287,
+      "minimum": 5.199749244829788e-08,
+      "n": 33,
+      "q25": 0.00339332924935936,
+      "q75": 0.10887646933349508,
+      "sample_sd": 0.20778838125435556
+    },
+    "half_l1_hypothetical_one_way": {
+      "maximum": 0.17743657428991702,
+      "mean": 0.10639510314191013,
+      "median": 0.1136349778860469,
+      "minimum": 0.03392922284973359,
+      "n": 33,
+      "q25": 0.07158676990007186,
+      "q75": 0.13860783673495025,
+      "sample_sd": 0.03810552383185671
+    },
+    "hmm_risk_delta_bp": {
+      "maximum": -0.07037520675079109,
+      "mean": -0.6728036037218584,
+      "median": -0.6799586317892455,
+      "minimum": -1.4009102530281123,
+      "n": 33,
+      "q25": -0.9195123172437911,
+      "q75": -0.40806306603520354,
+      "sample_sd": 0.34108201395457505
+    },
+    "jaccard": {
+      "maximum": 1.0,
+      "mean": 0.8581152537166439,
+      "median": 0.8571428571428571,
+      "minimum": 0.6818181818181818,
+      "n": 33,
+      "q25": 0.8095238095238095,
+      "q75": 0.9375,
+      "sample_sd": 0.08029105205425252
+    },
+    "l1_weight_distance": {
+      "maximum": 0.35487314857983404,
+      "mean": 0.21279020628382025,
+      "median": 0.2272699557720938,
+      "minimum": 0.06785844569946718,
+      "n": 33,
+      "q25": 0.14317353980014372,
+      "q75": 0.2772156734699005,
+      "sample_sd": 0.07621104766371342
+    },
+    "plain_risk_delta_bp": {
+      "maximum": 1.8690243031027447,
+      "mean": 0.764838459616038,
+      "median": 0.7246558295745387,
+      "minimum": 0.05403787469625276,
+      "n": 33,
+      "q25": 0.3962148227490935,
+      "q75": 1.0849655891799308,
+      "sample_sd": 0.4659076512483722
+    },
+    "top5_overlap": {
+      "maximum": 5.0,
+      "mean": 4.151515151515151,
+      "median": 4.0,
+      "minimum": 1.0,
+      "n": 33,
+      "q25": 4.0,
+      "q75": 5.0,
+      "sample_sd": 0.7953463129830662
+    }
+  },
+  "new_HMM_fits": 0,
+  "new_Ridge_fits": 0,
+  "new_trading_signals": 0,
+  "one_session_model_gain_exceeds_illustrative_cost10bp_dates": 0,
+  "prior_HMM_tests": [
+    {
+      "fold_differences": {
+        "2021": -0.018956933242700428,
+        "2022": -0.03167006428879358,
+        "2023": -0.0682512569015927
+      },
+      "hac": {
+        "mean": -0.030955857584419374,
+        "n": 387,
+        "p_value": 0.05670258955168518,
+        "se": 0.01624470826158449
+      },
+      "holm_p": 0.22681035820674073,
+      "hypothesis": "hmm2_vs_plain",
+      "interval": {
+        "high": -0.0010349617877741045,
+        "low": -0.06469390945457848,
+        "mean": -0.030955857584419374,
+        "n": 387,
+        "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+      },
+      "mean_loss_difference": -0.030955857584419374,
+      "passes": false
+    },
+    {
+      "fold_differences": {
+        "2021": -0.06634275847545602,
+        "2022": 0.030134401262208926,
+        "2023": -0.05523257934711887
+      },
+      "hac": {
+        "mean": -0.02687095451632523,
+        "n": 387,
+        "p_value": 0.3951762884172362,
+        "se": 0.031602935827643786
+      },
+      "holm_p": 0.3951762884172362,
+      "hypothesis": "hmm2_vs_vol",
+      "interval": {
+        "high": 0.02693293226664836,
+        "low": -0.0994529790931432,
+        "mean": -0.02687095451632523,
+        "n": 387,
+        "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+      },
+      "mean_loss_difference": -0.02687095451632523,
+      "passes": false
+    }
+  ],
+  "proven_predictive_or_trading_improvement": "NOT_ESTABLISHED",
+  "returns_cost_economic_interpretation": "Allocation distance is material;one-off illustrative costs are not realized costs and fixed daily active means do not establish a net economic holding-period gain",
+  "schema": "HMM_CONTRIBUTION_DESCRIPTIVE_V1",
+  "smallest_three": [
+    {
+      "date": "2022-10-03",
+      "l1_weight_distance": 0.06785844569946718
+    },
+    {
+      "date": "2022-07-01",
+      "l1_weight_distance": 0.10522590258161105
+    },
+    {
+      "date": "2022-06-01",
+      "l1_weight_distance": 0.10706239720668281
+    }
+  ],
+  "source_label": "HISTORICAL_EXPLORATORY_NO_NEW_FITS",
+  "states": {
+    "dominant_higher_dates": 12,
+    "dominant_lower_dates": 21,
+    "filtered_high_gt95": 8,
+    "filtered_high_gt99": 6,
+    "filtered_low_gt95": 19,
+    "filtered_low_gt99": 16,
+    "high_probability_range": [
+      0.0001557959381859,
+      0.9999999982992852
+    ],
+    "implication": "Confidence is not classification accuracy;monthly samples and separate yearly parameters do not measure daily dwell times"
+  },
+  "strict_historical_PIT_qualified_pairs": 0,
+  "top_additions": {
+    "AXISBANK": 3,
+    "BAJAJFINSV": 2,
+    "DIVISLAB": 9,
+    "HCLTECH": 4,
+    "ICICIBANK": 6,
+    "MARUTI": 5,
+    "ONGC": 5,
+    "SBIN": 2,
+    "ULTRACEMCO": 7,
+    "WIPRO": 3
+  },
+  "top_removals": {
+    "BAJAJ-AUTO": 3,
+    "BHARTIARTL": 1,
+    "DIVISLAB": 2,
+    "EICHERMOT": 5,
+    "HDFCBANK": 7,
+    "INFY": 8,
+    "RELIANCE": 2,
+    "SUNPHARMA": 2,
+    "TECHM": 3,
+    "TITAN": 3
+  },
+  "valid_archived_computational_pairs": 33,
+  "verdict": "ALLOCATION_CHANGE_ESTABLISHED_MODEL_RISK_TRADEOFF_NO_INDEPENDENT_BENEFIT_ESTABLISHED",
+  "year_associations": {
+    "2021": {
+      "entropy_vs_distance": {
+        "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+        "n": 11,
+        "pearson": -0.575021089498922,
+        "spearman": -0.38181818181818183
+      },
+      "high_probability_vs_distance": {
+        "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+        "n": 11,
+        "pearson": -0.7024758710686921,
+        "spearman": -0.7727272727272727
+      },
+      "n": 11
+    },
+    "2022": {
+      "entropy_vs_distance": {
+        "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+        "n": 11,
+        "pearson": -0.5214869236170273,
+        "spearman": -0.29090909090909095
+      },
+      "high_probability_vs_distance": {
+        "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+        "n": 11,
+        "pearson": -0.6520569921922873,
+        "spearman": -0.36363636363636365
+      },
+      "n": 11
+    },
+    "2023": {
+      "entropy_vs_distance": {
+        "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+        "n": 11,
+        "pearson": 0.5242812615693103,
+        "spearman": 0.36363636363636365
+      },
+      "high_probability_vs_distance": {
+        "inference": "DESCRIPTIVE_ASSOCIATION_ONLY_NO_IID_P_VALUE_NO_CAUSAL_CLAIM",
+        "n": 11,
+        "pearson": 0.5165734571109313,
+        "spearman": 0.36363636363636365
+      },
+      "n": 11
+    }
+  }
+}

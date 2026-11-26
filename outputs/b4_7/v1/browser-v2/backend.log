@@ -1,0 +1,73 @@
+INFO:     Started server process [42575]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58342 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58342 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58342 - "POST /api/v1/research/dividends HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58342 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58342 - "POST /api/v1/research/prospective/status HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58342 - "OPTIONS /api/v1/research/prospective/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44142 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44158 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44148 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44166 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44168 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44196 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44220 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44180 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44226 - "GET /api/v1/research/rama-rank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44228 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:44194 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44212 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44242 - "GET /api/v1/research/rama-x HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44214 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44222 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44250 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44244 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34778 - "GET /api/v1/research/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34790 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39624 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39614 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39648 - "GET /api/v1/research/prospective/events?limit=10&after=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39636 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41176 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41172 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41190 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41196 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41212 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41220 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41224 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41234 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41276 - "GET /api/v2/stream-history/WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41248 - "GET /api/v1/history/WIPRO?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41326 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:41282 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41294 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41260 - "GET /api/v1/research/forecasts?symbol=WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58562 - "POST /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58576 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58580 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41190 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58584 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58588 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58616 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58602 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58622 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56176 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56186 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56196 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56196 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56210 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56220 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56216 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56196 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56196 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [42575]

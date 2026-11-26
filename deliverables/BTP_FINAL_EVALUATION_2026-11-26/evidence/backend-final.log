@@ -1,0 +1,60 @@
+INFO:     Started server process [20667]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52630 - "GET /api/demo/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52640 - "GET /api/demo/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52656 - "GET / HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52672 - "POST /api/v2/strategy-readiness/check HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:52688 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36430 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /terminal-assets/assets/index-Cj-QE5oW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36430 - "GET /terminal-assets/assets/index-B42NbQ0I.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /terminal-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36446 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36430 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36460 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36460 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36484 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36482 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36430 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /terminal-assets/assets/RankResearch-D-s9zr8d.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36484 - "GET /terminal-assets/assets/RamaResearch-B_JkgWU-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36482 - "GET /terminal-assets/assets/RamaResearch-_v_gNwAF.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /terminal-assets/assets/RankResearch-D5orPoQr.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /api/v1/research/rama-x HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v1/research/rama-rank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36482 - "GET /terminal-assets/assets/StrategyTerminal-Jtf-m9fQ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36484 - "GET /terminal-assets/assets/StrategyTerminal-DlQv5Xm2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36446 - "GET /terminal-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "POST /api/v2/strategy-readiness/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /terminal-assets/assets/manrope-greek-wght-normal-DL7QRZyv.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /stocks/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /terminal-assets/assets/index-B42NbQ0I.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55404 - "GET /terminal-assets/assets/index-Cj-QE5oW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /terminal-assets/assets/TradingChart-B7yktCk8.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55404 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55404 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55424 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55428 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55436 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55412 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55404 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /terminal-assets/assets/StrategyTerminal-DlQv5Xm2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55424 - "GET /terminal-assets/assets/StrategyTerminal-Jtf-m9fQ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36468 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20667]

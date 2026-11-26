@@ -1,0 +1,151 @@
+[
+  {
+    "check": "forty_official_keys_to_protobuf_ledger_browser_traces",
+    "result": "PASS",
+    "count": 40,
+    "exceptions": []
+  },
+  {
+    "check": "real_browser_price_change_observations",
+    "result": "PASS",
+    "observations": {
+      "RELIANCE": {
+        "prices": [
+          "\u20b91,186.10",
+          "\u20b91,186.30",
+          "\u20b91,186.20",
+          "\u20b91,186.70",
+          "\u20b91,186.30",
+          "\u20b91,186.30",
+          "\u20b91,186.60",
+          "\u20b91,186.50",
+          "\u20b91,186.70",
+          "\u20b91,186.70",
+          "\u20b91,186.70",
+          "\u20b91,186.70"
+        ],
+        "changed": true
+      },
+      "ADANIPORTS": {
+        "prices": [
+          "\u20b91,706.60",
+          "\u20b91,706.60",
+          "\u20b91,706.60",
+          "\u20b91,706.60",
+          "\u20b91,706.60",
+          "\u20b91,706.60",
+          "\u20b91,706.70",
+          "\u20b91,706.70",
+          "\u20b91,706.70",
+          "\u20b91,706.80",
+          "\u20b91,706.80",
+          "\u20b91,706.80"
+        ],
+        "changed": true
+      }
+    }
+  },
+  {
+    "check": "stock_routes_preserve_one_upstream_subscription",
+    "result": "PASS",
+    "generation": "ad5cb50889684a3cad43fcd2bb003338",
+    "subscriptions_sent": 1,
+    "reconnects": 0
+  },
+  {
+    "check": "ui_RELIANCE_BUY_5",
+    "result": "PASS",
+    "order": {
+      "id": "d426ec8e-b7ed-4b24-a099-79cca2d3e4b6",
+      "epoch": 1,
+      "idempotency_key": "f6b4adb7-3ec0-463f-b75f-d148262a931e",
+      "fingerprint": "84cc80da81d907cfee66f70b0e08332d40c59e1aa937a15b8bc522f2d67dfdc0",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "quantity": 5,
+      "quote_id": "a806d320-5866-4e67-a67f-f8aad69d572f",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 118650,
+      "fee_paise": 594,
+      "gross_realized_paise": 0,
+      "created_at": "2026-10-23T08:51:36.586793+00:00",
+      "filled_at": "2026-10-23T08:51:36.586793+00:00",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+    },
+    "cash_paise": 99406156
+  },
+  {
+    "check": "ui_RELIANCE_SELL_2",
+    "result": "PASS",
+    "order": {
+      "id": "24f76237-de3e-4865-97da-b3e2751f221f",
+      "epoch": 1,
+      "idempotency_key": "58e705cb-b0f2-4897-95a2-153d971cc59c",
+      "fingerprint": "905a45a6bd20c8401f6bab3383a32183c3beccb5668a890b4d615944e71ce398",
+      "symbol": "RELIANCE",
+      "side": "SELL",
+      "quantity": 2,
+      "quote_id": "66478712-a8c2-405f-b79f-fac73eee54d9",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 118620,
+      "fee_paise": 238,
+      "gross_realized_paise": -60,
+      "created_at": "2026-10-23T08:51:37.714120+00:00",
+      "filled_at": "2026-10-23T08:51:37.714120+00:00",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+    },
+    "cash_paise": 99643158
+  },
+  {
+    "check": "ui_WIPRO_BUY_1",
+    "result": "PASS",
+    "order": {
+      "id": "dde80376-dbb2-4d76-ae46-db6fdede3c95",
+      "epoch": 1,
+      "idempotency_key": "076a9990-0e01-4842-99df-e3b059044f59",
+      "fingerprint": "91aecd7e6c6496d4661cb877d2c8ac3547daa61f19a73eca4f11f6c3cc1dba6e",
+      "symbol": "WIPRO",
+      "side": "BUY",
+      "quantity": 1,
+      "quote_id": "ecdbc0df-8caa-4149-bc02-cd0c7d429387",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 19032,
+      "fee_paise": 20,
+      "gross_realized_paise": 0,
+      "created_at": "2026-10-23T08:51:41.411461+00:00",
+      "filled_at": "2026-10-23T08:51:41.411461+00:00",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+    },
+    "cash_paise": 99624106
+  },
+  {
+    "check": "ui_WIPRO_SELL_1",
+    "result": "PASS",
+    "order": {
+      "id": "1027064b-8815-46ed-8cd9-5974a9b7a05e",
+      "epoch": 1,
+      "idempotency_key": "ee38f07d-70ae-466e-a1a5-e947d590106c",
+      "fingerprint": "05e6d188fb4139cf9d4179e84782a67d5e7a0094e21ed36941327f16227114cf",
+      "symbol": "WIPRO",
+      "side": "SELL",
+      "quantity": 1,
+      "quote_id": "ecdbc0df-8caa-4149-bc02-cd0c7d429387",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 19032,
+      "fee_paise": 20,
+      "gross_realized_paise": 0,
+      "created_at": "2026-10-23T08:51:42.431156+00:00",
+      "filled_at": "2026-10-23T08:51:42.431156+00:00",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+    },
+    "cash_paise": 99643118
+  }
+]

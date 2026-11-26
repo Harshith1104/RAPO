@@ -1,0 +1,57 @@
+{
+  "schema_version": "free-source-direct-protocol-v1",
+  "label": "PROVISIONAL_FREE_SOURCE_EXPLORATORY_RESEARCH_NOT_CERTIFIED_PERFORMANCE",
+  "development_start": "2017-01-01",
+  "development_end": "2023-12-31",
+  "evaluation_start": "2021-01-01",
+  "models": [
+    "historical_mean",
+    "pooled_shrinkage",
+    "signal_reversal3"
+  ],
+  "minimum": 126,
+  "window": 252,
+  "ridge": 10.0,
+  "bound": 0.02,
+  "minimum_assets": 30,
+  "minimum_asset_coverage": 0.85,
+  "return_abs_limit": 0.3,
+  "decision_stride_sessions": 21,
+  "publication_convention": "observe only through prior session close; forecast next session; actual vintage unverified",
+  "return_basis": "raw exchange-derived close price ratio; action/identity/series transition and next session excluded; not total return",
+  "action_policy": "all effective action dates and following session masked; future actions not used as predictive features; retrospective source revisions disclosed",
+  "covariance_estimators": [
+    "diagonal",
+    "sample",
+    "ledoit_wolf",
+    "ewma"
+  ],
+  "ewma_decay": 0.94,
+  "covariance_training_slots": 252,
+  "covariance_min_synchronous_rows": 126,
+  "covariance_min_assets": 10,
+  "covariance_eligibility": "all eligible assets first; if synchronous count fails, record rejection, no outcome-driven subset selection",
+  "risk_basket": "equal-weight frozen eligible training subset per decision, shared across covariance estimators",
+  "risk_metrics": [
+    "fixed_basket_QLIKE",
+    "fixed_basket_realized_squared_return",
+    "matrix_frobenius_innovation"
+  ],
+  "allocation_equity_budget": 0.9,
+  "allocation_cash": 0.1,
+  "allocation_max_stock_weight": 0.1,
+  "allocation_risk_aversion_daily": 10.0,
+  "allocation_estimators": [
+    "equal_weight",
+    "minimum_variance",
+    "regularized_mvo"
+  ],
+  "allocation_covariance": "ledoit_wolf",
+  "allocation_expected_return": "pooled_shrinkage",
+  "allocation_demonstration": "last valid predeclared grid decision only; no return path or portfolio PnL",
+  "hmm": "not activated",
+  "strict_certification": "unchanged; not granted",
+  "exposed_2024_2025": "excluded; not fresh holdout",
+  "hypothesis_search": "fixed family; no parameter tuning or strategy selection",
+  "protocol_sha256": "2863a791ecf226a5647258fd0469f4204a09303a5a33018cb7f90b2fdf0dc555"
+}

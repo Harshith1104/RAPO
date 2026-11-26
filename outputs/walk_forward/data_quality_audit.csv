@@ -1,0 +1,8 @@
+check,status,detail
+rows,info,2814
+date_range,info,2015-01-01 through 2026-05-29
+duplicate_dates,pass,0
+missing_values,pass,"{'NIFTYBEES.NS': 0, 'GOLDBEES.NS': 0}"
+nonpositive_prices,pass,0
+absolute_log_return_over_20pct,pass,0
+known_2019_12_19_20_vendor_anomaly,documented_exclusion,"present_in_active_cache=[]; backup_values={""GOLDBEES.NS"":{""2019-12-19T00:00:00.000"":0.3355000019,""2019-12-20T00:00:00.000"":0.336499989},""NIFTYBEES.NS"":{""2019-12-19T00:00:00.000"":13.0200004578,""2019-12-20T00:00:00.000"":13.0340003967}}"

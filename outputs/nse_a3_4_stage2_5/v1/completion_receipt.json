@@ -1,0 +1,35 @@
+{
+  "schema_version": "stage25-completion-v1",
+  "completed_at_utc": "2026-10-21T09:44:16.193690+00:00",
+  "historical_execution": "BLOCKED",
+  "protected_files_unchanged": 674,
+  "output_sha256": {
+    "vendor_action_candidates_UNVERIFIED.csv": "4ca9034e10a17db5cd9980568fa20309bafc7543d997f9b863a94e2ca5fa44f0",
+    "official_vendor_comparisons.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "storage_check.json": "5d063ceeb9fabe3cc1d5f54ea90cff7d8f7b1a3778f2afc0e945b9f602bccadf",
+    "certification_manifest.json": "e96d6752fc91a024cdd0d70fd7e3510f926f79d2a9a92072a9f5ea9dc67e3be5",
+    "certification_summary.csv": "802d26f1b7dc0bc3d85fbfd18cb481563a4247572d58fcda73fdd5165feef13a",
+    "cpp_release_build.log": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+    "pilot_summary.json": "54bccf3c0d017fb7ad927855ead9fb707cd129d13fc19fb4cb62b0b79c065939",
+    "cpp_release_tests.json": "af25e901e776868fb439a1aa891ad51c4d027803157ecdcb8ebc8ccff7c02917",
+    "representative_pilot_records.json": "d92363d5d315bc274e21af9f28e8f6cd5c8763bf2817afa681a874bc77fb3b05",
+    "vendor_analytical_returns_INTERNAL_ONLY.parquet": "db7f46016bd3303ceac4b340628bfb57df2ffdd7c0f49ad35b460173ced91e3c",
+    "all_python_tests.log": "c337e3369e26e28e02fa2c90ca1bdf2cb7684901457051fa8d6117dfd1fe3776",
+    "corporate_action_review.json": "25d167fd7e3e6efc1150f1d462ebbdd6a2edf8eb7f567b47880db32e58c392b7",
+    "protected_inventory.json": "395ad0807dd83b9523ba9e13a9141cab8d8c9e9839b5d284562190bbf6a93831",
+    "publication_feature_policy.json": "0cf51bf1cffca8ed9408da77ea0569562368daa9c04c7e9c6441a204d3cae6f6",
+    "cpp_release_tests.log": "cc198f69344ec5998911f2af3646702d5aec9a5cf9e65e5fbefc95476067e37d",
+    "official_fetch_receipt.json": "8ef256243e586faffc99f8a8ca76869bf5d8ed054eee8eeadff3e7a263de7cb9",
+    "validation_receipt.json": "1609f9a3efd339dcf2daab0f5cc1e82b0d7f89123a660b31cfdf410da41d9bba",
+    "all_python_tests.json": "5605d7b52d32ce088b137952b048edc39dfdfb58574b4b34d5a630a1892c0419",
+    "cpp_release_build.json": "ef261242e599cd064395d35b9745650fa23771ec19c2017dd7c589a86583f24b"
+  },
+  "report_sha256": {
+    "A3_4_STAGE2_5_GATE_DECISION.md": "c368c76507e9a88b01b9aa0cde966bb82841cda3d89e56ab31fb207b3c4bc67f",
+    "A3_4_STAGE2_5_TEST_REPORT.md": "4c46c83cfb78bc125cddf4ed32e9a69c530873aaf83f72a01edba3f610097518",
+    "A3_4_STAGE2_5_PUBLICATION_TIME_AUDIT.md": "56f386a4b511e97fa0ff26970af9b2d74f97368e05e894460b0f926213d63dd4",
+    "A3_4_STAGE2_5_EXECUTION_READINESS.md": "1b574eea609c5ea5c29242349caaccb074d6d84cfb98b72d2a5bcffac7d9733d",
+    "A3_4_STAGE2_5_CORPORATE_ACTION_RECONCILIATION.md": "1ffeb606226469d4f0cea45e6a55248698b3664eb09a7aebd7f5f721102ad618",
+    "A3_4_STAGE2_5_PRICE_PROVENANCE_REPORT.md": "bca99ed1afa6ead50439198fc8e7d5298fdc649b497887f8b59d2b966a2c751b"
+  }
+}

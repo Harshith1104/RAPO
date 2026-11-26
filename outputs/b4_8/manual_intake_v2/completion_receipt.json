@@ -1,0 +1,145 @@
+{
+  "schema_version": "B48_MANUAL_COMPLETION_V2",
+  "recorded_at": "2026-10-24T10:13:50.587925+00:00",
+  "status": "INTAKE_COMPLETE_REAL_INFERENCE_BLOCKED",
+  "fully_qualified": 0,
+  "recorder": "OFF",
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "original_model_unchanged": true,
+  "no_fit": true,
+  "no_real_inference": true,
+  "no_prediction_commitment": true,
+  "no_provider_requests": true,
+  "no_account_mutation": true,
+  "no_orders": true,
+  "source_origin_verified_pdfs": 4,
+  "qa": {
+    "python": {
+      "passed": 872,
+      "failed": 1,
+      "seconds": 146.05,
+      "new_cases": 30,
+      "known_failure": "pre-B0 .gitignore hash exception; secret ignore retained; no test weakened"
+    },
+    "frontend": {
+      "passed": 87,
+      "failed": 0,
+      "typescript": "PASSED",
+      "build": "PASSED_WITH_EXISTING_DEPENDENCY_WARNINGS"
+    },
+    "cpp": {
+      "release_passed": 5,
+      "failed": 0
+    },
+    "firefox": {
+      "rerun": false,
+      "reason": "No backend API, UI or serving code changed. Original B4.8 Firefox receipts preserved; no new browser verification claimed."
+    },
+    "scope": "New offline parsers and separate evidence projection only; no original matching, gates, models, APIs or UI changed",
+    "prior_intake_attempts": {
+      "source_verification": "First launch preceded inventory availability and failed before any request; later bounded run completed; both logs retained",
+      "inventory": "Initial checkpoint-path detection included old October19ZIP as new. Final inventory corrects to15 using old provenance record; originals unchanged."
+    }
+  },
+  "preservation": {
+    "checkpoint": {
+      "total": 1597,
+      "matched": 1597,
+      "mismatches": []
+    },
+    "original_downloaded_and_root_candidates": {
+      "total": 32,
+      "matched": 32,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 126,
+      "matched": 126,
+      "mismatches": []
+    },
+    "B48_v1_seal": {
+      "total": 333,
+      "matched": 333,
+      "mismatches": []
+    },
+    "older_seals": {
+      "B43": {
+        "total": 122,
+        "matched": 122,
+        "mismatches": []
+      },
+      "B44": {
+        "total": 58,
+        "matched": 58,
+        "mismatches": []
+      },
+      "B45": {
+        "total": 118,
+        "matched": 118,
+        "mismatches": []
+      },
+      "B46": {
+        "total": 134,
+        "matched": 134,
+        "mismatches": []
+      }
+    },
+    "env_metadata_unchanged": true,
+    "secrets_not_read_or_printed": true,
+    "genuine_ledger_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "pre_b0": {
+      "total": 1260,
+      "matched": 1259,
+      "mismatches": [
+        ".gitignore"
+      ]
+    }
+  },
+  "sha256": {
+    "outputs/b4_8/manual_intake_v2/manual_policy_review.json": "bd8b365a74ccc361f0b1a04dc08bd7c2568f4a50aee9083aa88263fe0f22b560",
+    "outputs/b4_8/manual_intake_v2/forty_stock_eligibility_matrix.json": "d77f677cd36fca53c79a720165b42466d42a4f8aa83bb54128a1686cbf19fad2",
+    "outputs/b4_8/manual_intake_v2/frozen_model_check.json": "ffcd01717a61a02f586cd2a542fec63d310209c30af768c302401920a45a5853",
+    "outputs/b4_8/manual_intake_v2/source_verification_v2.log": "635cce00549a0da8496676f8a30993e73b9f75a7f5341fe24624d1460e369dc0",
+    "outputs/b4_8/manual_intake_v2/B4_8_NEW_QUALIFICATION_RESULTS.md": "8e07d593754026d8e3d8cd6a78592387d981b65666c4228d5039637a6495573b",
+    "outputs/b4_8/manual_intake_v2/inference_receipt.json": "50b80773da665389f48f4b3d7f49f368ee00cc64c5b245b0fdb73a36efa39ee5",
+    "outputs/b4_8/manual_intake_v2/python_full.log": "37c1367dbdc923b8c6c1775bb7ef896166afb8e9f341020eaa4f64a4480a9d1a",
+    "outputs/b4_8/manual_intake_v2/audit.log": "381f33221f2b0adca7c905317ae5ee7d8c22450c3ce234513c3c32b24df6aad9",
+    "outputs/b4_8/manual_intake_v2/frontend_tests.log": "822f2326eb4b09a9f3da2c7b9e8d880d28d7f123cf891845501c895537af986a",
+    "outputs/b4_8/manual_intake_v2/file_inventory_final.json": "13c54127ef84c07438ca33cc973a2299593f02e55365cf0b083daec86a5b39d9",
+    "outputs/b4_8/manual_intake_v2/sixteen_stock_eligibility_matrix.json": "9a67c9e0b3df541290471b0f5fdcb09f59881367c942190923bb783afaba4dca",
+    "outputs/b4_8/manual_intake_v2/source_provenance_matrix.json": "0610cfe90150ab1584ea21a21b40c4a3b5db43b4dbcd292b916dd1e0368df373",
+    "outputs/b4_8/manual_intake_v2/B4_8_MANUAL_EVIDENCE_RECONCILIATION.md": "5aa7b06644aee4b20bd50f25f588eadcd0b464e7957425cbf14f7dc042859c79",
+    "outputs/b4_8/manual_intake_v2/source_verification_requests.json": "1e2072f6c0fe7b3c43bf63b49597c3da7b36cfe7c3b4f0b534ad83868f120806",
+    "outputs/b4_8/manual_intake_v2/document_review.json": "6e630611315a2eb78a44a46329b574a97388f85b4b3c923e759efd5b19deae63",
+    "outputs/b4_8/manual_intake_v2/B4_8_EXACT_REMAINING_DOWNLOADS.md": "5d88a4d8609ac19f5aea1772623089518fe57169157f95f69e5f034898a75f28",
+    "outputs/b4_8/manual_intake_v2/B4_8_MANUAL_EVIDENCE_FINAL_VERDICT.md": "5c91319e39e43c2c5e0b0dc38bdcf3e0ec0c4ada2dcf99375666d4d59da7a1a9",
+    "outputs/b4_8/manual_intake_v2/exact_missing_evidence_checklist.json": "c36f4238558409a22338313f33b1f5285d24b1b714c3863454d08d53e4de6643",
+    "outputs/b4_8/manual_intake_v2/derived_dump_retirement.json": "43bcf04f9c6fc3cea26743aea56f5e327ad8361149ce4c3f50bf9652bc1088af",
+    "outputs/b4_8/manual_intake_v2/cpp.log": "664967813971a8bef48721082f23474479b4404e1462339158ee536421327d89",
+    "outputs/b4_8/manual_intake_v2/bhavcopy_validation_receipt.json": "231243c65c183a4a72721bb935fcf0ee79dd87c461ac95f1d334f33c963a7d0a",
+    "outputs/b4_8/manual_intake_v2/python_targeted.log": "d1851463c158971c2017ede55ee770d7d3732e81e32871d142ca579cfd576e18",
+    "outputs/b4_8/manual_intake_v2/file_sha256_manifest.json": "89f7efc5d9aec68209b4930aac2cedd3ad248dfb04da7e9bf73f37ede8bdaffb",
+    "outputs/b4_8/manual_intake_v2/file_inventory_reviewed.json": "20debeb3097b0f21b552d4ff66c4473e7faa3488926f51bf65fcdbb56cee195e",
+    "outputs/b4_8/manual_intake_v2/identity_reconciliation.json": "07f3be17f7e82db77a85a9c0e4d61810f814e432bf5320c1e6c50265bde51c42",
+    "outputs/b4_8/manual_intake_v2/build.log": "eea61c813c890f4dafe9e1e0687c9e4e7d45e3d0344f8d6c9c05369884f7e6fb",
+    "outputs/b4_8/manual_intake_v2/regression_receipt.json": "67c1ae87929377221830fce6550393872c934e71629dda55f1ece1dad27227f9",
+    "outputs/b4_8/manual_intake_v2/before_after_qualification_funnel.json": "381f33221f2b0adca7c905317ae5ee7d8c22450c3ce234513c3c32b24df6aad9",
+    "outputs/b4_8/manual_intake_v2/file_inventory.json": "9969511499b3ff3256d2e375c86661a53dc85511474a07fd3380aee9f55d59b3",
+    "outputs/b4_8/manual_intake_v2/bajaj_buyback_reconciliation.json": "13e842db84b93b9dabf22cd02ab95bf4b3dc37940c4e7d658600b8de8c0e7000",
+    "outputs/b4_8/manual_intake_v2/source_verification.log": "eaf1deb1c52360401bc55bcd340e19212afa0b15e35672bb0da007d826834853",
+    "outputs/b4_8/manual_intake_v2/before.json": "3bcd25e79acadf20b44630fbdc834a4929e3506f8935c8c5a19038910ac4fcda",
+    "outputs/b4_8/manual_intake_v2/B4_8_MANUAL_FILE_INVENTORY.md": "ecea18b20748899b2a976d1b4dbb58981d7f009b607d6aac40e54bbd5d8a29af",
+    "outputs/b4_8/manual_intake_v2/preservation_receipt.json": "324fff491a6ccaeb802742824495e15527bd0372e6a6e28c69ae9e9ebc28e44c",
+    "outputs/b4_8/manual_intake_v2/corporate_action_reconciliation.json": "55b4ea8d31918f78f192b8f8bde31a9e7ab86e94a9999230b1b62bda8cacfc35",
+    "outputs/b4_8/manual_intake_v2/scope.json": "89e747438afa35c36ea2d8726a77fbef790aa6e5c06fcccb60827a964855b3ce",
+    "outputs/b4_8/manual_intake_v2/document_pages/post_buyback_page5.png": "8c0efc9cabc9d3f5d11f314ccd70139a6c267f275c786e4c28aa37f2ebda40fc",
+    "outputs/b4_8/manual_intake_v2/document_text/Newspaper Advertisement - Post Buyback.pdf.txt": "fc446c2e2c8382a3d850559c8c46e898e70b2d020d6a1acc0566150ac2815092",
+    "outputs/b4_8/manual_intake_v2/document_text/Newspaper Publication  Completion of dispatch of Letter of Offer.pdf.txt": "c593a4e0c56686a1837e288e8e514bb6c8fe6bd4d153c190c8b29c293dde2ec9",
+    "outputs/b4_8/manual_intake_v2/document_text/SE Disclosure of Record Date BB.pdf.txt": "c85be83967dd1dcd6704f68a27dc46380d0de5d15ed441a62ec0cde4f41f21a6",
+    "outputs/b4_8/manual_intake_v2/document_text/SE with LoF.pdf.txt": "728a23d19f125e8b39e33001f7d8e3b212420e428db803c50fb0289a3fd82fbe",
+    "research/qualification_b48/manual_report.py": "8a3850802631a9781d6427e1a01c939eee527becd80f768525f9c40b0dcce2ee",
+    "research/qualification_b48/manual.py": "fc94c5e17e0ee762216c9a82a1fc95d22ee4ab99e13e289d5e185c956de5920f",
+    "tests/test_manual_evidence_b48.py": "beec98f31d5776afa5ea387449deef0e76fb4cabb0ebd4a5ae1e6258f996ce6e"
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "date": "2017-01-02",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_02012017.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_02012017.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.090014+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2017-07-03",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_03072017.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_03072017.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.092368+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2018-01-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01012018.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01012018.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.094108+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2018-07-02",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_02072018.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_02072018.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.096551+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2019-01-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01012019.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01012019.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.557207+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2019-07-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01072019.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01072019.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.558208+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2020-01-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01012020.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01012020.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.566108+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2020-07-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01072020.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01072020.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.647324+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2021-01-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01012021.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01012021.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.854595+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2021-07-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01072021.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01072021.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:03.934295+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2022-01-03",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_03012022.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_03012022.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:04.018839+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2022-07-01",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_01072022.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_01072022.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:04.048080+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2023-01-02",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_02012023.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_02012023.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:04.145335+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2023-07-03",
+    "kind": "MASTER_ROUTE_PROBE",
+    "name": "NSE_CM_security_03072023.csv.gz",
+    "url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_03072023.csv.gz",
+    "attempted_at_utc": "2026-10-30T04:34:04.281620+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "kind": "PR_ALTERNATE_PROBE",
+    "date": "2017-01-02",
+    "name": "PR020117_alt_archive.zip",
+    "url": "https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR020117.zip",
+    "attempted_at_utc": "2026-10-30T04:34:04.297930+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR020117.zip",
+    "bytes": 408233,
+    "sha256": "3c48906fbf034e1879f0dbb687d4167bbcffe15bd559c8c33cee7ccd95679e32",
+    "retrieved_at_utc": "2026-10-30T04:34:04.660031+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/PR020117_alt_archive.zip",
+    "members": [
+      "nuver.txt",
+      "Pd020117.csv",
+      "Pr020117.csv",
+      "rdm.doc",
+      "Readme.txt",
+      "sme020117.csv",
+      "Tt020117.csv",
+      "cd02012017.zip",
+      "An020117.txt",
+      "Bc020117.csv",
+      "bh020117.csv",
+      "Bm020117.txt",
+      "corpbond020117.csv",
+      "etf020117.csv",
+      "fo02012017.zip",
+      "Gl020117.csv",
+      "HL020117.csv"
+    ],
+    "crc_ok": true
+  },
+  {
+    "kind": "PR_ALTERNATE_PROBE",
+    "date": "2017-01-02",
+    "name": "PR020117_alt_content.zip",
+    "url": "https://nsearchives.nseindia.com/content/equities/PR020117.zip",
+    "attempted_at_utc": "2026-10-30T04:34:04.320403+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "kind": "DATED_EXIT_EVIDENCE",
+    "name": "DHFL_SUSPENSION.pdf",
+    "url": "https://nsearchives.nseindia.com/content/circulars/CML48571.pdf",
+    "attempted_at_utc": "2026-10-30T04:34:04.393491+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/circulars/CML48571.pdf",
+    "bytes": 167407,
+    "sha256": "966f895f0da278b9c05d8eb0a00e9d077d197eab289372a7d1a7361a443b1d8d",
+    "retrieved_at_utc": "2026-10-30T04:34:04.832755+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/DHFL_SUSPENSION.pdf"
+  },
+  {
+    "kind": "DATED_EXIT_EVIDENCE",
+    "name": "DHFL_DELISTING.pdf",
+    "url": "https://nsearchives.nseindia.com/content/circulars/CML49771.pdf",
+    "attempted_at_utc": "2026-10-30T04:34:04.608819+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/circulars/CML49771.pdf",
+    "bytes": 96498,
+    "sha256": "60c4da3315384fac46818aa98fec3949afa2602cd827934e1712515d7b38fdb6",
+    "retrieved_at_utc": "2026-10-30T04:34:04.948775+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/DHFL_DELISTING.pdf"
+  },
+  {
+    "kind": "DATED_EXIT_EVIDENCE",
+    "name": "LAKSHVILAS_SUSPENSION.pdf",
+    "url": "https://archives.nseindia.com/content/circulars/CML46451.pdf",
+    "attempted_at_utc": "2026-10-30T04:34:04.672968+00:00",
+    "http_status": 200,
+    "final_url": "https://archives.nseindia.com/content/circulars/CML46451.pdf",
+    "bytes": 113491,
+    "sha256": "b3dcbe52d26a981e649fffcbd09410a15ab5c04815d0fe06bb016038b251ae44",
+    "retrieved_at_utc": "2026-10-30T04:34:06.166470+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/LAKSHVILAS_SUSPENSION.pdf"
+  },
+  {
+    "kind": "DATED_EXIT_EVIDENCE",
+    "name": "SINTEX_CANCELLATION_ISSUER_PA.pdf",
+    "url": "https://nsearchives.nseindia.com/corporate/OAL_17022023181946_Intimation.pdf",
+    "attempted_at_utc": "2026-10-30T04:34:04.725237+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/corporate/OAL_17022023181946_Intimation.pdf",
+    "bytes": 2661985,
+    "sha256": "b6e8d012e5ef87e85b0b6b39385edd2b2c6f5fadba879fa2e786569e9b8c8849",
+    "retrieved_at_utc": "2026-10-30T04:34:05.374206+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/SINTEX_CANCELLATION_ISSUER_PA.pdf"
+  },
+  {
+    "kind": "ARCHIVAL_INDEX_PROBE",
+    "name": "wayback_master_2016.json",
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.nseindia.com/content/equities/EQUITY_L.csv&output=json&filter=statuscode:200&filter=timestamp:2016&collapse=timestamp:6",
+    "attempted_at_utc": "2026-10-30T04:34:04.833614+00:00",
+    "http_status": 200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=www.nseindia.com/content/equities/EQUITY_L.csv&output=json&filter=statuscode:200&filter=timestamp:2016&collapse=timestamp:6",
+    "bytes": 823,
+    "sha256": "82067e628ee01287dc6334db96280d4d1ff65d6b2d7bff5b23fcd49a7763d2ab",
+    "retrieved_at_utc": "2026-10-30T04:34:06.012431+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/wayback_master_2016.json"
+  },
+  {
+    "kind": "ARCHIVAL_INDEX_PROBE",
+    "name": "wayback_master_2022.json",
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.nseindia.com/content/equities/EQUITY_L.csv&output=json&filter=statuscode:200&filter=timestamp:2022&collapse=timestamp:6",
+    "attempted_at_utc": "2026-10-30T04:34:04.949217+00:00",
+    "http_status": 200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=www.nseindia.com/content/equities/EQUITY_L.csv&output=json&filter=statuscode:200&filter=timestamp:2022&collapse=timestamp:6",
+    "bytes": 269,
+    "sha256": "acb98d2b25bc4e5200f7fd468622a00bb94207db9f2bc8da55edfeab27d4acde",
+    "retrieved_at_utc": "2026-10-30T04:34:06.033367+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/wayback_master_2022.json"
+  }
+]

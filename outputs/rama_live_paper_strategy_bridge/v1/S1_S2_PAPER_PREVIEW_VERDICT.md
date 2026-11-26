@@ -1,0 +1,11 @@
+# Integrated; current real-quote proposal unavailable
+
+S1 and S2 targets are integrated into the actual Live Strategies interface. The integer proposal engine passes synthetic positive-path API and arithmetic checks, including same-snapshot paired previews, rounding, fees, cash conservation and guard failures. This is software validation, not a real-quote execution qualification.
+
+Actual assessment: **2026-10-31T09:05:07.594718+00:00**. The saved intended session is **2 November 2026**. Current temporal reasons: `['BEFORE_INTENDED_SESSION']`. Today is outside that session; refreshing does not turn the saved signal into a later-session signal. Within 2 November's regular session, eligibility also requires actual provider-verified continuous-market status and fresh compatible quotes. At/after 15:30 IST it expires for this workflow; no same-day or later replay can silently claim fresh inference.
+
+**No new Upstox quotes or requests were consumed.** Browser validation used provider-disabled settings and isolated scratch accounts, with no synthetic quotes admitted to the strategy bridge. Its account-uninitialized result describes that validation account. Separately, the default existing AUTHORIZED_LIVE account was inspected via immutable read-only SQLite: initialized **True**, existing orders **1**, quote rows read **0**. Its balances/holdings were not changed. That historical order is not an order executed by this mission; every mission order count is zero.
+
+Real-input quote qualification remains unavailable. The bridge reads an existing authenticated provider snapshot and deliberately does not start the inherited background provider loop. A running host with an authorized connected snapshot can supply the existing port; this standalone composition alone does not acquire fresh quotes. A separately scoped, user-triggered bounded quote-observation path is remaining operational work if no such host is connected. Existing cached/stale prices cannot be substituted.
+
+The 90% initial deployment from cash fails the unchanged 20% distance guard; the saved S1-to-S2 target difference is about 25.33%, also above 20%. An initialized account does not remove these gates. All displayed trades remain hypothetical/non-executable even if arithmetic and provider inputs pass.

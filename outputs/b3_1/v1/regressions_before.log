@@ -1,0 +1,75 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+_____ test_full_universe_subscription_is_binary_deduplicated_and_restored ______
+
+    def test_full_universe_subscription_is_binary_deduplicated_and_restored():
+        async def go():
+            p=provider(40);stop=asyncio.Event();sent=[];urls=[]
+            class Client:
+                async def __aenter__(self):return self
+                async def __aexit__(self,*_):pass
+                async def get(self,url,**kwargs):
+                    data={'authorized_redirect_uri':f'wss://feed.upstox.com/one-use-{len(urls)}'} if 'authorize' in url else {'status':'NORMAL_OPEN'}
+                    return SimpleNamespace(status_code=200,json=lambda:dict(data=data),raise_for_status=lambda:None)
+            class Socket:
+                async def __aenter__(self):return self
+                async def __aexit__(self,*_):
+                    if len(urls)>=2:stop.set()
+                async def send(self,payload):sent.append(payload)
+                async def recv(self):raise ConnectionError('Synthetic disconnect')
+            def connector(url,**_):urls.append(url);return Socket()
+            await p.run(stop=stop,client_factory=lambda **_:Client(),connector=connector)
+            subscriptions=[json.loads(s) for s in sent if json.loads(s)['method']=='sub']
+            assert len(subscriptions)==2 and len(set(urls))==2
+            assert all(isinstance(s,bytes) for s in sent)
+            assert all(s['data']['mode']=='ltpc' and s['data']['instrumentKeys']==sorted(p.mapping) for s in subscriptions)
+>       asyncio.run(go())
+
+paper_trading/tests/test_b3_1.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.14/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+/usr/lib/python3.14/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.14/asyncio/base_events.py:720: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def go():
+        p=provider(40);stop=asyncio.Event();sent=[];urls=[]
+        class Client:
+            async def __aenter__(self):return self
+            async def __aexit__(self,*_):pass
+            async def get(self,url,**kwargs):
+                data={'authorized_redirect_uri':f'wss://feed.upstox.com/one-use-{len(urls)}'} if 'authorize' in url else {'status':'NORMAL_OPEN'}
+                return SimpleNamespace(status_code=200,json=lambda:dict(data=data),raise_for_status=lambda:None)
+        class Socket:
+            async def __aenter__(self):return self
+            async def __aexit__(self,*_):
+                if len(urls)>=2:stop.set()
+            async def send(self,payload):sent.append(payload)
+            async def recv(self):raise ConnectionError('Synthetic disconnect')
+        def connector(url,**_):urls.append(url);return Socket()
+        await p.run(stop=stop,client_factory=lambda **_:Client(),connector=connector)
+        subscriptions=[json.loads(s) for s in sent if json.loads(s)['method']=='sub']
+>       assert len(subscriptions)==2 and len(set(urls))==2
+E       assert (0 == 2)
+E        +  where 0 = len([])
+
+paper_trading/tests/test_b3_1.py:34: AssertionError
+______ test_connected_provider_does_not_imply_each_instrument_has_a_quote ______
+
+    def test_connected_provider_does_not_imply_each_instrument_has_a_quote():
+        p=provider();p.state='CONNECTED'
+>       states=p.symbol_statuses(['EQ0','EQ1'])
+               ^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PilotProvider' object has no attribute 'symbol_statuses'
+
+paper_trading/tests/test_b3_1.py:41: AttributeError
+=========================== short test summary info ============================
+FAILED paper_trading/tests/test_b3_1.py::test_full_universe_subscription_is_binary_deduplicated_and_restored
+FAILED paper_trading/tests/test_b3_1.py::test_connected_provider_does_not_imply_each_instrument_has_a_quote
+2 failed in 1.11s

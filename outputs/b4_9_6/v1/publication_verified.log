@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_6/v1/audit.py", line 411, in <module>
+    elif sys.argv[1:]==['publish']:publish()
+                                   ~~~~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_6/v1/audit.py", line 202, in publish
+    assert len(originals)==5 and all(c['status']=='passed' for c in originals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,14 @@
+*** You are running in headless mode.
+WebDriver BiDi listening on ws://127.0.0.1:9232
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+1792745431517	RemoteAgent	INFO	Perform WebSocket upgrade for incoming connection from 127.0.0.1:50798
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+JavaScript error: moz-src:///toolkit/actors/ContentMetaChild.sys.mjs, line 182: InvalidStateError: JSWindowActorChild.sendAsyncMessage: JSWindowActorChild cannot send at the moment
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.

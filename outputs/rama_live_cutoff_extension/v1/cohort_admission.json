@@ -1,0 +1,427 @@
+{
+  "status": "QUALIFIED_FOR_READ_ONLY_RANK_SHADOW",
+  "evaluated_at": "2026-10-31T06:20:01.902492+00:00",
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "eligible_symbols": [
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HDFCBANK",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "INFY",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI"
+  ],
+  "eligible_count": 15,
+  "minimum_stocks": 15,
+  "rows": [
+    {
+      "symbol": "ADANIPORTS",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "instrument_key": "NSE_EQ|INE021A01026",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "AXISBANK",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "instrument_key": "NSE_EQ|INE917I01010",
+      "data_qualified": true,
+      "valid_returns": 185,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "instrument_key": "NSE_EQ|INE216A01030",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "instrument_key": "NSE_EQ|INE059A01026",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "COALINDIA",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "instrument_key": "NSE_EQ|INE361B01024",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "instrument_key": "NSE_EQ|INE066A01021",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "instrument_key": "NSE_EQ|INE047A01021",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "HCLTECH",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "instrument_key": "NSE_EQ|INE038A01020",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "instrument_key": "NSE_EQ|INE095A01012",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "ITC",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "instrument_key": "NSE_EQ|INE019A01038",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "instrument_key": "NSE_EQ|INE018A01030",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "instrument_key": "NSE_EQ|INE585B01010",
+      "data_qualified": true,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": []
+    },
+    {
+      "symbol": "NTPC",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "ONGC",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "POWERGRID",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "RELIANCE",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "SBIN",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "TATASTEEL",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "TCS",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "TECHM",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "TITAN",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    },
+    {
+      "symbol": "WIPRO",
+      "data_qualified": false,
+      "reasons": [
+        "MISSING_STOCK_HISTORY"
+      ],
+      "valid_returns": 0
+    }
+  ],
+  "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "model_file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "current_signal_computed": false,
+  "scores": null,
+  "recorder": "OFF",
+  "genuine_ledger_written": false,
+  "orders_executed": 0
+}

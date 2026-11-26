@@ -1,0 +1,12 @@
+{
+  "name": "python_dependencies",
+  "command": [
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "exit_code": 0,
+  "started": "2026-10-22T09:53:04.040057+00:00",
+  "finished": "2026-10-22T09:53:04.441351+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "actions",
+  "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+  "title": "NSE listed-company corporate actions",
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "retrieval_method": "web.run HTTPS official/issuer text inspection",
+  "status": "WEB_TEXT_INSPECTED",
+  "observation": "Public table includes purpose, face value, ex-date and record date. A current export alone is not a complete historical announcement/revision record.",
+  "scope": "Verified route, not a new historical action export",
+  "original_response_bytes_saved": false,
+  "capture_kind": "STRUCTURED_PARAPHRASE_NOT_ORIGINAL_SOURCE_BYTES",
+  "qualifies_historical_OHLCV": false
+}

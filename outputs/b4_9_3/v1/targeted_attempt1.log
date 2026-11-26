@@ -1,0 +1,344 @@
+.............FFFFFFF...........F.......................                  [100%]
+=================================== FAILURES ===================================
+_ test_F02_identical_prices_with_corrected_historical_semantics_invalidate[dividend] _
+
+system = (<research.safety_b493.adapter.SafetyRecorder object at 0x7f55ba333070>, {'schema_version': 'B493_INACTIVE_CANDIDATE_V...dentical_prices_with0/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with0'))
+fault = 'dividend'
+
+    @pytest.mark.parametrize('fault',['dividend','buyback','identity','basis','unit','scoped_revision','combo'])
+    def test_F02_identical_prices_with_corrected_historical_semantics_invalidate(system,fault):
+>       a,p,c,t,b,_=system;e=record(system);out=outcome_bundle(system);original=raw_hashes(out)
+                                                                                ^^^^^^^^^^^^^^^
+
+tests/test_safety_b493.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_safety_b493.py:68: in raw_hashes
+    return {r['symbol']:binding.read(r['receipts'][0])['payload_sha256'] for r in binding.read(bundle)['series']}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/binding.py:25: in read
+    def read(path):return json.loads(Path(path).read_text())
+                                     ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'pathlib.PosixPath' object has no attribute '_raw_paths'") raised in repr()] PosixPath object at 0x7f55b97f0970>
+args = ({'file': '/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with0/outcome/ICICIBANK.receipt1.json', 'sha256': '693fec8e3c28316f033611ee475c7d557471f59962026bea76fbc4d11531cf2b'},)
+
+    def __init__(self, *args):
+        paths = []
+        for arg in args:
+            if isinstance(arg, PurePath):
+                if arg.parser is not self.parser:
+                    # GH-103631: Convert separators for backwards compatibility.
+                    paths.append(arg.as_posix())
+                else:
+                    paths.extend(arg._raw_paths)
+            else:
+                try:
+                    path = os.fspath(arg)
+                except TypeError:
+                    path = arg
+                if not isinstance(path, str):
+>                   raise TypeError(
+                        "argument should be a str or an os.PathLike "
+                        "object where __fspath__ returns a str, "
+                        f"not {type(path).__name__!r}")
+E                   TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'
+
+/usr/lib/python3.14/pathlib/__init__.py:150: TypeError
+_ test_F02_identical_prices_with_corrected_historical_semantics_invalidate[buyback] _
+
+system = (<research.safety_b493.adapter.SafetyRecorder object at 0x7f55b9d7a680>, {'schema_version': 'B493_INACTIVE_CANDIDATE_V...dentical_prices_with1/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with1'))
+fault = 'buyback'
+
+    @pytest.mark.parametrize('fault',['dividend','buyback','identity','basis','unit','scoped_revision','combo'])
+    def test_F02_identical_prices_with_corrected_historical_semantics_invalidate(system,fault):
+>       a,p,c,t,b,_=system;e=record(system);out=outcome_bundle(system);original=raw_hashes(out)
+                                                                                ^^^^^^^^^^^^^^^
+
+tests/test_safety_b493.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_safety_b493.py:68: in raw_hashes
+    return {r['symbol']:binding.read(r['receipts'][0])['payload_sha256'] for r in binding.read(bundle)['series']}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/binding.py:25: in read
+    def read(path):return json.loads(Path(path).read_text())
+                                     ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'pathlib.PosixPath' object has no attribute '_raw_paths'") raised in repr()] PosixPath object at 0x7f55b97f0e40>
+args = ({'file': '/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with1/outcome/ICICIBANK.receipt1.json', 'sha256': 'a93835a347a57dd9891915444215d0e3b64e971ee6442e0d578accebbedec9c0'},)
+
+    def __init__(self, *args):
+        paths = []
+        for arg in args:
+            if isinstance(arg, PurePath):
+                if arg.parser is not self.parser:
+                    # GH-103631: Convert separators for backwards compatibility.
+                    paths.append(arg.as_posix())
+                else:
+                    paths.extend(arg._raw_paths)
+            else:
+                try:
+                    path = os.fspath(arg)
+                except TypeError:
+                    path = arg
+                if not isinstance(path, str):
+>                   raise TypeError(
+                        "argument should be a str or an os.PathLike "
+                        "object where __fspath__ returns a str, "
+                        f"not {type(path).__name__!r}")
+E                   TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'
+
+/usr/lib/python3.14/pathlib/__init__.py:150: TypeError
+_ test_F02_identical_prices_with_corrected_historical_semantics_invalidate[identity] _
+
+system = (<research.safety_b493.adapter.SafetyRecorder object at 0x7f55b97b3950>, {'schema_version': 'B493_INACTIVE_CANDIDATE_V...dentical_prices_with2/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with2'))
+fault = 'identity'
+
+    @pytest.mark.parametrize('fault',['dividend','buyback','identity','basis','unit','scoped_revision','combo'])
+    def test_F02_identical_prices_with_corrected_historical_semantics_invalidate(system,fault):
+>       a,p,c,t,b,_=system;e=record(system);out=outcome_bundle(system);original=raw_hashes(out)
+                                                                                ^^^^^^^^^^^^^^^
+
+tests/test_safety_b493.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_safety_b493.py:68: in raw_hashes
+    return {r['symbol']:binding.read(r['receipts'][0])['payload_sha256'] for r in binding.read(bundle)['series']}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/binding.py:25: in read
+    def read(path):return json.loads(Path(path).read_text())
+                                     ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'pathlib.PosixPath' object has no attribute '_raw_paths'") raised in repr()] PosixPath object at 0x7f55b947a960>
+args = ({'file': '/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with2/outcome/ICICIBANK.receipt1.json', 'sha256': '510885923f8fed15b1817167168cfbcfe07404e83ffd15d0f61cb9e5f2ef88b6'},)
+
+    def __init__(self, *args):
+        paths = []
+        for arg in args:
+            if isinstance(arg, PurePath):
+                if arg.parser is not self.parser:
+                    # GH-103631: Convert separators for backwards compatibility.
+                    paths.append(arg.as_posix())
+                else:
+                    paths.extend(arg._raw_paths)
+            else:
+                try:
+                    path = os.fspath(arg)
+                except TypeError:
+                    path = arg
+                if not isinstance(path, str):
+>                   raise TypeError(
+                        "argument should be a str or an os.PathLike "
+                        "object where __fspath__ returns a str, "
+                        f"not {type(path).__name__!r}")
+E                   TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'
+
+/usr/lib/python3.14/pathlib/__init__.py:150: TypeError
+_ test_F02_identical_prices_with_corrected_historical_semantics_invalidate[basis] _
+
+system = (<research.safety_b493.adapter.SafetyRecorder object at 0x7f55ba3116d0>, {'schema_version': 'B493_INACTIVE_CANDIDATE_V...dentical_prices_with3/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with3'))
+fault = 'basis'
+
+    @pytest.mark.parametrize('fault',['dividend','buyback','identity','basis','unit','scoped_revision','combo'])
+    def test_F02_identical_prices_with_corrected_historical_semantics_invalidate(system,fault):
+>       a,p,c,t,b,_=system;e=record(system);out=outcome_bundle(system);original=raw_hashes(out)
+                                                                                ^^^^^^^^^^^^^^^
+
+tests/test_safety_b493.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_safety_b493.py:68: in raw_hashes
+    return {r['symbol']:binding.read(r['receipts'][0])['payload_sha256'] for r in binding.read(bundle)['series']}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/binding.py:25: in read
+    def read(path):return json.loads(Path(path).read_text())
+                                     ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'pathlib.PosixPath' object has no attribute '_raw_paths'") raised in repr()] PosixPath object at 0x7f55b9e344a0>
+args = ({'file': '/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with3/outcome/ICICIBANK.receipt1.json', 'sha256': '2cebd72686b0cdb74b6529156b63fa29e800737bc7ad35892118de7148809228'},)
+
+    def __init__(self, *args):
+        paths = []
+        for arg in args:
+            if isinstance(arg, PurePath):
+                if arg.parser is not self.parser:
+                    # GH-103631: Convert separators for backwards compatibility.
+                    paths.append(arg.as_posix())
+                else:
+                    paths.extend(arg._raw_paths)
+            else:
+                try:
+                    path = os.fspath(arg)
+                except TypeError:
+                    path = arg
+                if not isinstance(path, str):
+>                   raise TypeError(
+                        "argument should be a str or an os.PathLike "
+                        "object where __fspath__ returns a str, "
+                        f"not {type(path).__name__!r}")
+E                   TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'
+
+/usr/lib/python3.14/pathlib/__init__.py:150: TypeError
+_ test_F02_identical_prices_with_corrected_historical_semantics_invalidate[unit] _
+
+system = (<research.safety_b493.adapter.SafetyRecorder object at 0x7f55b9771c80>, {'schema_version': 'B493_INACTIVE_CANDIDATE_V...dentical_prices_with4/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with4'))
+fault = 'unit'
+
+    @pytest.mark.parametrize('fault',['dividend','buyback','identity','basis','unit','scoped_revision','combo'])
+    def test_F02_identical_prices_with_corrected_historical_semantics_invalidate(system,fault):
+>       a,p,c,t,b,_=system;e=record(system);out=outcome_bundle(system);original=raw_hashes(out)
+                                                                                ^^^^^^^^^^^^^^^
+
+tests/test_safety_b493.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_safety_b493.py:68: in raw_hashes
+    return {r['symbol']:binding.read(r['receipts'][0])['payload_sha256'] for r in binding.read(bundle)['series']}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/binding.py:25: in read
+    def read(path):return json.loads(Path(path).read_text())
+                                     ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'pathlib.PosixPath' object has no attribute '_raw_paths'") raised in repr()] PosixPath object at 0x7f55b9163e60>
+args = ({'file': '/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with4/outcome/ICICIBANK.receipt1.json', 'sha256': 'c23899ab1a6283c4a688fcdc10790243f8c0e1fc9c97d82aef2e3b4f438faf69'},)
+
+    def __init__(self, *args):
+        paths = []
+        for arg in args:
+            if isinstance(arg, PurePath):
+                if arg.parser is not self.parser:
+                    # GH-103631: Convert separators for backwards compatibility.
+                    paths.append(arg.as_posix())
+                else:
+                    paths.extend(arg._raw_paths)
+            else:
+                try:
+                    path = os.fspath(arg)
+                except TypeError:
+                    path = arg
+                if not isinstance(path, str):
+>                   raise TypeError(
+                        "argument should be a str or an os.PathLike "
+                        "object where __fspath__ returns a str, "
+                        f"not {type(path).__name__!r}")
+E                   TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'
+
+/usr/lib/python3.14/pathlib/__init__.py:150: TypeError
+_ test_F02_identical_prices_with_corrected_historical_semantics_invalidate[scoped_revision] _
+
+system = (<research.safety_b493.adapter.SafetyRecorder object at 0x7f55b9773330>, {'schema_version': 'B493_INACTIVE_CANDIDATE_V...dentical_prices_with5/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with5'))
+fault = 'scoped_revision'
+
+    @pytest.mark.parametrize('fault',['dividend','buyback','identity','basis','unit','scoped_revision','combo'])
+    def test_F02_identical_prices_with_corrected_historical_semantics_invalidate(system,fault):
+>       a,p,c,t,b,_=system;e=record(system);out=outcome_bundle(system);original=raw_hashes(out)
+                                                                                ^^^^^^^^^^^^^^^
+
+tests/test_safety_b493.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_safety_b493.py:68: in raw_hashes
+    return {r['symbol']:binding.read(r['receipts'][0])['payload_sha256'] for r in binding.read(bundle)['series']}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/binding.py:25: in read
+    def read(path):return json.loads(Path(path).read_text())
+                                     ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'pathlib.PosixPath' object has no attribute '_raw_paths'") raised in repr()] PosixPath object at 0x7f55b958c820>
+args = ({'file': '/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with5/outcome/ICICIBANK.receipt1.json', 'sha256': '1ed44c83bd8c86d2172af144a1e1c0bddc3e24bca22009dd740e77d2b4f44503'},)
+
+    def __init__(self, *args):
+        paths = []
+        for arg in args:
+            if isinstance(arg, PurePath):
+                if arg.parser is not self.parser:
+                    # GH-103631: Convert separators for backwards compatibility.
+                    paths.append(arg.as_posix())
+                else:
+                    paths.extend(arg._raw_paths)
+            else:
+                try:
+                    path = os.fspath(arg)
+                except TypeError:
+                    path = arg
+                if not isinstance(path, str):
+>                   raise TypeError(
+                        "argument should be a str or an os.PathLike "
+                        "object where __fspath__ returns a str, "
+                        f"not {type(path).__name__!r}")
+E                   TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'
+
+/usr/lib/python3.14/pathlib/__init__.py:150: TypeError
+_ test_F02_identical_prices_with_corrected_historical_semantics_invalidate[combo] _
+
+system = (<research.safety_b493.adapter.SafetyRecorder object at 0x7f55b973e490>, {'schema_version': 'B493_INACTIVE_CANDIDATE_V...dentical_prices_with6/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with6'))
+fault = 'combo'
+
+    @pytest.mark.parametrize('fault',['dividend','buyback','identity','basis','unit','scoped_revision','combo'])
+    def test_F02_identical_prices_with_corrected_historical_semantics_invalidate(system,fault):
+>       a,p,c,t,b,_=system;e=record(system);out=outcome_bundle(system);original=raw_hashes(out)
+                                                                                ^^^^^^^^^^^^^^^
+
+tests/test_safety_b493.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_safety_b493.py:68: in raw_hashes
+    return {r['symbol']:binding.read(r['receipts'][0])['payload_sha256'] for r in binding.read(bundle)['series']}
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/binding.py:25: in read
+    def read(path):return json.loads(Path(path).read_text())
+                                     ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <[AttributeError("'pathlib.PosixPath' object has no attribute '_raw_paths'") raised in repr()] PosixPath object at 0x7f55ba25bf40>
+args = ({'file': '/tmp/pytest-of-hxax/pytest-1/test_F02_identical_prices_with6/outcome/ICICIBANK.receipt1.json', 'sha256': '26dc31f225547788a0ecdfd0f9f1955db4f07c5f556a3635fe433466881c3635'},)
+
+    def __init__(self, *args):
+        paths = []
+        for arg in args:
+            if isinstance(arg, PurePath):
+                if arg.parser is not self.parser:
+                    # GH-103631: Convert separators for backwards compatibility.
+                    paths.append(arg.as_posix())
+                else:
+                    paths.extend(arg._raw_paths)
+            else:
+                try:
+                    path = os.fspath(arg)
+                except TypeError:
+                    path = arg
+                if not isinstance(path, str):
+>                   raise TypeError(
+                        "argument should be a str or an os.PathLike "
+                        "object where __fspath__ returns a str, "
+                        f"not {type(path).__name__!r}")
+E                   TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'
+
+/usr/lib/python3.14/pathlib/__init__.py:150: TypeError
+__________ test_F04_abstain_durable_dedup_restart_and_no_fake_signal ___________
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-1/test_F04_abstain_durable_dedup0')
+design = {'schema_version': 'B493_INACTIVE_CANDIDATE_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 5, 'registered_at': '2026-10-25T18:48:43.080833+00:00', ...}
+
+    def test_F04_abstain_durable_dedup_restart_and_no_fake_signal(tmp_path,design):
+        p,c,t,b=fixture(tmp_path/'input',14,p=design);a=operator(tmp_path/'op',p,t)
+        first=a.record(c,b,'2026-11-02');second=a.record(c,b,'2026-11-02')
+        restart=SafetyRecorder(a.path,qa=True,now=t);third=restart.record(c,b,'2026-11-02')
+        assert first['operational_receipt_hash']==second['operational_receipt_hash']==third['operational_receipt_hash']
+        receipts=[r for r in a._own() if r['kind']=='B493_ABSTENTION'];assert len(receipts)==1
+        q=receipts[0]['payload'];assert q['cutoff']=='2026-10-30' and q['decision_slot']=='2026-11'
+        assert q['dependency_fingerprint'] and not any(r['kind']=='B491_PREDICTION' for r in a._own())
+>       assert a.evaluate(c)['slot_accounting']['attempted_slots']==1
+E       assert 0 == 1
+
+tests/test_safety_b493.py:191: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[dividend]
+FAILED tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[buyback]
+FAILED tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[identity]
+FAILED tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[basis]
+FAILED tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[unit]
+FAILED tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[scoped_revision]
+FAILED tests/test_safety_b493.py::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[combo]
+FAILED tests/test_safety_b493.py::test_F04_abstain_durable_dedup_restart_and_no_fake_signal
+8 failed, 47 passed in 92.55s (0:01:32)

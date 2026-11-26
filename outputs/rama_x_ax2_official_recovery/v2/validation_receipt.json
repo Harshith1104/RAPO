@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-10-28T10:25:08.206098+00:00",
+  "passed": 54,
+  "failed": [],
+  "deselected": 3,
+  "deselected_reason": "Three unchanged synthetic walkforward/fit tests are outside the source recovery task. No estimator fitting was needed or run.",
+  "original_tests_unchanged": true,
+  "new_source_recovery_tests": 20,
+  "validation_xml_sha256": "50d51fa828e91a1279d094ffad7f74f9287191c7f287d21cbb1b9a0f0a3cce72",
+  "original_test_sha256": "3c8531592a0886bf88593fa4c3f864604ccafa7f5217b6fbf3b2fcfd78c90866",
+  "command": "PYTHONPATH=<original-project> PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 <original-project>/.venv/bin/python -B -m pytest -q -p no:cacheprovider <original-project>/tests/test_rama_x_ax2.py research/ax2_official_recovery/test_recovery.py -k \"not actual_synthetic and not synthetic_model and not synthetic_future\" --basetemp=/tmp/rama_ax2_official_recovery_v2 --junitxml=outputs/rama_x_ax2_official_recovery/v2/validation.xml",
+  "claims": "Engineering and evidence verification only; no market model performance evidence"
+}

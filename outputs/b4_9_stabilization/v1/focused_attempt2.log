@@ -1,0 +1,204 @@
+....................................FFFF....FFFFF........                [100%]
+=================================== FAILURES ===================================
+_ test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/finality.py] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b6c8d70>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_F07_actual_new_and_transi0'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f2a5b669c50>
+request = <FixtureRequest for <Function test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/finality.py]>>
+target = 'research/safety_stabilization/finality.py'
+
+    @pytest.mark.parametrize('target',['research/safety_stabilization/finality.py','research/safety_stabilization/adapter.py','research/safety_stabilization/storage.py','research/prospective_b45/data.py'])
+    def test_F07_actual_new_and_transitive_code_tampering(lab,monkeypatch,request,target):
+>       old.test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target)
+
+tests/test_safety_stabilization.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adversarial_b496.py:413: in test_F07_new_and_transitive_dependency_tampering_rejects
+    binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:47:27.646680+00:00', ...}
+expected = '6776e4e0fc4df460b536399437dce63aa67f69831cb480ff8a023513d3a6928c'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+_ test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/adapter.py] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b59e0d0>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_F07_actual_new_and_transi1'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f2a599df7e0>
+request = <FixtureRequest for <Function test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/adapter.py]>>
+target = 'research/safety_stabilization/adapter.py'
+
+    @pytest.mark.parametrize('target',['research/safety_stabilization/finality.py','research/safety_stabilization/adapter.py','research/safety_stabilization/storage.py','research/prospective_b45/data.py'])
+    def test_F07_actual_new_and_transitive_code_tampering(lab,monkeypatch,request,target):
+>       old.test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target)
+
+tests/test_safety_stabilization.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adversarial_b496.py:413: in test_F07_new_and_transitive_dependency_tampering_rejects
+    binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:47:27.646680+00:00', ...}
+expected = '6776e4e0fc4df460b536399437dce63aa67f69831cb480ff8a023513d3a6928c'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+_ test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/storage.py] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b59d270>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_F07_actual_new_and_transi2'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f2a5b65b9a0>
+request = <FixtureRequest for <Function test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/storage.py]>>
+target = 'research/safety_stabilization/storage.py'
+
+    @pytest.mark.parametrize('target',['research/safety_stabilization/finality.py','research/safety_stabilization/adapter.py','research/safety_stabilization/storage.py','research/prospective_b45/data.py'])
+    def test_F07_actual_new_and_transitive_code_tampering(lab,monkeypatch,request,target):
+>       old.test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target)
+
+tests/test_safety_stabilization.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adversarial_b496.py:413: in test_F07_new_and_transitive_dependency_tampering_rejects
+    binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:47:27.646680+00:00', ...}
+expected = '6776e4e0fc4df460b536399437dce63aa67f69831cb480ff8a023513d3a6928c'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+_ test_F07_actual_new_and_transitive_code_tampering[research/prospective_b45/data.py] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b59fcf0>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_F07_actual_new_and_transi3'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f2a5b5441a0>
+request = <FixtureRequest for <Function test_F07_actual_new_and_transitive_code_tampering[research/prospective_b45/data.py]>>
+target = 'research/prospective_b45/data.py'
+
+    @pytest.mark.parametrize('target',['research/safety_stabilization/finality.py','research/safety_stabilization/adapter.py','research/safety_stabilization/storage.py','research/prospective_b45/data.py'])
+    def test_F07_actual_new_and_transitive_code_tampering(lab,monkeypatch,request,target):
+>       old.test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target)
+
+tests/test_safety_stabilization.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adversarial_b496.py:413: in test_F07_new_and_transitive_dependency_tampering_rejects
+    binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:47:27.646680+00:00', ...}
+expected = '6776e4e0fc4df460b536399437dce63aa67f69831cb480ff8a023513d3a6928c'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+>       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError
+_ test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b59e530>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_A2_each_positive_fact_sur0'))
+action = 'Dividend'
+
+    @pytest.mark.parametrize('action',['Dividend','Split','Bonus','Rights','Demerger'])
+    def test_A2_each_positive_fact_survives_unknown_companion_and_partial_export(lab,action):
+        pred=decision(lab);out=endpoint(lab)
+        def change(r):
+            r['rows'][0]['actions'].update(export_complete=False,events=[dict(event_type=action,ex_date='2026-09-15'),dict(event_type='Unknown',ex_date='2026-09-16')])
+>       q=revised(lab,out,'positive_'+action,change);m=read(q);m['series'][0]['receipts']=[];q=put(lab.root/'missing_'+action+'.json',m)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for +: 'PosixPath' and 'str'
+
+tests/test_safety_stabilization.py:105: TypeError
+_ test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b59c370>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_A2_each_positive_fact_sur1'))
+action = 'Split'
+
+    @pytest.mark.parametrize('action',['Dividend','Split','Bonus','Rights','Demerger'])
+    def test_A2_each_positive_fact_survives_unknown_companion_and_partial_export(lab,action):
+        pred=decision(lab);out=endpoint(lab)
+        def change(r):
+            r['rows'][0]['actions'].update(export_complete=False,events=[dict(event_type=action,ex_date='2026-09-15'),dict(event_type='Unknown',ex_date='2026-09-16')])
+>       q=revised(lab,out,'positive_'+action,change);m=read(q);m['series'][0]['receipts']=[];q=put(lab.root/'missing_'+action+'.json',m)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for +: 'PosixPath' and 'str'
+
+tests/test_safety_stabilization.py:105: TypeError
+_ test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b59e990>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_A2_each_positive_fact_sur2'))
+action = 'Bonus'
+
+    @pytest.mark.parametrize('action',['Dividend','Split','Bonus','Rights','Demerger'])
+    def test_A2_each_positive_fact_survives_unknown_companion_and_partial_export(lab,action):
+        pred=decision(lab);out=endpoint(lab)
+        def change(r):
+            r['rows'][0]['actions'].update(export_complete=False,events=[dict(event_type=action,ex_date='2026-09-15'),dict(event_type='Unknown',ex_date='2026-09-16')])
+>       q=revised(lab,out,'positive_'+action,change);m=read(q);m['series'][0]['receipts']=[];q=put(lab.root/'missing_'+action+'.json',m)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for +: 'PosixPath' and 'str'
+
+tests/test_safety_stabilization.py:105: TypeError
+_ test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b5a7390>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_A2_each_positive_fact_sur3'))
+action = 'Rights'
+
+    @pytest.mark.parametrize('action',['Dividend','Split','Bonus','Rights','Demerger'])
+    def test_A2_each_positive_fact_survives_unknown_companion_and_partial_export(lab,action):
+        pred=decision(lab);out=endpoint(lab)
+        def change(r):
+            r['rows'][0]['actions'].update(export_complete=False,events=[dict(event_type=action,ex_date='2026-09-15'),dict(event_type='Unknown',ex_date='2026-09-16')])
+>       q=revised(lab,out,'positive_'+action,change);m=read(q);m['series'][0]['receipts']=[];q=put(lab.root/'missing_'+action+'.json',m)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for +: 'PosixPath' and 'str'
+
+tests/test_safety_stabilization.py:105: TypeError
+_ test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger] _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f2a5b549e50>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-22/test_A2_each_positive_fact_sur4'))
+action = 'Demerger'
+
+    @pytest.mark.parametrize('action',['Dividend','Split','Bonus','Rights','Demerger'])
+    def test_A2_each_positive_fact_survives_unknown_companion_and_partial_export(lab,action):
+        pred=decision(lab);out=endpoint(lab)
+        def change(r):
+            r['rows'][0]['actions'].update(export_complete=False,events=[dict(event_type=action,ex_date='2026-09-15'),dict(event_type='Unknown',ex_date='2026-09-16')])
+>       q=revised(lab,out,'positive_'+action,change);m=read(q);m['series'][0]['receipts']=[];q=put(lab.root/'missing_'+action+'.json',m)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: unsupported operand type(s) for +: 'PosixPath' and 'str'
+
+tests/test_safety_stabilization.py:105: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/finality.py]
+FAILED tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/adapter.py]
+FAILED tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/storage.py]
+FAILED tests/test_safety_stabilization.py::test_F07_actual_new_and_transitive_code_tampering[research/prospective_b45/data.py]
+FAILED tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]
+FAILED tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]
+FAILED tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]
+FAILED tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]
+FAILED tests/test_safety_stabilization.py::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]
+9 failed, 48 passed in 114.43s (0:01:54)

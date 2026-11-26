@@ -1,0 +1,18 @@
+{
+  "schema_version": "direct-capabilities-v2",
+  "label": "PROVISIONAL_FREE_SOURCE_EXPLORATORY_RESEARCH_NOT_CERTIFIED_PERFORMANCE",
+  "capability": "FREE_SOURCE_EXPLORATORY_RETURN",
+  "local_exploratory": true,
+  "independently_verified_returns": 0,
+  "execution": false,
+  "certified_performance": false,
+  "total_returns_certified": false,
+  "mbo": false,
+  "hmm_promoted": false,
+  "public_raw_redistribution": false,
+  "source_permission_scope": "private educational use based on publisher offering, not independent proof of underlying exchange redistribution authority",
+  "current_ingress": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2/ingress_receipt.json",
+  "superseded_analytical_ingress": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v1",
+  "research_registry": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2/experiment_registry.json",
+  "decision": "STOP_COMPLETED_DIRECT_ACQUISITION_AND_BOUNDED_EXPLORATORY_RESEARCH"
+}

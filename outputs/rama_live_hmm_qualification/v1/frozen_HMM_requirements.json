@@ -1,0 +1,209 @@
+{
+  "model_file": "outputs/b4_3/v2/hmm_diagnostics.json",
+  "model_file_sha256": "55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430",
+  "selected_row_sha256": "e520a871db142b81352b313f4b895fe48a39b6289ed752d805792acc10932889",
+  "row": {
+    "fold": 2023,
+    "states": 2,
+    "training_end": "2022-12-31",
+    "training_rows": 1312,
+    "state_mass": [
+      874.3716596714519,
+      610.6283403285469
+    ],
+    "state_order": [
+      0,
+      1
+    ],
+    "transition": [
+      [
+        0.9842940909524373,
+        0.015705909047562746
+      ],
+      [
+        0.01895076647619726,
+        0.9810492335238027
+      ]
+    ],
+    "means": [
+      [
+        0.013436730517276518,
+        -0.6439616298022623,
+        -0.32020902894123543
+      ],
+      [
+        -0.019214688956342166,
+        0.9208730055694611,
+        0.45790282719505737
+      ]
+    ],
+    "covars": [
+      [
+        [
+          0.3539449811874579,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.19734872695189562,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.381352703649448
+        ]
+      ],
+      [
+        [
+          1.9232762334542084,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.7068242049886114,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.5284106232372128
+        ]
+      ]
+    ],
+    "startprob": [
+      0.6235706927614997,
+      0.3764293072385004
+    ],
+    "scaler_mean": [
+      0.0008042757944093983,
+      -4.740728651149041,
+      0.015699218555980818
+    ],
+    "scaler_scale": [
+      0.011532966607710563,
+      0.42768050006800495,
+      0.005810098828405261
+    ],
+    "training_sequence_lengths": [
+      177,
+      238,
+      214,
+      46,
+      175,
+      218,
+      218,
+      26
+    ],
+    "iterations": 23,
+    "convergence_history": [
+      -5638.722999244284,
+      -4940.241391217184,
+      -4712.176909695824,
+      -4652.687507423345,
+      -4622.678371682783,
+      -4592.2987178840895,
+      -4558.508031274543,
+      -4536.104571185309,
+      -4523.526377267453,
+      -4516.734458190338,
+      -4509.332192538162,
+      -4504.504787170356,
+      -4503.17342121995,
+      -4502.526400073607,
+      -4501.775451477018,
+      -4500.243125104724,
+      -4496.678586184148,
+      -4491.03085432229,
+      -4483.936249467064,
+      -4478.034101399886,
+      -4477.168043060077,
+      -4477.103966564496,
+      -4477.099502164892
+    ],
+    "entropy_mean": 0.10192980427201091,
+    "warnings": [],
+    "uses_smoothing": false,
+    "parameter_cutoff": "2022-12-31 00:00:00"
+  },
+  "feature_names": [
+    "market_return",
+    "log_vol20",
+    "dispersion"
+  ],
+  "original_universe": [
+    "ADANIPORTS",
+    "APOLLOHOSP",
+    "ASIANPAINT",
+    "AXISBANK",
+    "BAJAJ-AUTO",
+    "BAJAJFINSV",
+    "BHARTIARTL",
+    "BRITANNIA",
+    "CIPLA",
+    "COALINDIA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HCLTECH",
+    "HDFCBANK",
+    "HINDALCO",
+    "HINDUNILVR",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "INFY",
+    "ITC",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "NTPC",
+    "ONGC",
+    "POWERGRID",
+    "RELIANCE",
+    "SBIN",
+    "SUNPHARMA",
+    "TATASTEEL",
+    "TCS",
+    "TECHM",
+    "TITAN",
+    "ULTRACEMCO",
+    "WIPRO"
+  ],
+  "minimum_cross_section": 30,
+  "population_rule": "All available qualified returns in original36-name universe, not a selected best30 subset",
+  "scaler_fit": "Original complete contiguous training runs only; no new fit",
+  "feature_statistics": "Pandas sample standard deviation(ddof1);20consecutive finite market means required for logvol20",
+  "inference_policy": "Forward Gaussian update; marginalize observed dimensions, transition-only for genuine known missing emissions; no reset at dataset gap",
+  "initial_prior": "Stored startprob at first training session, no preceding transition",
+  "continuation": {
+    "admitted_full_clock": false,
+    "qualified_observation_path": false,
+    "conditional_history_state_weights_qualified": false,
+    "feature_basis_compatible": false,
+    "archived_same_model_terminal_exists": true,
+    "terminal_session": "2023-12-29",
+    "terminal_model_hash": "e520a871db142b81352b313f4b895fe48a39b6289ed752d805792acc10932889",
+    "terminal_probabilities_replayed_as_current": false,
+    "uncovered_clock_prefix": [
+      "2024-01-01",
+      "2024-05-01"
+    ],
+    "missing_continuation": "Original same-model path after29Dec2023 through30Oct2026; neither missing history nor unsupported observations can be silently treated as genuine missing emissions"
+  },
+  "state_order": "Arrays already stored in training-logvolatility order; do not apply permutation twice",
+  "forecast_horizon": "filtered cutoff probability@transition once for next session; pilot two-step outcome moments not S3 covariance horizon",
+  "conditional_minimum_rows": 126,
+  "state_mass_and_effective_minimum": 50,
+  "prior_rows": 126,
+  "frozen_training_minimum500_not_new_training_permission": true,
+  "anchor": "Frozen optimizer recomputes minimum-variance reference from supplied covariance; confound retained",
+  "forbidden_substitutes": [
+    "15-stock feature proxy",
+    "stationary-state restart",
+    "archived2023probability as current",
+    "unqualified gaps forced to NaN",
+    "new HMMfit"
+  ]
+}

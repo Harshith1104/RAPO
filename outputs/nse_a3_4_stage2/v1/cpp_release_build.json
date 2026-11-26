@@ -1,0 +1,10 @@
+{
+  "command": [
+    "cmake",
+    "--build",
+    "hft_engine/build-release",
+    "-j2"
+  ],
+  "exit_code": 0,
+  "executed_at_utc": "2026-10-20T19:37:32.816465+00:00"
+}

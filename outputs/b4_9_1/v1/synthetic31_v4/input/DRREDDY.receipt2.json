@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE089A01031",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31_v4/input/DRREDDY.SYNTHETIC.json",
+  "payload_sha256": "3442b301e70f8ebafa3fd15e596ab27961a7d86254bd62f20de02bdf3b3b8182",
+  "retrieved_at": "2026-10-30T17:00:06+05:30"
+}

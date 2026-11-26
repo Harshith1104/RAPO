@@ -1,0 +1,29 @@
+{
+  "protocol_hash": "66a60b805e6cb636f66d03337acef133653fd66c732f3421c38f00c9a2d87089",
+  "processing_hash": "71aa2d16434e1bcdb952e73ab1561373353460e33804f9132f684c1c73f715f2",
+  "code_pins": {
+    "total": 87,
+    "matched": 87,
+    "mismatches": []
+  },
+  "data_pins": {
+    "total": 11,
+    "matched": 11,
+    "mismatches": []
+  },
+  "scientific_sections_equal": [
+    "question",
+    "population",
+    "robustness_cohort",
+    "model",
+    "eligibility",
+    "schedule",
+    "outcome",
+    "ranking",
+    "analysis",
+    "top10"
+  ],
+  "registered": false,
+  "approved": false,
+  "active": false
+}

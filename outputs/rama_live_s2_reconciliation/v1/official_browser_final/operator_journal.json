@@ -1,0 +1,217 @@
+[
+  {
+    "observed_at": "2026-10-31T07:38:43.470481+00:00",
+    "request": {
+      "op": "navigate",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.323498+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('a[data-val=\"Custom\"]');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.415565+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('input[aria-labelledby=\"EQfromCA\"]');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.446046+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"period\"]');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.449158+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"]>div:first-child');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.451563+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"]>div:first-child');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.454230+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...([...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length)).querySelectorAll('td div')].find(e=>e.textContent==='May');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.456537+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"1\"][month=\"4\"][year=\"2024\"] div');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.462705+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('input[aria-labelledby=\"EQtoCA\"]');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.504206+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"period\"]');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.535965+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...([...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length)).querySelectorAll('td div')].find(e=>e.textContent==='Jan');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.570364+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"15\"][month=\"0\"][year=\"2026\"] div');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:38:51.599884+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('#btn-go-equity-date');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:00.633305+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({url:location.href,controls:[...document.querySelectorAll('input[aria-labelledby=\"EQfromCA\"],input[aria-labelledby=\"EQtoCA\"]')].map(e=>({html:e.outerHTML,value:e.value})),picker:[...document.querySelectorAll('.gj-picker')].filter(e=>e.getClientRects().length).map(e=>e.outerHTML.slice(0,600))})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:09.345118+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"period\"]')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:09.388308+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"]>div:first-child')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:09.412076+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"]>div:first-child')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:09.431658+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...([...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length)).querySelectorAll('td div')].find(e=>e.textContent==='May')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:09.454285+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"1\"][month=\"4\"][year=\"2024\"] div')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:18.120566+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({dates:[...document.querySelectorAll('input[aria-labelledby=\"EQfromCA\"],input[aria-labelledby=\"EQtoCA\"]')].map(e=>e.value),count:document.body.innerText.match(/Displaying[^\\n]+/g)})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:18.124958+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#btn-go-equity-date')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:26.928121+00:00",
+    "request": {
+      "op": "snapshot",
+      "name": "action_range_first_page"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:27.028633+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#CFcorpactionsEquity-download')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:27.098781+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('button[type=\"last\"]')].find(e=>e.getClientRects().length)"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:35.686161+00:00",
+    "request": {
+      "op": "snapshot",
+      "name": "action_range_last_page"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:35.739397+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({counts:document.body.innerText.match(/Displaying[^\\n]+/g),tables:[...document.querySelectorAll('table')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,rows:[...e.querySelectorAll('tbody tr')].map(r=>[...r.querySelectorAll('td')].map(t=>t.textContent.trim()))}))})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:39:35.743436+00:00",
+    "request": {
+      "op": "files"
+    },
+    "status": "OBSERVED"
+  }
+]

@@ -1,0 +1,379 @@
+.....................................................F.......            [100%]
+=================================== FAILURES ===================================
+________ test_A3_pending_batch_cache_expires_at_frozen_censor_deadline _________
+
+self = <research.safety_stabilization.adapter.SafetyRecorder object at 0x7f24bcba4af0>
+phase = 'OUTCOME'
+target = '5934d58cf8485803421e81d447918062c7f322a831cf197a1800320255a31d4c'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-11-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-25/test_A3_pending_batch_cache_ex0/pending_endpoint_snapshot.json')
+body = <function SafetyRecorder.outcome.<locals>.body at 0x7f24baf10720>
+signal = None
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())>ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_recovered_view(recovered,operation) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+            try:
+                if operation.get('bundle') and operation['bundle']['sha256']=='FORBIDDEN_SOURCE_PATH':raise ValueError('SOURCE_PATH_FORBIDDEN')
+>               result=body();events=self._own();done=self._completed(events,operation)
+                       ^^^^^^
+
+research/safety_stabilization/adapter.py:177: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/safety_stabilization/adapter.py:292: in body
+    return self._write('B491_OUTCOME',key,result,calendar=calendar,source_hashes=snap['source_hashes'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:82: in _write
+    events=self._events();guard(events)
+                          ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+events = [{'seq': 1, 'event_key': 'B493_START:8623a83953d9570d9d9edd5b1fdbc57d9aed510c143aecb6918128efbccd51ff', 'kind': 'B493_...02532de25544f87c98211556c5c3093a80eef57', 'kind': 'B495_ATTEMPT', 'created_at': '2026-11-30T13:30:00+00:00', ...}, ...]
+
+    def guard(events):
+        if self._approved(data.get('signal_session'))!=proof:raise PermissionError('APPROVAL_CHANGED_DURING_BUILD')
+        own=scoped(events,c['protocol_hash'])
+        if any(e['kind']=='B493_START' and e['payload']['first_signal']!=c['first_signal'] for e in own):raise ValueError('EXPERIMENT_START_CHANGED')
+        if any(digest(f)!=h for f,h in (source_hashes or {}).items()):raise ValueError('SOURCE_CHANGED_BEFORE_APPEND')
+        if kind in ['B491_PREDICTION','B491_OUTCOME']:
+            final=q.get('finality');plain={k:v for k,v in (final or {}).items() if k!='fingerprint'}
+            if not final or sha(plain)!=final['fingerprint']:raise ValueError('FINALITY_FINGERPRINT_INVALID')
+            if final['source_hashes']!=(source_hashes or {}) or final['calendar_hash']!=sha(calendar):raise ValueError('FINALITY_DEPENDENCY_CHANGED')
+            if instant(final['reviewed_at'])>=instant(self.now()):raise ValueError('FINALITY_CLOCK_REGRESSED')
+            if operation and operation.get('bundle',{}).get('sha256')!=q.get('evidence_snapshot',{}).get('sha256',q.get('snapshot_sha256')):
+                raise ValueError('SOURCE_CHANGED_SINCE_OPERATION_INTENT')
+        if kind=='B491_PREDICTION':
+            if not 1<=slot_number(c['first_signal'],q['signal_session'])<=180:raise ValueError('180_SLOT_ADMISSION_CAP')
+            decision=next(r for r in calendar['sessions'] if r['date']==q['signal_session'])
+            if instant(self.now())>=instant(decision['start']):raise ValueError('MARKET_OPENED_BEFORE_COMMIT')
+            if self._review_required(own,calendar):raise PermissionError('THREE_MONTH_ABSTENTION_REVIEW_REQUIRED')
+        if kind=='B491_OUTCOME':
+            h=q['prediction_hash']
+            if any(e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==h for e in own):raise ValueError('INPUT_INVALIDATED_BEFORE_APPEND')
+            latest=next((e for e in reversed(own) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==h),None)
+            if not latest or not latest['payload']['assessment']['current_evaluation_eligible'] or latest['payload']['assessment']['new_fingerprint']!=q['dependency_assessment']['new_fingerprint']:
+                raise ValueError('DEPENDENCY_REVIEW_CHANGED_BEFORE_APPEND')
+            previous=next((e for e in reversed(own) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==h),None)
+            if previous and previous['payload'].get('finality'):
+                old=previous['payload'];a=q['finality'];b=old['finality']
+                if instant(a['reviewed_at'])<instant(b['reviewed_at']) or a['source_observed_at'] and b['source_observed_at'] and instant(a['source_observed_at'])<instant(b['source_observed_at']):
+                    raise ValueError('FINALITY_VERSION_REGRESSED')
+                same_clock=a['reviewed_at']==b['reviewed_at'] and a['source_observed_at']==b['source_observed_at']
+>               if same_clock and any(q.get(k)!=old.get(k) for k in ['returns','pending','censored']):raise ValueError('CONFLICTING_FINALITY_AT_SAME_AVAILABILITY')
+                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: CONFLICTING_FINALITY_AT_SAME_AVAILABILITY
+
+research/safety_stabilization/adapter.py:81: ValueError
+
+The above exception was the direct cause of the following exception:
+
+self = <research.safety_stabilization.adapter.SafetyRecorder object at 0x7f24bcba4af0>
+phase = 'MATURATION_BATCH'
+target = 'c4b4a6db3016687f4c5003b2c48e05e6201f61d98eae633a533bd4a3c18a1e55'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-11-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-25/test_A3_pending_batch_cache_ex0/pending_endpoint_snapshot.json')
+body = <function SafetyRecorder.mature_due.<locals>.body at 0x7f24baf12140>
+signal = None
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())>ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_recovered_view(recovered,operation) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+            try:
+                if operation.get('bundle') and operation['bundle']['sha256']=='FORBIDDEN_SOURCE_PATH':raise ValueError('SOURCE_PATH_FORBIDDEN')
+>               result=body();events=self._own();done=self._completed(events,operation)
+                       ^^^^^^
+
+research/safety_stabilization/adapter.py:177: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/safety_stabilization/adapter.py:330: in body
+    else:results.append(self.outcome(h,calendar,bundle))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:293: in outcome
+    return self._run('OUTCOME',prediction_hash,calendar,bundle,body)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.safety_stabilization.adapter.SafetyRecorder object at 0x7f24bcba4af0>
+phase = 'OUTCOME'
+target = '5934d58cf8485803421e81d447918062c7f322a831cf197a1800320255a31d4c'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-11-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-25/test_A3_pending_batch_cache_ex0/pending_endpoint_snapshot.json')
+body = <function SafetyRecorder.outcome.<locals>.body at 0x7f24baf10720>
+signal = None
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())>ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_recovered_view(recovered,operation) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+            try:
+                if operation.get('bundle') and operation['bundle']['sha256']=='FORBIDDEN_SOURCE_PATH':raise ValueError('SOURCE_PATH_FORBIDDEN')
+                result=body();events=self._own();done=self._completed(events,operation)
+                if not done:
+                    data=dict(operation_id=operation['operation_id'],disposition='SUCCESS',response=result)
+                    self._write('B495_ATTEMPT_RESULT','B495_ATTEMPT_RESULT:'+operation['operation_id'],data,calendar=calendar)
+                return self._batch_recovered_view(result,operation) if phase=='MATURATION_BATCH' else result
+            except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as ex:
+                # ACK loss after an atomic commit is read recovery,not a false
+                # failure and never a duplicate scientific observation.
+                try:
+                    events=self._own();done=self._completed(events,operation)
+                    if done:
+                        recovered=ops.recovered(events,done)
+                        return self._batch_recovered_view(recovered,operation) if phase=='MATURATION_BATCH' else recovered
+                    reason=str(ex) if isinstance(ex,(ValueError,PermissionError)) else type(ex).__name__
+                    data=dict(signal_session=signal,raised_reason=reason,reason=reason,phase=phase,target=target,
+                        dependency_fingerprint=operation['operation_id'],recorded=False,prediction=False,outcome=False)
+                    kind='B493_ABSTENTION' if phase=='PREDICTION' else 'B493_ASSESSMENT_REJECTED'
+                    event=self._write(kind,'B495_REJECTION:'+operation['operation_id'],data,calendar=calendar)
+                except ops.AuditRejection:raise
+                except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as persistence:
+                    raise ops.PersistenceUnresolved(type(persistence).__name__,operation_id=operation['operation_id'],intent_persisted=True) from ex
+>               raise ops.AuditRejection(reason,operation_id=operation['operation_id'],receipt_hash=event['record_hash']) from ex
+E               research.safety_b495.operations.AuditRejection: CONFLICTING_FINALITY_AT_SAME_AVAILABILITY
+
+research/safety_stabilization/adapter.py:198: AuditRejection
+
+The above exception was the direct cause of the following exception:
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f24bcba4af0>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-25/test_A3_pending_batch_cache_ex0'))
+
+    def test_A3_pending_batch_cache_expires_at_frozen_censor_deadline(lab):
+        pred=decision(lab);out=endpoint(lab);m=read(out);symbol=pred['payload']['eligible'][0]
+        item=next(q for q in m['series'] if q['symbol']==symbol)
+        for i,value in enumerate(item['receipts']):
+            meta=read(value['file']);raw=read(meta['payload_file']);raw['data']['candles']=[v for v in raw['data']['candles'] if v[0][:10]!='2026-11-30']
+            f=put(lab.root/f'no_endpoint{i}.json',raw);meta.update(payload_file=str(f),payload_sha256=old.h(f));item['receipts'][i]=ref(put(lab.root/f'no_endpoint_receipt{i}.json',meta))
+        missing=put(lab.root/'pending_endpoint_snapshot.json',m)
+        one=lab.a.mature_due(lab.cal,missing);two=lab.a.mature_due(lab.cal,missing)
+        assert symbol in one[0]['payload']['pending'] and symbol in two[0]['payload']['pending']
+        lab.clock.value=instant('2026-12-08T10:00:00+05:30')
+>       later=lab.a.mature_due(lab.cal,missing)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_safety_stabilization.py:162: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/safety_stabilization/adapter.py:336: in mature_due
+    return self._run('MATURATION_BATCH',sha(dict(states=states,lineage=scientific)),calendar,bundle,body)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.safety_stabilization.adapter.SafetyRecorder object at 0x7f24bcba4af0>
+phase = 'MATURATION_BATCH'
+target = 'c4b4a6db3016687f4c5003b2c48e05e6201f61d98eae633a533bd4a3c18a1e55'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-11-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-25/test_A3_pending_batch_cache_ex0/pending_endpoint_snapshot.json')
+body = <function SafetyRecorder.mature_due.<locals>.body at 0x7f24baf12140>
+signal = None
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())>ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_recovered_view(recovered,operation) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+            try:
+                if operation.get('bundle') and operation['bundle']['sha256']=='FORBIDDEN_SOURCE_PATH':raise ValueError('SOURCE_PATH_FORBIDDEN')
+                result=body();events=self._own();done=self._completed(events,operation)
+                if not done:
+                    data=dict(operation_id=operation['operation_id'],disposition='SUCCESS',response=result)
+                    self._write('B495_ATTEMPT_RESULT','B495_ATTEMPT_RESULT:'+operation['operation_id'],data,calendar=calendar)
+                return self._batch_recovered_view(result,operation) if phase=='MATURATION_BATCH' else result
+            except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as ex:
+                # ACK loss after an atomic commit is read recovery,not a false
+                # failure and never a duplicate scientific observation.
+                try:
+                    events=self._own();done=self._completed(events,operation)
+                    if done:
+                        recovered=ops.recovered(events,done)
+                        return self._batch_recovered_view(recovered,operation) if phase=='MATURATION_BATCH' else recovered
+                    reason=str(ex) if isinstance(ex,(ValueError,PermissionError)) else type(ex).__name__
+                    data=dict(signal_session=signal,raised_reason=reason,reason=reason,phase=phase,target=target,
+                        dependency_fingerprint=operation['operation_id'],recorded=False,prediction=False,outcome=False)
+                    kind='B493_ABSTENTION' if phase=='PREDICTION' else 'B493_ASSESSMENT_REJECTED'
+                    event=self._write(kind,'B495_REJECTION:'+operation['operation_id'],data,calendar=calendar)
+                except ops.AuditRejection:raise
+                except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as persistence:
+                    raise ops.PersistenceUnresolved(type(persistence).__name__,operation_id=operation['operation_id'],intent_persisted=True) from ex
+>               raise ops.AuditRejection(reason,operation_id=operation['operation_id'],receipt_hash=event['record_hash']) from ex
+E               research.safety_b495.operations.AuditRejection: CONFLICTING_FINALITY_AT_SAME_AVAILABILITY
+
+research/safety_stabilization/adapter.py:198: AuditRejection
+=========================== short test summary info ============================
+FAILED tests/test_safety_stabilization.py::test_A3_pending_batch_cache_expires_at_frozen_censor_deadline
+1 failed, 60 passed in 144.69s (0:02:24)

@@ -1,0 +1,32 @@
+{
+  "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+  "sha256": null,
+  "original_pdf_download": "UNAVAILABLE_DIRECT_HTTP_TIMEOUT",
+  "representation": "REVIEWED_STRUCTURED_FACTS_FROM_OFFICIAL_PDF_WEB_EXTRACTION",
+  "facts": {
+    "regular_holidays": [
+      "01-26",
+      "03-03",
+      "03-26",
+      "03-31",
+      "04-03",
+      "04-14",
+      "05-01",
+      "05-28",
+      "06-26",
+      "09-14",
+      "10-02",
+      "10-20",
+      "11-10",
+      "11-24",
+      "12-25"
+    ],
+    "muhurat": "2026-11-08",
+    "muhurat_hours": null
+  },
+  "facts_sha256": "0b0c82248a656a362c21978c0bd577ae2d8baf5f68172236eeb732f79b653c1d",
+  "publication_date": "2025-12-12",
+  "segment": "CAPITAL_MARKET",
+  "observed_at": "2026-10-23T17:20:02.602719+00:00",
+  "original_publication_access_time_known": false
+}

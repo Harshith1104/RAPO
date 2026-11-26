@@ -1,0 +1,24 @@
+{
+  "classification": "SYNTHETIC_QA_CONTRACT_WITNESSES_NO_MARKET_PERFORMANCE",
+  "daily_liquidity": {
+    "monthly_members": 100,
+    "first_admitted": 100,
+    "next_admitted": 99,
+    "removed": "QA000",
+    "reason": [
+      "LIQUIDITY_BELOW_FIXED_THRESHOLD"
+    ],
+    "status_unchanged": true,
+    "monthly_universe_hash_unchanged": true,
+    "interpretation": "Code reapplies daily liquidity admission; protocol explicitly mentions daily status but does not specify this daily liquidity rule."
+  },
+  "action_order": {
+    "arbitrary_event_ID_order_changes_QA_return": true,
+    "absolute_return_difference": 0.021323163811442614,
+    "interpretation": "Explicit dividend share basis and same-date event precedence are needed; this is an underdefined entitlement schema, not a measured market return error."
+  },
+  "constructors": 0,
+  "archive_ingests": 0,
+  "market_performance_metrics": 0,
+  "genuine_records": 0
+}

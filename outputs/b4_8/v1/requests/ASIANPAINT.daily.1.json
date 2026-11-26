@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE021A01026/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:04:44.092934+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ASIANPAINT",
+  "instrument_key": "NSE_EQ|INE021A01026",
+  "kind": "daily",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/54161790c20e530811b62d80f5b02949399f73674efe7dc0747f48aafb670697.json",
+  "sha256": "54161790c20e530811b62d80f5b02949399f73674efe7dc0747f48aafb670697",
+  "started_at": "2026-10-24T08:04:43.894825+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

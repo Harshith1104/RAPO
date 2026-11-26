@@ -1,0 +1,238 @@
+{
+  "independent": {
+    "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_candidate8_acceptance/v1/independent.xml",
+    "sha256": "2a7aeb2d92568c948ba413e1878b717460a886f5b619fa02fb2c6a335264c250",
+    "counts": {
+      "passed": 8,
+      "failed": 1,
+      "errors": 0,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "cases": [
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_original_race_unchanged",
+        "state": "passed",
+        "witness": {
+          "snapshot_head": "fd62029608802b5a28821bd34f568bfe07cc6362823fca54871e0ac05c96eeba",
+          "committed_head": "61c70de30d59e3aa5103253377a2825c7af346c5bf4fb00597901ef5b251468d",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": null,
+          "returned_as_of_head": "fd62029608802b5a28821bd34f568bfe07cc6362823fca54871e0ac05c96eeba",
+          "returned_view": "STALE_OR_INVALID_REQUIRES_RETRY",
+          "next_read_mean_delta_ic": null
+        }
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_harness_exclusive_create_and_denied_writes",
+        "state": "passed",
+        "witness": null
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_harness_original_assertions",
+        "state": "passed",
+        "witness": null
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_correction_after_source_integrity_check_suppresses_current_metrics",
+        "state": "passed",
+        "witness": {
+          "snapshot_head": "4b66416d03b950626ef0b30c08463835ce7776f8ab122be9ea827951602af143",
+          "validated_head": "8f26650f41540577ca3b55d81755610b5e089afe65793d8e6599b0a79f7f2848",
+          "state": "REQUIRES_RETRY"
+        }
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_control_change_during_calculation_without_ledger_advance",
+        "state": "passed",
+        "witness": {
+          "head_unchanged": true,
+          "retry_view": "HISTORICAL_AS_OF_LEDGER_HEAD",
+          "stale_view": "STALE_OR_INVALID_REQUIRES_RETRY"
+        }
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_configuration_read_and_digest_must_describe_same_version",
+        "state": "failed",
+        "witness": {
+          "rejected": false,
+          "calculation_first_signal": "2026-11-02",
+          "hashed_file_first_signal": "2026-12-01",
+          "old_control_hash": "f413adb16da42c8c4622f0b980fac9647e19bd8f89d8e5463c461a10a7ad5c35",
+          "new_control_hash": "7eb3731678f58324b6e7af2a955004f94c01de6e4498d1bffb4669f15097834b",
+          "receipt_control_hash": "7eb3731678f58324b6e7af2a955004f94c01de6e4498d1bffb4669f15097834b",
+          "view": "HISTORICAL_AS_OF_LEDGER_HEAD",
+          "retry_required": false,
+          "IC": 0.9390243902439026,
+          "receipt_verifier_accepted": true,
+          "reasons": [],
+          "ledger_head_unchanged": true
+        }
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_validation_probe_failure_then_restart_recovery",
+        "state": "passed",
+        "witness": {
+          "retry_after_interrupted_validation": true,
+          "repeat_and_restart_equal": true
+        }
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_terminal_correction_at_calculation_end_never_mutates_sample",
+        "state": "passed",
+        "witness": {
+          "terminal_hash": "2cf7e1faef27d58ec79a35a810ea8b9c99ca610b9cb40b93d79d3de6181b173a",
+          "frozen_sample_unchanged": true
+        }
+      },
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_tampered_receipt_cross_fields_and_prefix_reject",
+        "state": "passed",
+        "witness": {
+          "plain_tamper_rejected": true,
+          "resealed_cross_field_conflicts_rejected": true,
+          "truncated_prefix_rejected": true
+        }
+      }
+    ]
+  },
+  "repeat": {
+    "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_candidate8_acceptance/v1/torn_control_repeat.xml",
+    "sha256": "f08aad3ec7939e44ca34f98931b0605b2be5b71fc002dd49e763a89248ea896a",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "cases": [
+      {
+        "id": "outputs.rama_rank_candidate8_acceptance.v1.test_independent::test_configuration_read_and_digest_must_describe_same_version",
+        "state": "failed",
+        "witness": {
+          "rejected": false,
+          "calculation_first_signal": "2026-11-02",
+          "hashed_file_first_signal": "2026-12-01",
+          "old_control_hash": "9127fa2531049ae519b98a1e87568d52671cefadf78de52a69c13e470d74c930",
+          "new_control_hash": "980f243c7058d570992d5dbda788fbed94b44e1701f5fa70ef8b0175cc30b0bc",
+          "receipt_control_hash": "980f243c7058d570992d5dbda788fbed94b44e1701f5fa70ef8b0175cc30b0bc",
+          "view": "HISTORICAL_AS_OF_LEDGER_HEAD",
+          "retry_required": false,
+          "IC": 0.9390243902439026,
+          "receipt_verifier_accepted": true,
+          "reasons": [],
+          "ledger_head_unchanged": true
+        }
+      }
+    ]
+  },
+  "original7": {
+    "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_candidate8_acceptance/v1/original7.xml",
+    "sha256": "e0445cde0c792641eff65d9dba8d72ab7ff7074c1efd3c8872ac0ca33768805a",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "cases": [
+      {
+        "id": "outputs.rama_rank_acceptance.v1.test_independent_acceptance::test_independent_correction_committed_during_evaluation_is_not_unmarked_current",
+        "state": "failed",
+        "witness": {
+          "snapshot_head": "2a15d5e4ef9b5aa4a2825b5c4d6330182827f297b9a8205c6b5ea4c6db020645",
+          "committed_head": "e6544121cf177211c0cfeaae5a5e087df67e2b6770d859ba4c57a4dd2308c611",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": 0.9390243902439026,
+          "returned_as_of_head": null,
+          "returned_view": null,
+          "next_read_mean_delta_ic": null
+        }
+      }
+    ]
+  },
+  "original7_deselected": 15,
+  "repeat_deselected": 8,
+  "independent_deselected": 0,
+  "new_authored_adversaries": {
+    "total": 6,
+    "passed": 5,
+    "failed": 1
+  },
+  "original8_race_passed": 1,
+  "harness_regressions_passed": 2,
+  "retained_developer_receipt": {
+    "xml": "outputs/rama_rank_snapshot_repair/v1/focused_final.xml",
+    "sha256": "0420f8457603dab3b18139708c4cfca24ed769ad453179bef69e22f21bb6cdd3",
+    "counts": {
+      "passed": 82,
+      "failed": 0,
+      "errors": 0,
+      "xfail": 0,
+      "skipped": 0
+    }
+  },
+  "original_six_verified": {
+    "passed": 6,
+    "failed": 0,
+    "source": "Verified sealed candidate8 execution; not rerun unnecessarily",
+    "case_names": [
+      "test_A1_late_history[prediction]",
+      "test_A1_late_history[outcome]",
+      "test_A2_mixed_action_gap[0]",
+      "test_A3_batch_invalidation",
+      "test_A4_intent_ack",
+      "test_A5_namespace_race"
+    ]
+  },
+  "closed_invariants": {
+    "calendar": {
+      "disposition": "VERIFIED_RETAINED_EXECUTION_AND_UNCHANGED_BOUND_SOURCE",
+      "cases": [
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F03_calendar[missing_January]",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F03_calendar[special_removed]",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F03_calendar[deadline_changed]"
+      ]
+    },
+    "slot180": {
+      "disposition": "VERIFIED_RETAINED_EXECUTION_AND_UNCHANGED_BOUND_SOURCE",
+      "cases": [
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F05_F06_cap[179]",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F05_F06_cap[180]",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F05_F06_cap[181]"
+      ]
+    },
+    "terminal": {
+      "disposition": "VERIFIED_RETAINED_EXECUTION_AND_UNCHANGED_BOUND_SOURCE",
+      "cases": [
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F06_freeze_retry",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F06_correction",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F06_prefix"
+      ]
+    },
+    "dependencies": {
+      "disposition": "VERIFIED_RETAINED_EXECUTION_AND_UNCHANGED_BOUND_SOURCE",
+      "cases": [
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F07_pins",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/finality.py]",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/adapter.py]",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/storage.py]",
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_F07_actual_new_and_transitive_code_tampering[research/prospective_b45/data.py]",
+        "outputs.rama_rank_snapshot_repair.v1.test_snapshot_repair::test_new_candidate_code_pins_detect_copy_tampering[research/safety_snapshot/adapter.py]",
+        "outputs.rama_rank_snapshot_repair.v1.test_snapshot_repair::test_new_candidate_code_pins_detect_copy_tampering[research/safety_snapshot/evaluation.py]",
+        "outputs.rama_rank_snapshot_repair.v1.test_snapshot_repair::test_new_candidate_code_pins_detect_copy_tampering[research/safety_snapshot/binding.py]"
+      ]
+    },
+    "censoring": {
+      "disposition": "VERIFIED_RETAINED_EXECUTION_AND_UNCHANGED_BOUND_SOURCE",
+      "cases": [
+        "outputs.rama_rank_snapshot_repair.v1.test_candidate8_regressions::test_A3_pending_batch_cache_expires_at_frozen_censor_deadline"
+      ]
+    }
+  },
+  "regression_routing_reconstructed_exactly": true,
+  "no_broad_suite_rerun": true,
+  "duplicate_repeats_not_pooled": true
+}

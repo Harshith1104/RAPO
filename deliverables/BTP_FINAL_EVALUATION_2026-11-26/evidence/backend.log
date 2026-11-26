@@ -1,0 +1,11 @@
+INFO:     Started server process [9177]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47508 - "GET /api/demo/health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:47516 - "GET /api/demo/health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:47518 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9177]

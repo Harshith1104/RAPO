@@ -1,0 +1,13 @@
+{
+  "id": "budget2020",
+  "source_url": "https://nsearchives.nseindia.com/corporate/SUPPETRO_16032020140431_Supreme.pdf",
+  "title": "Supreme Petrochem announcement, section 9.2, PDF page index 2",
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "retrieval_method": "web.run HTTPS official/issuer text inspection",
+  "status": "WEB_TEXT_INSPECTED",
+  "observation": "Issuer reports NSE closing-price high 180.35 and 14559 shares on 2020-02-01. This corroborates actual NSE trading; it supplies no pilot-stock price certificate.",
+  "scope": "NSE-hosted issuer primary evidence; CMTR43290 inaccessible",
+  "original_response_bytes_saved": false,
+  "capture_kind": "STRUCTURED_PARAPHRASE_NOT_ORIGINAL_SOURCE_BYTES",
+  "qualifies_historical_OHLCV": false
+}

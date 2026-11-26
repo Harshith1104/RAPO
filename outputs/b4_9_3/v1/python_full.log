@@ -1,0 +1,93 @@
+...........................................F............................ [  6%]
+........................................................................ [ 13%]
+........................................................................ [ 19%]
+........................................................................ [ 26%]
+........................................................................ [ 33%]
+........................................................................ [ 39%]
+........................................................................ [ 46%]
+........................................................................ [ 53%]
+........................................................................ [ 59%]
+........................................................................ [ 66%]
+......................................................F................. [ 73%]
+......................................F................................. [ 79%]
+................................F....................................F.. [ 86%]
+........................................................................ [ 93%]
+................................................................xxxxxxx. [ 99%]
+..                                                                       [100%]
+=================================== FAILURES ===================================
+_______________________ test_every_pre_b0_file_preserved _______________________
+
+    def test_every_pre_b0_file_preserved():
+        baseline=json.loads((ROOT/'outputs/b0/v1/protected_before.json').read_text())
+        assert len(baseline['files'])>=1260
+        for path,expected in baseline['files'].items():
+>           assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==expected,path
+E           AssertionError: .gitignore
+E           assert '60a7d47387e4...054ea63ebb355' == '3f67a50b515f...ec4b079128411'
+E             
+E             - 3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411
+E             + 60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355
+
+paper_trading/tests/test_b0.py:239: AssertionError
+__________ test_real_intake_no_silent_inference_or_protected_rewrite ___________
+
+    def test_real_intake_no_silent_inference_or_protected_rewrite():
+        funnel = json.loads((OUT/'before_after_qualification_funnel.json').read_text())
+        assert funnel['new_manual_files'] == 15 and funnel['fixed16_three_price_anchors_match'] == 16
+        assert funnel['fixed16_content_identity_coherent'] == 16 and funnel['fully_qualified'] == 0
+        receipt = json.loads((OUT/'inference_receipt.json').read_text())
+        assert receipt['status'] == 'ABSTAIN' and receipt['scores'] is None and receipt['recorder'] == 'OFF'
+        assert receipt['genuine_predictions'] == receipt['genuine_outcomes'] == 0
+        baseline = json.loads((OUT/'before.json').read_text())
+>       assert not compare(baseline['files'])['mismatches'] and not compare(baseline['runtime'])['mismatches']
+E       AssertionError: assert (not [] and not ['paper_trading/runtime/b0.sqlite3'])
+
+tests/test_manual_evidence_b48.py:140: AssertionError
+_______________ test_real_source_dry_run_and_global_preservation _______________
+
+    def test_real_source_dry_run_and_global_preservation():
+        # One-shot receipt may not exist until QA generation;actual equality is
+        # checked in that generator and again when the receipt has been created.
+        f=OUT/'historical_real_input_dry_run.json'
+        if f.exists():
+            r=read(f);assert r['classification']=='HISTORICAL_REAL_INPUT_DRY_RUN' and r['two_equal'] and r['original_preview_equal']
+            assert not r['prospective_statistical_sample_inclusion']
+>       b=read(OUT/'before.json');assert not compare(b['files'])['mismatches'] and not compare(b['runtime'])['mismatches']
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert (not [] and not ['paper_trading/runtime/b0.sqlite3'])
+
+tests/test_monthly_b491.py:371: AssertionError
+__________________ test_preservation_and_genuine_recorder_off __________________
+
+    def test_preservation_and_genuine_recorder_off():
+        b=read(OUT/'before.json')
+>       assert not compare(b['files'])['mismatches'] and not compare(b['runtime'])['mismatches']
+E       AssertionError: assert (not [] and not ['paper_trading/runtime/b0.sqlite3'])
+
+tests/test_protocol_b49.py:273: AssertionError
+_______ test_no_source_review_or_preview_mutated_prior_seals_or_accounts _______
+
+    def test_no_source_review_or_preview_mutated_prior_seals_or_accounts():
+        b=read(OUT/'before.json')
+>       assert not compare(b['files'])['mismatches'] and not compare(b['runtime'])['mismatches']
+E       AssertionError: assert (not [] and not ['paper_trading/runtime/b0.sqlite3'])
+
+tests/test_provenance_closure_b48_v3.py:160: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+research/nse_alpha_repair/tests/test_filtering.py: 30 warnings
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/hmmlearn/utils.py:27: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+  As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+    a_sum.shape = shape
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...
+FAILED tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite
+FAILED tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation
+FAILED tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off
+FAILED tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts
+5 failed, 1070 passed, 7 xfailed, 31 warnings in 258.94s (0:04:18)

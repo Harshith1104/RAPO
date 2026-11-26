@@ -1,0 +1,170 @@
+{
+  "focused": {
+    "counts": {
+      "passed": 37,
+      "failed": 0,
+      "skipped": 0,
+      "xfail": 0
+    },
+    "cases": [
+      {
+        "id": "tests.test_rama_x_ax2::test_exact_fixed_pilot_and_original_gap_diagnosis",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_actual_archived_content_recovery_is_separate_from_historical_availability",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_recovered_source_rows_not_silently_promoted_or_spliced_into_prior_returns",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_publisher_calendar_filter_is_evidence_not_proven_root_cause",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_observed2026record_cannot_be_backdated_into2023prediction",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_supported_conservative_availability_bound_does_not_require_original_download_time",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_unknown_or_false_scope_never_becomes_positive_qualification[price_units_supported]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_unknown_or_false_scope_never_becomes_positive_qualification[volume_units_supported]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_unknown_or_false_scope_never_becomes_positive_qualification[identity_scope_supported]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_unknown_or_false_scope_never_becomes_positive_qualification[action_scope_supported]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_unknown_or_false_scope_never_becomes_positive_qualification[completion_supported]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_exact_cutoff_and_naive_times_fail_closed",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[dividend]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[split]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[bonus]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[rights]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[identity]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_known_correction_not_suppressed_by_unknown_entry_or_incomplete_export[basis]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_absence_needs_supported_complete_scope_and_unrelated_dates_isolated",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[2023-06-99]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[2023-02-30]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[June1,2023]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_invalid_effective_date_stays_unknown_and_cannot_erase_known_fact[None]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_volume_formula_excludes_current_observation_from_reference_and_future",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_missing_volume_cannot_be_inferred_or_forward_filled[0]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_missing_volume_cannot_be_inferred_or_forward_filled[-1]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_missing_volume_cannot_be_inferred_or_forward_filled[100.5]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_missing_volume_cannot_be_inferred_or_forward_filled[nan]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_unit_transition_resets_full21slot_volume_window_and_boolean_mask_required",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_only_one_volume_feature_added_and_same_eligible_sample_for_both_models",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_exact_predefined_pilot_identities_and_order_are_enforced[unrelated16]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_exact_predefined_pilot_identities_and_order_are_enforced[reordered16]",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_real_gate_fails_before_estimator_construction",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_actual_synthetic_walkforward_matches_dates_names_and_purges_label_boundaries",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_synthetic_model_fits_are_exactly_reproducible_and_not_market_outputs",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_synthetic_future_features_and_labels_cannot_change_earlier_fit",
+        "status": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax2::test_spec_registry_and_output_namespace_immutable",
+        "status": "passed"
+      }
+    ]
+  },
+  "synthetic_fit_scope": "TwofoldB2/V1pipelinefixturesonly;notmarketdata",
+  "no_market_fits": true,
+  "initial_suite": "30passed",
+  "intermediate_suite": "31passed",
+  "final_suite": "37passed",
+  "broader_suite": "Coordinatorwillpublishseparateregressionresults",
+  "peer_review_repairs": "ExactpredefinedPILOTidentity/orderguardandstrictISOeffective-datevalidation;6negativecasesaddedbeforeseal",
+  "full_account_order_suite": "NotinvokedbyTrackB",
+  "data_recovery_rows": 12,
+  "original_gap_cases": 128
+}

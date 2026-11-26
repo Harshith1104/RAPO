@@ -1,0 +1,32 @@
+{
+  "audited_after_rank_pass": true,
+  "rank_inference_at": "2026-10-31T06:20:01.902492+00:00",
+  "rank_qualified": 15,
+  "strategies": {
+    "RIDGE_RETURN_CALIBRATION": {
+      "status": "BLOCKED",
+      "reason": "Frozen raw ranking scores are not daily return means; 2023 held-out calibration has no qualified current applicability or current matured paired labels"
+    },
+    "MARKOWITZ": {
+      "status": "BLOCKED",
+      "reason": "Current observed panel has195 closes per stock; frozen risk rule needs600 valid observations within756 plus126 synchronous rows and applicable daily means",
+      "required": {
+        "risk_return_window": 756,
+        "minimum_per_stock_observations": 600,
+        "minimum_synchronous_rows": 126,
+        "units": "daily_decimal_return_squared"
+      }
+    },
+    "HMM": {
+      "status": "BLOCKED",
+      "reason": "15 qualified stocks do not satisfy the trained>=30-stock regime feature basis; archived parameters lack same-model current terminal/history continuity. No fit authorized"
+    },
+    "RAMA_X": {
+      "status": "BLOCKED",
+      "reason": "No complete current X4 feature/scaler/expert/reliability/uncertainty/HMM deployment bundle; residual controls require>=30 stocks and separate compatibility. Rank pass does not qualify this family"
+    }
+  },
+  "new_fits": 0,
+  "real_or_virtual_execution": false,
+  "alpha_or_return_benefit_established": false
+}

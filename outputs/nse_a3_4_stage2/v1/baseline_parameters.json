@@ -1,0 +1,149 @@
+[
+  {
+    "fold": 2021,
+    "h1": {
+      "vix_beta_scaled": [
+        0.0,
+        1.2918867399734861
+      ],
+      "variance_scale": 0.00014339734090474638,
+      "calibration_last_label_end": "2020-12-31 00:00:00",
+      "training_eligible_origins": 989,
+      "event_classifier_imputation_medians": [
+        -9.843747538495178,
+        2.722610369978139,
+        0.005150156883932555,
+        -0.014752663019169165
+      ],
+      "event_classifier_coefficients": [
+        [
+          0.33179136607976445,
+          0.2618229985913561,
+          -0.24614754103446077,
+          0.09973494636679311
+        ]
+      ]
+    },
+    "h5": {
+      "vix_beta_scaled": [
+        0.0,
+        1.1580793838299803
+      ],
+      "variance_scale": 0.0001463855793718987,
+      "calibration_last_label_end": "2020-12-31 00:00:00",
+      "training_eligible_origins": 985,
+      "event_classifier_imputation_medians": [
+        -9.84672885758945,
+        2.7186603701490615,
+        0.00505717235781078,
+        -0.015641185058825113
+      ],
+      "event_classifier_coefficients": [
+        [
+          0.1502832000006528,
+          -0.1204049770039555,
+          -0.15604263688328857,
+          -0.18744563859128183
+        ]
+      ]
+    }
+  },
+  {
+    "fold": 2022,
+    "h1": {
+      "vix_beta_scaled": [
+        0.0,
+        1.2634818938087804
+      ],
+      "variance_scale": 0.00013472463284096092,
+      "calibration_last_label_end": "2021-12-31 00:00:00",
+      "training_eligible_origins": 1237,
+      "event_classifier_imputation_medians": [
+        -9.785018211774442,
+        2.751109680818858,
+        0.005150156883932555,
+        -0.014009915415544805
+      ],
+      "event_classifier_coefficients": [
+        [
+          0.3898525866222507,
+          0.2518668514830449,
+          -0.2738409372543865,
+          0.15446203789470694
+        ]
+      ]
+    },
+    "h5": {
+      "vix_beta_scaled": [
+        0.0,
+        1.13388185033289
+      ],
+      "variance_scale": 0.0001362310946329781,
+      "calibration_last_label_end": "2021-12-31 00:00:00",
+      "training_eligible_origins": 1233,
+      "event_classifier_imputation_medians": [
+        -9.789350548460604,
+        2.74791171253357,
+        0.005033734925008637,
+        -0.014248701033303668
+      ],
+      "event_classifier_coefficients": [
+        [
+          0.22771100687476636,
+          -0.1621301631542857,
+          -0.16422644890568183,
+          -0.15363717988520165
+        ]
+      ]
+    }
+  },
+  {
+    "fold": 2023,
+    "h1": {
+      "vix_beta_scaled": [
+        0.0,
+        1.2311904143553845
+      ],
+      "variance_scale": 0.00013209018030566527,
+      "calibration_last_label_end": "2022-12-30 00:00:00",
+      "training_eligible_origins": 1485,
+      "event_classifier_imputation_medians": [
+        -9.644870549512333,
+        2.7930037148033127,
+        0.005095544891814685,
+        -0.017804580117032953
+      ],
+      "event_classifier_coefficients": [
+        [
+          0.3446599054458409,
+          0.26224474502798456,
+          -0.27546140975177374,
+          0.15860556903374895
+        ]
+      ]
+    },
+    "h5": {
+      "vix_beta_scaled": [
+        0.0,
+        1.109303224039132
+      ],
+      "variance_scale": 0.000133220339122396,
+      "calibration_last_label_end": "2022-12-30 00:00:00",
+      "training_eligible_origins": 1481,
+      "event_classifier_imputation_medians": [
+        -9.642596026844398,
+        2.794839368482153,
+        0.005124940267378697,
+        -0.01812034536749252
+      ],
+      "event_classifier_coefficients": [
+        [
+          0.43689421127548894,
+          -0.21100634452743022,
+          -0.23987420889280262,
+          0.01873964182238629
+        ]
+      ]
+    }
+  }
+]

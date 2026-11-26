@@ -1,0 +1,14 @@
+*** You are running in headless mode.
+WebDriver BiDi listening on ws://127.0.0.1:9232
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+1792736198434	RemoteAgent	INFO	Perform WebSocket upgrade for incoming connection from 127.0.0.1:34246
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+1792736205832	RemoteAgent	WARN	Missing response info, network.responseCompleted will be skipped for URL: http://127.0.0.1:5174/@vite/client
+1792736205834	RemoteAgent	WARN	Missing response info, network.responseCompleted will be skipped for URL: http://127.0.0.1:5174/src/main.tsx?t=1792736190848
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.

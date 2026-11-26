@@ -1,0 +1,13 @@
+# What this demonstration does and cannot establish
+
+- Historical exploratory inputs:fixed-survivor subsets,unverified retrospective publication vintage,incomplete historical master/action/unit scope and screened non-total-return price labels.No today's data substitution or incompatible-panel merge occurs.
+- Historical statistical evaluation:stored IC/error/risk tests and their uncertainty are real archived analytical results,but their statistical label does not upgrade input provenance or establish prospective alpha.Ridge's reference IC interval spans zero;HMM and volume contributions did not establish improvement.
+- New S2/S3 allocations:deterministic numerical previews using existing means/covariances/optimizer;not a new backtest,trained model,prospective decision or measured portfolio track record.All-cash anchor and daily risk/return units are explicit.
+- Separate S4 family:residual targets,40-name panel and stride21 schedule differ from Rank's screened36-name/20-session label/monthly family.Timestamped exports were selected with future evaluation-label availability and are displayed only.No new admission/optimization reads their future targets.Full X4 covariance is not retained;scalar risk is available without inventing a matrix.
+- Outcomes/costs:net returns,CAGR,Sharpe,portfolio drawdown,realized turnover,costs and genuine prospective alpha are NOT_ESTIMABLE.No successful trades or equity curve are generated.No costs or unknown returns become zero.
+- Synthetic demonstration:only tests use fabricated numeric fixtures.No synthetic result appears as a market forecast.The source-label key explains synthetic/genuine categories;genuine predictions/outcomes remain zero.
+- Strict qualification:requesting complete historical PIT qualification returns NOT_ESTIMABLE;source receipt/version,identity,unit,action and universe gaps remain.No weakened gate or imported2026 membership is used.
+- New five-session revision:proposed/inactive;the old5–12% power for.005 is not solved by a dashboard.No capture,recording,source permission or new alpha finding follows.
+- Starting drift:one mutable mapping pointer and75 transient cache files differed from the last broad handoff;B4.2's older packaging seal already referenced six changed/missing distribution files.Their research source bindings remain separately verifiable.This mission records/preserves the current state without claiming all old packaging/cache seals pass or restoring user changes.
+
+Frozen Ridge,candidate9 acceptance/guard,registration/approval gates,genuine47-event chain,recorder OFF,130 runtime files and credentials remain unchanged during this mission.The new API/website has no write/order/account routes,provider connection or scheduler.

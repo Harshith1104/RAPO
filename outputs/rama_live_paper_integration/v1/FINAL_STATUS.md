@@ -1,0 +1,15 @@
+# Integrated SHADOW_ONLY interface complete; current models blocked
+
+Live Strategies is integrated into the actual Upstox-capable QuantLab FastAPI/React workspace. It exposes four typed strategy admission results, source freshness/identity/timestamps, pinned model requirements, explicit-trigger idempotent shadow evaluation, five frontend panels and memory-only history limited to 50 decisions. All original source files, builds and research results remain unchanged.
+
+**What actually runs on current admissible inputs:** no current market-model computation. The integration computes source eligibility, source/control hashes, snapshots and blocked diagnostics. Frozen Ridge/causal HMM/Markowitz/proposed-order numeric adapters pass synthetic software checks; they are not invoked on unqualified current inputs. RAMA-X exposes a blocked contract, with no substituted heuristic or claimed complete deployable current X4 adapter.
+
+**Current blockers:** no admitted PIT daily-history adapter or complete current feature cross-section; unresolved publication/revision/action/unit/identity/basis and calendar evidence; no qualified current Rank-return calibration/risk pool, HMM terminal/history compatibility or complete X4 deployment bundle. Archived 2023 predictions remain historical. Tokens and LTPC observations cannot replace these prerequisites.
+
+**Observed mission activity:** disabled-provider validation consumed zero actual Upstox observations. Two real-browser evaluations across two runs generated two memory-only shadow decisions, containing eight blocked strategy results. No targets or proposed market orders were generated. Synthetic fixture evaluations are separately labeled software tests. Virtual orders executed: **0**. Brokerage orders executed: **0**. New fits: **0**. No prospective registration, approval, collection, capture, scheduling or activation occurred.
+
+**Validation:** 58 new Python tests pass; existing app regressions pass 152 and fail one pre-existing B0 `.gitignore` snapshot check. Python total 210 passed / 1 known legacy failure. Frontend 97 passed / 0 failed; Firefox 21 passed / 0 failed; TypeScript, production build, deterministic fixture replay and mission preservation pass. The legacy failure is retained and documented, not silently excluded. The task server and browser are stopped.
+
+**Preservation:** 6,555 protected files and all 130 original runtime files match. Genuine ledger remains 47 events with original head, zero predictions/outcomes, recorder OFF and candidate 9 inactive. Credential contents were not read or changed. There are 14 added source files and no existing source edits; see CHANGED_FILES.json. Readiness matrix, exact startup commands, model requirements and future supervised-paper prerequisites are in the accompanying reports.
+
+**Scientific decision:** a truthful, operational shadow interface is available. None of the four strategies is qualified for current forecasting, target construction or paper execution. HMM allocation changes remain demonstrated historical computational effects; independent risk reduction and improved returns remain unestablished.

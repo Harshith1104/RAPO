@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE237A01036/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:11.464456+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "KOTAKBANK",
+  "instrument_key": "NSE_EQ|INE237A01036",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:11.013144+00:00",
+  "sha256": "f8bcfefbe4fe591e4977cc0cfc9f92e8b6d5aa262734959400a9b4670aefdef8",
+  "file": "private/f8bcfefbe4fe591e4977cc0cfc9f92e8b6d5aa262734959400a9b4670aefdef8.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

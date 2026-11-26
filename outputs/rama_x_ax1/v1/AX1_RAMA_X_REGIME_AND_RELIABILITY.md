@@ -1,0 +1,7 @@
+# AX1 — Secondary regime/reliability component
+
+R0/R1/R2/R3 historical experiments: **NOT RUN**. The primary qualified baselines are unavailable. The old HMM's failure to establish incremental value is preserved; the new components do not rescue it by relabeling old outcomes.
+
+Implemented/tested: chronological OOFprediction proofs, held-out expert error calibration, unpenalized intercepts, conventional-control expert interactions, stock-varying filtered-state expert interactions, validated probability dimensions and a two-state diagonal Gaussian causal forward filter. Missing emissions are marginalized and future observations do not affect earlier probabilities. Smoothed-state inputs are refused at the interaction interface. A common positive gate is tested to preserve cross-sectional ordering; clipping ties are not counted as an alpha mechanism.
+
+AX1R-arms deliberately share the primary 20-session rank target for matched comparisons; they are not claimed to replicate the old one-session residual-label experiment. R2 must beat R1's conventional volatility/trend interactions; R3 must add held-out-error information over the same baseline. No historical HMMparameters, scaler, state mass, convergence diagnostics or regime-specific performance are exported because no fit was permitted. A full historical HMMtraining/refit run remains unexecuted, not implicitly validated by a pure filter unit test.

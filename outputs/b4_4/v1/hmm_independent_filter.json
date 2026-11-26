@@ -1,0 +1,44 @@
+[
+  {
+    "fold": 2021,
+    "states": 2,
+    "independent_filter_error": 1.1102230246251565e-15,
+    "mixture_dates": 11,
+    "mixture_error": 8.673617379884035e-19
+  },
+  {
+    "fold": 2021,
+    "states": 3,
+    "independent_filter_error": 3.219646771412954e-15,
+    "mixture_dates": 11,
+    "mixture_error": 3.2526065174565133e-19
+  },
+  {
+    "fold": 2022,
+    "states": 2,
+    "independent_filter_error": 1.1102230246251565e-15,
+    "mixture_dates": 11,
+    "mixture_error": 6.505213034913027e-19
+  },
+  {
+    "fold": 2022,
+    "states": 3,
+    "independent_filter_error": 1.6653345369377348e-15,
+    "mixture_dates": 8,
+    "mixture_error": 2.168404344971009e-19
+  },
+  {
+    "fold": 2023,
+    "states": 2,
+    "independent_filter_error": 1.1102230246251565e-15,
+    "mixture_dates": 11,
+    "mixture_error": 3.2526065174565133e-19
+  },
+  {
+    "fold": 2023,
+    "states": 3,
+    "independent_filter_error": 1.1102230246251565e-15,
+    "mixture_dates": 3,
+    "mixture_error": 2.168404344971009e-19
+  }
+]

@@ -1,0 +1,10 @@
+xxxxxxx                                                                  [100%]
+=========================== short test summary info ============================
+XFAIL tests/test_safety_b493_legacy.py::test_F01_legacy_rejected_outcome_must_not_score - B492-F01 sealed outcome drops provenance blocker
+XFAIL tests/test_safety_b493_legacy.py::test_F02_legacy_historical_action_correction_must_invalidate - B492-F02 raw-identical action correction not propagated
+XFAIL tests/test_safety_b493_legacy.py::test_F03_legacy_requires_deadline - B492-F03 actual December1 calendar lacks five-session deadline
+XFAIL tests/test_safety_b493_legacy.py::test_F04_legacy_abstention_must_be_durable - B492-F04 abstention is stdout only
+XFAIL tests/test_safety_b493_legacy.py::test_F05_legacy_empty_cap_count - B492-F05 empty experiment has no cap accounting
+XFAIL tests/test_safety_b493_legacy.py::test_F06_legacy_terminal_must_survive_source_loss - B492-F06 terminal sample recalculates and can reopen
+XFAIL tests/test_safety_b493_legacy.py::test_F07_legacy_dependency_closure - B492-F07 normalizer absent from runtime pins
+7 xfailed in 8.95s

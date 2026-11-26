@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/importlib/metadata/__init__.py", line 407, in from_name
+    return next(iter(cls.discover(name=name)))
+StopIteration
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x_ax1/report.py", line 273, in <module>
+    if sys.argv[1:]==['publish']:publish()
+                                 ~~~~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x_ax1/report.py", line 62, in publish
+    environment=dict(python=platform.python_version(),**{n:importlib.metadata.version(n) for n in ['numpy','pandas','scipy','scikit-learn','xgboost','hmmlearn']}),
+                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/importlib/metadata/__init__.py", line 987, in version
+    return distribution(distribution_name).version
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/importlib/metadata/__init__.py", line 960, in distribution
+    return Distribution.from_name(distribution_name)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/importlib/metadata/__init__.py", line 409, in from_name
+    raise PackageNotFoundError(name)
+importlib.metadata.PackageNotFoundError: No package metadata was found for xgboost

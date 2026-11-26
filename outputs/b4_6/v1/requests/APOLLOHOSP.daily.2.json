@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE437A01024/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:00:02.025666+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "APOLLOHOSP",
+  "instrument_key": "NSE_EQ|INE437A01024",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:00:01.659872+00:00",
+  "sha256": "0974888d0e94953ac0e8823b0022841b16f6032a507d1caf6f926cd11a32f578",
+  "file": "private/0974888d0e94953ac0e8823b0022841b16f6032a507d1caf6f926cd11a32f578.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

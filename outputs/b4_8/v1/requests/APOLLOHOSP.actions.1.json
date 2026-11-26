@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE437A01024/corporate-actions",
+  "retrieved_at": "2026-10-24T08:07:58.405399+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "APOLLOHOSP",
+  "instrument_key": "NSE_EQ|INE437A01024",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/3352be8ccde61f0b70725a5719a911c65c59ae686a1d00e12de7101c69541d78.json",
+  "sha256": "3352be8ccde61f0b70725a5719a911c65c59ae686a1d00e12de7101c69541d78",
+  "started_at": "2026-10-24T08:07:58.261835+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

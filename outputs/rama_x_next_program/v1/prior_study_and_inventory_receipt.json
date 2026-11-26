@@ -1,0 +1,250 @@
+{
+  "prior_study_seal_present_matching": 78,
+  "prior_study_seal_missing": [],
+  "prior_study_seal_mismatches": [],
+  "primary": {
+    "status": "EXECUTED",
+    "lag_sessions": 2,
+    "action_mode": "structural",
+    "coverage": {
+      "passed": true,
+      "folds": [
+        {
+          "year": 2021,
+          "training_dates": 254,
+          "training_rows": 3935,
+          "maximum_training_label_end": "2018-12-31",
+          "training_boundary": "2019-01-01",
+          "past_eligible_predictions": 3946,
+          "evaluable_dates": 248,
+          "scheduled_dates": 248
+        },
+        {
+          "year": 2022,
+          "training_dates": 474,
+          "training_rows": 7396,
+          "maximum_training_label_end": "2019-12-31",
+          "training_boundary": "2020-01-01",
+          "past_eligible_predictions": 3945,
+          "evaluable_dates": 248,
+          "scheduled_dates": 248
+        },
+        {
+          "year": 2023,
+          "training_dates": 726,
+          "training_rows": 11341,
+          "maximum_training_label_end": "2020-12-31",
+          "training_boundary": "2021-01-01",
+          "past_eligible_predictions": 3914,
+          "evaluable_dates": 227,
+          "scheduled_dates": 246
+        }
+      ],
+      "only_content_and_coverage_computed": true
+    },
+    "B2_IC": 4.300475376873217e-05,
+    "V1_IC": -0.00037658216813696424,
+    "paired_delta_IC": -0.0004195869219056936,
+    "uncertainty": {
+      "mean": -0.0004195869219056936,
+      "CI95": [
+        -0.0029049651856418147,
+        0.002728242314937442
+      ],
+      "p_two_sided": 0.768615692153923,
+      "scheduled_dates": 742,
+      "scored_dates": 723,
+      "nonoverlap_prescheduled_dates": 37,
+      "stock_rows_are_not_independent": true,
+      "block": 63,
+      "repetitions": 2000
+    },
+    "scored_dates": 723,
+    "scheduled_dates": 742,
+    "prescheduled_nonoverlap_dates": 37,
+    "nonoverlap_delta_IC": -0.0029014308426073094,
+    "conservative_block_count_approx": 11.476190476190476,
+    "effective_sample_note": "Scored dates /63 is a rough block-equivalent count, not independent observations. Nonoverlap observations may remain serially dependent.",
+    "folds": [
+      {
+        "year": 2021,
+        "dates": 248,
+        "B2_IC": 0.010818480618053666,
+        "V1_IC": 0.00958931959880726,
+        "delta_IC": -0.0012291610192464082
+      },
+      {
+        "year": 2022,
+        "dates": 248,
+        "B2_IC": -0.0187262808349146,
+        "V1_IC": -0.018945683111954454,
+        "delta_IC": -0.00021940227703985278
+      },
+      {
+        "year": 2023,
+        "dates": 227,
+        "B2_IC": 0.008776329915226004,
+        "V1_IC": 0.009022507681486705,
+        "delta_IC": 0.0002461777662606889
+      }
+    ]
+  },
+  "metrics_verified_from_saved_datewise_file": true,
+  "annual_source_metadata": [
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2017/nse_2017.parquet",
+      "rows": 394793,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "name",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "volume",
+        "turnover",
+        "trades",
+        "year",
+        "month"
+      ]
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2018/nse_2018.parquet",
+      "rows": 404768,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "name",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "volume",
+        "turnover",
+        "trades",
+        "year",
+        "month"
+      ]
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2019/nse_2019.parquet",
+      "rows": 406878,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "name",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "volume",
+        "turnover",
+        "trades",
+        "year",
+        "month"
+      ]
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2020/nse_2020.parquet",
+      "rows": 424952,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "name",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "volume",
+        "turnover",
+        "trades",
+        "year",
+        "month"
+      ]
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2021/nse_2021.parquet",
+      "rows": 443555,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "name",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "volume",
+        "turnover",
+        "trades",
+        "year",
+        "month"
+      ]
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2022/nse_2022.parquet",
+      "rows": 479856,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "name",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "volume",
+        "turnover",
+        "trades",
+        "year",
+        "month"
+      ]
+    },
+    {
+      "file": "research_data/free_sources/v1/raw/tejhq/nse/year=2023/nse_2023.parquet",
+      "rows": 503785,
+      "columns": [
+        "date",
+        "symbol",
+        "series",
+        "isin",
+        "name",
+        "open",
+        "high",
+        "low",
+        "close",
+        "last",
+        "prev_close",
+        "volume",
+        "turnover",
+        "trades",
+        "year",
+        "month"
+      ]
+    }
+  ],
+  "model_fits_this_mission": 0
+}

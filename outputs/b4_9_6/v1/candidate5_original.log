@@ -1,0 +1,116 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+________ test_F01_final_source_review_cannot_predate_the_source_session ________
+
+lab = namespace(a=<research.safety_b493.adapter.SafetyRecorder object at 0x7f604d453a10>, p={'schema_version': 'B493_INACTIV...urce_review_c0/initial/snapshot.json'), root=PosixPath('/tmp/pytest-of-hxax/pytest-3/test_F01_final_source_review_c0'))
+request = <FixtureRequest for <Function test_F01_final_source_review_cannot_predate_the_source_session>>
+
+    def test_F01_final_source_review_cannot_predate_the_source_session(lab,request):
+        pred=decision(lab);out=endpoint(lab)
+        new=reviewed_copy(lab,out,'prewritten_finality',lambda r:r.update(reviewed_at='2026-10-28T10:00:00+05:30'))
+        result=lab.a.outcome(pred['record_hash'],lab.cal,new);q=result.get('payload',{})
+        witness(request,claimed_review='2026-10-28',actual_endpoint='2026-11-30',accepted=q.get('metrics'),status=q.get('status'))
+>       assert q.get('metrics') is None,'Final daily-close and complete endpoint action review was accepted before the endpoint existed'
+E       AssertionError: Final daily-close and complete endpoint action review was accepted before the endpoint existed
+E       assert {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} is None
+E        +  where {'ridge': 0.08480300187617261, 'momentum': 0.08217636022514073, 'delta_ic': 0.00262664165103188, 'n': 40} = <built-in method get of dict object at 0x7f604af28400>('metrics')
+E        +    where <built-in method get of dict object at 0x7f604af28400> = {'status': 'MATURED', 'returns': {'ICICIBANK': -0.00294960138899103, 'INFY': 0.005332011145890325, 'ADANIPORTS': 0.01333401613798868, 'APOLLOHOSP': 0.016174065903489243, ...}, 'censored': {}, 'pending': {}, ...}.get
+
+tests/test_adversarial_b494.py:133: AssertionError
+_ test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source] _
+
+lab = namespace(a=<research.safety_b493.adapter.SafetyRecorder object at 0x7f604c5a5590>, p={'schema_version': 'B493_INACTIV...rrection_cann0/initial/snapshot.json'), root=PosixPath('/tmp/pytest-of-hxax/pytest-3/test_F02_known_correction_cann0'))
+request = <FixtureRequest for <Function test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]>>
+missing = 'other_asset_source'
+
+    @pytest.mark.parametrize('missing',['other_asset_source','same_asset_source'])
+    def test_F02_known_correction_cannot_be_suppressed_by_missing_dependency(lab,request,missing):
+        pred=decision(lab);out=endpoint(lab);old=lab.a.outcome(pred['record_hash'],lab.cal,out)
+        new=reviewed_copy(lab,out,'corrected_'+missing,lambda r:r['rows'][0]['actions']['events'].append(dict(event_type='Dividend',ex_date='2026-09-15')))
+        m=read(new);index=1 if missing=='other_asset_source' else 0
+        m['series'][index]['receipts']=[dict(file=str(lab.root/'NO_RESPONSE.json'),sha256='0'*64)]*2
+        second=lab.root/(missing+'.incomplete.json');put(second,m)
+        source_before={s['symbol']:h(read(s['receipts'][0]['file'])['payload_file']) for s in read(out)['series']}
+        assessment=lab.a.review_inputs(lab.cal,second);current=lab.a.evaluate(lab.cal)
+        source_after={s['symbol']:h(read(s['receipts'][0]['file'])['payload_file']) for s in read(out)['series']}
+        witness(request,assessment=assessment[pred['record_hash']],matched_after=current['matched_months'],invalidations=current['invalidated_predictions'],raw_bytes_identical=source_before==source_after)
+        assert source_before==source_after
+>       assert current['matched_months']==0 and current['mean_delta_ic'] is None,'Known mask correction lost when any consumed raw dependency was missing'
+E       AssertionError: Known mask correction lost when any consumed raw dependency was missing
+E       assert (1 == 0)
+
+tests/test_adversarial_b494.py:148: AssertionError
+_ test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source] _
+
+lab = namespace(a=<research.safety_b493.adapter.SafetyRecorder object at 0x7f604c5a6350>, p={'schema_version': 'B493_INACTIV...rrection_cann1/initial/snapshot.json'), root=PosixPath('/tmp/pytest-of-hxax/pytest-3/test_F02_known_correction_cann1'))
+request = <FixtureRequest for <Function test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]>>
+missing = 'same_asset_source'
+
+    @pytest.mark.parametrize('missing',['other_asset_source','same_asset_source'])
+    def test_F02_known_correction_cannot_be_suppressed_by_missing_dependency(lab,request,missing):
+        pred=decision(lab);out=endpoint(lab);old=lab.a.outcome(pred['record_hash'],lab.cal,out)
+        new=reviewed_copy(lab,out,'corrected_'+missing,lambda r:r['rows'][0]['actions']['events'].append(dict(event_type='Dividend',ex_date='2026-09-15')))
+        m=read(new);index=1 if missing=='other_asset_source' else 0
+        m['series'][index]['receipts']=[dict(file=str(lab.root/'NO_RESPONSE.json'),sha256='0'*64)]*2
+        second=lab.root/(missing+'.incomplete.json');put(second,m)
+        source_before={s['symbol']:h(read(s['receipts'][0]['file'])['payload_file']) for s in read(out)['series']}
+        assessment=lab.a.review_inputs(lab.cal,second);current=lab.a.evaluate(lab.cal)
+        source_after={s['symbol']:h(read(s['receipts'][0]['file'])['payload_file']) for s in read(out)['series']}
+        witness(request,assessment=assessment[pred['record_hash']],matched_after=current['matched_months'],invalidations=current['invalidated_predictions'],raw_bytes_identical=source_before==source_after)
+        assert source_before==source_after
+>       assert current['matched_months']==0 and current['mean_delta_ic'] is None,'Known mask correction lost when any consumed raw dependency was missing'
+E       AssertionError: Known mask correction lost when any consumed raw dependency was missing
+E       assert (1 == 0)
+
+tests/test_adversarial_b494.py:148: AssertionError
+____ test_F04_source_rejection_just_before_commit_must_leave_durable_reason ____
+
+lab = namespace(a=<research.safety_b493.adapter.SafetyRecorder object at 0x7f604c55aea0>, p={'schema_version': 'B493_INACTIV...ejection_just0/initial/snapshot.json'), root=PosixPath('/tmp/pytest-of-hxax/pytest-3/test_F04_source_rejection_just0'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f604c4a47c0>
+request = <FixtureRequest for <Function test_F04_source_rejection_just_before_commit_must_leave_durable_reason>>
+
+    def test_F04_source_rejection_just_before_commit_must_leave_durable_reason(lab,monkeypatch,request):
+        original=lab.a.preflight
+        def raced(*args,**kwargs):
+            result=original(*args,**kwargs)
+            # Only this freshly generated temporary snapshot changes. No earlier
+            # evidence or runtime file is touched.
+            with lab.start.open('a') as f:f.write('\n')
+            return result
+        monkeypatch.setattr(lab.a,'preflight',raced)
+        with pytest.raises(ValueError,match='SOURCE_CHANGED_BEFORE_APPEND'):decision(lab)
+        events=lab.a._own();witness(request,kinds=[e['kind'] for e in events],predictions=sum(e['kind']=='B491_PREDICTION' for e in events))
+>       assert any(e['kind']=='B493_ABSTENTION' for e in events),'Authorized attempted slot vanished on append-time source rejection'
+E       AssertionError: Authorized attempted slot vanished on append-time source rejection
+E       assert False
+E        +  where False = any(<generator object test_F04_source_rejection_just_before_commit_must_leave_durable_reason.<locals>.<genexpr> at 0x7f604b1ed3c0>)
+
+tests/test_adversarial_b494.py:189: AssertionError
+____ test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome _____
+
+lab = namespace(a=<research.safety_b493.adapter.SafetyRecorder object at 0x7f604c55b5c0>, p={'schema_version': 'B493_INACTIV..._freeze_an_in0/initial/snapshot.json'), root=PosixPath('/tmp/pytest-of-hxax/pytest-3/test_F06_cap_must_freeze_an_in0'))
+request = <FixtureRequest for <Function test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome>>
+
+    def test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome(lab,request):
+        pred=decision(lab);out=endpoint(lab)
+        revised=reviewed_copy(lab,out,'known_input_revision',lambda r:r['rows'][3]['basis'].update(unit='CORRECTED_RAW_UNIT'))
+        result=lab.a.review_inputs(lab.cal,revised);assert result[pred['record_hash']]['changed']
+        assert any(e['kind']=='B493_INVALIDATION' for e in lab.a._own())
+        lab.clock.value=instant('2042-01-01T00:00:00Z');lab.a.checkpoint()
+        restart=SafetyRecorder(lab.a.path,qa=True,now=lambda:lab.clock.value);state=restart.evaluate()
+        witness(request,event_kinds=[e['kind'] for e in restart._own()],cap_closed=state['slot_accounting']['collection_cap_closed'],terminal=state['frozen_primary'])
+>       assert terminal_event(restart._own()) is not None,'Invalidated/no-outcome prediction prevents terminal freeze indefinitely at180cap'
+E       AssertionError: Invalidated/no-outcome prediction prevents terminal freeze indefinitely at180cap
+E       assert None is not None
+E        +  where None = terminal_event([{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}])
+E        +    where [{'seq': 1, 'event_key': 'B493_START:f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e', 'kind': 'B493_...8072359da1afc5f71b9eac7b58e086539de5f6da3', 'kind': 'B493_CHECKPOINT', 'created_at': '2042-01-01T00:00:00+00:00', ...}] = _own()
+E        +      where _own = <research.safety_b493.adapter.SafetyRecorder object at 0x7f60a0b8cb90>._own
+
+tests/test_adversarial_b494.py:235: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_adversarial_b494.py::test_F01_final_source_review_cannot_predate_the_source_session
+FAILED tests/test_adversarial_b494.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]
+FAILED tests/test_adversarial_b494.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]
+FAILED tests/test_adversarial_b494.py::test_F04_source_rejection_just_before_commit_must_leave_durable_reason
+FAILED tests/test_adversarial_b494.py::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome
+5 failed, 22 deselected in 8.49s

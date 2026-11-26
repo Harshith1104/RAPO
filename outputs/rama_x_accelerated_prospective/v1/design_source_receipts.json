@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://www.nber.org/system/files/working_papers/w2533/w2533.pdf",
+    "attempted_at_utc": "2026-10-30T06:16:17.523190+00:00",
+    "purpose": "Design mechanism or current permission review only; not market acquisition",
+    "http_status": 200,
+    "url_final": "https://www.nber.org/system/files/working_papers/w2533/w2533.pdf",
+    "file": "outputs/rama_x_accelerated_prospective/v1/sources/lehmann.pdf",
+    "sha256": "45ac479977e50a8bcfdfcbee31cfbd49e0a3153679151a9f772f161c93903993",
+    "bytes": 918340,
+    "retrieved_at_utc": "2026-10-30T06:16:20.689623+00:00"
+  },
+  {
+    "url": "https://www.nber.org/papers/w2977.pdf",
+    "attempted_at_utc": "2026-10-30T06:16:20.689670+00:00",
+    "purpose": "Design mechanism or current permission review only; not market acquisition",
+    "http_status": 200,
+    "url_final": "https://www.nber.org/system/files/working_papers/w2977/w2977.pdf",
+    "file": "outputs/rama_x_accelerated_prospective/v1/sources/lo_mackinlay.pdf",
+    "sha256": "b1851fbe1c28f980516b2b5e4f241108f783f1b44ba5c7d4319384a839baaab7",
+    "bytes": 517329,
+    "retrieved_at_utc": "2026-10-30T06:16:28.781517+00:00"
+  },
+  {
+    "url": "https://www.nseindia.com/static/nse-terms-of-use",
+    "attempted_at_utc": "2026-10-30T06:16:28.781568+00:00",
+    "purpose": "Design mechanism or current permission review only; not market acquisition",
+    "http_status": 200,
+    "url_final": "https://www.nseindia.com/static/nse-terms-of-use",
+    "file": "outputs/rama_x_accelerated_prospective/v1/sources/nse_terms.html",
+    "sha256": "e3be5618ab81e955e0eaf7477ae595314738ec4bf9abbfc4b2393a4c89b6eeb0",
+    "bytes": 327488,
+    "retrieved_at_utc": "2026-10-30T06:16:29.409154+00:00"
+  },
+  {
+    "url": "https://www.nseindia.com/static/nse-disclaimer",
+    "attempted_at_utc": "2026-10-30T06:16:29.409193+00:00",
+    "purpose": "Design mechanism or current permission review only; not market acquisition",
+    "http_status": 200,
+    "url_final": "https://www.nseindia.com/static/nse-disclaimer",
+    "file": "outputs/rama_x_accelerated_prospective/v1/sources/nse_disclaimer.html",
+    "sha256": "576673625247454849b6d8c6c363b9c190becad663b6e66d95c4818d97b03ac9",
+    "bytes": 308751,
+    "retrieved_at_utc": "2026-10-30T06:16:30.125267+00:00"
+  }
+]

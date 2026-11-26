@@ -1,0 +1,630 @@
+{
+  "schema_version": "B47_TRAINING_BASIS_V1",
+  "arithmetic_verified": true,
+  "independent_whole_training_basis_verified": false,
+  "basis": "EXPLORATORY_EXCHANGE_DERIVED_UNADJUSTED_CLOSE_PRICE_RETURNS_WITH_EVENT_AND_QUALITY_MASKS",
+  "total_return": false,
+  "dividend_cash_added": false,
+  "source_run": "outputs/nse_a3_5_direct/v2",
+  "source_period": [
+    "2017-01-02",
+    "2023-12-29"
+  ],
+  "saved36_exact_match": true,
+  "minimum": "126 valid observations in trailing189 slots plus last return,momentum20,vol60; shift1",
+  "features": [
+    "ret1",
+    "ret5",
+    "momentum20",
+    "logsum60",
+    "vol20",
+    "vol60",
+    "downside20",
+    "beta60",
+    "relative20",
+    "momentum_rank",
+    "volatility_rank",
+    "market20",
+    "market_vol20",
+    "breadth",
+    "dispersion"
+  ],
+  "reconstruction": [
+    {
+      "symbol": "ADANIPORTS",
+      "rows": 1733,
+      "admitted": 1689,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "rows": 1733,
+      "admitted": 1689,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "rows": 1733,
+      "admitted": 1678,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "AXISBANK",
+      "rows": 1733,
+      "admitted": 1697,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "rows": 1733,
+      "admitted": 1690,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "rows": 1733,
+      "admitted": 1689,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "rows": 1733,
+      "admitted": 1678,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "CIPLA",
+      "rows": 1733,
+      "admitted": 1691,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "COALINDIA",
+      "rows": 1733,
+      "admitted": 1665,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "rows": 1733,
+      "admitted": 1691,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "DRREDDY",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "rows": 1733,
+      "admitted": 1690,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "GRASIM",
+      "rows": 1733,
+      "admitted": 1691,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "HCLTECH",
+      "rows": 1733,
+      "admitted": 1641,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "rows": 1733,
+      "admitted": 1690,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "HINDALCO",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "rows": 1733,
+      "admitted": 1677,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "rows": 1733,
+      "admitted": 1695,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "INFY",
+      "rows": 1733,
+      "admitted": 1676,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "ITC",
+      "rows": 1733,
+      "admitted": 1687,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "rows": 1733,
+      "admitted": 1690,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "rows": 1733,
+      "admitted": 1695,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "LT",
+      "rows": 1733,
+      "admitted": 1683,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "MARUTI",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "rows": 1733,
+      "admitted": 1671,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "NTPC",
+      "rows": 1733,
+      "admitted": 1669,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "ONGC",
+      "rows": 1733,
+      "admitted": 1669,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "POWERGRID",
+      "rows": 1733,
+      "admitted": 1667,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "RELIANCE",
+      "rows": 1733,
+      "admitted": 1687,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "SBIN",
+      "rows": 1733,
+      "admitted": 1697,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "rows": 1733,
+      "admitted": 1685,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "rows": 1733,
+      "admitted": 1688,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "TCS",
+      "rows": 1733,
+      "admitted": 1639,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "TECHM",
+      "rows": 1733,
+      "admitted": 1681,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "TITAN",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "rows": 1733,
+      "admitted": 1693,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    },
+    {
+      "symbol": "WIPRO",
+      "rows": 1733,
+      "admitted": 1667,
+      "mask_mismatches": 0,
+      "max_abs_return_difference": 0.0,
+      "raw_basis_arithmetic": "close/previous_close-1 with excluded intervals; no cash dividend added"
+    }
+  ],
+  "official_samples": [
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-15",
+      "training_source_close": 1582.05,
+      "nse_close": 1582.05,
+      "provider_close": 791.0,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 0.4999841977181505,
+      "source_sha256": "ecff123b3a46871580334889a00a179435a590bf02d386b48c63439440f014d6",
+      "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "provider_sha256": "332b31ce6afd362afdba55806f71d3d10c1a42ceea349be7683d629edef3e17c",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-01-16",
+      "training_source_close": 1585.3,
+      "nse_close": 1585.3,
+      "provider_close": 792.6,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 0.49996846022834796,
+      "source_sha256": "ecff123b3a46871580334889a00a179435a590bf02d386b48c63439440f014d6",
+      "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "provider_sha256": "332b31ce6afd362afdba55806f71d3d10c1a42ceea349be7683d629edef3e17c",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-15",
+      "training_source_close": 926.6,
+      "nse_close": 926.6,
+      "provider_close": 926.6,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 1.0,
+      "source_sha256": "1a20b687682ae8a1a3e8dc479ff0fc6deb648360784e96ecfd47c0985f2a7116",
+      "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-01-16",
+      "training_source_close": 865.25,
+      "nse_close": 865.25,
+      "provider_close": 865.25,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 1.0,
+      "source_sha256": "1a20b687682ae8a1a3e8dc479ff0fc6deb648360784e96ecfd47c0985f2a7116",
+      "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-15",
+      "training_source_close": 1286.8,
+      "nse_close": 1286.8,
+      "provider_close": 1286.8,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 1.0,
+      "source_sha256": "6c75e6715f22711e8cdd4f268128be0ea49eb71353a201f00d12815c7163c04b",
+      "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-01-16",
+      "training_source_close": 1525.5,
+      "nse_close": 1525.5,
+      "provider_close": 1525.5,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 1.0,
+      "source_sha256": "6c75e6715f22711e8cdd4f268128be0ea49eb71353a201f00d12815c7163c04b",
+      "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-15",
+      "training_source_close": 3216.3,
+      "nse_close": 3216.3,
+      "provider_close": 3216.3,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 1.0,
+      "source_sha256": "4161012e102a0ea34c9a089a0111382514dfd627e6a94a02502e996fa6981698",
+      "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-01-16",
+      "training_source_close": 3334.05,
+      "nse_close": 3334.05,
+      "provider_close": 3334.05,
+      "training_to_nse_ratio": 1.0,
+      "provider_to_training_ratio": 1.0,
+      "source_sha256": "4161012e102a0ea34c9a089a0111382514dfd627e6a94a02502e996fa6981698",
+      "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc",
+      "scope": "EXACT_SAMPLED_CLOSE_ONLY_NOT_RETURN_OR_HISTORY_CERTIFICATION"
+    }
+  ],
+  "actual_training_era_provider_overlap": [
+    {
+      "symbol": "ICICIBANK",
+      "provider_observations": 1730,
+      "joint_screened_returns": 1695,
+      "max_abs_return_difference": 3.6096205184632524e-05,
+      "mean_abs_return_difference": 8.779314425663865e-07,
+      "within_existing_5bps_threshold": 1695,
+      "provider_hashes": [
+        "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4"
+      ],
+      "scope": "ACTUAL_TRAINING_ERA_ARCHIVED_PROVIDER_OVERLAP_NOT_INDEPENDENT_CERTIFICATION"
+    },
+    {
+      "symbol": "INFY",
+      "provider_observations": 1730,
+      "joint_screened_returns": 1676,
+      "max_abs_return_difference": 1.1426041413242771e-05,
+      "mean_abs_return_difference": 1.146669740509736e-06,
+      "within_existing_5bps_threshold": 1676,
+      "provider_hashes": [
+        "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd"
+      ],
+      "scope": "ACTUAL_TRAINING_ERA_ARCHIVED_PROVIDER_OVERLAP_NOT_INDEPENDENT_CERTIFICATION"
+    },
+    {
+      "symbol": "TCS",
+      "provider_observations": 1730,
+      "joint_screened_returns": 1639,
+      "max_abs_return_difference": 4.612758891076041e-06,
+      "mean_abs_return_difference": 3.7781508351913716e-07,
+      "within_existing_5bps_threshold": 1639,
+      "provider_hashes": [
+        "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc"
+      ],
+      "scope": "ACTUAL_TRAINING_ERA_ARCHIVED_PROVIDER_OVERLAP_NOT_INDEPENDENT_CERTIFICATION"
+    }
+  ],
+  "current2026_exact_training_source_overlap_sessions": 0,
+  "auxiliary2026_comparison": "outputs/b4_6/v2/overlap_reconciliation.json",
+  "frozen_artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "original_model_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "training_start": "2017-07-21",
+  "training_cutoff": "2020-11-13",
+  "preprocessing": {
+    "coef": [
+      -0.0044449880226594,
+      -0.003997299197807555,
+      0.0019340537632974737,
+      -0.007425114116437996,
+      -0.0038289117973753844,
+      0.00693096343201845,
+      0.032724460238871725,
+      -0.005780234438233695,
+      -0.0003609227523638422,
+      -0.002705274293656127,
+      -0.01804729068862751,
+      0.003384154492738919,
+      -0.0268306237162067,
+      0.0034747864256276504,
+      -0.002190037021761688
+    ],
+    "intercept": 0.5192566917003651,
+    "imputation": [
+      -4.705439488039698e-05,
+      0.0017080786783739855,
+      0.006859695301906859,
+      0.02272333073342506,
+      0.01620846529424371,
+      0.017322354348813362,
+      0.010473091339253521,
+      0.9963666464406924,
+      -0.008096452446652903,
+      0.5,
+      0.5277777777777778,
+      0.011803246302398136,
+      0.007710748640305356,
+      0.5,
+      0.014430683961807841
+    ],
+    "scale_mean": [
+      0.0005801762777303309,
+      0.002379943538986636,
+      0.006555687698591343,
+      0.0038485233628750616,
+      0.019008586933084992,
+      0.02019166015956524,
+      0.01260256576239219,
+      1.0342910527403286,
+      -0.0047295220992368235,
+      0.5059687710373022,
+      0.5244542154324574,
+      0.011285209797828254,
+      0.010237303403321163,
+      0.5007165040913787,
+      0.016066593999229613
+    ],
+    "scale": [
+      0.02155650753934743,
+      0.04614580846069735,
+      0.09179939031113696,
+      0.1785595348598066,
+      0.010776891400493913,
+      0.010059927606877052,
+      0.008491575404620368,
+      0.4576574219061037,
+      0.0700143115329205,
+      0.28915381986784333,
+      0.2851481157000509,
+      0.05993069014969465,
+      0.008030939497215436,
+      0.21429945588751084,
+      0.006589912648242545
+    ],
+    "params": 100,
+    "indicator_indices": []
+  },
+  "processing": {
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/ledger.py": "c8f518b5f60caf80807c565860a8efd3b59340bed238a9c2604ad97b5b29ac18",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py": "e155a1712d6c8dab06a19d8e103fda2f784adec33800c0d64ea5b084ea834af3",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/service.py": "1319f4ed74eaef45973c9d93f55b0aeebec0a8089b8426964658e50c43f49609",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/evaluation.py": "2b8b1fbb9317235f16f12e336b3c10cabe680d8d2aaee7b59aae67cd7466a743",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/operator.py": "1d07c88ab5fd51b46aef19170567650fb28d90b57c4c239a8bb3616b600a218b",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_rank/core.py": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745"
+  },
+  "sources": {
+    "research_data/free_sources/v1/normalized/EQ40/ADANIPORTS.parquet": "549e4a3285144f078e78653a3534256705c197077e4142b650b6b4f65f7e622a",
+    "research_data/free_sources/v1/normalized/EQ40/APOLLOHOSP.parquet": "e23e6db93f326c08cbfc5749feaa6ff64ec31c54945079dd521d692345c2efbb",
+    "research_data/free_sources/v1/normalized/EQ40/ASIANPAINT.parquet": "552d16cad4ddf0d283aa6e6eeafa588f9db7ccd9bcefe98a570e5bf12f4f77ca",
+    "research_data/free_sources/v1/normalized/EQ40/AXISBANK.parquet": "ce463acd397a213843810c021ec6fd5b6c9fc4d2f85e566aa19e17cd90e97d8f",
+    "research_data/free_sources/v1/normalized/EQ40/BAJAJ-AUTO.parquet": "8ed577673c097ada8798a85fbe621a13e9f1d3118000999b20c265186dd1c03e",
+    "research_data/free_sources/v1/normalized/EQ40/BAJAJFINSV.parquet": "bc18f43fc31ea6b7f7cfc31ac7a8a2fee6f8e564593f3583a90c29a7b42dbe84",
+    "research_data/free_sources/v1/normalized/EQ40/BAJFINANCE.parquet": "dd8986a8c514e8c7a7f2db0bed95dfda1e0dcadd54588714ff800e1ef6c93a7f",
+    "research_data/free_sources/v1/normalized/EQ40/BHARTIARTL.parquet": "0fdbd58e97afe727fac8dcaf30b705e62aca2bbd5bb464c8f2924fcb8dcd83cb",
+    "research_data/free_sources/v1/normalized/EQ40/BRITANNIA.parquet": "5b807c6d97ff67fe35b2d5482ef79facd7a776b97a6a51def61507977ded8b37",
+    "research_data/free_sources/v1/normalized/EQ40/CIPLA.parquet": "16409c34f526449e218c231eb161e37bfd7a0c9492e26f1886d2a258138ad490",
+    "research_data/free_sources/v1/normalized/EQ40/COALINDIA.parquet": "18869325a318a3a09445c92ab602e23576db392340ff6fc328fe17eed95f3609",
+    "research_data/free_sources/v1/normalized/EQ40/DIVISLAB.parquet": "4ca89e0f3ba5031249047c8a8414fbd49a8ee78293d655103d95bdb49d1a41d2",
+    "research_data/free_sources/v1/normalized/EQ40/DRREDDY.parquet": "6603ecc4bd4a053c57a8871966c02d1587813c9cdb3457751616aac366444fa9",
+    "research_data/free_sources/v1/normalized/EQ40/EICHERMOT.parquet": "15ffe3c6b10540c8479ea9a271bed1fdbfe42446dc07249fe9c90f78ead6c27a",
+    "research_data/free_sources/v1/normalized/EQ40/GRASIM.parquet": "4f0125845cda82fa58bee8ea72e2733b03f06a92a220ac150fbfb1ef2c058c72",
+    "research_data/free_sources/v1/normalized/EQ40/HCLTECH.parquet": "72c0f343545a88aa64bbc3072dab93c7f3b6b53f90a2b91c0b9caae7c5952c73",
+    "research_data/free_sources/v1/normalized/EQ40/HDFCBANK.parquet": "ecff123b3a46871580334889a00a179435a590bf02d386b48c63439440f014d6",
+    "research_data/free_sources/v1/normalized/EQ40/HINDALCO.parquet": "e586a2384a7ab45150737a7b1cd6ad0891f2008f3659ecc9a9ef5022a402fcde",
+    "research_data/free_sources/v1/normalized/EQ40/HINDUNILVR.parquet": "3c9cc7c9ab9ff5a30ef342853f67bc5bff1c383cbfa3904a219a5bfe30f1e4c8",
+    "research_data/free_sources/v1/normalized/EQ40/ICICIBANK.parquet": "1a20b687682ae8a1a3e8dc479ff0fc6deb648360784e96ecfd47c0985f2a7116",
+    "research_data/free_sources/v1/normalized/EQ40/INDUSINDBK.parquet": "ecd2f37109a9855b4c1af9ebf67857b1d1002e44ff3b19dad77bbf53ffdbb2ab",
+    "research_data/free_sources/v1/normalized/EQ40/INFY.parquet": "6c75e6715f22711e8cdd4f268128be0ea49eb71353a201f00d12815c7163c04b",
+    "research_data/free_sources/v1/normalized/EQ40/ITC.parquet": "bd4f7a94c976ff262407a55121c195da4a2f3bb08291a3c957c705152f9d0f59",
+    "research_data/free_sources/v1/normalized/EQ40/JSWSTEEL.parquet": "9d4abe5bd98b58f2c80edb574a73f7df84d99742c04faf648b6bab8875392ef7",
+    "research_data/free_sources/v1/normalized/EQ40/KOTAKBANK.parquet": "572469c570bed0cf22c4a52362a1f038b65428b54797b8c4b690fb5c47a2c3b7",
+    "research_data/free_sources/v1/normalized/EQ40/LT.parquet": "f99aa555fe5d66fcb7864c771ca47010565447a6d1af8f0154fa39be6c5d8023",
+    "research_data/free_sources/v1/normalized/EQ40/MARUTI.parquet": "2f06b248fba1f54b52088c33a1e025bb4ebad6f6aa181f0b3eeaabe3b90a8704",
+    "research_data/free_sources/v1/normalized/EQ40/NESTLEIND.parquet": "097998306f3532622b858dce71c73887c1cb6e731db1747fb1ce791fadf46659",
+    "research_data/free_sources/v1/normalized/EQ40/NTPC.parquet": "6ee729927a86b530c2f75d0da34b87c4aa88997552a6d5f043f117b7e6edfc0f",
+    "research_data/free_sources/v1/normalized/EQ40/ONGC.parquet": "bc0b2cba94af79d408ccd8a49bef5dcaa85e6c3e55779b18f4ceaf681d348e0a",
+    "research_data/free_sources/v1/normalized/EQ40/POWERGRID.parquet": "a883e8d992fa081641a46df30571da33d511ff0dca35ad27dec6aada12531d8f",
+    "research_data/free_sources/v1/normalized/EQ40/RELIANCE.parquet": "4269a2b2ffb3f359ee7d400f91d2e1a197923a7ff4b47cfe0b24bb8c5b5bdd61",
+    "research_data/free_sources/v1/normalized/EQ40/SBIN.parquet": "5136d1779109e722a9189e43afc6cdd77f4713af9f829c10361ba81471fdb075",
+    "research_data/free_sources/v1/normalized/EQ40/SUNPHARMA.parquet": "17c0fc18aaa2a85d44ea9d9aec72cb1881e173ef0f6feb36cf42559183ecffe9",
+    "research_data/free_sources/v1/normalized/EQ40/TATASTEEL.parquet": "13b8dab69d588dc256c1c79b33653b8c7714af9e7ee941659eef672b581ec5dc",
+    "research_data/free_sources/v1/normalized/EQ40/TCS.parquet": "4161012e102a0ea34c9a089a0111382514dfd627e6a94a02502e996fa6981698",
+    "research_data/free_sources/v1/normalized/EQ40/TECHM.parquet": "73a8d5fed975accd8f23b7cb1da7da8b1f5cf81d5ca4d1017142eb8f315ca26e",
+    "research_data/free_sources/v1/normalized/EQ40/TITAN.parquet": "d9ac491e5e24b0dddf81d2f17400fc33a6de8e420e14d5bce324dba32aef6922",
+    "research_data/free_sources/v1/normalized/EQ40/ULTRACEMCO.parquet": "50a7dab9f4dc637ac12c80d3cb0edcb5399bb9ee1bf6b3f398c877d8217f4ade",
+    "research_data/free_sources/v1/normalized/EQ40/WIPRO.parquet": "191ebe9c3420720fba17e17cfbd9ad3259d9b2da029c212acda7a86ca2a19902"
+  },
+  "no_fit": true,
+  "no_new_model_inference": true,
+  "independent_limitations": "Official sample closes only; archival corporate actions/publication vintage and full raw unit continuity not independently certified. Constant split scales can leave returns similar without certifying basis."
+}

@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE752E01010/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:31.085413+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "POWERGRID",
+  "instrument_key": "NSE_EQ|INE752E01010",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:30.545313+00:00",
+  "sha256": "a9bd2d81bdae6a44f31731accd50efa11c914c90a6dc0c3b883af1c1ae56cfa3",
+  "file": "private/a9bd2d81bdae6a44f31731accd50efa11c914c90a6dc0c3b883af1c1ae56cfa3.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

@@ -1,0 +1,46 @@
+{
+  "post_result_descriptive": true,
+  "not_new_independent_validation": true,
+  "extra_fits": 3,
+  "results": [
+    {
+      "fold": 2021,
+      "status": "CONVERGED",
+      "removed_initial_sessions": 63,
+      "transition_frobenius_difference": 0.004176899794370889,
+      "state_mass": [
+        449.05730299656216,
+        224.94269700343844
+      ],
+      "iterations": 15,
+      "selected": false,
+      "diagnostic_only": true
+    },
+    {
+      "fold": 2022,
+      "status": "CONVERGED",
+      "removed_initial_sessions": 63,
+      "transition_frobenius_difference": 0.007976505903526058,
+      "state_mass": [
+        733.2121761587298,
+        192.7878238412693
+      ],
+      "iterations": 16,
+      "selected": false,
+      "diagnostic_only": true
+    },
+    {
+      "fold": 2023,
+      "status": "CONVERGED",
+      "removed_initial_sessions": 63,
+      "transition_frobenius_difference": 0.0004794024383758106,
+      "state_mass": [
+        885.6340481860333,
+        288.3659518139675
+      ],
+      "iterations": 16,
+      "selected": false,
+      "diagnostic_only": true
+    }
+  ]
+}

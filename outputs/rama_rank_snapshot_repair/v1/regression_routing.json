@@ -1,0 +1,31 @@
+{
+  "source": "tests/test_safety_stabilization.py",
+  "destination": "outputs/rama_rank_snapshot_repair/v1/test_candidate8_regressions.py",
+  "adaptations": [
+    [
+      "ROOT=Path(__file__).resolve().parents[1]",
+      "ROOT=Path(__file__).resolve().parents[3]"
+    ],
+    [
+      "research.safety_stabilization.adapter",
+      "research.safety_snapshot.adapter"
+    ],
+    [
+      "from research.safety_stabilization import binding",
+      "from research.safety_snapshot import binding"
+    ],
+    [
+      "candidate_protocol_revision7.json",
+      "candidate_protocol_revision8.json"
+    ],
+    [
+      "protocol_revision']==7",
+      "protocol_revision']==8"
+    ],
+    [
+      "tree/'outputs/b4_9_5/v1/candidate_protocol_revision6.json'",
+      "tree/'outputs/b4_9_stabilization/v1/candidate_protocol_revision7.json'"
+    ]
+  ],
+  "scientific_invariants_changed": false
+}

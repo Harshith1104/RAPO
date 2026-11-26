@@ -1,0 +1,6 @@
+{
+  "reason": "17 SLSQP line-search failures, including five base cases, under arbitrary1e4 objective scaling; invalid targets were not emitted",
+  "change": "objective scaled by inverse maximum Hessian eigenvalue; mathematically identical objective/feasible set; no model/regularization/gate threshold retuning",
+  "prior_attempt_registry": "outputs/nse_a3_5c/v1/attempt_registry.json",
+  "research_config_changed": false
+}

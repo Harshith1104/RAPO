@@ -1,0 +1,34 @@
+{
+  "scope": "NON_PREDICTIVE_SOURCE_QUALITY_MEASUREMENTS",
+  "flag_file_sha256": "0b0eea6ce1dff7e43308bff943723ea1259169af049a1b29a6fcfda18a7b880c",
+  "raw_file_sha256": "2d93bef37cc30b2e18e5d206be324cf123f7a23b9fc3f6c0e3f0ef1132348659",
+  "actions_file_sha256": "5aa08008be0baf64cfcafe22afc941e4742da19bc00fb6446c2ad489b914298e",
+  "invalid_raw_OHLC_rows": 0,
+  "existing_flag_counts": {
+    "missing_source": 240,
+    "invalid_bar": 240,
+    "invalid_volume": 240,
+    "invalid_identity": 240,
+    "identity_transition": 6,
+    "action_effective_date": 469,
+    "prev_close_mismatch": 79,
+    "extreme_or_nonfinite_return": 533,
+    "suspicious_flat_run": 0,
+    "following_rejected_interval": 1075,
+    "admitted": 67338,
+    "duplicate_source_key": 0
+  },
+  "original40_action_type_counts": {
+    "dividend": 404,
+    "agm": 24,
+    "buyback": 17,
+    "bonus": 14,
+    "split": 6,
+    "other": 5,
+    "rights": 4,
+    "demerger": 1
+  },
+  "action_publication_column_present": false,
+  "corrected_returns_or_prices_written": false,
+  "new_capability_granted": false
+}

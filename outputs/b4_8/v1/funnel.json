@@ -1,0 +1,23 @@
+{
+  "stocks": 40,
+  "raw_history": 40,
+  "calendar_history": 40,
+  "valid_masked_history": 40,
+  "current_identity": 40,
+  "identity_continuity": 0,
+  "unit_anchor_matches": 40,
+  "price_basis_compatible": 0,
+  "action_coverage": 0,
+  "known_events_reconciled_securities": 18,
+  "current_completed": 36,
+  "numerical_frozen_features": 33,
+  "data_qualified": 0,
+  "fully_qualified": 0,
+  "official_full_new_dividends": 16,
+  "official_missing_provider_events": 1,
+  "refreshed_stocks": 36,
+  "distinct_observed_bars": 7956,
+  "prior_bars": 7920,
+  "new_distinct_bars": 36,
+  "provider_revisions": 0
+}

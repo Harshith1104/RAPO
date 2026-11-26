@@ -1,0 +1,13 @@
+model,baseline,metric,block_ci_low,block_ci_high,hac_standard_error,hac_two_sided_p,paired_n,mean_difference_challenger_minus_baseline,relative_MSE_reduction,improved_fold_count,BH_q_12_tests
+pooled_shrinkage,historical_mean,mse,,,,1.0,0,,,0,1.0
+pooled_shrinkage,historical_mean,rank_ic,,,,1.0,0,,,0,1.0
+signal_reversal3,historical_mean,mse,,,,1.0,0,,,0,1.0
+signal_reversal3,historical_mean,rank_ic,,,,1.0,0,,,0,1.0
+signal_lowvol63,historical_mean,mse,,,,1.0,0,,,0,1.0
+signal_lowvol63,historical_mean,rank_ic,,,,1.0,0,,,0,1.0
+signal_volmom126,historical_mean,mse,,,,1.0,0,,,0,1.0
+signal_volmom126,historical_mean,rank_ic,,,,1.0,0,,,0,1.0
+signal_residual_reversal3_NEGATIVE_CONTROL,historical_mean,mse,,,,1.0,0,,,0,1.0
+signal_residual_reversal3_NEGATIVE_CONTROL,historical_mean,rank_ic,,,,1.0,0,,,0,1.0
+robust_combination,historical_mean,mse,,,,1.0,0,,,0,1.0
+robust_combination,historical_mean,rank_ic,,,,1.0,0,,,0,1.0

@@ -1,0 +1,13 @@
+{
+  "id": "subscription",
+  "source_url": "https://www.nseindia.com/static/market-data/eod-historical-data-subscription",
+  "title": "NSE EOD / Historical data information",
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "retrieval_method": "web.run HTTPS official/issuer text inspection",
+  "status": "WEB_TEXT_INSPECTED",
+  "observation": "NSE offers historical CM data and technical specifications. The page lists marketdata@nse.co.in for requirements. No subscription, contact, credential or purchase was performed.",
+  "scope": "Verified authoritative acquisition contact and product route; delivery contents/version guarantee must be confirmed",
+  "original_response_bytes_saved": false,
+  "capture_kind": "STRUCTURED_PARAPHRASE_NOT_ORIGINAL_SOURCE_BYTES",
+  "qualifies_historical_OHLCV": false
+}

@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE009A01021/corporate-actions",
+  "retrieved_at": "2026-10-24T08:04:32.693093+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "INFY",
+  "instrument_key": "NSE_EQ|INE009A01021",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/46b8d4730a1cf5692c429f724b2b80180441911d3a3404e9b569cf608ab58b6a.json",
+  "sha256": "46b8d4730a1cf5692c429f724b2b80180441911d3a3404e9b569cf608ab58b6a",
+  "started_at": "2026-10-24T08:04:32.497241+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

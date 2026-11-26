@@ -1,0 +1,16 @@
+fold,kind,params,validation_rank_mse,outer_used
+2021,ridge,1,0.08450013340726178,False
+2021,ridge,10,0.08448604894658052,False
+2021,ridge,100,0.08437426716298689,False
+2021,xgb,"{'max_depth': 3, 'n_estimators': 200}",0.08660497228996882,False
+2021,xgb,"{'max_depth': 4, 'n_estimators': 300}",0.0893034483834988,False
+2022,ridge,1,0.08564658847825363,False
+2022,ridge,10,0.08563745604559196,False
+2022,ridge,100,0.08555255116442793,False
+2022,xgb,"{'max_depth': 3, 'n_estimators': 200}",0.08541167132695818,False
+2022,xgb,"{'max_depth': 4, 'n_estimators': 300}",0.08921577159979611,False
+2023,ridge,1,0.08333676470709749,False
+2023,ridge,10,0.08333410016217829,False
+2023,ridge,100,0.08330952821536593,False
+2023,xgb,"{'max_depth': 3, 'n_estimators': 200}",0.0852413974003559,False
+2023,xgb,"{'max_depth': 4, 'n_estimators': 300}",0.08779527559981785,False

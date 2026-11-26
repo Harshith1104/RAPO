@@ -1,0 +1,1106 @@
+{
+  "schema": "COVARIANCE_EXTENSION_QUALIFICATION_V1",
+  "evaluated_at": "2026-10-31T07:20:52.084216+00:00",
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "rank_reused": true,
+  "new_Ridge_inference_calls": 0,
+  "source_rows": [
+    {
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "236",
+        "TckrSymb": "ASIANPAINT",
+        "SctySrs": "EQ",
+        "ISIN": "INE021A01026",
+        "ParVal": "100",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140512"
+      },
+      "observed_effective_action_dates": [
+        "2024-06-11",
+        "2024-11-19",
+        "2025-06-10",
+        "2025-11-18",
+        "2026-06-23"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 607,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/22f712653c51fab05f93547c572f663e826acfc693c5b6ae292cc5d2e5be56ed.json",
+        "outputs/rama_live_covariance_extension/v1/private/43a5d1ec3db249fb53b8f5aecd66410824bddd81730708ebf14c2f6d5440ebd4.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 189,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "16669",
+        "TckrSymb": "BAJAJ-AUTO",
+        "SctySrs": "EQ",
+        "ISIN": "INE917I01010",
+        "ParVal": "1000",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140514"
+      },
+      "observed_effective_action_dates": [
+        "2024-06-14",
+        "2025-06-20",
+        "2026-05-29",
+        "2026-06-24"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 609,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/2d7dde06bfaf3071e4a826116b1e35ec5493ddb0eb745e4370747e50e816dfa8.json",
+        "outputs/rama_live_covariance_extension/v1/private/e434d41922cfcbdc0bd1b2e0e8773e6f5605eba114f0ba9063f89e8679121e71.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "547",
+        "TckrSymb": "BRITANNIA",
+        "SctySrs": "EQ",
+        "ISIN": "INE216A01030",
+        "ParVal": "100",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140512"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-05",
+        "2025-08-04",
+        "2026-07-31"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/2a1f07d4a0a3737215b593e272a6f381ddce23de76ddb3c8debb718da50b0180.json",
+        "outputs/rama_live_covariance_extension/v1/private/d139399f870c2bb81d99f1c92a1fa33c3ed6b8dd1b123b639523d87d146d768d.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "694",
+        "TckrSymb": "CIPLA",
+        "SctySrs": "EQ",
+        "ISIN": "INE059A01026",
+        "ParVal": "200",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140512"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-02",
+        "2025-06-27",
+        "2026-06-05"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/ea8cee7eac62172c67d7452582709382ef5457d0839255b7c9f14311fe7f6481.json",
+        "outputs/rama_live_covariance_extension/v1/private/f73afa73706d2f75ddaf7b43bffd2eda7c23f314d25ccd44c6073ea6b4e8bfda.json",
+        "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "10940",
+        "TckrSymb": "DIVISLAB",
+        "SctySrs": "EQ",
+        "ISIN": "INE361B01024",
+        "ParVal": "200",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140513"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-02",
+        "2025-07-25",
+        "2026-07-24"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/0b12547a0590ba567d8efff2e2aff2a3e3e31d9d69353d2d49b0b5cf6152d257.json",
+        "outputs/rama_live_covariance_extension/v1/private/291faa6d9af4252d720a47eb0cea255b3a452f67a8d8066c52fc4c6c57572157.json",
+        "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "910",
+        "TckrSymb": "EICHERMOT",
+        "SctySrs": "EQ",
+        "ISIN": "INE066A01021",
+        "ParVal": "100",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399139913"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-07",
+        "2025-08-01",
+        "2026-07-31"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/77a19f6553628fcbcd3ebbbe745ac6b21f63d579b84ac600d443d67d0cdf2bd9.json",
+        "outputs/rama_live_covariance_extension/v1/private/fd9b42a5e30dd8abd37f5546a43cba629c4646b4aeb0f03f54961631fe06f2d9.json",
+        "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "1232",
+        "TckrSymb": "GRASIM",
+        "SctySrs": "EQ",
+        "ISIN": "INE047A01021",
+        "ParVal": "200",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399139913"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-06",
+        "2025-08-12",
+        "2026-08-07"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/300531a966e57e9153f1a474c81375caa49c3ad1b0efa7747162ebcfbe2a9be2.json",
+        "outputs/rama_live_covariance_extension/v1/private/3803ee3358d9d16daad21c5c17383053a47a315219e100372257c6bcbca67a3d.json",
+        "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "1333",
+        "TckrSymb": "HDFCBANK",
+        "SctySrs": "EQ",
+        "ISIN": "INE040A01034",
+        "ParVal": "100",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399139913"
+      },
+      "observed_effective_action_dates": [
+        "2024-05-10",
+        "2025-06-27",
+        "2025-07-25",
+        "2025-08-26",
+        "2026-06-19"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "CONFLICT",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 607,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "OFFICIAL_PROVIDER_PRICE_AND_VOLUME_BASIS_CONFLICT",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/4c0ad26343e03b73ef51639659661f02d326a7d1be4ae93527e51a614cf18257.json",
+        "outputs/rama_live_covariance_extension/v1/private/66685bd8d7d6d986fea9b10985b0d490e654a9e015f237c684289263c86bd503.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "1363",
+        "TckrSymb": "HINDALCO",
+        "SctySrs": "EQ",
+        "ISIN": "INE038A01020",
+        "ParVal": "100",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399139913"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-09",
+        "2025-08-08",
+        "2026-07-10"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/5890b0015f3d053314266964fc430372350726149e30ced6b9cff07ca63ab91c.json",
+        "outputs/rama_live_covariance_extension/v1/private/8271b7b710b2b312d43e3ae4473ea621ef90d698bc93f9f3c67d21a3dab3f384.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "4963",
+        "TckrSymb": "ICICIBANK",
+        "SctySrs": "EQ",
+        "ISIN": "INE090A01021",
+        "ParVal": "200",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399139913"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-12",
+        "2025-08-12",
+        "2026-08-03"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/19359e09bc08dadd2bc6ac14c927c11ff62383166113cb5e0e502f5329be6025.json",
+        "outputs/rama_live_covariance_extension/v1/private/44d64f9237229b2dc21112ee073c6d1fa25d3965ae48c5630f610916faa410ea.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "5258",
+        "TckrSymb": "INDUSINDBK",
+        "SctySrs": "EQ",
+        "ISIN": "INE095A01012",
+        "ParVal": "1000",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140512"
+      },
+      "observed_effective_action_dates": [
+        "2024-06-28",
+        "2026-06-25"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 613,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/41d088850d325e19f33c7ab3e74edea8e5f77dea3eaab36a22dd71a31b993143.json",
+        "outputs/rama_live_covariance_extension/v1/private/ad1ec3c857055b2d389b35bc4cf8d131e60f0139aa67fe4db6d535684e09a2d7.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "1594",
+        "TckrSymb": "INFY",
+        "SctySrs": "EQ",
+        "ISIN": "INE009A01021",
+        "ParVal": "500",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140512"
+      },
+      "observed_effective_action_dates": [
+        "2024-05-31",
+        "2024-10-29",
+        "2025-05-30",
+        "2025-10-27",
+        "2025-11-14",
+        "2026-06-10"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 605,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/1a7d4394bdc5fd7cbf7c6270e7c9fcdbf3131326a5193a78019680eceec830ce.json",
+        "outputs/rama_live_covariance_extension/v1/private/351adb41dcc653ddc6ee7e79e3a6a5ad5349097264834e348fc162b1b8ac685a.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INFY.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INFY.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INFY.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/INFY.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "11723",
+        "TckrSymb": "JSWSTEEL",
+        "SctySrs": "EQ",
+        "ISIN": "INE019A01038",
+        "ParVal": "100",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399140513"
+      },
+      "observed_effective_action_dates": [
+        "2024-07-09",
+        "2025-07-08",
+        "2026-07-07"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/07ab4562f3de7822084c990e8b4420aeb8201aca86482c42b81ebd58da51ddba.json",
+        "outputs/rama_live_covariance_extension/v1/private/87cade75c66c01568cfa83a3bd957d4c7c32aa08f3b784cb3dd40d38eb1f8169.json",
+        "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "11483",
+        "TckrSymb": "LT",
+        "SctySrs": "EQ",
+        "ISIN": "INE018A01030",
+        "ParVal": "200",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399139913"
+      },
+      "observed_effective_action_dates": [
+        "2024-06-20",
+        "2025-06-03",
+        "2026-05-22"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/4299523cab1aadf856a3427657e19fb0e08694045ffcac9f7e22882e822d1d7d.json",
+        "outputs/rama_live_covariance_extension/v1/private/90bf74591b4fea07b18c899327529f27cefe89af981668c36333ca6c63ef0b95.json",
+        "outputs/rama_live_covariance_extension/v1/requests/LT.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/LT.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/LT.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/LT.part2.2.json"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "observed_closes": 621,
+      "backfill_closes": 427,
+      "new_distinct_closes": 426,
+      "qualified_raw_closes": 195,
+      "qualified_adjusted_closes": 0,
+      "adjusted_close_requirement": false,
+      "qualified_returns": 191,
+      "earliest_qualified_close": "2026-01-16",
+      "earliest_qualified_return": "2026-01-20",
+      "latest_qualified_date": "2026-10-30",
+      "earliest_observed": "2024-05-02",
+      "latest_observed": "2026-10-30",
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "stable_repeat": true,
+      "accepted_overlap_dates": [
+        "2026-01-16"
+      ],
+      "accepted_overlap_conflicts": 0,
+      "anchor_price_volume_fields_differ": [],
+      "anchor_isin_matches": true,
+      "security_point": {
+        "FinInstrmId": "10999",
+        "TckrSymb": "MARUTI",
+        "SctySrs": "EQ",
+        "ISIN": "INE585B01010",
+        "ParVal": "500",
+        "NewBrdLotQty": "1",
+        "UpdDt": "1399139913"
+      },
+      "observed_effective_action_dates": [
+        "2024-08-02",
+        "2025-08-01",
+        "2026-08-07"
+      ],
+      "action_coverage_status": "BLOCKED_ACTION_EXPORT_COUNT_MISMATCH",
+      "identity_interval_status": "UNQUALIFIED_BEFORE_2026_01_16",
+      "basis_status": "ONE_EXACT_ANCHOR_NOT_FULL_INTERVAL",
+      "observed_action_screened_returns_DIAGNOSTIC_ONLY": 611,
+      "unexplained_quality_triggers": [],
+      "status": "BLOCKED_LONG_WINDOW",
+      "reasons": [
+        "OFFICIAL_ACTION_EXPORT_COUNT_MISMATCH",
+        "LONG_IDENTITY_AND_PRICE_BASIS_INTERVAL_NOT_CERTIFIED"
+      ],
+      "source_refs": [
+        "outputs/rama_live_covariance_extension/v1/private/9f7c39d7f0d7bc8ba824c480e09349d67967294dca970dfe3447d5fd7a0a3896.json",
+        "outputs/rama_live_covariance_extension/v1/private/be9a1dc095521e6329f26e8753cee61ba419d40695eaf24daf3c28e23a4fa9da.json",
+        "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part1.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part1.2.json",
+        "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part2.1.json",
+        "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part2.2.json"
+      ]
+    }
+  ],
+  "covariance": {
+    "status": "BLOCKED",
+    "per_stock_valid_returns": {
+      "ASIANPAINT": 191,
+      "BAJAJ-AUTO": 189,
+      "BRITANNIA": 191,
+      "CIPLA": 191,
+      "DIVISLAB": 191,
+      "EICHERMOT": 191,
+      "GRASIM": 191,
+      "HDFCBANK": 191,
+      "HINDALCO": 191,
+      "ICICIBANK": 191,
+      "INDUSINDBK": 191,
+      "INFY": 191,
+      "JSWSTEEL": 191,
+      "LT": 191,
+      "MARUTI": 191
+    },
+    "risk_eligible_symbols": [],
+    "total_slots": 621,
+    "all_cohort_common_dates": 168,
+    "estimator_common_dates": null,
+    "required_per_stock": 600,
+    "maximum_slots": 756,
+    "required_common_dates": 126,
+    "requires_600_common_dates": false,
+    "estimator_called": false
+  },
+  "diagnostic_counts_NOT_QUALIFICATION": {
+    "status": "QUALIFIED",
+    "per_stock_valid_returns": {
+      "ASIANPAINT": 607,
+      "BAJAJ-AUTO": 609,
+      "BRITANNIA": 611,
+      "CIPLA": 611,
+      "DIVISLAB": 611,
+      "EICHERMOT": 611,
+      "GRASIM": 611,
+      "HDFCBANK": 607,
+      "HINDALCO": 611,
+      "ICICIBANK": 611,
+      "INDUSINDBK": 613,
+      "INFY": 605,
+      "JSWSTEEL": 611,
+      "LT": 611,
+      "MARUTI": 611
+    },
+    "risk_eligible_symbols": [
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HDFCBANK",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI"
+    ],
+    "total_slots": 621,
+    "all_cohort_common_dates": 537,
+    "estimator_common_dates": 537,
+    "required_per_stock": 600,
+    "maximum_slots": 756,
+    "required_common_dates": 126,
+    "requires_600_common_dates": false,
+    "estimator_called": false
+  },
+  "source_conflicts": [
+    {
+      "symbol": "HDFCBANK",
+      "session": "2024-05-02",
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "provider": {
+        "open": 761.0,
+        "high": 768.5,
+        "low": 760.2,
+        "close": 766.1,
+        "volume": 33475006
+      },
+      "official": {
+        "open": 1522.0,
+        "high": 1537.0,
+        "low": 1520.35,
+        "close": 1532.25,
+        "volume": 16737503.0
+      },
+      "price_ratio": 2.0000652656311186,
+      "volume_ratio": 2.0,
+      "action_context": "HDFCBANK1:1 bonus26August2025; split/bonus-style price/quantity adjustment is explanatory, not an admitted raw-unit inversion",
+      "silent_correction": false,
+      "whole_long_window_admitted": false
+    }
+  ],
+  "calibration": {
+    "status": "BLOCKED_CURRENT_CALIBRATION_COMPATIBILITY_UNREVIEWED",
+    "frozen_candidate_exists": true,
+    "application_requires_new_fit": false,
+    "application_requires_current_future_labels": false,
+    "time_expiry_inferred_from_2023": false,
+    "archived_fold": 2023,
+    "model": "ridge",
+    "artifact_file": "outputs/b4_3/v2/calibration.json",
+    "artifact_sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+    "candidate": {
+      "slope_20": 0.0005129248351150667,
+      "residual_sd_20": 0.0678742266585428,
+      "units": "daily_decimal_active_price_return",
+      "shrinkage": 0.1,
+      "horizon": 20,
+      "fold": 2023,
+      "model": "ridge",
+      "calibration_dates": 162,
+      "prediction_error_rank_sd": 0.2881928432015318,
+      "training_end": "2020-11-13",
+      "calibration_end": "2022-12-30"
+    },
+    "exact_transform": "pct=rank(score,pct=True)-0.5; mu=clip(pct*slope_20/20,-0.002,0.002)",
+    "slope_training": "dot(cs,centered_future_return20)/(dot(cs,cs)+100), then multiply by0.1",
+    "score_centering": "Rank percentiles on the exact S2 risk-eligible stock pool, not raw Ridge scores",
+    "target_centering": "Held-out20-session stock price return minus same-date calibration cross-sectional mean",
+    "active_not_absolute_return": true,
+    "units": "daily_decimal_active_price_return",
+    "horizon_input": 20,
+    "horizon_output": 1,
+    "conversion": "Existing first-order /20, not compounded wealth or cash-inclusive total return",
+    "archived_scope": "Held-out2022 calibration for the frozen2023 outer-fold Ridge; no evaluation labels needed at inference",
+    "current_rank_model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+    "current_cohort": [
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HDFCBANK",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI"
+    ],
+    "current_mu": null,
+    "current_compatibility_binding": null,
+    "missing_review": "No existing deployment/scoped review binds this archived mean map to the2026 B48 event-screened source/label basis and current risk-eligible cohort. Rank-only input admission did not qualify expected-return magnitudes.",
+    "required_review_fields": [
+      "exact Ridge file/artifact hash",
+      "calibration file and selected Ridge-row hash",
+      "supported current source/label basis",
+      "supported cohort and risk-pool reranking rule",
+      "20-session active-price-return target and daily /20 convention",
+      "shrinkage and cap retained",
+      "nonfuture training/calibration endpoints and actual availability",
+      "explicit read-only mean-map compatibility conclusion"
+    ],
+    "scope_note": "Mathematical deployability is established; current mean admission is not inferred from numerical computability or an invented expiry date.",
+    "current_long_source_basis_conflicts": [
+      {
+        "symbol": "HDFCBANK",
+        "session": "2024-05-02",
+        "fields": [
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume"
+        ],
+        "provider": {
+          "open": 761.0,
+          "high": 768.5,
+          "low": 760.2,
+          "close": 766.1,
+          "volume": 33475006
+        },
+        "official": {
+          "open": 1522.0,
+          "high": 1537.0,
+          "low": 1520.35,
+          "close": 1532.25,
+          "volume": 16737503.0
+        },
+        "price_ratio": 2.0000652656311186,
+        "volume_ratio": 2.0,
+        "action_context": "HDFCBANK1:1 bonus26August2025; split/bonus-style price/quantity adjustment is explanatory, not an admitted raw-unit inversion",
+        "silent_correction": false,
+        "whole_long_window_admitted": false
+      }
+    ],
+    "current_risk_pool": [],
+    "compatibility_assessment": "Frozen model/feature and horizon contracts match; long-source raw-unit and full action-mask conventions fail admission. Same15 risk cohort is numerically available but not source-qualified. Mathematical applicability does not resolve current magnitude/selection transport.",
+    "no_expiry_inferred_from_fold_year": true,
+    "no_future_current_labels_required": true,
+    "no_retraining_performed": true
+  },
+  "S2_computed": false,
+  "S2_weights": null,
+  "covariance_estimation_calls": 0,
+  "current_optimizer_calls": 0,
+  "model_fits": 0,
+  "provider_requests": 60,
+  "provider_physical_attempts": 60,
+  "new_candle_observations": 12840,
+  "new_distinct_stock_dates": 6390,
+  "successful_provider_requests": 60,
+  "failed_provider_requests": 0,
+  "official_action_count_difference": 1,
+  "virtual_orders": 0,
+  "broker_orders": 0,
+  "real_Upstox_data_consumed": true,
+  "genuine_ledger_events": 47,
+  "recorder": "OFF",
+  "candidate9": "INACTIVE"
+}

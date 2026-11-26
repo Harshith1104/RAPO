@@ -1,0 +1,14 @@
+{
+  "n": 544,
+  "mean": 0.040618776464508864,
+  "median": 0.06351842547696276,
+  "sd": 0.2487641224490646,
+  "se_hac": 0.031142544120616598,
+  "p": 0.19213617265959626,
+  "low": -0.0251216978753714,
+  "high": 0.09898530837416435,
+  "approximate_effective_n": 63.806851263639395,
+  "approximate_mde_80pct_bonferroni4": 0.10399512933658522,
+  "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power",
+  "label": "within-date residual rank association controlling three saved scores; retrospective descriptive, not a new deployable score"
+}

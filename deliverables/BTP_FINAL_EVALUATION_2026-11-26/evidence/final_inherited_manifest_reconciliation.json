@@ -1,0 +1,68 @@
+{
+  "reference_total": 7526,
+  "exact_matches": 7521,
+  "differences": [
+    {
+      "path": "paper_trading/frontend/src/ui/AppShell.tsx",
+      "latest": "9bc47ec2ef7e5306ae4f78cf86eacb97051be596ac9528f6f66625ad4324215b",
+      "reference": "59ed7c3c2779825ef7f74994193e99637f74d0a99210f37f60e1b2b64006f83d",
+      "classification": "AUTHORIZED_NOVEMBER_1_SOURCE_VERSION"
+    },
+    {
+      "path": "paper_trading/frontend/src/ui/StrategyTerminal.tsx",
+      "latest": "6ee42d1321d9aff4318cad537c44f2dd1aa49defa431a1898d4bd5b4dd2e0961",
+      "reference": "4be3cceca59ba5b9fffb3d04b7212e0b1af61d776f713dd50096d4c1be91311d",
+      "classification": "AUTHORIZED_NOVEMBER_1_SOURCE_VERSION"
+    },
+    {
+      "path": "paper_trading/frontend/src/ui/strategy-terminal.css",
+      "latest": "7527e647b88d731efe7a319d715f2b6026834bf58b061f5e12eb4b1d72aa7b28",
+      "reference": "8106c817c0af769da46ed76e6e95a1a6601344defb9c6cf1a5f9e06df0481fb1",
+      "classification": "AUTHORIZED_NOVEMBER_1_SOURCE_VERSION"
+    },
+    {
+      "path": "paper_trading/runtime/b0.sqlite3",
+      "latest": "a7f8b9ce60cfb99f7335e5de877f8d989baba5ce8711adf63801451511705655",
+      "reference": "d82d06af9a5eb945e73e001b505f34a4e2ed206f8b6b5f14e21fb4fd098705e5",
+      "classification": "PREEXISTING_RUNTIME_VERSION_PRESERVED_THIS_RUN"
+    },
+    {
+      "path": "paper_trading/strategy_terminal_api.py",
+      "latest": "3b0aaba038f3d308e1f4c5bdf5ec4549b50be0829d3d9bb9ea96ac729d038337",
+      "reference": "d96c50ac3181d892ff1da24f7cf9798daf1ffe3d2548d0e3cd39e2a349dc5206",
+      "classification": "AUTHORIZED_NOVEMBER_1_SOURCE_VERSION"
+    }
+  ],
+  "protected_original_restored": true,
+  "evaluation_source_sha256": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+  "older_baseline_diagnostics": {
+    "outputs/b4_8/manual_intake_v2/before.json": {
+      "original_expected_source": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "observed_entry_source": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "source_predates_evaluation": true,
+      "old_runtime_expected": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+      "runtime_before_evaluation": "a7f8b9ce60cfb99f7335e5de877f8d989baba5ce8711adf63801451511705655"
+    },
+    "outputs/b4_9/v1/before.json": {
+      "original_expected_source": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "observed_entry_source": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "source_predates_evaluation": true,
+      "old_runtime_expected": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+      "runtime_before_evaluation": "a7f8b9ce60cfb99f7335e5de877f8d989baba5ce8711adf63801451511705655"
+    },
+    "outputs/b4_9_1/v1/before.json": {
+      "original_expected_source": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "observed_entry_source": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "source_predates_evaluation": true,
+      "old_runtime_expected": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+      "runtime_before_evaluation": "a7f8b9ce60cfb99f7335e5de877f8d989baba5ce8711adf63801451511705655"
+    },
+    "outputs/rama_x_ax1/v1/before.json": {
+      "original_expected_source": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "observed_entry_source": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "source_predates_evaluation": true,
+      "old_runtime_expected": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae",
+      "runtime_before_evaluation": "a7f8b9ce60cfb99f7335e5de877f8d989baba5ce8711adf63801451511705655"
+    }
+  }
+}

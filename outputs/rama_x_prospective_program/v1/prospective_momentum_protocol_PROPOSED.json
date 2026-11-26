@@ -1,0 +1,264 @@
+{
+  "schema": "RAMA_X_FORWARD_MOMENTUM_PREREGISTRATION_PROPOSAL_V1",
+  "status": "INACTIVE_UNREGISTERED_UNAPPROVED",
+  "created_at_utc": "2026-10-30T05:49:29.110735+00:00",
+  "capture_start_authorized_at": null,
+  "capture_start_D0": null,
+  "hypothesis": "On a dated liquid NSE universe, adding one fixed skipped-month12-2 total-return momentum feature to a matched15-feature Ridge improves20-session future total-return rank IC by at least0.005.",
+  "hypothesis_count": 1,
+  "prior_data_exposed": true,
+  "predecessor_config": {
+    "file": "outputs/rama_x_next_program/v1/proposed_protocol_config.json",
+    "sha256": "ad53b56672682be94687755975fbbea6d4157b4437d7ba964c30d817fa4ff131"
+  },
+  "scientific_history": {
+    "volume_V1": "Retired; negative/null comparison retained",
+    "historical_dynamic100": "0/14 dates; single2022 bridgeFAIL; no qualification substituted",
+    "archived_frozen_Ridge": "Unchanged and not the newly fitted matched M0"
+  },
+  "universe": {
+    "exchange": "NSE_CM",
+    "instrument": "ORDINARY_FULLY_PAID_EQUITY",
+    "series": "EQ",
+    "exclude": [
+      "ETFs",
+      "REITs",
+      "InvITs",
+      "SME",
+      "partly_paid",
+      "preference",
+      "warrants",
+      "debt"
+    ],
+    "historical_membership": "Complete dated captured pool from D0 onward; retain later disappearances; never substitute present survivors",
+    "rebalance": "First actual NSE session of each calendar month; rank candidate pool using information through d-2",
+    "count": 100,
+    "liquidity": "Median raw INR traded value on60 exact canonical sessions ending d-2; positive actual shares; no gap/zero filling",
+    "minimum_median_turnover_inr": 20000000,
+    "minimum_listing_sessions": 252,
+    "tie_break": "Stable security_id ascending",
+    "daily_status": "Known effective suspension/delisting/series changes remove admission prospectively; no midmonth replacement or outcome-driven substitution",
+    "master_completeness_gate": true,
+    "minimum_selected_names": 100,
+    "listing_age_and_unit_scopes_required": true
+  },
+  "decisions": {
+    "score_frequency": "Every actual canonical session after runway; monthly universe refresh on first actual session",
+    "cutoff": "09:00 Asia/Kolkata",
+    "information_end": "d-2",
+    "master": "Complete ordinary fully paid EQ scope with status/identity as known strictly before cutoff",
+    "daily_exits": "Known effective suspension/removal applies daily; no midmonth replacement; never use later survival"
+  },
+  "provenance": {
+    "effective_time_separate": true,
+    "available_time": "max(receiver first-seen time, durable validated manifest commit time)",
+    "no_client_observation_timestamp": true,
+    "raw_bytes_and_sha256": true,
+    "append_only_versions": true,
+    "exact_source_scope_review_required": true,
+    "no_embedded_date_as_availability": true,
+    "no_historical_vintage_backfill": true,
+    "access_permission": "Unresolved; needs documented permitted route/use, retention and automation scope before any real source capture"
+  },
+  "identity": {
+    "stable_security_id": "Evidence-backed issuer/security lineage; not symbol or ISIN alone",
+    "dated_fields": [
+      "symbol",
+      "ISIN",
+      "series",
+      "instrument_type",
+      "status",
+      "listing_date",
+      "valid_from",
+      "valid_to",
+      "availability",
+      "source_version"
+    ],
+    "actions": "Retain initial and amended ratio/cash/effective/announcement versions; never concatenate incompatible share units",
+    "missing": "Unknown identity/action/no-action scope denies; absence of a notice is not complete action scope"
+  },
+  "primary_pair": {
+    "baseline": "M0: newly fit15 price-derived feature Ridge; independent of frozen B1 and earlier raw-return B2",
+    "challenger": "M1: same pipeline/sample/labels plus exactly one momentum252_skip21 feature",
+    "baseline_feature_names": [
+      "ret1",
+      "ret5",
+      "momentum20",
+      "logsum60",
+      "vol20",
+      "vol60",
+      "downside20",
+      "beta60",
+      "relative20",
+      "momentum_rank",
+      "volatility_rank",
+      "market20",
+      "market_vol20",
+      "breadth",
+      "dispersion"
+    ],
+    "baseline_basis": "Use the same15 algebraic definitions on historically qualified total-return increments; this differs from the completed raw-price-return study",
+    "new_feature": "At information session s=d-2: exp(sum(log(1+r_TR[k])) for k=s-251..s-21)-1; exactly231 consecutive qualified return intervals; skip latest21",
+    "estimator": "Training-only median+missing indicators+standardization+Ridge(alpha100,unpenalized intercept)",
+    "feature_missing": "New momentum cannot be imputed; no entire-missing baseline feature; any outcome/survival information cannot choose predictor eligibility",
+    "annual_refit": true,
+    "alpha": 100,
+    "search_budget": 0,
+    "minimum_training_dates": 250
+  },
+  "runway": {
+    "required_captured_price_levels": 253,
+    "required_compatible_return_intervals": 252,
+    "momentum_intervals": 231,
+    "skip_latest_intervals": 21,
+    "minimum_listing_sessions": 252,
+    "bootstrap_training": "At least250 distinct daily feature decision dates with fully matured20-session labels known before fold training cutoff",
+    "legacy_history": "Exposed history may inform frozen definitions/synthetic tests, but supplies neither forward-observation status nor primary training/test rows"
+  },
+  "chronological_evaluation": {
+    "anchor": "Y is the earliest calendar year such that all runway and >=250 matured training-date gates pass strictly before January1(Y-2)",
+    "validation_year": "Y-2",
+    "calibration_year": "Y-1",
+    "evaluation_years": [
+      "Y",
+      "Y+1",
+      "Y+2"
+    ],
+    "annual_folds": [
+      {
+        "evaluation_year": "Y+0",
+        "training_and_label_versions_before": "January1(Y+0-2)",
+        "validation": "Y+0-2",
+        "calibration": "Y+0-1"
+      },
+      {
+        "evaluation_year": "Y+1",
+        "training_and_label_versions_before": "January1(Y+1-2)",
+        "validation": "Y+1-2",
+        "calibration": "Y+1-1"
+      },
+      {
+        "evaluation_year": "Y+2",
+        "training_and_label_versions_before": "January1(Y+2-2)",
+        "validation": "Y+2-2",
+        "calibration": "Y+2-1"
+      }
+    ],
+    "tuning": "None; fixed alpha100 and definitions. Validation/calibration are diagnostics only. No live performance view or parameter selection during capture/evaluation",
+    "model_snapshot": "Same cohort/labels/fit-time versions and training-only preprocessing for both arms; bind model hashes before score cutoff",
+    "embargo": "Every training label endpoint and its usable version precedes fit cutoff; disallow overlapping future label intervals across split boundaries"
+  },
+  "outcomes": {
+    "horizon_sessions": 20,
+    "entry": "Official OPEN on decision session d, after09:00 score cutoff",
+    "exit": "Official CLOSE on d+19",
+    "type": "Gross holding-period total shareholder return; not executable fill PnL",
+    "adjustments": "Holdings/cash ledger: splits/bonuses affect shares on effective dates; cash dividends after entry accrue gross cash; exclude entitlement already ex before entry; no assumed future factor or missing cashflow",
+    "complex_events": "Explicit rights, merger, suspension/delisting payoff/conversion records required. Unknown stays unknown and counts against coverage; never remove firms because they later disappear or substitute zero/last-price liquidation",
+    "labels": "Cross-sectional percentile rank among same fixed past-selected cohort; paired scoring on identical computable outcomes; report missingness by exit/event state"
+  },
+  "sample_gates": {
+    "complete_master_coverage_fraction": 1.0,
+    "source_hash_matches_fraction": 1.0,
+    "min_daily_matched_names": 80,
+    "minimum_evaluation_dates": 500,
+    "minimum_dates_each_year": 126,
+    "minimum_prescheduled_nonoverlap_dates": 26,
+    "minimum_outcome_coverage_fraction": 0.95,
+    "maximum_complete_date_missing_fraction": 0.05,
+    "minimum_training_dates_each_fold": 250,
+    "require_inactive_delisted_outcome_evidence": true,
+    "change_thresholds_after_metrics": false
+  },
+  "gate_timing": {
+    "before_capture": "Permission and separately approved capture scope/configuration",
+    "before_each_fit": "Qualified past training history,>=250 matured training dates,source/identity/action scopes and fit-time version availability",
+    "before_each_prediction": "Qualified current cohort,monthly100 selection,clock/data/model/version binding and recording authority",
+    "final_analysis_requires_future_evaluation_coverage": true,
+    "future_test_outcomes_required_before_first_fit": false,
+    "final_analysis": "After all three fixed evaluation years and maturity grace, enforce500/126/26 dates,80 matched names,95% coverage and<=5% unscorable dates; no result-based extension"
+  },
+  "maturity": {
+    "endpoint": "Official CLOSE on d+19; wait for actual captured qualified endpoint/cash/share entitlement evidence",
+    "proposed_grace_sessions": 5,
+    "grace_status": "New explicit operational choice in this prospective proposal, not a claim about the frozen historical protocol",
+    "censor": "After fifth actual session following endpoint and its close, unresolved inputs/terminal entitlements become immutable primary CENSORED_UNKNOWN; count against95% coverage",
+    "revisions": "Append later corrections and sensitivity projections; never rewrite original prediction, frozen primary maturity or censor record",
+    "no_fallback": [
+      "zero_payoff",
+      "forced_last_price",
+      "future_survivor_removal"
+    ]
+  },
+  "inference": {
+    "primary": "Mean paired datewise Spearman IC(M1)-IC(M0)",
+    "bootstrap": {
+      "repetitions": 2000,
+      "block_scheduled_sessions": 63,
+      "seed": 49,
+      "calendar_nan_gaps_retained": true,
+      "two_sided": true
+    },
+    "nonoverlap": "Prescheduled every20 actual evaluation sessions, offset0 from first session of Y; retain NaN gaps",
+    "positive": "All mandatory gates, mean_delta>=0.005,CI95_lower>0,two_sided_p<.05,>=2/3 positive annual deltas; no single-fold-only promotion",
+    "negative": "UpperCI<=0 OR point_mean<=0: null/negative exploratory result, not proof of zero effect",
+    "inconclusive": "Executed but other positive criteria fail; CI upper<0.005 can additionally rule out the declared practical minimum",
+    "blocked": "Any mandatory evidence/coverage gate fails; no fit. Record exact missing security/session/scope.",
+    "multiple_testing": "One new primary comparison; previous volume study/prior selections disclosed. No parameter, feature, universe-size or window tournament."
+  },
+  "costs_and_exposures": {
+    "primary_portfolio_diagnostic": "Long-only top20 equal weights versus same dated100-name equal-weight benchmark;20-session prescheduled rebalance; paired weights selected without future outcomes",
+    "reference_capital_inr": 1000000,
+    "participation_cap_fraction_past_ADV20": 0.01,
+    "fee_rule": "Dated official buy/sell statutory and exchange fee schedules required; no current tariff backdating",
+    "spread_impact": "Dated spread/fill or independently supported conservative costs required for net claims. Without them label10/25/50bps one-way scenarios as illustrative only",
+    "diagnostic_cost_bps": [
+      10,
+      25,
+      50
+    ],
+    "impact_sensitivity": "If supporting data exist: fee+halfspread+gamma*sigma20*sqrt(order_notional/ADV20), gamma fixed0.1/0.3/0.5, no fitted calibration on test",
+    "short_portfolios": "No net short-spread claim without dated borrow availability/cost evidence",
+    "risk_checks": "Past beta120 to historically qualified NIFTY50; size/liquidity exposures; sector exposure only with dated classifications. These diagnose, never choose an alternative primary arm.",
+    "risk_neutralization": "No adaptive post-result neutralization. Sector-neutral model would require separate proposal and dated sector data."
+  },
+  "data_classes": [
+    {
+      "id": "RETROSPECTIVE_EXPOSED",
+      "use": "Conceptual feature design and tests; never primary prospective evidence"
+    },
+    {
+      "id": "FORWARD_SOURCE_OBSERVATION",
+      "use": "New actual receiver-captured facts; data permission/capture approval required; not a prediction"
+    },
+    {
+      "id": "PROSPECTIVE_RESEARCH_PREDICTION_AND_MATURED_OUTCOME",
+      "use": "Separately preregistered hash-bound model score before open and linked later outcome; recording approval required; no RAMA-Rank ledger connection"
+    }
+  ],
+  "stop_rules": [
+    "Missing permission or complete source/identity/action/exit scope: do not collect/fit/score as qualified",
+    "Fewer than100 selected names or other frozen coverage/sample gates: record exact blocker; do not relax thresholds",
+    "No performance-based source exclusion, model/feature/window/alpha search or stop-date choice",
+    "Primary evaluation is three fixed eligible calendar years; do not silently extend after results to achieve significance",
+    "Null/negative momentum result retires this candidate; no automatic feature or architecture campaign",
+    "Any amendment needs a new preregistration/version before applicable data/performance access, with full selection-history disclosure"
+  ],
+  "authority": {
+    "protocol_registered": false,
+    "scientific_approved": false,
+    "data_access_approved": false,
+    "forward_capture_authorized": false,
+    "research_prediction_recording_authorized": false,
+    "scheduling_authorized": false,
+    "Rank_activation_authorized": false
+  },
+  "execution_this_mission": {
+    "network_market_requests": 0,
+    "forward_observations": 0,
+    "model_fits": 0,
+    "predictions": 0,
+    "outcomes": 0,
+    "scheduled_jobs": 0
+  }
+}

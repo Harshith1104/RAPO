@@ -1,0 +1,123 @@
+{
+  "schema_version": "manual-NSE-evidence-v1",
+  "records": [
+    {
+      "symbol": "HDFCBANK",
+      "date": "2026-10-19",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [],
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+      "source_sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "source_url": null,
+      "download_date": null,
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "quote": {
+        "symbol": "HDFCBANK",
+        "series": "EQ",
+        "isin": "INE040A01034",
+        "open": 733.4,
+        "high": 733.4,
+        "low": 707.15,
+        "close": 712.0,
+        "volume": 33524133.0
+      },
+      "reason": "structural validation only; source provenance or authoritative spec verification incomplete",
+      "historical_simulation_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2026-10-19",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [],
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+      "source_sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "source_url": null,
+      "download_date": null,
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "quote": {
+        "symbol": "ICICIBANK",
+        "series": "EQ",
+        "isin": "INE090A01021",
+        "open": 1405.0,
+        "high": 1411.8,
+        "low": 1377.9,
+        "close": 1381.0,
+        "volume": 25149396.0
+      },
+      "reason": "structural validation only; source provenance or authoritative spec verification incomplete",
+      "historical_simulation_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2026-10-19",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [],
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+      "source_sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "source_url": null,
+      "download_date": null,
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "quote": {
+        "symbol": "INFY",
+        "series": "EQ",
+        "isin": "INE009A01021",
+        "open": 1156.95,
+        "high": 1156.95,
+        "low": 1125.1,
+        "close": 1130.7,
+        "volume": 13258477.0
+      },
+      "reason": "structural validation only; source provenance or authoritative spec verification incomplete",
+      "historical_simulation_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2026-10-19",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [],
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+      "source_sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "source_url": null,
+      "download_date": null,
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "quote": {
+        "symbol": "RELIANCE",
+        "series": "EQ",
+        "isin": "INE002A01018",
+        "open": 1212.0,
+        "high": 1228.2,
+        "low": 1201.0,
+        "close": 1202.0,
+        "volume": 15572554.0
+      },
+      "reason": "structural validation only; source provenance or authoritative spec verification incomplete",
+      "historical_simulation_gate": "UNCHANGED_BLOCKED"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2026-10-19",
+      "status": "PARTIALLY_VERIFIED",
+      "capabilities": [],
+      "source_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+      "source_sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+      "source_url": null,
+      "download_date": null,
+      "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1",
+      "quote": {
+        "symbol": "TCS",
+        "series": "EQ",
+        "isin": "INE467B01029",
+        "open": 2458.0,
+        "high": 2497.0,
+        "low": 2432.1,
+        "close": 2460.9,
+        "volume": 8676373.0
+      },
+      "reason": "structural validation only; source provenance or authoritative spec verification incomplete",
+      "historical_simulation_gate": "UNCHANGED_BLOCKED"
+    }
+  ],
+  "no_inferred_adjustments": true,
+  "historical_execution_gate": "UNCHANGED_BLOCKED",
+  "source_authenticity": "manual attestation and content validation are not cryptographic authentication"
+}

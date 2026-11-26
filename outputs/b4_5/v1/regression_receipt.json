@@ -1,0 +1,40 @@
+{
+  "python": {
+    "passed": 732,
+    "failed": 1,
+    "known_failure": "pre-B0 .gitignore baseline mismatch",
+    "new_b45_passed": 47
+  },
+  "frontend": {
+    "passed": 78,
+    "failed": 0,
+    "build": "PASSED"
+  },
+  "cpp": {
+    "passed": 5,
+    "failed": 0
+  },
+  "browser": {
+    "checks": [
+      "Firefox read-only prospective status, OFF/zero labels, exclusions, refresh, pagination, 375/768/1440px, dark/light, no research orders",
+      "Firefox synthetic BUY5/SELL2/mobile SELL1; exact paise/fees, balanced journal, authorized-account isolation",
+      "Backend restart preserves trading test account and exact read-only research status",
+      "Browser quote expiry/disconnection blocks order review"
+    ],
+    "headless_firefox": true,
+    "source": "Real research receipts; isolated DEMO_SYNTHETIC trades only",
+    "broker_orders": false,
+    "initial_cash_paise": 100000000,
+    "cash_after_desktop": 98747135,
+    "intentional_disconnect": true,
+    "console_error_events": 5,
+    "cors_untrusted_blocked": true
+  },
+  "fixture": "dry-run-v1/acceptance.json",
+  "real_provider_gets": 7,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "source_private_files": 5,
+  "mode": "OFF",
+  "services_stopped": true
+}

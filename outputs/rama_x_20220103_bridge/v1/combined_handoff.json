@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-10-30T05:34:35.091651+00:00",
+  "rank": "DELIBERATELY_BLOCKED_BY_AUTHORIZATION",
+  "rank_collection": "NO_GO",
+  "universe_bridge": "FAIL",
+  "reconstructed_distinct_source_securities": 1783,
+  "reported_EQ_rows": 1572,
+  "fully_qualified_securities": 0,
+  "selected100_verified": false,
+  "tests_passed": 40,
+  "model_fits": 0,
+  "recorder": "OFF",
+  "rank_report": "outputs/rama_rank_guard_unblock/v1/GENUINE_WRITE_DECISION.md",
+  "bridge_report": "outputs/rama_x_20220103_bridge/v1/SINGLE_DATE_DECISION.md",
+  "next_rank_milestone": "Human registered-entrypoint/registration/design scope decision; fresh independent acceptance only if future processing code changes",
+  "next_data_milestone": "Review/preregister inactive prospective version-capture data design before any collector",
+  "no_unsolicited_cycles": true
+}

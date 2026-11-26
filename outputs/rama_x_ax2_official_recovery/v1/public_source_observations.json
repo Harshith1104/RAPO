@@ -1,0 +1,119 @@
+{
+  "capture_kind": "STRUCTURED_PARAPHRASES_NOT_ORIGINAL_DOCUMENT_BYTES",
+  "accessed_on": "2026-10-28",
+  "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+  "sources": [
+    {
+      "source_url": "https://www.msei.in/SX-Content/Circulars/2017/January/Circular-4824.pdf",
+      "document_date": "2017-01-02",
+      "symbol": "JSWSTEEL",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "method": "web.run HTTPS primary exchange document text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null,
+      "evidence_scope": "Other-exchange primary identity notice; not complete NSE action scope",
+      "observation": "Split ex date 2017-01-04; record date 2017-01-05; 10 new shares per old share. Old/new codes and support limitations are in dated_split_identity_evidence.csv.",
+      "historical_version_availability_qualified": false
+    },
+    {
+      "source_url": "https://nsearchives.nseindia.com/content/circulars/CMPT39438.pdf",
+      "document_date": "2018-11-20",
+      "symbol": "BRITANNIA",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "method": "web.run HTTPS primary exchange document text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null,
+      "evidence_scope": "NSE clearing confirms split, ex/record dates and old ISIN; new code corroborated by supplied raw rows, not named in this notice",
+      "observation": "Split ex date 2018-11-29; record date 2018-11-30; 2 new shares per old share. Old/new codes and support limitations are in dated_split_identity_evidence.csv.",
+      "historical_version_availability_qualified": false
+    },
+    {
+      "source_url": "https://nsearchives.nseindia.com/content/circulars/CMPT42091.pdf",
+      "document_date": "2019-09-09",
+      "symbol": "HDFCBANK",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "method": "web.run HTTPS primary exchange document text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null,
+      "evidence_scope": "NSE clearing split/old code; both codes confirmed by MSE 8106 primary notice",
+      "observation": "Split ex date 2019-09-19; record date 2019-09-20; 2 new shares per old share. Old/new codes and support limitations are in dated_split_identity_evidence.csv.",
+      "historical_version_availability_qualified": false
+    },
+    {
+      "source_url": "https://archives.nseindia.com/content/circulars/CMPT45406.pdf",
+      "document_date": "2020-08-20",
+      "symbol": "EICHERMOT",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "method": "web.run HTTPS primary exchange document text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null,
+      "evidence_scope": "NSE clearing confirms split, ex/record dates and old ISIN; new code corroborated by supplied raw rows. NSE CML45409 unavailable via web tool",
+      "observation": "Split ex date 2020-08-24; record date 2020-08-25; 10 new shares per old share. Old/new codes and support limitations are in dated_split_identity_evidence.csv.",
+      "historical_version_availability_qualified": false
+    },
+    {
+      "source_url": "https://archives.nseindia.com/content/circulars/CML53019.pdf",
+      "document_date": "2022-07-20",
+      "symbol": "TATASTEEL",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "method": "web.run HTTPS primary exchange document text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null,
+      "evidence_scope": "NSE listing confirms new code, ex/record dates and split; old code corroborated by raw rows",
+      "observation": "Split ex date 2022-07-28; record date 2022-07-29; 10 new shares per old share. Old/new codes and support limitations are in dated_split_identity_evidence.csv.",
+      "historical_version_availability_qualified": false
+    },
+    {
+      "source_url": "https://www.msei.in/SX-Content/Circulars/2019/September/Circular-8106.pdf",
+      "document_date": "2019-09-11",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "observation": "Primary MSE notice links HDFCBANK old INE040A01026 and new INE040A01034; split ex 2019-09-19 and record 2019-09-20.",
+      "historical_version_availability_qualified": false,
+      "method": "web.run HTTPS primary exchange text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null
+    },
+    {
+      "source_url": "https://archives.nseindia.com/content/press/Data_details_CM.pdf",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "observation": "Official historical-data schema: closing price is the official close; traded quantity is number of shares, value is rupees; masters identify symbol, series and ISIN. Older layout examples do not certify every recovered version or entire annual transformation.",
+      "historical_version_availability_qualified": false,
+      "method": "web.run HTTPS primary exchange text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null
+    },
+    {
+      "source_url": "https://www.nseindia.com/static/market-data/eod-historical-data-subscription",
+      "accessed_on": "2026-10-28",
+      "recorded_at": "2026-10-28T10:22:27.324970+00:00",
+      "observation": "Official EOD/historical-data route lists marketdata@nse.co.in for requirements. Prepared request only; no contact or purchase.",
+      "historical_version_availability_qualified": false,
+      "method": "web.run HTTPS primary exchange text inspection",
+      "original_bytes_saved": false,
+      "original_file_sha256": null
+    }
+  ],
+  "inaccessible_sources": [
+    "https://nsearchives.nseindia.com/content/circulars/CML45409.pdf",
+    "https://archives.nseindia.com/content/circulars/CML45409.pdf",
+    "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/NOV/cm12NOV2023bhav.csv.zip"
+  ],
+  "transport_probe": {
+    "method": "Python urllib HTTPS urlopen, timeout15, one archive URL; no auth/cookies/retries/bypass",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/NOV/cm12NOV2023bhav.csv.zip",
+    "result": "URLError: [Errno -3] Temporary failure in name resolution",
+    "attempted_on": "2026-10-28",
+    "exact_attempt_timestamp_not_retained": true
+  },
+  "raw_archive_origin": "User assertion plus technical integrity checks; independent origin/hash comparison and actual download receipts unavailable. Expected archive URLs are not verified successful URLs.",
+  "original_retrieval_timestamp": null,
+  "local_verified_at": "2026-10-28T10:11:31.504634+00:00",
+  "historical_publication_timestamp": null
+}

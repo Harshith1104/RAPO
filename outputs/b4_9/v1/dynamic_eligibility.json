@@ -1,0 +1,15 @@
+{
+  "rule": "ALL_ORIGINAL40_MEMBERS_PASSING_ALL_CURRENT_GATES",
+  "minimum_stocks": 15,
+  "minimum_history": 126,
+  "return_slots": 189,
+  "identity": "Supported instrument and full consumed interval",
+  "actions": "Source-supported complete scoped query plus conflict/structural review",
+  "basis": "UNADJUSTED_CONSISTENT_PRICE_RETURN",
+  "finite_features": true,
+  "completed_pair": "Two identical post-close+30min observations,separated>=2seconds",
+  "source": "Actual source/validation availability strictly before decision; hashes bound; no source rights inferred from links",
+  "less_than_minimum": "ABSTAIN_NO_CANDIDATE",
+  "fixed_count": null,
+  "missing_fill": false
+}

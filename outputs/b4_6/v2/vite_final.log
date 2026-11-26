@@ -1,0 +1,27 @@
+npm notice run btp-paper-terminal@0.1.0 dev
+npm notice run vite --host 127.0.0.1 --port 5173 --strictPort --port 5174
+
+  VITE v8.3.5  ready in 230 ms
+
+  ➜  Local:   http://127.0.0.1:5174/
+11:11:45 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+11:11:47 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+11:11:53 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+11:11:55 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+11:11:59 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+11:12:07 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+11:12:22 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)

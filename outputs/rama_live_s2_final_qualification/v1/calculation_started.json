@@ -1,0 +1,12 @@
+{
+  "actual_start": "2026-10-31T08:02:19.013760+00:00",
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "rank_source_sha256": "53eb937e12dcd917d2a8576394d6ae6c495c12b61d629daf0bfbbd9932f7ba0a",
+  "admission_sha256": "70629825e674dd835f3ca67dc987d43fb84bf9f4f37cffd322f9390d0fa17aa4",
+  "returns_file_sha256": "17f7172c0114992ed172c93ac68de6aa7e9be1210c03fb8fc891a285fd335d78",
+  "calibration_review_sha256": "65707b3ec169710728caeae69ab7ac367afe4a731813c1038657c59b5d318c3b",
+  "maximum_current_estimator_calls": 1,
+  "maximum_current_optimizer_calls": 1,
+  "order_capability": false
+}

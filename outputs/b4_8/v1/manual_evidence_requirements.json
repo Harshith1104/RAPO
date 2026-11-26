@@ -1,0 +1,1029 @@
+{
+  "schema_version": "B48_SCOPED_REQUIREMENTS_V1",
+  "generated_at": "2026-10-24T08:22:05.530124+00:00",
+  "feature_window": [
+    "2026-01-16",
+    "2026-10-23"
+  ],
+  "current_best_evidence_group_in_preregistered_order": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ],
+  "maximum_fully_qualified_cohort": 0,
+  "missing_archives": [
+    {
+      "session": "2026-01-16",
+      "filename": "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+      "official_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+      "status": "DIRECT_GET_TIMED_OUT_NOT_ACQUIRED"
+    },
+    {
+      "session": "2026-10-23",
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+      "official_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+      "status": "DIRECT_GET_TIMED_OUT_NOT_ACQUIRED"
+    }
+  ],
+  "browser_procedure": [
+    "Use https://www.nseindia.com/all-reports#cr_equity_archives in a normal browser. Select Capital Market daily bhavcopy and the exact session date, then download the original ZIP.",
+    "If the exchange does not offer the file, stop; do not bypass controls or use an unauthorised mirror.",
+    "Save the actual source URL or official download record and observed download timestamp separately from filesystem creation/modification timestamps; compute SHA-256 and validate ZIP contents, session, EQ series, ISIN and units.",
+    "Retain the existing 19 October ZIP unchanged; provide its original official download evidence if available. Matching values alone do not repair its inherited source-origin restriction.",
+    "Obtain a current NSE actions export or issuer/NSE notices explicitly covering the required interval for the chosen candidates, plus dated identity evidence. Do not infer a complete list from an empty dynamic page.",
+    "Reconcile fresh evidence offline into a NEW version. Two additional anchors alone do not automatically certify every daily return or resolve adjustment semantics."
+  ],
+  "focused_notices": [
+    "BAJAJ-AUTO buyback ex/record 2026-06-24: retain official supplementary mask; provider omits it.",
+    "BAJAJFINSV 2026-06-30 record INR1.50: independently confirm ex-date; INR0.20 special component already documented.",
+    "TECHM 2026-10-23 INR15 interim: independently corroborate exact ex-date; latest return is masked even if corroborated.",
+    "All other exact provider event dates, amounts and missing fields appear per stock below. A missing dividend amount alone is not a reason to invent cash or reject an independently established exclusion date."
+  ],
+  "stocks": [
+    {
+      "readiness_order": 1,
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 2,
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 3,
+      "symbol": "ADANIPORTS",
+      "isin": "INE742F01042",
+      "instrument_key": "NSE_EQ|INE742F01042",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-06-12",
+          "amount": 7.5,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE742F01042/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 4,
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "instrument_key": "NSE_EQ|INE021A01026",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 5,
+      "symbol": "AXISBANK",
+      "isin": "INE238A01034",
+      "instrument_key": "NSE_EQ|INE238A01034",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-10",
+          "amount": 1.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE238A01034/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 6,
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "instrument_key": "NSE_EQ|INE917I01010",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 7,
+      "symbol": "BAJAJFINSV",
+      "isin": "INE918I01026",
+      "instrument_key": "NSE_EQ|INE918I01026",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-06-30",
+          "amount": 1.5,
+          "reason": "PARTIAL_OFFICIAL_TERMS_EX_DATE_UNRESOLVED",
+          "source": "https://api.upstox.com/v2/fundamentals/INE918I01026/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 8,
+      "symbol": "BHARTIARTL",
+      "isin": "INE397D01024",
+      "instrument_key": "NSE_EQ|INE397D01024",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-24",
+          "amount": 24.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE397D01024/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 9,
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "instrument_key": "NSE_EQ|INE216A01030",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 10,
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "instrument_key": "NSE_EQ|INE059A01026",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 11,
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "instrument_key": "NSE_EQ|INE361B01024",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 12,
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "instrument_key": "NSE_EQ|INE066A01021",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 13,
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "instrument_key": "NSE_EQ|INE047A01021",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 14,
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "instrument_key": "NSE_EQ|INE038A01020",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 15,
+      "symbol": "HINDUNILVR",
+      "isin": "INE030A01027",
+      "instrument_key": "NSE_EQ|INE030A01027",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-06-23",
+          "amount": 22.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE030A01027/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 16,
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 17,
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "instrument_key": "NSE_EQ|INE095A01012",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 18,
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "instrument_key": "NSE_EQ|INE019A01038",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 19,
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "instrument_key": "NSE_EQ|INE018A01030",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 20,
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "instrument_key": "NSE_EQ|INE585B01010",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 21,
+      "symbol": "RELIANCE",
+      "isin": "INE002A01018",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-06-05",
+          "amount": 6.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE002A01018/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 22,
+      "symbol": "SBIN",
+      "isin": "INE062A01020",
+      "instrument_key": "NSE_EQ|INE062A01020",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-05-15",
+          "amount": 17.35,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE062A01020/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 23,
+      "symbol": "TATASTEEL",
+      "isin": "INE081A01020",
+      "instrument_key": "NSE_EQ|INE081A01020",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 24,
+      "symbol": "TECHM",
+      "isin": "INE669C01036",
+      "instrument_key": "NSE_EQ|INE669C01036",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": false,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-10-23",
+          "amount": 15.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE669C01036/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 25,
+      "symbol": "TITAN",
+      "isin": "INE280A01028",
+      "instrument_key": "NSE_EQ|INE280A01028",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-09",
+          "amount": 15.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE280A01028/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 26,
+      "symbol": "ULTRACEMCO",
+      "isin": "INE481G01011",
+      "instrument_key": "NSE_EQ|INE481G01011",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-30",
+          "amount": 240.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE481G01011/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 27,
+      "symbol": "APOLLOHOSP",
+      "isin": "INE437A01024",
+      "instrument_key": "NSE_EQ|INE437A01024",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-08-14",
+          "amount": 10.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE437A01024/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-02-16",
+          "amount": 10.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE437A01024/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 28,
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "instrument_key": "NSE_EQ|INE154A01025",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-05-27",
+          "amount": 8.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE154A01025/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-02-04",
+          "amount": 6.5,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE154A01025/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 29,
+      "symbol": "NTPC",
+      "isin": "INE733E01010",
+      "instrument_key": "NSE_EQ|INE733E01010",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-09-02",
+          "amount": 3.5,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE733E01010/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-02-06",
+          "amount": 2.75,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE733E01010/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 30,
+      "symbol": "ONGC",
+      "isin": "INE213A01029",
+      "instrument_key": "NSE_EQ|INE213A01029",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-09-04",
+          "amount": 1.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE213A01029/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-02-18",
+          "amount": 6.25,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE213A01029/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 31,
+      "symbol": "POWERGRID",
+      "isin": "INE752E01010",
+      "instrument_key": "NSE_EQ|INE752E01010",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-08-13",
+          "amount": 1.25,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE752E01010/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-02-09",
+          "amount": 3.25,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE752E01010/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 32,
+      "symbol": "SUNPHARMA",
+      "isin": "INE044A01036",
+      "instrument_key": "NSE_EQ|INE044A01036",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-07",
+          "amount": 5.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE044A01036/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-02-05",
+          "amount": 11.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE044A01036/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 33,
+      "symbol": "WIPRO",
+      "isin": "INE075A01022",
+      "instrument_key": "NSE_EQ|INE075A01022",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-27",
+          "amount": 2.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE075A01022/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-01-27",
+          "amount": 6.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE075A01022/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 34,
+      "symbol": "COALINDIA",
+      "isin": "INE522F01014",
+      "instrument_key": "NSE_EQ|INE522F01014",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": true,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-09-04",
+          "amount": 5.25,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE522F01014/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-31",
+          "amount": 5.5,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE522F01014/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-02-18",
+          "amount": 5.5,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE522F01014/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 35,
+      "symbol": "HCLTECH",
+      "isin": "INE860A01027",
+      "instrument_key": "NSE_EQ|INE860A01027",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": false,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-10-16",
+          "amount": 12.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE860A01027/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-07-17",
+          "amount": 12.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE860A01027/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-04-24",
+          "amount": 24.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE860A01027/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-01-16",
+          "amount": 12.0,
+          "reason": "PROVIDER_ONLY",
+          "source": "https://api.upstox.com/v2/fundamentals/INE860A01027/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    },
+    {
+      "readiness_order": 36,
+      "symbol": "TCS",
+      "isin": "INE467B01029",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "feature_window": [
+        "2026-01-16",
+        "2026-10-23"
+      ],
+      "exact_current_features_finite": false,
+      "known_events_not_yet_independently_reconciled": [
+        {
+          "type": "Dividend",
+          "ex_date": "2026-01-16",
+          "amount": 11.0,
+          "reason": "PARTIAL_OFFICIAL_TERMS_EX_DATE_UNRESOLVED",
+          "source": "https://api.upstox.com/v2/fundamentals/INE467B01029/corporate-actions"
+        },
+        {
+          "type": "Dividend",
+          "ex_date": "2026-01-16",
+          "amount": 46.0,
+          "reason": "PARTIAL_OFFICIAL_TERMS_EX_DATE_UNRESOLVED",
+          "source": "https://api.upstox.com/v2/fundamentals/INE467B01029/corporate-actions"
+        }
+      ],
+      "required_evidence": [
+        "Dated NSE/issuer identity anchors and scoped symbol/ISIN/structural-action review supporting this exact interval; a current master alone is insufficient.",
+        "Supported raw-versus-adjusted convention for the consumed interval, with independently sourced price anchors and return/structural-event checks. No blanket historical execution certification required.",
+        "Current, explicitly date-scoped NSE/issuer action list for the interval, reconciled against the provider; include non-dividend events and preserve missing/conflicting dates."
+      ],
+      "availability": "Save original bytes and receipt before any proposed preview; never backdate observations.",
+      "no_lifetime_absence_certificate": true,
+      "no_automatic_qualification_from_filenames_or_sample_count": true
+    }
+  ],
+  "evidence_standard": "Composite, window-scoped evidence may support an analyst-reviewed interval conclusion; no formal exchange absence certificate, daily identity certificate, or lifetime price certification is demanded. Existing isolated point observations are not such a conclusion."
+}

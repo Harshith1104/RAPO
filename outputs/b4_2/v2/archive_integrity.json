@@ -1,0 +1,27 @@
+{
+  "original": {
+    "total": 1260,
+    "unchanged": 1259,
+    "changed": [
+      ".gitignore"
+    ]
+  },
+  "b4": {
+    "total": 63,
+    "unchanged": 63,
+    "changed": []
+  },
+  "b31": {
+    "total": 238,
+    "unchanged": 234,
+    "changed": [
+      "paper_trading/frontend/dist/assets/TradingChart-CR3yWaQg.js",
+      "paper_trading/frontend/dist/assets/index-8P6u84za.js",
+      "paper_trading/frontend/dist/index.html",
+      "paper_trading/frontend/src/QuantTerminal.tsx"
+    ]
+  },
+  "frozen_model_code_changes": [],
+  "env_metadata_unchanged": true,
+  "unexpected_b31_changes": []
+}

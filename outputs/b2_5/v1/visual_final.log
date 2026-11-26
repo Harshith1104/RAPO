@@ -1,0 +1,43 @@
+{
+  "screenshots": 24,
+  "widths": [
+    {
+      "viewport": 360,
+      "document": 348,
+      "body": 348
+    },
+    {
+      "viewport": 390,
+      "document": 378,
+      "body": 378
+    },
+    {
+      "viewport": 768,
+      "document": 756,
+      "body": 756
+    },
+    {
+      "viewport": 1024,
+      "document": 1012,
+      "body": 1012
+    },
+    {
+      "viewport": 1280,
+      "document": 1268,
+      "body": 1268
+    },
+    {
+      "viewport": 1440,
+      "document": 1428,
+      "body": 1428
+    },
+    {
+      "viewport": 1920,
+      "document": 1908,
+      "body": 1908
+    }
+  ],
+  "console_errors": [
+    "downloadable font: download failed (font-family: \"Manrope Variable\" style:normal weight:200..800 width:100 src index:0): status=2152398850 source: http://127.0.0.1:5174/node_modules/@fontsource-variable/manrope/files/manrope-latin-ext-wght-normal.woff2"
+  ]
+}

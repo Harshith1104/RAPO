@@ -1,0 +1,26 @@
+{
+  "schema_version": "RAMA_RANK_DATA_V1",
+  "source_run": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2",
+  "source_receipt_sha256": "5b0a1c0d75404472b4210cedab1869a2c36b68e3d9454658eb03126f82757b18",
+  "source_sessions": 1733,
+  "source_assets": 40,
+  "source_returns": 67336,
+  "assets": 36,
+  "returns": 60584,
+  "feature_rows": 43605,
+  "labels": 30682,
+  "cross_source_complete20_chains": 3644,
+  "execution": false,
+  "independently_verified_returns": 0,
+  "basis": "screened exchange-derived close price returns; action interval + following interval excluded; NOT dividend total returns",
+  "publication": "one session delayed completed bars; retrospective vintage unverified",
+  "changes": "four unresolved historical/current ISIN chains excluded; strict contiguous20 labels; source-corrob20 chains added; no invented bars or source upgrades",
+  "known": "HDFCBANK half-scale provider prices and RELIANCE action discontinuities: no price-unit inversion; screened intervals only",
+  "source_repair_receipt_sha256": "f1b21d4dbcc8e91f07ea203dc7d88813c0fa76b0b619d5fa5362d52f46949523",
+  "identity_probe_sha256": "89998f9e5eea43c6ddb5c2639244566f2172ab8b1be7720e9f6e9811af52282f",
+  "calendar_gaps": [
+    "2017-10-19",
+    "2018-11-07"
+  ],
+  "survivorship": "fixed survivor subset; historical listing membership unverified"
+}

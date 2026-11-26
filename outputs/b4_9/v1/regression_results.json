@@ -1,0 +1,28 @@
+{
+  "python": {
+    "passed": 959,
+    "failed": 1,
+    "seconds": 134.28,
+    "new_targeted_passed": 50,
+    "unexpected_failures": 0,
+    "known_failure": "Pre-B0 .gitignore baseline hash mismatch;secret-ignore protection retained"
+  },
+  "frontend": {
+    "passed": 87,
+    "failed": 0,
+    "typescript": "PASSED",
+    "production_build": "PASSED",
+    "changed": false,
+    "warnings": "Existing Framer Motion use client/module directive warnings"
+  },
+  "cpp": {
+    "release_passed": 5,
+    "failed": 0,
+    "changed": false
+  },
+  "browser": {
+    "executed_this_phase": false,
+    "reason": "No UI/API/frontend changes;actual Firefox platform acceptance not required or claimed"
+  },
+  "orchestration_attempt": "Initial parallel regression launch had an invalid build working directory;two empty attempt logs retained. Corrected independent launches completed;no result inferred from empty logs."
+}

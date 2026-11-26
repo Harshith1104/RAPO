@@ -1,0 +1,56 @@
+{
+  "schema_version": "RAMA_EVALUATION_RACE_REPAIR_TRACE_V1",
+  "before": {
+    "snapshot_head": "319ea4122232e81a391a1f9040dc61f29950ef3275ca8c5d33ee45941378e8d5",
+    "committed_head": "5eb871c8dabff02e462a990d48b65c8b685a33eff090de7c02abcc72c9f582a1",
+    "invalidation_committed": true,
+    "returned_mean_delta_ic": 0.9390243902439026,
+    "returned_as_of_head": null,
+    "returned_view": null,
+    "next_read_mean_delta_ic": null
+  },
+  "after": {
+    "snapshot_head": "f94c358698bd3a1a086089f16506981c4670e63bf61a7bcd6901649dc4ceec38",
+    "committed_head": "a46c5a2349af1f5cfeea33dde1521a5c848a814758395b1ff86a2ecc8c9d3ef6",
+    "invalidation_committed": true,
+    "returned_mean_delta_ic": null,
+    "returned_as_of_head": "f94c358698bd3a1a086089f16506981c4670e63bf61a7bcd6901649dc4ceec38",
+    "returned_view": "STALE_OR_INVALID_REQUIRES_RETRY",
+    "next_read_mean_delta_ic": null
+  },
+  "original_test_file": "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py",
+  "original_test_sha256": "5cd77d69cf51278d311bb1c322d90e6b488bf7f9f032db7bf0fc8edf01f2fd6a",
+  "body_unchanged": true,
+  "after_routing": "Same function object and calculation hook; only private fixture class/binding route to candidate8",
+  "before_xml": "before_race.xml",
+  "before_log": "before_race_completed.log",
+  "after_xml": "focused_final.xml",
+  "trace": [
+    "Read chain-verified event prefix/head",
+    "Capture expected and observed dependencies, time/calendar/control bindings",
+    "Second isolated recorder commits correction/invalidation",
+    "Unchanged scientific function calculates using detached old prefix",
+    "Post-calculation evidence and ledger-head checks detect advance",
+    "Return hashed snapshot receipt, suppressed metrics and explicit retry"
+  ],
+  "examples": {
+    "stable": {
+      "receipt": "examples/stable_receipt.json",
+      "prefix": "examples/stable_event_prefix_SYNTHETIC_ONLY.json",
+      "snapshot_id": "7b7286bdc229fd0d8f93215c66838708ecd791e5e02fed319415fdc909722ddb",
+      "as_of_head": "8e1cb674781703ca9cb8fff038ba67ab4018a2e1147b2fa67f7a69d6336b7ed7",
+      "result_sha256": "435c0ef2f40970a6e61058489ab11257d3b017ad473e0340a564ca67395d8ad4",
+      "view": "HISTORICAL_AS_OF_LEDGER_HEAD",
+      "retry_required": false
+    },
+    "concurrent_correction": {
+      "receipt": "examples/concurrent_correction_receipt.json",
+      "prefix": "examples/concurrent_correction_event_prefix_SYNTHETIC_ONLY.json",
+      "snapshot_id": "31604ae624bfc2b45296e552ea03daa625f9149a06b3ec0dec5836eaad4c8243",
+      "as_of_head": "feec7b48b172396ca8c21fa899959486704002edce2d7aced2eda4cf2603a2cf",
+      "result_sha256": "3652b861c1838b667ea67180a3cb7c7ed7089cb58c3dacbc72d61b330de5a0d5",
+      "view": "STALE_OR_INVALID_REQUIRES_RETRY",
+      "retry_required": true
+    }
+  }
+}

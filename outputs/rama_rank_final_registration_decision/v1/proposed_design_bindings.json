@@ -1,0 +1,18 @@
+{
+  "sealed_at_utc": "2026-10-30T07:59:15.927318+00:00",
+  "state": "PROPOSED_INACTIVE_AWAITING_HUMAN_REVIEW",
+  "sha256": {
+    "research/rama_accelerated_revision/v1/common.py": "a25b20b43c0f0412ec405debfe3592044942aee0ecede407f33626b77cbe6d67",
+    "research/rama_accelerated_revision/v1/finish.py": "d4e8b9383a59087798e8815d6f43ba2b87de81c72cb073b75b31b43e46fd98a6",
+    "research/rama_accelerated_revision/v1/planning.py": "4475531980fcf34861a27d104051d3a9297620b12d53252ea76d84594447e9cd",
+    "research/rama_accelerated_revision/v1/prepare.py": "59b10e6469970da46d57ba684cea79398cfd86a0c32e3e61326cfb5d21f10069",
+    "research/rama_accelerated_revision/v1/reports.py": "9aaa3e204cf9a700eae2a79946b6bf941749a56bd9bbfd873098459d6c13de64",
+    "research/rama_accelerated_revision/v1/runtime.py": "2657f36bbccb5d7b36c23213b7635512c25492c21b4e2e54efbfe78b20efe9d3",
+    "research/rama_accelerated_revision/v1/test_revision.py": "19b5f298cb5c553bee1c0548f4b1e18c3b9e2186d9b4716b7fe6d01d6b73a6a4",
+    "outputs/rama_x_accelerated_revision/v1/protocol_config.json": "2d0e4ae975e93ae101c42f27024511187d29ddb1780c4db941df83d60a8cf314"
+  },
+  "protocol_canonical_hash": "48277c73433117e1895498f9a229026ed44b802427e32c6cda696d9d54c08349",
+  "scientific_approved": false,
+  "collection_authorized": false,
+  "review_content_seal_only": true
+}

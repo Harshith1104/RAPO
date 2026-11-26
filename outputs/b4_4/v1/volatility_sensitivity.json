@@ -1,0 +1,28 @@
+{
+  "False": {
+    "n": 415,
+    "mean": 0.053960193997188675,
+    "median": 0.07052139037433156,
+    "sd": 0.21842954311940088,
+    "se_hac": 0.03237313390075712,
+    "p": 0.09555015942727925,
+    "low": -0.007352721344679316,
+    "high": 0.1156426941758546,
+    "approximate_effective_n": 45.525347300759854,
+    "approximate_mde_80pct_bonferroni4": 0.10810447065598221,
+    "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+  },
+  "True": {
+    "n": 129,
+    "mean": 0.03543105626643028,
+    "median": 0.03937708565072303,
+    "sd": 0.24217057516662321,
+    "se_hac": 0.050970671578584766,
+    "p": 0.4869761304846367,
+    "low": -0.06551645663175058,
+    "high": 0.1271992504819983,
+    "approximate_effective_n": 22.573662879366196,
+    "approximate_mde_80pct_bonferroni4": 0.17020772492631478,
+    "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+  }
+}

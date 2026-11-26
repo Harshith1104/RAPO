@@ -1,0 +1,6 @@
+{
+  "schema_version": "ingress-revocation-v1",
+  "reason": "two omitted live sessions found in final calendar audit",
+  "replacement": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2",
+  "evidence_sha256": "08886ce36c59f1b41df1e9d260f8d8e24e6f06977e0dc8090ae109b765cfa944"
+}

@@ -1,0 +1,106 @@
+{
+  "price_comparisons": [
+    {
+      "field": "open",
+      "official": "1522.0",
+      "provider": "761.0",
+      "exact_half": "761.0",
+      "provider_minus_half": "0.0",
+      "twice_provider_minus_official": "0.0"
+    },
+    {
+      "field": "high",
+      "official": "1537.0",
+      "provider": "768.5",
+      "exact_half": "768.5",
+      "provider_minus_half": "0.0",
+      "twice_provider_minus_official": "0.0"
+    },
+    {
+      "field": "low",
+      "official": "1520.35",
+      "provider": "760.2",
+      "exact_half": "760.175",
+      "provider_minus_half": "0.025",
+      "twice_provider_minus_official": "0.05"
+    },
+    {
+      "field": "close",
+      "official": "1532.25",
+      "provider": "766.1",
+      "exact_half": "766.125",
+      "provider_minus_half": "-0.025",
+      "twice_provider_minus_official": "-0.05"
+    }
+  ],
+  "quantity_multiplier": 2.0,
+  "exact_invertible_price_factor": false,
+  "deterministic_transformation_admitted": false,
+  "reason": "Bonus factor does not document provider rounding, cash-equity close semantics or entire-history quantity policy",
+  "status": "BLOCKED",
+  "symbol": "HDFCBANK",
+  "isin": "INE040A01034",
+  "verified_timeline": [
+    {
+      "date": "2025-07-19",
+      "kind": "Bonus decision referenced in issuer disclosure"
+    },
+    {
+      "date": "2025-08-26",
+      "kind": "NSE1:1 bonus ex/effective date, factor2"
+    },
+    {
+      "date": "2025-08-27",
+      "kind": "Issuer record date; distinct from exdate"
+    },
+    {
+      "date": "2025-08-28",
+      "kind": "Issuer allotted7677039761 bonus Re1 shares; paid-up15354079522"
+    }
+  ],
+  "independent_sources": [
+    {
+      "path": "outputs/rama_x_exploratory_b2_v1/v1/evidence/HDFCBANK_2025_BONUS_CURRENT_ISSUER.pdf",
+      "sha256": "62674bb7d8f4b9f09eba645df14c6793f66114743fd8f48f73d1fca348b1fe94"
+    },
+    {
+      "path": "outputs/rama_x_exploratory_b2_v1/v1/hdfcbank_bonus_verification.json",
+      "sha256": "100c1e2de8cca8882d6f44ea915adde24fc0855f805c062b0be790f562f9a45c"
+    },
+    {
+      "path": "outputs/b4_3/v2/action_sources/hdfcbank_2025.pdf",
+      "sha256": "b631523697e47ee5a7482dbd4dc3718717047d25c02747ba259592b720020c25"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+      "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+    },
+    {
+      "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+      "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+    }
+  ],
+  "fresh_web_verification": [
+    {
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP69840.pdf",
+      "document_date": "2025-08-25",
+      "observed_at": "2026-10-31T07:42:20.003737+00:00",
+      "representation": "Official PDF web extraction, not locally captured PDF bytes",
+      "facts": "NSE identifies HDFCBANK bonus1:1; faceRe1; ex/effective26Aug2025; derivatives factor2; derivatives price tick rounding is not a cash-candle rounding contract"
+    },
+    {
+      "url": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+      "observed_at": "2026-10-31T07:42:20.003754+00:00",
+      "representation": "Official documentation web verification",
+      "facts": "OHLCV field semantics do not supply a full historical corporate-action/rounding/volume-unit convention"
+    }
+  ],
+  "old_conflict_retained": {
+    "path": "outputs/rama_live_covariance_extension/v1/source_conflicts.json",
+    "sha256": "fd7361995da6a480101bd1106dd7ec6772ee937d8ad9e99d16c0e966fa675134"
+  },
+  "price_adjustment_hypothesis": "1:1bonus explains approximate half-price/double-volume direction, but exact rounding and all-history semantics not independently certified",
+  "transform_applied": false,
+  "close_semantics": "NSE final CLOSE, not LAST or PREVCLOSE; provider historical close definition is not a documented exact cash-equity rounding inverse",
+  "constant_factor_returns_caveat": "A constant multiplier cancels in same-segment returns only if exact; rounding is not exact and effective-boundary/mask completeness must still qualify"
+}

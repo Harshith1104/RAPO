@@ -1,0 +1,66 @@
+{
+  "schema_version": "AX2_FINAL_SCIENTIFIC_VERDICT_V1",
+  "decision": "BLOCKED_BY_EXACT_DATA_REQUIREMENTS",
+  "qualified_pilot_symbols": [],
+  "qualified_symbol_dates": 0,
+  "pilot": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ],
+  "original_gap_rows_40": 320,
+  "original_gap_rows_pilot": 128,
+  "actual_local_content_recovered_pilot": 12,
+  "remaining_pilot_content_gaps": 116,
+  "full_annual_gap_sessions": 8,
+  "B2_trained": false,
+  "V1_trained": false,
+  "new_market_configurations": 0,
+  "out_of_sample_decisions": 0,
+  "B2_rank_IC": null,
+  "V1_rank_IC": null,
+  "paired_incremental_IC": null,
+  "uncertainty": null,
+  "net_cost_evidence": null,
+  "market_models": [],
+  "prospective_records": 0,
+  "tests": {
+    "passed": 31,
+    "failed": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "source_preservation": {
+    "protected": {
+      "total": 5610,
+      "matched": 5610,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 130,
+      "matched": 130,
+      "mismatches": []
+    },
+    "coordinator_baseline_sha256": "c7d27f58b58b5178f3e872602a0b587c9763a36314c83ea1dff17ee565b19fe3",
+    "no_old_source_changes": true,
+    "no_recorder_calls": true,
+    "no_account_calls": true
+  },
+  "main_blocker": "Historicalavailability/revisionboundforpriceandvolumeanddefinedunit/identity/actionscope;notsectormappingorB49approval",
+  "next_action": "Obtainoneversion-boundhistoricalpilotintervalwithdocumentedavailabilityandunit/actioncontinuity;thenexecutealready-frozenB2vsV1withoutfurthermodelsearch",
+  "no_alpha_claim": true,
+  "no_production_promotion": true
+}

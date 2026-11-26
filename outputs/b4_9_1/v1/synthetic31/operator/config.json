@@ -1,0 +1,20 @@
+{
+  "schema_version": "B491_OPERATOR_CONFIG_V1",
+  "namespace": "SYNTHETIC_QA",
+  "mode": "PASSIVE",
+  "paused": false,
+  "protocol_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31/operator/protocol.json",
+  "protocol_sha256": "f4a2f5e41b957224ebc6c1a47c312d8f966dbdb958673bfa088fe0f68e36b290",
+  "protocol_hash": "b29dd5b07dad31fe39abf2efee3532fd78fbca3d3a3ee476275eb4644e8b2972",
+  "processing_hash": "d727ea3843419e09bf30ef2d01cfbb02cf7e36f19532b295c7344c139966c15c",
+  "ledger": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31/operator/ISOLATED_DRY_RUN.sqlite3",
+  "design_approval": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31/operator/B491_DESIGN_APPROVAL.SYNTHETIC.json",
+    "sha256": "e3d659888c285f74e9cd6c5127917c854bbaecca82d6b26a81b282f990cebcdf"
+  },
+  "passive_approval": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31/operator/B491_PASSIVE_ACTIVATION.SYNTHETIC.json",
+    "sha256": "676def2b981ecc6c9ba8147fb259b44342d4d7ef9398a16d3a8bc1a3909297bc"
+  },
+  "first_signal": "2026-11-02"
+}

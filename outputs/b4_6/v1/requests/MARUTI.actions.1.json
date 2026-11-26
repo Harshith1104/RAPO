@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE585B01010/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:18.151542+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "MARUTI",
+  "instrument_key": "NSE_EQ|INE585B01010",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:17.485125+00:00",
+  "sha256": "2d1f70e9de3c760882ce092d1ce367aa89c6616cd9be8b213d208ddf595cc205",
+  "file": "private/2d1f70e9de3c760882ce092d1ce367aa89c6616cd9be8b213d208ddf595cc205.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

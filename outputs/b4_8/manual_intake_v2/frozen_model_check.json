@@ -1,0 +1,16 @@
+{
+  "model_file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "all_original_frozen_code_matches": true,
+  "B48_processing_code_matches": true,
+  "coefficients_preprocessing_feature_order_unchanged": true,
+  "minimum_stocks": 15,
+  "no_fit": true,
+  "no_retune": true,
+  "no_real_inference": true,
+  "intake_source_hashes": {
+    "research/qualification_b48/manual_report.py": "8a3850802631a9781d6427e1a01c939eee527becd80f768525f9c40b0dcce2ee",
+    "research/qualification_b48/manual.py": "fc94c5e17e0ee762216c9a82a1fc95d22ee4ab99e13e289d5e185c956de5920f",
+    "tests/test_manual_evidence_b48.py": "beec98f31d5776afa5ea387449deef0e76fb4cabb0ebd4a5ae1e6258f996ce6e"
+  }
+}

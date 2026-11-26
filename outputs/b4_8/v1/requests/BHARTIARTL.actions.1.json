@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE397D01024/corporate-actions",
+  "retrieved_at": "2026-10-24T08:05:09.283114+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BHARTIARTL",
+  "instrument_key": "NSE_EQ|INE397D01024",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/985352106b4b463fd594053e0a50a3a0f6748b4e136169b0229a244330d8348e.json",
+  "sha256": "985352106b4b463fd594053e0a50a3a0f6748b4e136169b0229a244330d8348e",
+  "started_at": "2026-10-24T08:05:09.144784+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

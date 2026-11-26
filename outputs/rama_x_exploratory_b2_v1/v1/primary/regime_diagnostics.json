@@ -1,0 +1,12 @@
+[
+  {
+    "regime": "positive_past_market60",
+    "scored_dates": 532,
+    "delta_IC": -0.0018413944525178519
+  },
+  {
+    "regime": "nonpositive_past_market60",
+    "scored_dates": 191,
+    "delta_IC": 0.0035406309120506844
+  }
+]

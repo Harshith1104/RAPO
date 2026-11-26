@@ -1,0 +1,8 @@
+{
+  "schema_version": "price-execution-gate-v2",
+  "realistic_historical_execution": "BLOCKED",
+  "reason": "No independently verified historical exchange-traded OHLC/share-volume units",
+  "qualified_instruments_audited": 42,
+  "historical_strategy_evaluations": 0,
+  "factor_inversion_performed": false
+}

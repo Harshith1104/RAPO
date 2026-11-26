@@ -1,0 +1,7 @@
+milestone,status,role,requirements
+Engineering acceptance,PASS retained,Independent reviewer: existing scoped acceptance,"Exact candidate9 subject,15 independent tests and82 retained regressions; no fresh broad audit"
+Inactive external processing registration,READY for human review; not registered,Authorized operator/registration authority; no named person defined in prior docs,"Proposed exact inactive record,subject hashes,external destination,expected registry state; do not modify pinnedactive_registry"
+Scientific design approval,NOT GRANTED,Scientific/design reviewer (role only),"FrozenRank design,cohort,power,outcome,censor/data/calendar/action evidence; separate from engineering"
+Passive source/data authorization,NOT GRANTED,Data entitlement owner and operator; no individual designated,"Permitted source/use,version/clock/complete evidence and named nontrading scope"
+Genuine recorder authorization,NO-GO,Explicit operator authority after any new deployment independent acceptance,Accepted adapter deliberately refuses genuine writes. Any changed runtime closure needs distinct identity; no candidate10 here
+Operational activation,OFF; NO-GO,Separate final operator activation instruction,"All earlier gates,future firstsignal,expiry,namespace/destination,safe-disable/monitoring andcommit-time checks"

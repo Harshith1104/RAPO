@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE030A01027/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:05:40.595042+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "HINDUNILVR",
+  "instrument_key": "NSE_EQ|INE030A01027",
+  "kind": "daily",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/061565261ef3394e9e4061c3226a4360d3e00b72c76b6d8e142597a50ac3713e.json",
+  "sha256": "061565261ef3394e9e4061c3226a4360d3e00b72c76b6d8e142597a50ac3713e",
+  "started_at": "2026-10-24T08:05:40.460882+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

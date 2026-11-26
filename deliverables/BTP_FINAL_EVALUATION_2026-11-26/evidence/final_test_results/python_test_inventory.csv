@@ -1,0 +1,93 @@
+file,category,closure_scope
+deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b494_replay.py,A Current security and release,EXECUTED
+deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b496_replay.py,A Current security and release,EXECUTED
+deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_release_guards.py,A Current security and release,EXECUTED
+outputs/rama_rank_acceptance/v1/test_ack_recovery_contract.py,G Historical security evidence,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+outputs/rama_rank_acceptance/v1/test_independent_acceptance.py,G Historical security evidence,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+outputs/rama_rank_candidate8_acceptance/v1/test_independent.py,G Historical security evidence,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+outputs/rama_rank_control_capture_repair/v1/test_control_capture.py,F Sealed experiment,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+outputs/rama_rank_snapshot_repair/v1/test_candidate8_regressions.py,F Sealed experiment,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py,F Sealed experiment,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+outputs/rama_x_ax2_evidence/v1/test_evidence.py,F Sealed experiment,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+outputs/rama_x_ax2_official_recovery/v1/test_recovery.py,F Sealed experiment,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+paper_trading/tests/test_b0.py,B Backend API and ledger,EXECUTED
+paper_trading/tests/test_b2.py,B Backend API and ledger,EXECUTED
+paper_trading/tests/test_b3.py,B Backend API and ledger,EXECUTED
+paper_trading/tests/test_b3_1.py,B Backend API and ledger,EXECUTED
+research/ax2_official_recovery/test_recovery.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/b4/tests/test_b4.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/btp_hmm_contribution/v1/test_analysis.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/btp_hmm_contribution/v1/test_api.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/btp_strategy_demo/v1/test_demo.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/candidate9_independent_acceptance/v1/test_acceptance.py,A Current security and release,EXECUTED
+research/forensic_b44/tests/test_audit.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_acquisition_stage25e/tests/test_acquire.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha/tests/test_a3_3.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha_lab/tests/test_stage0.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha_repair/tests/test_filtering.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha_repair/tests/test_reporting.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha_repair/tests/test_valuation.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha_stage1/tests/test_artifacts.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha_stage1/tests/test_core.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_alpha_stage1/tests/test_statistics.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_data_recovery/tests/test_recovery.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_direct_a35/tests/test_direct.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_exploratory_a352/tests/test_exploratory.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_forecast_a35/tests/test_stageA.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_manual_bhavcopy/tests/test_import.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_mvo_stability/tests/test_optimizer.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_price_stage25c/tests/test_verification.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_provenance_stage25/tests/test_controls.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_recovery_stage25d/tests/test_batch.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_return_bridge/tests/test_bridge.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_risk_stage2/tests/test_baselines.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/nse_risk_stage2/tests/test_hmm_metrics.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/prospective_b45/tests/test_prospective.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_accelerated/v1/test_accelerated.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_accelerated_revision/v1/test_revision.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_integrated_readiness/v1/test_readiness.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_completion/v1/test_completion.py,D Data and provider safety,EXECUTED
+research/rama_live_covariance_extension/v1/test_extension.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_cutoff_extension/v1/test_extension.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_hmm_qualification/v1/test_api.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_hmm_qualification/v1/test_hmm.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_markowitz_qualification/v1/test_api.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_markowitz_qualification/v1/test_qualification.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_paper_integration/v1/test_api.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_paper_integration/v1/test_shadow.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_paper_operational_readiness/v1/test_operational.py,C Portfolio preview,EXECUTED
+research/rama_live_paper_operational_readiness/v2/test_session.py,C Portfolio preview,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py,C Portfolio preview,EXECUTED
+research/rama_live_s2_final_qualification/v1/test_final.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_s2_final_qualification/v1/test_saved_result.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_s2_reconciliation/v1/test_reconciliation.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_signal_qualification/v1/test_admission.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_signal_qualification/v1/test_api.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_live_terminal_redesign/v1/test_api.py,B Backend API and ledger,EXECUTED
+research/rama_rank/tests/test_rank.py,E Model and numerical,EXECUTED
+research/rama_readiness_program/v1/test_program.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_unblock/v1/test_bridge.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_unblock/v1/test_guard.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_x/tests/test_rama.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_x_exploratory_b2_v1/v1/test_study.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+research/rama_x_next_program/v1/test_eligibility.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_adversarial_b494.py,G Historical security evidence,PRIOR_XML_RETAINED_HISTORICAL_NODES
+tests/test_adversarial_b496.py,G Historical security evidence,PRIOR_XML_RETAINED_HISTORICAL_NODES
+tests/test_coverage_b46.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_dividend_b47.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_manual_evidence_b48.py,F Historical research or implementation,PRIOR_XML_RETAINED_HISTORICAL_NODES
+tests/test_monthly_b491.py,F Historical research or implementation,PRIOR_XML_RETAINED_HISTORICAL_NODES
+tests/test_phase6.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_predictive_allocation.py,E Model and numerical,EXECUTED
+tests/test_protocol_b49.py,F Historical research or implementation,PRIOR_XML_RETAINED_HISTORICAL_NODES
+tests/test_provenance_closure_b48_v3.py,F Historical research or implementation,PRIOR_XML_RETAINED_HISTORICAL_NODES
+tests/test_qualification_b46.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_qualification_b48.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_rama_x_ax1.py,F Historical research or implementation,PRIOR_XML_RETAINED_HISTORICAL_NODES
+tests/test_rama_x_ax2.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_research_pipeline.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_safety_b493.py,G Historical security evidence,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_safety_b493_legacy.py,G Historical security evidence,EXECUTED_XFAIL_SUITE
+tests/test_safety_b495.py,G Historical security evidence,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_safety_stabilization.py,G Historical security evidence,NOT_RUN_SEPARATE_RESEARCH_SCOPE
+tests/test_walk_forward.py,F Historical research or implementation,NOT_RUN_SEPARATE_RESEARCH_SCOPE

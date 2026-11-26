@@ -1,0 +1,13 @@
+# A3.5C — adversarial validation
+
+Full Python regression: **467 passed, 30 warnings in 16.22s**, exit0. This includes34 new tests plus all prior433. Existing30 warnings are synthetic-test hmmlearn/NumPy deprecations; no new historical HMM fitting occurred. C++ Release rebuild exit0 and **5/5 CTest targets passed**. No C++ source or matching behavior changed.
+
+Tests cover daily/annual unit and horizon mismatch; finite inputs; extreme means; bad uncertainty; asymmetric/indefinite/singular covariance and visible regularization; missing eligibility without imputation; no-asset/cash-only handling; infeasible exposure/cap/turnover/concentration; stock+cash conservation; hard10% caps; exact stock-and-cash turnover; deterministic repeats; perturbations; no emitted target on solver failure; isolated research capabilities; and protected source hashes. The uncertainty/turnover solver also matches an independently derived closed-form diagonal case. Ineligible prior holdings cannot evade turnover restrictions.
+
+Final experiment:36 base allocations,468 primary sensitivity comparisons,18 action-screen comparisons; zero final solver failures. Generic/extra-action screening insufficiencies are NOT successful allocations and remain recorded. The initial17 failed attempts are retained in v1 and never counted as passes. No failure flags/tolerances were weakened to turn that run green; objective normalization preserved its mathematical problem.
+
+**1181 protected files unchanged**, including all original data/research/results and the explicitly added root.gitignore hash; zero missing/changed. Git status128 confirmed no Git repository. Build/cache/virtual-environment artifacts are outside the preservation scope. Existing direct-v2 source/package hashes and old vendor files remain unchanged. Final receipts include new code/protocol/input/output hashes.
+
+Reproduce read-only checks: `.venv/bin/python -m pytest -q`; `cmake --build hft_engine/build-release -j2`; `ctest --test-dir hft_engine/build-release --output-on-failure`. Full logs/commands/timestamps are in `validation_receipt.json`, `python_tests.log`, `cpp_build.log`, `cpp_tests.log`. The numerical API can be reused without acquisition or training. Frozen research writers use exclusive versioned outputs; recomputation requires a fresh output version and the pinned inputs, not overwriting old reports or invoking archived backtest generators.
+
+All outputs: EXPLORATORY_ANALYTICAL_ALLOCATIONS_NOT_EXECUTED_TRADES. Current allocation results: `outputs/nse_a3_5c/v2/`; observation reconciliation: `outputs/nse_a3_5c/v1/reconciliation_v2/`. No executed trades, historical portfolio P&L, HMM activation or certification upgrades.

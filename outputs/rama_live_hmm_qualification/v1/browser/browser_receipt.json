@@ -1,0 +1,93 @@
+{
+  "passed": 20,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "actual existing React QuantLab shell",
+      "status": "PASS"
+    },
+    {
+      "check": "new HMM feature cutoff and exact basis requirement",
+      "status": "PASS"
+    },
+    {
+      "check": "no model probability invented",
+      "status": "PASS"
+    },
+    {
+      "check": "Signal Monitor admitted values and blockers shown",
+      "status": "PASS"
+    },
+    {
+      "check": "Portfolio Targets admitted values and blockers shown",
+      "status": "PASS"
+    },
+    {
+      "check": "all15 current S2 weights without S3weights",
+      "status": "PASS"
+    },
+    {
+      "check": "Paired Comparison admitted values and blockers shown",
+      "status": "PASS"
+    },
+    {
+      "check": "Strategy Monitoring admitted values and blockers shown",
+      "status": "PASS"
+    },
+    {
+      "check": "execution stays disabled",
+      "status": "PASS"
+    },
+    {
+      "check": "refresh reads evidence only",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /markets route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /portfolio route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /orders route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /quant route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /settings route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "Live Strategies reattaches without a dashboard rebuild",
+      "status": "PASS"
+    },
+    {
+      "check": "no page overflow 390",
+      "status": "PASS"
+    },
+    {
+      "check": "no page overflow 1500",
+      "status": "PASS"
+    },
+    {
+      "check": "no mutating network requests",
+      "status": "PASS"
+    },
+    {
+      "check": "no JavaScript runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "actual_app": true,
+  "saved_current_S2_displayed": true,
+  "HMM_current_filter_calls": 0,
+  "S3_solves": 0,
+  "new_provider_requests": 0,
+  "credentials_loaded": false,
+  "orders": 0
+}

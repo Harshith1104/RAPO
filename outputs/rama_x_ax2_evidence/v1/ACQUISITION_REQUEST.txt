@@ -1,0 +1,69 @@
+Prepared request — not sent. No purchase or subscription authorized here.
+
+Recipient identified on NSE's official EOD/historical-data page:
+marketdata@nse.co.in
+https://www.nseindia.com/static/market-data/eod-historical-data-subscription
+
+Subject: Original-release/vintage evidence for a fixed 16-security NSE CM research panel, 2017–2023
+
+Please first confirm whether NSE Data & Analytics can provide the ORIGINAL
+historical EOD release versions, or a defensible original-publication upper bound
+and complete revision/correction record, for the following limited research panel.
+Do not substitute a current adjusted historical series without identifying that
+change and the original version's availability.
+
+Securities (preserve this exact order and historical security identities):
+INFY, HDFCBANK, ASIANPAINT, BAJAJ-AUTO, BRITANNIA, CIPLA, DIVISLAB,
+EICHERMOT, GRASIM, HINDALCO, ICICIBANK, INDUSINDBK, JSWSTEEL, LT,
+MARUTI, TATASTEEL.
+
+Scope: NSE Capital Market daily EQ observations over 2017-01-01–2023-12-31.
+The fixed session grid contains 1,733 sessions and 27,728 requested symbol/date
+positions. This is a survivor pilot, not a request to certify full historical
+investible membership. Confirm any stock-specific no-trade, suspension or series
+change explicitly; missing data must not be invented as a zero-volume bar.
+
+Our highest-priority missing dependency is version-bound historical availability:
+1. Original release identifier/hash, first dissemination or supported conservative
+   release-time bound, time zone, and corrections/replacement history.
+2. State whether the supplied historical bytes are original final publications or
+   subsequently revised; supply original versions where available. A current file
+   download date is not a historical publication timestamp.
+3. Dated instrument masters linking symbol, EQ series, ISIN, effective changes,
+   face value and raw-price/share-volume units. Include explicit handling of the
+   five source-observed identity transitions listed in the attached report.
+4. Defined, complete action scope including dividends, splits, bonuses, rights,
+   buybacks and structural changes; effective/ex-dates and announcement broadcast
+   timestamps or conservative documented availability bounds. Identify unknown or
+   amended filings rather than asserting absence from a partial export.
+
+Content request identifiers for eight genuine special sessions:
+2017-10-19 — cm19OCT2017bhav.csv.zip
+2018-11-07 — cm07NOV2018bhav.csv.zip
+2019-10-27 — cm27OCT2019bhav.csv.zip
+2020-02-01 — cm01FEB2020bhav.csv.zip
+2020-11-14 — cm14NOV2020bhav.csv.zip
+2021-11-04 — cm04NOV2021bhav.csv.zip
+2022-10-24 — cm24OCT2022bhav.csv.zip
+2023-11-12 — cm12NOV2023bhav.csv.zip
+
+These are exact legacy report identifiers to request, not claims that an invented
+URL was downloaded. Please provide or identify the actual official export.
+Required fields: trading session, symbol, series, ISIN, unadjusted open/high/low/
+official close, actual traded share quantity, source/version and release evidence.
+
+The detailed missing-content attachment is still_missing_payloads_110.csv.
+Eighteen gap positions already have later-retrieved provider content, including
+six newly located HDFCBANK records. All 128 positions still lack complete
+historical availability/identity/unit/action qualification. The remaining price/
+volume panel is locally available as a later snapshot, so a valid original-release
+and revision binding is more valuable than another unversioned bulk download.
+
+Please specify the supported historical scope, data-use terms and whether any
+required evidence is unavailable before proposing a paid delivery. No account,
+broker execution, order book feed or live trading service is requested.
+
+Research execution remains blocked until all essential frozen gates pass. We
+accept an independently supported conservative publication bound; an original
+personal download timestamp is not intrinsically required. No dates will be
+backdated and no model will be fit solely because a historical payload was found.

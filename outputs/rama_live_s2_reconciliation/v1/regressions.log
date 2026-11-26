@@ -1,0 +1,146 @@
+........................................................................ [ 77%]
+............EEEEEEEEE                                                    [100%]
+==================================== ERRORS ====================================
+__ ERROR at setup of test_saved_rank_and_blocked_s2_s3_visible_in_actual_app ___
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_______________ ERROR at setup of test_no_new_mutating_routes[] ________________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/evaluate] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/execute] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+____________ ERROR at setup of test_no_new_mutating_routes[/orders] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/activate] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/collect] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_integrity_drift_refuses_weights_and_no_upstream_exception_leak _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_______ ERROR at setup of test_no_account_or_activity_mutation_on_reads ________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_s2_reconciliation/v1/scratch/retained'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_saved_rank_and_blocked_s2_s3_visible_in_actual_app
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/evaluate]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/execute]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/orders]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/activate]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/collect]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_integrity_drift_refuses_weights_and_no_upstream_exception_leak
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_account_or_activity_mutation_on_reads
+84 passed, 1 warning, 9 errors in 2.30s

@@ -1,0 +1,14 @@
+{
+  "frozen_at_utc": "2026-10-30T03:45:54.278198+00:00",
+  "sha256": {
+    "research/rama_x_exploratory_b2_v1/v1/test_study.py": "e54380b4cc281804b015dcea0922eea9a9dd099d0831acfd6a6df7fe2f1995b8",
+    "research/rama_x_exploratory_b2_v1/v1/study.py": "9ffaf4985281e857c5b4e873b120f07235f090d8c5cb14e1e095884dfe7ae198",
+    "research/rama_x_exploratory_b2_v1/v1/preflight.py": "05405ab3fd0a9d79b30ce988019cdae3a819e0ea111f616133a5ce92ce365e2f",
+    "research/rama_x_exploratory_b2_v1/v1/freeze.py": "ff1e17b6a09d080e9f267381525f4aedbee82cdca38c618f26f05019ca263e01"
+  },
+  "protocol_identity": "2c05b61f7e66d499f0eea522e7d666ad8505a040bffc19f78ce68b1a8ebe1bb9",
+  "test_receipt_sha256": "4c6dabada672d6d07ad0e1a32312a26b65d0db7f10ee2e45873c55109488c9af",
+  "historical_model_fits_so_far": 0,
+  "evaluation_metrics_computed_so_far": false,
+  "scope": "Execution/feature/label/test code bound before first historical model construction"
+}

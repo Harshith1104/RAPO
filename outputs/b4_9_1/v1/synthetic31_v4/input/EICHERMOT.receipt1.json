@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE066A01021",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31_v4/input/EICHERMOT.SYNTHETIC.json",
+  "payload_sha256": "5298b19af628f11f2c6983b889e772594d41496383fd16d93ff76d9c0fc22190",
+  "retrieved_at": "2026-10-30T17:00:03+05:30"
+}

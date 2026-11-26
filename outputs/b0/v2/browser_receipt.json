@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "browser": {
+    "acceptInsecureCerts": false,
+    "browserName": "firefox",
+    "browserVersion": "156.0.1",
+    "platformName": "linux",
+    "setWindowRect": true,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+    "moz:buildID": "20260923055157",
+    "moz:headless": true,
+    "moz:platformVersion": "7.2.6-arch2-1",
+    "moz:processID": 64818,
+    "moz:profile": "/tmp/btp-b0-firefox-4sgvgvyl",
+    "moz:shutdownTimeout": 60000
+  },
+  "frontend": "http://127.0.0.1:5173/",
+  "desktop": [
+    1500,
+    1050
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "react_research_rendered": true,
+  "navigation_checked": [
+    "Overview",
+    "Research Lab",
+    "Portfolio Optimizer",
+    "Order Terminal",
+    "Activity"
+  ],
+  "browser_order_submission": false,
+  "default_account_mutated": false
+}

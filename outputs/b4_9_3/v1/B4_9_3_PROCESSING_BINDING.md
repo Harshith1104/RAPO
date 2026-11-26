@@ -1,0 +1,15 @@
+# B4.9.3 — Processing binding assessment
+
+**REQUIRES NEW REVISION / SEPARATE APPROVAL.** Revision 4 protocol hash`34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c`and processing hash`6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4`are unchanged. Its registration, OFF config, pointer, old source implementation and prior audit remain immutable. The repaired source is additive, not covertly substituted under revision 4.
+
+Proposed inactive candidate revision 5: protocol hash`f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e`; processing hash`8e8b72995c7712c5728e699a814a6c5acf6731f107aca87eefe214f18466a394`. It is NOT registered or approved. All ten scientific sections compare equal to revision 4, including complete outcome/analysis definitions. No model, feature, universe, comparator, Top 10, hypothesis or numerical inference parameter changed.
+
+New candidate enforcement binds 75 local import-graph files and 9 immutable source products plus Python/SQLite/NumPy/pandas/SciPy versions. File-byte hashes and canonical protocol hashes remain distinct. Pinned code validates on each admission/write/evaluation; mutable source receipts remain per-event inputs. Terminal metadata and consumed-scope schema are new processing definitions that must be reviewed; they do not retroactively reinterpret old records.
+
+Candidate and original configs are OFF/paused, both approval references and first_signal null. The new class additionally refuses all REAL_OBSERVATIONwrites while it is unregistered, even if someone fabricated local approval files. Tests use separate fake SYNTHETIC_QAapprovals only. No active pointer, genuine protocol record, approval receipt or operational start was written.
+
+Operational clarifications requiring review: attempts can occur in the prior month’s completed-close window; slot 180 is inclusive but 181 never admitted; at the cap collection stops while existing permitted labels resolve; terminal inference is frozen transactionally at the first historical qualifying stop, with post-freeze corrections separately invalidating current validity but never reopening collection. Three consecutive monthly abstentions require a later hash-scoped no-retuning operational review, not a new fit.
+
+The old audit's non-overlap-sensitivity selection ambiguity and interpretation of the generic formal-inference label remain questions for independent design review. This repair does not choose a new outcome-dependent convention or claim the positive-mean/CI/p-value scientific condition passed. No genuine sample exists.
+
+Evaluation has two distinct views: top-level live metric fields describe the current evidence diagnostics; `frozen_primary` is the immutable terminal primary snapshot. After a relevant invalidation, the live status explicitly requires revisioned review and formal inference is unavailable. Changing current diagnostics must never be presented as a replacement terminal primary assessment. B4.9.4 should independently inspect this consumer boundary as well as the stored snapshot.

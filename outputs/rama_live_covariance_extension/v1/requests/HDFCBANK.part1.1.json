@@ -1,0 +1,23 @@
+{
+  "symbol": "HDFCBANK",
+  "instrument_key": "NSE_EQ|INE040A01034",
+  "kind": "daily",
+  "part": 1,
+  "snapshot": 1,
+  "start": "2024-05-01",
+  "end": "2025-01-16",
+  "started_at": "2026-10-31T07:12:55.821336+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE040A01034/days/1/2025-01-16/2024-05-01",
+  "retrieved_at": "2026-10-31T07:12:56.350894+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/66685bd8d7d6d986fea9b10985b0d490e654a9e015f237c684289263c86bd503.json",
+  "sha256": "66685bd8d7d6d986fea9b10985b0d490e654a9e015f237c684289263c86bd503",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 179,
+  "earliest": "2024-05-02",
+  "latest": "2025-01-16",
+  "bytes": 11675
+}

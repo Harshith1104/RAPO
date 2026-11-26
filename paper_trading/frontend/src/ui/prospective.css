@@ -1,0 +1,9 @@
+.prospective-research {display:grid;gap:24px;scroll-margin-top:160px;min-width:0}
+.prospective-research p {max-width:76ch;overflow-wrap:anywhere}
+.prospective-facts {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:24px 0}
+.prospective-facts div {min-width:0}
+.prospective-facts dt {color:var(--mq-muted);font-size:.875rem;margin-bottom:8px}
+.prospective-facts dd {margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.prospective-controls {display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.prospective-research details {margin-top:24px}
+.prospective-research summary {cursor:pointer;padding:12px 0}

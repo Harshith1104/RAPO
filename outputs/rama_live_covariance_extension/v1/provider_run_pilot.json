@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-10-31T07:12:24.324557+00:00",
+  "logical_requests": 4,
+  "successful_requests": 4,
+  "secure_loader_used": true,
+  "credentials_logged": false,
+  "token_refresh": false,
+  "completed_symbols": [
+    "ICICIBANK"
+  ],
+  "stop_reason": null,
+  "orders": 0,
+  "finished_at": "2026-10-31T07:12:29.755099+00:00"
+}

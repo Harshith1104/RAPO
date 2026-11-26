@@ -1,0 +1,49 @@
+{
+  "recorded_at": "2026-10-23T17:49:28.899157+00:00",
+  "checkpoint": {
+    "total": 332,
+    "matched": 332,
+    "mismatches": []
+  },
+  "old_seals": {
+    "B43": {
+      "total": 122,
+      "matched": 122,
+      "mismatches": []
+    },
+    "B44": {
+      "total": 58,
+      "matched": 58,
+      "mismatches": []
+    },
+    "B45": {
+      "total": 118,
+      "matched": 118,
+      "mismatches": []
+    }
+  },
+  "runtime": {
+    "total": 99,
+    "matched": 99,
+    "mismatches": []
+  },
+  "env_metadata_unchanged": true,
+  "env_contents_not_read": true,
+  "pre_b0": {
+    "total": 1260,
+    "matched": 1259,
+    "mismatches": [
+      ".gitignore"
+    ]
+  },
+  "authorized_unsealed_report_updates": [
+    "B4_6_FINAL_GATE_DECISION.md"
+  ],
+  "original_partial_copy_hash_verified": true,
+  "services_listening": {
+    "8010": false,
+    "5174": false,
+    "9232": false
+  },
+  "application_change": "New additive UI/API composition; only unsealed frontend/index.html changed, all sealed frontend modules preserved"
+}

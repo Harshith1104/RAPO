@@ -1,0 +1,38 @@
+[
+  {
+    "namespace": "SYNTHETIC_QA",
+    "eligible_requested": 33,
+    "event": "B491_PREDICTION",
+    "status": null,
+    "reason": null,
+    "eligible_actual": 33,
+    "genuine": false
+  },
+  {
+    "namespace": "SYNTHETIC_QA",
+    "eligible_requested": 31,
+    "event": "B491_PREDICTION",
+    "status": null,
+    "reason": null,
+    "eligible_actual": 31,
+    "genuine": false
+  },
+  {
+    "namespace": "SYNTHETIC_QA",
+    "eligible_requested": 36,
+    "event": "B491_PREDICTION",
+    "status": null,
+    "reason": null,
+    "eligible_actual": 36,
+    "genuine": false
+  },
+  {
+    "namespace": "SYNTHETIC_QA",
+    "eligible_requested": 14,
+    "event": null,
+    "status": "ABSTAIN",
+    "reason": "TOO_FEW_ELIGIBLE_STOCKS:14",
+    "eligible_actual": null,
+    "genuine": false
+  }
+]

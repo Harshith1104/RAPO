@@ -1,0 +1,17 @@
+{
+  "symbol": "JSWSTEEL",
+  "instrument_key": "NSE_EQ|INE019A01038",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:14:05.652389+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE019A01038/corporate-actions",
+  "retrieved_at": "2026-10-31T06:14:06.172871+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/1568302e093e8fee31e7bbb272122316c29ab5bdf33711d6c1fb4c6fed416ef2.json",
+  "sha256": "1568302e093e8fee31e7bbb272122316c29ab5bdf33711d6c1fb4c6fed416ef2",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "records": 1
+}

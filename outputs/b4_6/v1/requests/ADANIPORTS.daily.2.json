@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE742F01042/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T16:59:58.836384+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ADANIPORTS",
+  "instrument_key": "NSE_EQ|INE742F01042",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T16:59:58.407407+00:00",
+  "sha256": "2ce94fed55ff4e37b6f688771cfa9c63fae3d4ce38f2c26083e9e891aeb828fc",
+  "file": "private/2ce94fed55ff4e37b6f688771cfa9c63fae3d4ce38f2c26083e9e891aeb828fc.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "protected_files": 7376,
+  "runtime_files": 130,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "predictions": 0,
+    "outcomes": 0,
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    }
+  },
+  "recorder": "OFF_PAUSED",
+  "candidate9": "INACTIVE",
+  "approvals_unchanged": true,
+  "account_sha256": "8b6453eb8032975e41c13ef302b793e0ff25e6f65129c85ee82e1186510587e5",
+  "account_unchanged": true,
+  "credentials_read": true,
+  "credentials_modified": false,
+  "credentials_exported": false,
+  "http_requests": 1,
+  "websockets": 0,
+  "new_quotes": 0,
+  "model_fits": 0,
+  "new_inference": 0,
+  "genuine_writes": 0,
+  "virtual_orders": 0,
+  "brokerage_orders": 0,
+  "scheduling": false,
+  "unattended_collection": false
+}

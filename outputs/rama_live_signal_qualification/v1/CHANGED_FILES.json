@@ -1,0 +1,27 @@
+{
+  "added_source_files": [
+    "paper_trading/qualified_rank_history.py",
+    "paper_trading/qualified_rank_api.py",
+    "research/rama_live_signal_qualification/v1/acquire.py",
+    "research/rama_live_signal_qualification/v1/official.py",
+    "research/rama_live_signal_qualification/v1/audit.py",
+    "research/rama_live_signal_qualification/v1/test_admission.py",
+    "research/rama_live_signal_qualification/v1/test_api.py",
+    "research/rama_live_signal_qualification/v1/preserve.py",
+    "research/rama_live_signal_qualification/v1/finalize.py"
+  ],
+  "existing_files_modified": [],
+  "added_source_sha256": {
+    "paper_trading/qualified_rank_history.py": "3d778984d563307b7a99cde834a9adadf84888b92a2a10d07bfe5a0dcb113523",
+    "paper_trading/qualified_rank_api.py": "4c8458ce5032ae85be23834aa5a00d4afe17dbc2aea47d2434c31c7fd6a737d3",
+    "research/rama_live_signal_qualification/v1/acquire.py": "324d7c59719e1076a31ef3f0c356b17fedb35b47d1d86bb7ac7a8c5409dfc43b",
+    "research/rama_live_signal_qualification/v1/official.py": "2c69c97b6cf33b03d1abcc740f04dfc379b10db2924d494162fa42a2524f2d23",
+    "research/rama_live_signal_qualification/v1/audit.py": "25f78696c1bf94b0cc3380b3c97907689eec30187baa76521240288544c96557",
+    "research/rama_live_signal_qualification/v1/test_admission.py": "838a6aea69613b8935daef49a7a1a1d19fd73443f04daed375e007cdb0734549",
+    "research/rama_live_signal_qualification/v1/test_api.py": "46925f365c4d6cbddf4dfffc10a726af53cc2d5b925d1033208677f91e40ccaa",
+    "research/rama_live_signal_qualification/v1/preserve.py": "bf9c3040b09bbd539efcb97965933311fa558a9d937f589dd4cf9949e64facdb",
+    "research/rama_live_signal_qualification/v1/finalize.py": "808456e1858ac14d9b67c0d4ce0f81647407531df86b4e83fd7f0d4f0029bc4f"
+  },
+  "output_namespace": "outputs/rama_live_signal_qualification/v1",
+  "no_changes_to_model_protocol_ledger_approvals_credentials_or_prior_seals": true
+}

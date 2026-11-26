@@ -1,0 +1,7 @@
+{
+  "name": "all_python_tests",
+  "command": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python -m pytest -q",
+  "exit_code": 0,
+  "summary": "224 passed, 30 warnings in 32.00s",
+  "executed_at_utc": "2026-10-21T09:44:15.706798+00:00"
+}

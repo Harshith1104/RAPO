@@ -1,0 +1,51 @@
+...................................F...................F                 [100%]
+=================================== FAILURES ===================================
+_ test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[premature_special_close] _
+
+system = (<research.monthly_b491.adapter.MonthlyRecorder object at 0x7ff8df7b02d0>, {'schema_version': 'B491_PROPOSED_PROTOCOL_...e_special_masks_rev1/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-12/test_outcome_special_masks_rev1'))
+fault = 'premature_special_close'
+
+    @pytest.mark.parametrize('fault',['missing_special','premature_special_close','masked_action','input_revision','missing_bar','wrong_identity'])
+    def test_outcome_special_masks_revisions_censor_or_pending_no_fake_label(system,fault):
+        a,p,c,t,b,_=system;e=record(system);out=outbundle(system);name=e['payload']['eligible'][0]
+        if fault in ['missing_special','missing_bar']:
+            d='2026-11-08' if fault=='missing_special' else '2026-11-30'
+            edit_payload(out,name,lambda body:body['data'].update(candles=[v for v in body['data']['candles'] if not v[0].startswith(d)]))
+        if fault=='input_revision':
+            def change(body):
+                row=next(v for v in body['data']['candles'] if v[0].startswith('2026-10-30'));row[4]*=1.0001
+            edit_payload(out,name,change)
+        if fault in ['masked_action','wrong_identity']:
+            manifest=read(out);path=__import__('pathlib').Path(manifest['review']['file']);r=read(path)
+            if fault=='masked_action':r['rows'][0]['actions']['events']=[dict(event_type='Dividend',ex_date='2026-11-08')]
+            else:r['rows'][0]['identity']['supported']=False
+            rewrite(path,r);manifest['review']=reference(path);rewrite(out,manifest)
+        if fault=='premature_special_close':
+            # Direct source-completion test:time alone never creates an outcome.
+            assert ready_after(c,'2026-11-08')>instant('2026-11-08T15:30:00+05:30')
+            t.value=instant('2026-11-08T15:30:00+05:30')
+>           with pytest.raises(ValueError,match='NOT_MATURE'):a.outcome(e['record_hash'],c,out)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: Regex pattern did not match.
+E             Expected regex: 'NOT_MATURE'
+E             Actual message: 'CALENDAR_REVIEW_NOT_AVAILABLE'
+
+tests/test_monthly_b491.py:251: AssertionError
+_______________ test_real_source_dry_run_and_global_preservation _______________
+
+    
+    def test_real_source_dry_run_and_global_preservation():
+        # One-shot receipt may not exist until QA generation;actual equality is
+        # checked in that generator and again when the receipt has been created.
+        f=OUT/'historical_real_input_dry_run.json'
+        if f.exists():
+            r=read(f);assert r['classification']=='HISTORICAL_REAL_INPUT_DRY_RUN' and r['two_equal'] and r['original_preview_equal']
+>           assert not r['prospective_statistical_sample_inclusion']
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: assert (not [] and not ['paper_trading/runtime/b0.sqlite3'])
+
+tests/test_monthly_b491.py:370: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[premature_special_close]
+FAILED tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation
+2 failed, 54 passed in 93.89s (0:01:33)

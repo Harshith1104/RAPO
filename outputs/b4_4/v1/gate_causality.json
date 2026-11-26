@@ -1,0 +1,159 @@
+[
+  {
+    "id": "xgb_vs_momentum",
+    "source": "research/rama_rank/risk.py:main; protocol.json",
+    "purpose": "incremental candidate comparison",
+    "condition": "Holm p<.05 AND effect sign in every year; ranking mean improvement>=.01",
+    "threshold_source": "project preregistration, not externally established economic optimum",
+    "metric": 0.08045733180214822,
+    "holm_p": 0.22681035820674073,
+    "folds": {
+      "2021": 0.014359191374321251,
+      "2022": 0.05409104804981045,
+      "2023": 0.18457174956647704
+    },
+    "passes": false,
+    "classification": "GENUINE_STATISTICAL_FAILURE",
+    "necessity": "appropriate for declared strong promotion claim; not necessary to label a result exploratory",
+    "missing_fails": true,
+    "reused_for_ridge": false
+  },
+  {
+    "id": "xgb_vs_ridge",
+    "source": "research/rama_rank/risk.py:main; protocol.json",
+    "purpose": "incremental candidate comparison",
+    "condition": "Holm p<.05 AND effect sign in every year; ranking mean improvement>=.01",
+    "threshold_source": "project preregistration, not externally established economic optimum",
+    "metric": -0.0338175903063969,
+    "holm_p": 0.22681035820674073,
+    "folds": {
+      "2021": -0.04483189597784814,
+      "2022": -0.003259747601053671,
+      "2023": -0.053901579829506864
+    },
+    "passes": false,
+    "classification": "GENUINE_STATISTICAL_FAILURE",
+    "necessity": "appropriate for declared strong promotion claim; not necessary to label a result exploratory",
+    "missing_fails": true,
+    "reused_for_ridge": false
+  },
+  {
+    "id": "hmm2_vs_plain",
+    "source": "research/rama_rank/risk.py:main; protocol.json",
+    "purpose": "incremental candidate comparison",
+    "condition": "Holm p<.05 AND effect sign in every year; ranking mean improvement>=.01",
+    "threshold_source": "project preregistration, not externally established economic optimum",
+    "metric": -0.030955857584419374,
+    "holm_p": 0.22681035820674073,
+    "folds": {
+      "2021": -0.018956933242700428,
+      "2022": -0.03167006428879358,
+      "2023": -0.0682512569015927
+    },
+    "passes": false,
+    "classification": "GENUINE_STATISTICAL_FAILURE",
+    "necessity": "appropriate for declared strong promotion claim; not necessary to label a result exploratory",
+    "missing_fails": true,
+    "reused_for_ridge": false
+  },
+  {
+    "id": "hmm2_vs_vol",
+    "source": "research/rama_rank/risk.py:main; protocol.json",
+    "purpose": "incremental candidate comparison",
+    "condition": "Holm p<.05 AND effect sign in every year; ranking mean improvement>=.01",
+    "threshold_source": "project preregistration, not externally established economic optimum",
+    "metric": -0.02687095451632523,
+    "holm_p": 0.3951762884172362,
+    "folds": {
+      "2021": -0.06634275847545602,
+      "2022": 0.030134401262208926,
+      "2023": -0.05523257934711887
+    },
+    "passes": false,
+    "classification": "GENUINE_STATISTICAL_FAILURE",
+    "necessity": "appropriate for declared strong promotion claim; not necessary to label a result exploratory",
+    "missing_fails": true,
+    "reused_for_ridge": false
+  },
+  {
+    "id": "verified_return",
+    "source": "research/nse_forecast_a35/gates.py:inspect_inputs",
+    "condition": "independent adjusted-return observations required; count0",
+    "classification": "MISSING_INPUT_EVIDENCE",
+    "purpose": "strict certified forecasting track only",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "exploratory",
+    "source": "research/nse_direct_a35/data.py:FreeSourceStore._verify",
+    "condition": "explicit capability, bound ingress hashes, development<=2023",
+    "classification": "CORRECT_GATE",
+    "purpose": "separate provisional forecasting",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "minimum126",
+    "source": "research/rama_rank/run.py:main",
+    "condition": "training/calibration>=126 distinct dates; min train257",
+    "classification": "UNSUPPORTED_THRESHOLD",
+    "purpose": "pragmatic sample floor, not proof of statistical power",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "minimum15",
+    "source": "research/rama_rank/run.py:main",
+    "condition": "scored cross-section>=15",
+    "classification": "UNSUPPORTED_THRESHOLD",
+    "purpose": "pragmatic cross-sectional floor; not an external theorem",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "state_support",
+    "source": "research/rama_rank/risk.py:conditional",
+    "condition": "state mass AND effective n>=50; history126",
+    "classification": "CORRECT_GATE",
+    "purpose": "regularized state covariance; thresholds project-specific",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "execution",
+    "source": "research/rama_rank/core.py:require_execution",
+    "condition": "always deny this predictive capability",
+    "classification": "MISSING_INPUT_EVIDENCE",
+    "purpose": "execution-price/action permissions, NOT IC validity",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "level",
+    "source": "research/rama_rank/risk.py:main",
+    "condition": "Level1 only if BOTH XGB ranking tests pass",
+    "classification": "CORRECT_GATE",
+    "purpose": "RAMA-Rank incremental stock-selection claim only; not global absence of information",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "forward",
+    "source": "research/rama_rank/risk.py:main",
+    "condition": "INACTIVE literal; no candidate frozen",
+    "classification": "MISSING_INPUT_EVIDENCE",
+    "purpose": "offline snapshot; cannot dynamically promote any model even if tests pass",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  },
+  {
+    "id": "browser_safety",
+    "source": "paper_trading/b3_strategy.py and API handlers",
+    "condition": "fresh server quote, source/account separation, cash/holdings and acknowledgment",
+    "classification": "CORRECT_GATE",
+    "purpose": "paper order safety; not research hypothesis test",
+    "necessity": "retain safety; audit-purpose distinctions apply",
+    "missing_fails": true
+  }
+]

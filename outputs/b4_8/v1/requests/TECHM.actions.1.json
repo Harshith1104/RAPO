@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE669C01036/corporate-actions",
+  "retrieved_at": "2026-10-24T08:06:31.352017+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "TECHM",
+  "instrument_key": "NSE_EQ|INE669C01036",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/cfa3c09457109ac15c8fa8959bf0b49c4c0118bc87820a0274f87454162a163b.json",
+  "sha256": "cfa3c09457109ac15c8fa8959bf0b49c4c0118bc87820a0274f87454162a163b",
+  "started_at": "2026-10-24T08:06:31.073081+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

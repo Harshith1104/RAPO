@@ -1,0 +1,138 @@
+{
+  "schema_version": "RAMA_RANK_METHODS_V1",
+  "primary_full_text_available": false,
+  "pinned_commit": "5dd7ab2889efdf646c573acf97d62e242b4f6818",
+  "methods": [
+    {
+      "component": "Universe",
+      "author_evidence": "Fixed literal list of206 large US stocks; historical selection rule not demonstrated",
+      "nse_implementation": "Adapted:36 of40 fixed surviving NSE stocks"
+    },
+    {
+      "component": "Period",
+      "author_evidence": "2005\u20132025",
+      "nse_implementation": "Adapted:2017\u20132023 only"
+    },
+    {
+      "component": "Splits",
+      "author_evidence": "Train2005\u20132018, validation2019\u20132020, test2021\u20132025",
+      "nse_implementation": "Adapted: three purged chronological development folds"
+    },
+    {
+      "component": "Historical eligibility",
+      "author_evidence": "Existing files and complete feature/forward-label rows",
+      "nse_implementation": "Not independently verifiable; future labels never determine our predicted universe"
+    },
+    {
+      "component": "Price convention",
+      "author_evidence": "README requires adjusted OHLCV",
+      "nse_implementation": "Adapted: hash-screened analytical price-return intervals; not certified total returns"
+    },
+    {
+      "component": "Stock features",
+      "author_evidence": "Returns1/2/5/10/20/60/120/252, moving-average relatives, volatility, ATR, MACD, RSI, stochastic, WilliamsR, volume",
+      "nse_implementation": "Adapted:15 return/risk/cross-sectional features"
+    },
+    {
+      "component": "Market features",
+      "author_evidence": "SPY returns/volatility, VIX changes, stock beta/correlation/relative strength",
+      "nse_implementation": "Adapted: eligible-stock basket proxy, not an investable NSE index"
+    },
+    {
+      "component": "Cross assets",
+      "author_evidence": "Bond, dollar, gold, oil return features",
+      "nse_implementation": "Omitted: qualified inputs unavailable"
+    },
+    {
+      "component": "Fundamentals",
+      "author_evidence": "Market cap, PE, PB, ROE, debt/equity; backward date joins, forward fill and same-date median imputation",
+      "nse_implementation": "Omitted: publication-lag/vintage evidence unavailable"
+    },
+    {
+      "component": "Target",
+      "author_evidence": "Close(t+20)/Close(t)\u22121",
+      "nse_implementation": "Reproduced20-session compounding; previous-close analytical anchor with one-session feature delay"
+    },
+    {
+      "component": "Percentile",
+      "author_evidence": "Within-date average-tie percentile ranks",
+      "nse_implementation": "Faithfully reproduced"
+    },
+    {
+      "component": "Objective",
+      "author_evidence": "XGBRegressor `reg:squarederror`, not XGBRanker",
+      "nse_implementation": "Faithfully reproduced"
+    },
+    {
+      "component": "Parameters",
+      "author_evidence": "600trees, depth4, rate.03, row/column sampling.8, minimum child10, lambda2",
+      "nse_implementation": "Adapted:200/300trees, depth3/4, child20, lambda10, alpha.1, one CPU thread"
+    },
+    {
+      "component": "Seeds",
+      "author_evidence": "Seven models, seeds1/10/42/123/500/999/2025, averaged predictions",
+      "nse_implementation": "Adapted: fixed42; no ensemble search"
+    },
+    {
+      "component": "Selection",
+      "author_evidence": "Baseline fits seven seeds; validation predictions calculated; no baseline hyperparameter search shown",
+      "nse_implementation": "Adapted: two XGB and three Ridge candidates, earlier validation only"
+    },
+    {
+      "component": "Missingness",
+      "author_evidence": "Nonfinite replaced; complete model/forward-label rows required",
+      "nse_implementation": "Adapted: training-only Ridge imputation, XGB native missing handling; strict labels remain missing"
+    },
+    {
+      "component": "Formation",
+      "author_evidence": "First available trading date monthly",
+      "nse_implementation": "Reproduced calendar rule; skip unsupported dates, no later replacement execution"
+    },
+    {
+      "component": "Portfolio",
+      "author_evidence": "Equal-weight highest10, bottom20 comparison",
+      "nse_implementation": "Adapted:.09 per top stock/.10 cash; bottom10 diagnostic for smaller universe"
+    },
+    {
+      "component": "Execution",
+      "author_evidence": "Baseline averages20-day forward closes, rather than verified subsequent share fills",
+      "nse_implementation": "Not reproduced as executable P&L"
+    },
+    {
+      "component": "Costs",
+      "author_evidence": "Separate script uses turnover and0/5/10/25/50bp scenarios",
+      "nse_implementation": "Adapted: theoretical turnover penalty only; actual financial metrics unavailable"
+    },
+    {
+      "component": "Benchmark",
+      "author_evidence": "Adjusted SPY; periodic risk-free.04,12 annual periods",
+      "nse_implementation": "Omitted financial benchmark; same-basis ranking controls and universe targets retained"
+    },
+    {
+      "component": "Inference",
+      "author_evidence": "Monthly spread/IC t-tests; code also pooled Pearson and mismatched score/return R\u00b2",
+      "nse_implementation": "Adapted: date-level dependence-aware comparisons; no pooled IID stock-date tests"
+    },
+    {
+      "component": "HMM features",
+      "author_evidence": "Six market variables including VIX/yield spread",
+      "nse_implementation": "Adapted: market return, log volatility, dispersion"
+    },
+    {
+      "component": "HMM specification",
+      "author_evidence": "Expanding four-state full-Gaussian, refit every20, minimum500; endpoint Viterbi decoding",
+      "nse_implementation": "Adapted: annual2/3-state diagonal Gaussian, causal filtering, support checks"
+    },
+    {
+      "component": "Regime variants",
+      "author_evidence": "README describes direct extensions; separate complete regime-specific forecasting scripts not present in inspected tree",
+      "nse_implementation": "Unavailable details, not invented"
+    },
+    {
+      "component": "Optimization",
+      "author_evidence": "Historical regime covariance, diagonal shrinkage; standardized score scaled.02;25% cap; equal-weight solver fallback",
+      "nse_implementation": "Adapted: training-calibrated returns,10% cap, pooled mixture covariance; failures emit no target"
+    }
+  ],
+  "reference_report_sha256": "d6e9dde4ccd53be352251f6b3003e2d1284a71b4da383c8579120ac55b9d6520"
+}

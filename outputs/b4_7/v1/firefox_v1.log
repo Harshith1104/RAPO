@@ -1,0 +1,110 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_dividend_browser.py", line 65, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--run',default='v1');main(p.parse_args().run)
+                                                                     ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_dividend_browser.py", line 59, in main
+    exec(compile(source,'<B47_additive_browser_acceptance>','exec'),namespace);namespace['main'](run)
+                                                                               ~~~~~~~~~~~~~~~~~^^^^^
+  File "<B47_additive_browser_acceptance>", line 41, in main
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b3_1_browser.py", line 35, in trade
+    b.text(f'{side} {quantity} {symbol} · '+('Upstox LTP virtual' if authorized else 'synthetic')+' fill');b.wait("!document.querySelector('dialog[open]')");return
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 35, in text
+    def text(self,text):self.wait('!!document.body && document.body.innerText.includes('+json.dumps(text)+')')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 34, in wait
+    raise AssertionError(expr+'\n'+self.js('document.body.innerText'))
+AssertionError: !!document.body && document.body.innerText.includes("SELL 1 WIPRO \u00b7 synthetic fill")
+Skip to content
+QuantLab
+NSE research terminal
+Q
+SYNTHETIC STREAM — NOT NSE MARKET DATA
+Simulated session
+Market data environment
+Markets
+NSE equities
+WIPRO
+WI
+Wipro
+
+WIPRO
+· NSE EQ
+
+☆ Add to watchlist
+₹4,174.39
++₹8.48
+(+0.20%)
+Synthetic demonstration
+23 Oct, 23:38:54
+Synthetic demonstration reference
+Previous actual close
+Unavailable
+Last trade age
+0s
+Reference source
+Synthetic demo
+SYNTHETIC — DEMONSTRATION
+Synthetic demonstration
+Synthetic session
+Historical 2017–2023
+Line
+Candles
+Synthetic demonstration chart · not NSE market data
+Move across the chart to inspect a price
+	
+	
+
+	
+	
+Synthetic animation · bounded session buffer ·
+Charts by TradingView
+Reset zoom
+
+Actual buffered observations: 23 Oct, 23:37:30 — 23 Oct, 23:38:54 IST. Incomplete session sample, not a historical archive.
+
+1D
+1W
+1M
+3M
+1Y
+ALL
+24/256 observed ticks
+Overview
+Chart
+HMM Regimes
+Forecasts
+Risk
+Markowitz
+Data quality
+Know what you own.
+
+Price, identity and evidence are different things.
+
+NSE EQ
+Research identity date
+2023-12-29
+Historical observations
+1725
+Trading environment
+Synthetic virtual cash
+
+The 2023 research identity is not presented as a current listing certification. Current B3 mapping is independent. No fabricated fundamentals, order-book depth or liquidity statistics are shown.
+
+Research should explain its uncertainty.
+
+Browse saved HMM regimes, forecasts and Markowitz targets without fitting a model or creating a trade.
+
+WIPRO · virtual only
+₹4,174.39
+BUY
+SELL
+QuantLab / An independent research workspace
+Local only · Virtual execution · Asia/Kolkata
+Overview
+Markets
+Portfolio
+Orders
+More

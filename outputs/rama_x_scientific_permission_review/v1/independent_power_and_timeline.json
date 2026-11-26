@@ -1,0 +1,193 @@
+{
+  "calculated_at_utc": "2026-10-30T07:07:00.424531+00:00",
+  "method": "Normal approximation, two-sided alpha .05, 80% power; assumptions not estimates; full compound gate power no larger",
+  "scenarios": [
+    {
+      "case": "optimistic",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.06,
+      "assumed_design_effect": 6,
+      "assumed_missing_fraction": 0.05,
+      "expected_usable": 478.79999999999995,
+      "expected_effective_dates": 79.8,
+      "assumed_true_delta": 0.005,
+      "SE": 0.006716604942594674,
+      "CI95_halfwidth": 0.013164303785869276,
+      "MDE80": 0.018817141123077738,
+      "nominal_two_sided_power": 0.11550156951810242,
+      "positive_CI_only_power": 0.11208004972058705,
+      "required_scheduled_dates_80pct": 7139,
+      "expected_coverage_gate_pass": true
+    },
+    {
+      "case": "optimistic",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.06,
+      "assumed_design_effect": 6,
+      "assumed_missing_fraction": 0.05,
+      "expected_usable": 478.79999999999995,
+      "expected_effective_dates": 79.8,
+      "assumed_true_delta": 0.01,
+      "SE": 0.006716604942594674,
+      "CI95_halfwidth": 0.013164303785869276,
+      "MDE80": 0.018817141123077738,
+      "nominal_two_sided_power": 0.31906028146539234,
+      "positive_CI_only_power": 0.3187787515679922,
+      "required_scheduled_dates_80pct": 1785,
+      "expected_coverage_gate_pass": true
+    },
+    {
+      "case": "optimistic",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.06,
+      "assumed_design_effect": 6,
+      "assumed_missing_fraction": 0.05,
+      "expected_usable": 478.79999999999995,
+      "expected_effective_dates": 79.8,
+      "assumed_true_delta": 0.02,
+      "SE": 0.006716604942594674,
+      "CI95_halfwidth": 0.013164303785869276,
+      "MDE80": 0.018817141123077738,
+      "nominal_two_sided_power": 0.8455974598073553,
+      "positive_CI_only_power": 0.8455970644773508,
+      "required_scheduled_dates_80pct": 447,
+      "expected_coverage_gate_pass": true
+    },
+    {
+      "case": "base",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.1,
+      "assumed_design_effect": 10,
+      "assumed_missing_fraction": 0.1,
+      "expected_usable": 453.6,
+      "expected_effective_dates": 45.36,
+      "assumed_true_delta": 0.005,
+      "SE": 0.014847846772912466,
+      "CI95_halfwidth": 0.029101244922877693,
+      "MDE80": 0.0415975080397979,
+      "nominal_two_sided_power": 0.06308931487413183,
+      "positive_CI_only_power": 0.05227174545796265,
+      "required_scheduled_dates_80pct": 34884,
+      "expected_coverage_gate_pass": true
+    },
+    {
+      "case": "base",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.1,
+      "assumed_design_effect": 10,
+      "assumed_missing_fraction": 0.1,
+      "expected_usable": 453.6,
+      "expected_effective_dates": 45.36,
+      "assumed_true_delta": 0.01,
+      "SE": 0.014847846772912466,
+      "CI95_halfwidth": 0.029101244922877693,
+      "MDE80": 0.0415975080397979,
+      "nominal_two_sided_power": 0.10336625960373047,
+      "positive_CI_only_power": 0.09914029887060927,
+      "required_scheduled_dates_80pct": 8721,
+      "expected_coverage_gate_pass": true
+    },
+    {
+      "case": "base",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.1,
+      "assumed_design_effect": 10,
+      "assumed_missing_fraction": 0.1,
+      "expected_usable": 453.6,
+      "expected_effective_dates": 45.36,
+      "assumed_true_delta": 0.02,
+      "SE": 0.014847846772912466,
+      "CI95_halfwidth": 0.029101244922877693,
+      "MDE80": 0.0415975080397979,
+      "nominal_two_sided_power": 0.2704205431819211,
+      "positive_CI_only_power": 0.26994897247343697,
+      "required_scheduled_dates_80pct": 2181,
+      "expected_coverage_gate_pass": true
+    },
+    {
+      "case": "conservative",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.15,
+      "assumed_design_effect": 20,
+      "assumed_missing_fraction": 0.2,
+      "expected_usable": 403.20000000000005,
+      "expected_effective_dates": 20.160000000000004,
+      "assumed_true_delta": 0.005,
+      "SE": 0.03340765523905304,
+      "CI95_halfwidth": 0.0654778010764748,
+      "MDE80": 0.09359439308954526,
+      "nominal_two_sided_power": 0.0525699246538871,
+      "positive_CI_only_power": 0.035124817618915394,
+      "required_scheduled_dates_80pct": 176600,
+      "expected_coverage_gate_pass": false
+    },
+    {
+      "case": "conservative",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.15,
+      "assumed_design_effect": 20,
+      "assumed_missing_fraction": 0.2,
+      "expected_usable": 403.20000000000005,
+      "expected_effective_dates": 20.160000000000004,
+      "assumed_true_delta": 0.01,
+      "SE": 0.03340765523905304,
+      "CI95_halfwidth": 0.0654778010764748,
+      "MDE80": 0.09359439308954526,
+      "nominal_two_sided_power": 0.060326221351669096,
+      "positive_CI_only_power": 0.04839374995285395,
+      "required_scheduled_dates_80pct": 44150,
+      "expected_coverage_gate_pass": false
+    },
+    {
+      "case": "conservative",
+      "scheduled": 504,
+      "assumed_paired_daily_IC_sd": 0.15,
+      "assumed_design_effect": 20,
+      "assumed_missing_fraction": 0.2,
+      "expected_usable": 403.20000000000005,
+      "expected_effective_dates": 20.160000000000004,
+      "assumed_true_delta": 0.02,
+      "SE": 0.03340765523905304,
+      "CI95_halfwidth": 0.0654778010764748,
+      "MDE80": 0.09359439308954526,
+      "nominal_two_sided_power": 0.09196392926802566,
+      "positive_CI_only_power": 0.08670964061709197,
+      "required_scheduled_dates_80pct": 11038,
+      "expected_coverage_gate_pass": false
+    }
+  ],
+  "timeline": {
+    "assumed_sessions_per_year": 250,
+    "first_forecast_position": 62,
+    "monthly_alignment_max": 21,
+    "preliminary_session_positions": [
+      196,
+      217
+    ],
+    "preliminary_years": [
+      0.784,
+      0.868
+    ],
+    "formal_session_positions": [
+      574,
+      595,
+      637
+    ],
+    "formal_years": [
+      2.296,
+      2.38,
+      2.548
+    ],
+    "quality_calendar_days": [
+      30,
+      90
+    ],
+    "quality_overlaps_price_warmup": true,
+    "permission_delay_not_included": true,
+    "zero_failure_20_independent_cycles_one_sided95_lower_reliability": 0.8608916593317348,
+    "original_long_runway_years": [
+      7.208,
+      8.292
+    ]
+  }
+}

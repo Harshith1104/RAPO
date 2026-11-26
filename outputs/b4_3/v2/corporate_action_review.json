@@ -1,0 +1,44 @@
+{
+  "source_sha256": "5aa08008be0baf64cfcafe22afc941e4742da19bc00fb6446c2ad489b914298e",
+  "source_rows": 15068,
+  "known_events": 58,
+  "complete_verified_history": false,
+  "rights_to_redistribute_not_inferred": true,
+  "major_events": [
+    {
+      "symbol": "RELIANCE",
+      "ex_date": "2017-09-07",
+      "type": "bonus",
+      "raw_subject": "Bonus 1:1"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "ex_date": "2019-09-19",
+      "type": "split",
+      "raw_subject": "Face Value Split (Sub-Division) - From Rs 2 Per Share To Rs 1 Per Share"
+    },
+    {
+      "symbol": "RELIANCE",
+      "ex_date": "2020-05-13",
+      "type": "rights",
+      "raw_subject": "Rights 1:15 @ Premium Rs 1247"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "ex_date": "2020-10-29",
+      "type": "other",
+      "raw_subject": "Interim Dividned - Rs 135 Per Share"
+    },
+    {
+      "symbol": "RELIANCE",
+      "ex_date": "2023-07-20",
+      "type": "demerger",
+      "raw_subject": "Demerger"
+    }
+  ],
+  "action_treatment": "all action dates and next session remain excluded; no dividend reinvestment; strict20 labels cannot cross them",
+  "residual_risk": "unknown actions and retrospective vendor revisions remain possible; OHLC structure alone cannot certify return adjustment",
+  "new_downloads": 0,
+  "local_originals_reused": true,
+  "original_certification_unchanged": true
+}

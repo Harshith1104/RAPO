@@ -1,0 +1,2079 @@
+[
+  {
+    "symbol": "ICICIBANK",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999597360228,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000401613136,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.6930531443180212e-08,
+    "max_absolute_return_difference": 8.063088330345636e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 1792.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-08-03",
+        "amount": 12.0,
+        "ratio": null,
+        "provider_return": 0.017138079977706555,
+        "vendor_return": 0.017138062677670263,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "INFY",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999529004292,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000474381863,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.5718927887270298e-08,
+    "max_absolute_return_difference": 9.503266618082762e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 3983.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-10",
+        "amount": 25.0,
+        "ratio": null,
+        "provider_return": -0.029653477929340033,
+        "vendor_return": -0.02965347670259788,
+        "vendor_to_provider_close_ratio": 1.0000000426334803,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999636749554,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000364988226,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 2.0521212672427865e-08,
+    "max_absolute_return_difference": 6.664363239039517e-08,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 40.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-12",
+        "amount": 7.5,
+        "ratio": null,
+        "provider_return": 0.014436797045492833,
+        "vendor_return": 0.014436824565265738,
+        "vendor_to_provider_close_ratio": 1.0000000134668556,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 1.0,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0,
+    "max_absolute_ohlc_difference": {
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 0.0,
+    "max_absolute_return_difference": 0.0,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 1.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-08-14",
+        "amount": 10.0,
+        "ratio": null,
+        "provider_return": 0.037267441860465045,
+        "vendor_return": 0.037267441860465045,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-16",
+        "amount": 10.0,
+        "ratio": null,
+        "provider_return": 0.010009943652635078,
+        "vendor_return": 0.010009943652635078,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999555177872,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000431706157,
+    "max_absolute_ohlc_difference": {
+      "open": 9.765625009094947e-05,
+      "high": 9.765625009094947e-05,
+      "low": 9.765625009094947e-05,
+      "close": 9.765625009094947e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.947896449341514e-08,
+    "max_absolute_return_difference": 8.533335060789682e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 64.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-23",
+        "amount": 23.0,
+        "ratio": null,
+        "provider_return": -0.004786836200448841,
+        "vendor_return": -0.004786854460779755,
+        "vendor_to_provider_close_ratio": 0.9999999816518395,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "AXISBANK",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999590608493,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000420460906,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 2.6834129773194086e-08,
+    "max_absolute_return_difference": 8.215639391018215e-08,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 288.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-10",
+        "amount": 1.0,
+        "ratio": null,
+        "provider_return": 0.020114056720098805,
+        "vendor_return": 0.020114038283756797,
+        "vendor_to_provider_close_ratio": 0.9999999631123933,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 1.0,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0,
+    "max_absolute_ohlc_difference": {
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 0.0,
+    "max_absolute_return_difference": 0.0,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 139.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-05-29",
+        "amount": 150.0,
+        "ratio": null,
+        "provider_return": -0.03224314197159639,
+        "vendor_return": -0.03224314197159639,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999523837095,
+    "ratio_median": 1.0,
+    "ratio_max": 1.000000047600044,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 9.765625009094947e-05,
+      "low": 9.765625009094947e-05,
+      "close": 9.765625009094947e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 1.853564425557952e-08,
+    "max_absolute_return_difference": 7.045803340766099e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 73.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-30",
+        "amount": 1.5,
+        "ratio": null,
+        "provider_return": 0.011879724890581533,
+        "vendor_return": 0.011879669052286657,
+        "vendor_to_provider_close_ratio": 0.9999999725715509,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999526032566,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000469817425,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.36560312814188e-08,
+    "max_absolute_return_difference": 9.09556773232012e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 1060.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-30",
+        "amount": 6.0,
+        "ratio": null,
+        "provider_return": 0.023114912682653754,
+        "vendor_return": 0.02311492540012816,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999724321788,
+    "ratio_median": 1.0,
+    "ratio_max": 1.000000027793787,
+    "max_absolute_ohlc_difference": {
+      "open": 9.765625009094947e-05,
+      "high": 9.765625009094947e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.1329496060577362e-08,
+    "max_absolute_return_difference": 5.610016273749352e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 2452.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-24",
+        "amount": 24.0,
+        "ratio": null,
+        "provider_return": -0.016986017607457216,
+        "vendor_return": -0.016986042893902153,
+        "vendor_to_provider_close_ratio": 0.9999999742766172,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.999999959320913,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000205782724,
+    "max_absolute_ohlc_difference": {
+      "open": 0.00019531250018189894,
+      "high": 0.00019531250018189894,
+      "low": 0.00019531250018189894,
+      "close": 0.00019531250018189894
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 1.0630243583535186e-09,
+    "max_absolute_return_difference": 4.175255630123331e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 90.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-31",
+        "amount": 90.5,
+        "ratio": null,
+        "provider_return": -0.0195492804778713,
+        "vendor_return": -0.0195492804778713,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "CIPLA",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999601142583,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000399640898,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 2.7087716058497786e-08,
+    "max_absolute_return_difference": 7.803657142702036e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 0.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-05",
+        "amount": 13.0,
+        "ratio": null,
+        "provider_return": 0.0018588689497389677,
+        "vendor_return": 0.0018589388339305124,
+        "vendor_to_provider_close_ratio": 1.0000000348448763,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "COALINDIA",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999698442904,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000301259409,
+    "max_absolute_ohlc_difference": {
+      "open": 1.2207031261368684e-05,
+      "high": 1.2207031261368684e-05,
+      "low": 1.2207031261368684e-05,
+      "close": 1.2207031261368684e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.057296327855525e-08,
+    "max_absolute_return_difference": 6.005832475786121e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 1136.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-09-04",
+        "amount": 5.25,
+        "ratio": null,
+        "provider_return": -0.011189144149506003,
+        "vendor_return": -0.01118910088332059,
+        "vendor_to_provider_close_ratio": 1.0000000146948733,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-31",
+        "amount": 5.5,
+        "ratio": null,
+        "provider_return": -0.007310642377756471,
+        "vendor_return": -0.007310686052984461,
+        "vendor_to_provider_close_ratio": 0.9999999852625483,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-18",
+        "amount": 5.5,
+        "ratio": null,
+        "provider_return": -0.008421302336614866,
+        "vendor_return": -0.008421273622980618,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 1.0,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0,
+    "max_absolute_ohlc_difference": {
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 0.0,
+    "max_absolute_return_difference": 0.0,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 82.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-24",
+        "amount": 30.0,
+        "ratio": null,
+        "provider_return": -0.007734428473648136,
+        "vendor_return": -0.007734428473648136,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "DRREDDY",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.999999957325533,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000427454478,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.637747216020318e-08,
+    "max_absolute_return_difference": 8.47600046816055e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 132.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-10",
+        "amount": 8.0,
+        "ratio": null,
+        "provider_return": -0.019850334777471446,
+        "vendor_return": -0.01985029631498625,
+        "vendor_to_provider_close_ratio": 1.000000039241441,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 1.0,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0,
+    "max_absolute_ohlc_difference": {
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 0.0,
+    "max_absolute_return_difference": 0.0,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 82.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-31",
+        "amount": 82.0,
+        "ratio": null,
+        "provider_return": -0.009984202211690385,
+        "vendor_return": -0.009984202211690385,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "GRASIM",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999616944183,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000385825334,
+    "max_absolute_ohlc_difference": {
+      "open": 9.765625009094947e-05,
+      "high": 9.765625009094947e-05,
+      "low": 9.765625009094947e-05,
+      "close": 9.765625009094947e-05
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 2.45419378877711e-08,
+    "max_absolute_return_difference": 7.74440176432023e-08,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 8.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-08-07",
+        "amount": 10.0,
+        "ratio": null,
+        "provider_return": 0.031987577639751574,
+        "vendor_return": 0.031987577639751574,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "HCLTECH",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999527865742,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000455571236,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.927369765227487e-08,
+    "max_absolute_return_difference": 8.951604579809924e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 371.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-10-16",
+        "amount": 12.0,
+        "ratio": null,
+        "provider_return": 0.014705882352941124,
+        "vendor_return": 0.014705882352941124,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-17",
+        "amount": 12.0,
+        "ratio": null,
+        "provider_return": 0.013895907023749432,
+        "vendor_return": 0.013895906738036423,
+        "vendor_to_provider_close_ratio": 1.0000000202791448,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-04-24",
+        "amount": 24.0,
+        "ratio": null,
+        "provider_return": -0.05823418910457101,
+        "vendor_return": -0.05823420932670331,
+        "vendor_to_provider_close_ratio": 0.9999999594181141,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-01-16",
+        "amount": 12.0,
+        "ratio": null,
+        "provider_return": 0.017680551393467248,
+        "vendor_return": 0.017680551393467248,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999644679631,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000346347886,
+    "max_absolute_ohlc_difference": {
+      "open": 2.4414062522737368e-05,
+      "high": 2.4414062522737368e-05,
+      "low": 2.4414062522737368e-05,
+      "close": 2.4414062522737368e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.2406385344920603e-08,
+    "max_absolute_return_difference": 6.936448793126715e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 10480.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-19",
+        "amount": 13.0,
+        "ratio": null,
+        "provider_return": -0.02403003754693367,
+        "vendor_return": -0.02403005282482007,
+        "vendor_to_provider_close_ratio": 0.9999999843459462,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "HINDALCO",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999530024303,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000476813877,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 2.496874380995463e-08,
+    "max_absolute_return_difference": 9.382145127467822e-08,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 558.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-10",
+        "amount": 5.0,
+        "ratio": null,
+        "provider_return": 0.004151746328299399,
+        "vendor_return": 0.004151746275696144,
+        "vendor_to_provider_close_ratio": 1.0000000126177386,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999527065475,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000467120684,
+    "max_absolute_ohlc_difference": {
+      "open": 9.765625009094947e-05,
+      "high": 9.765625009094947e-05,
+      "low": 9.765625009094947e-05,
+      "close": 9.765625009094947e-05
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 3.1522432982591506e-08,
+    "max_absolute_return_difference": 9.317388116603098e-08,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 423.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-23",
+        "amount": 22.0,
+        "ratio": null,
+        "provider_return": -0.01135063389628821,
+        "vendor_return": -0.011350545011648894,
+        "vendor_to_provider_close_ratio": 1.0000000452091338,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999523488582,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000475305413,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.3320906854367347e-08,
+    "max_absolute_return_difference": 9.208223850087904e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 53.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-25",
+        "amount": 1.5,
+        "ratio": null,
+        "provider_return": -0.009325140146614896,
+        "vendor_return": -0.009325100912645379,
+        "vendor_to_provider_close_ratio": 1.0000000132836728,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "ITC",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999529231344,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000460295297,
+    "max_absolute_ohlc_difference": {
+      "open": 1.2207031261368684e-05,
+      "high": 1.2207031261368684e-05,
+      "low": 1.2207031261368684e-05,
+      "close": 1.2207031261368684e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.85114544872761e-08,
+    "max_absolute_return_difference": 9.104139975235626e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 6183.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-05-27",
+        "amount": 8.0,
+        "ratio": null,
+        "provider_return": -0.032156472733300134,
+        "vendor_return": -0.03215641268264646,
+        "vendor_to_provider_close_ratio": 1.0000000418120611,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-04",
+        "amount": 6.5,
+        "ratio": null,
+        "provider_return": -0.008842570661613647,
+        "vendor_return": -0.008842532281507332,
+        "vendor_to_provider_close_ratio": 1.0000000194472378,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999569302945,
+    "ratio_median": 1.0,
+    "ratio_max": 1.000000043623805,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 3.2784588966638016e-08,
+    "max_absolute_return_difference": 8.514266092163325e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 524.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-07",
+        "amount": 7.1,
+        "ratio": null,
+        "provider_return": 0.002574002574002643,
+        "vendor_return": 0.0025740615893452556,
+        "vendor_to_provider_close_ratio": 1.0000000195876624,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999059364164611,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000468675584335,
+    "max_absolute_ohlc_difference": {
+      "open": 0.04001464843747726,
+      "high": 0.03999633789061363,
+      "low": 0.03999633789061363,
+      "close": 0.04001464843747726
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.2073884996103945e-06,
+    "max_absolute_return_difference": 0.00014054892473869263,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 188.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-17",
+        "amount": 0.65,
+        "ratio": null,
+        "provider_return": 0.03393875116001599,
+        "vendor_return": 0.03393880025902929,
+        "vendor_to_provider_close_ratio": 1.0000000313040935,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Split",
+        "ex_date": "2026-01-14",
+        "amount": 0.0,
+        "ratio": "1:5",
+        "provider_return": -0.01289566236811257,
+        "vendor_return": -0.012941923370196173,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "LT",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.999999952372098,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000468915058,
+    "max_absolute_ohlc_difference": {
+      "open": 0.00019531250018189894,
+      "high": 0.00019531250018189894,
+      "low": 0.00019531250018189894,
+      "close": 0.00019531250018189894
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.1820715620397373e-08,
+    "max_absolute_return_difference": 7.083964959075928e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 1606.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-05-22",
+        "amount": 38.0,
+        "ratio": null,
+        "provider_return": -0.0004836451571846867,
+        "vendor_return": -0.0004836202987781313,
+        "vendor_to_provider_close_ratio": 1.000000024870435,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "MARUTI",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 1.0,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0,
+    "max_absolute_ohlc_difference": {
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 0.0,
+    "max_absolute_return_difference": 0.0,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 37.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-08-07",
+        "amount": 140.0,
+        "ratio": null,
+        "provider_return": -0.0030539772727272707,
+        "vendor_return": -0.0030539772727272707,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "NESTLEIND",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999587321459,
+    "ratio_median": 1.0,
+    "ratio_max": 1.000000041847896,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.8117462153147883e-08,
+    "max_absolute_return_difference": 8.428398312609886e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 998.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-10",
+        "amount": 5.0,
+        "ratio": null,
+        "provider_return": -0.005467468562055822,
+        "vendor_return": -0.0054674687445094294,
+        "vendor_to_provider_close_ratio": 0.9999999664457634,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-10",
+        "amount": 2.0,
+        "ratio": null,
+        "provider_return": -0.005467468562055822,
+        "vendor_return": -0.0054674687445094294,
+        "vendor_to_provider_close_ratio": 0.9999999664457634,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-06",
+        "amount": 7.0,
+        "ratio": null,
+        "provider_return": -0.00015343306482551444,
+        "vendor_return": -0.0001533956055811414,
+        "vendor_to_provider_close_ratio": 1.0000000374649927,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "NTPC",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999620664037,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000394156643,
+    "max_absolute_ohlc_difference": {
+      "open": 1.2207031261368684e-05,
+      "high": 1.2207031261368684e-05,
+      "low": 1.2207031261368684e-05,
+      "close": 1.2207031261368684e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.298721159949002e-08,
+    "max_absolute_return_difference": 7.582593752886169e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 811.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-09-02",
+        "amount": 3.5,
+        "ratio": null,
+        "provider_return": 0.007633587786259444,
+        "vendor_return": 0.007633587786259444,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-06",
+        "amount": 2.75,
+        "ratio": null,
+        "provider_return": -0.005313351498637542,
+        "vendor_return": -0.005313384760303186,
+        "vendor_to_provider_close_ratio": 0.9999999665606595,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "ONGC",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999500047123,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000531916102,
+    "max_absolute_ohlc_difference": {
+      "open": 1.464843751364242e-05,
+      "high": 1.2207031261368684e-05,
+      "low": 1.2207031261368684e-05,
+      "close": 1.464843751364242e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.6409910661740848e-08,
+    "max_absolute_return_difference": 1.058032661482855e-07,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 652.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-09-04",
+        "amount": 1.0,
+        "ratio": null,
+        "provider_return": -0.005720338983050799,
+        "vendor_return": -0.005720364845405168,
+        "vendor_to_provider_close_ratio": 0.9999999739888531,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-18",
+        "amount": 6.25,
+        "ratio": null,
+        "provider_return": -0.026669118999448238,
+        "vendor_return": -0.026669118400679093,
+        "vendor_to_provider_close_ratio": 1.0000000230669523,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "POWERGRID",
+    "overlap_sessions": 193,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999525572045,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000474612414,
+    "max_absolute_ohlc_difference": {
+      "open": 1.2207031261368684e-05,
+      "high": 1.2207031261368684e-05,
+      "low": 1.2207031261368684e-05,
+      "close": 1.2207031261368684e-05
+    },
+    "matched_consecutive_return_pairs": 190,
+    "mean_absolute_return_difference": 3.2378996148017446e-08,
+    "max_absolute_return_difference": 8.688335295659044e-08,
+    "matching_volume_count": 192,
+    "volume_max_absolute_difference": 510.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-09-07",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-08-13",
+        "amount": 1.25,
+        "ratio": null,
+        "provider_return": -0.010577101503061681,
+        "vendor_return": -0.01057712367563679,
+        "vendor_to_provider_close_ratio": 1.000000022893907,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-09",
+        "amount": 3.25,
+        "ratio": null,
+        "provider_return": -0.010247651579846306,
+        "vendor_return": -0.010247651579846306,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "RELIANCE",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999581485172,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000417227422,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.3142306568764887e-08,
+    "max_absolute_return_difference": 7.74830117844516e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 4112.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-05",
+        "amount": 6.0,
+        "ratio": null,
+        "provider_return": -0.009741504947457291,
+        "vendor_return": -0.009741467858811581,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "SBIN",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999523255956,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000476232567,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.5548891863236278e-08,
+    "max_absolute_return_difference": 9.53030934169874e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 806.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-05-15",
+        "amount": 17.35,
+        "ratio": null,
+        "provider_return": -0.01704255536279209,
+        "vendor_return": -0.017042567395604613,
+        "vendor_to_provider_close_ratio": 1.0000000126734128,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999701210837,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000307230386,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 1.7853342462968252e-08,
+    "max_absolute_return_difference": 5.872636155146438e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 17.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-07",
+        "amount": 5.0,
+        "ratio": null,
+        "provider_return": -0.004914261815139986,
+        "vendor_return": -0.004914274453214018,
+        "vendor_to_provider_close_ratio": 1.0000000128265538,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-02-05",
+        "amount": 11.0,
+        "ratio": null,
+        "provider_return": -0.0010560901196903227,
+        "vendor_return": -0.0010561187528401739,
+        "vendor_to_provider_close_ratio": 0.9999999856607175,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.999999962036911,
+    "ratio_median": 1.0000000030194443,
+    "ratio_max": 1.0000000401173181,
+    "max_absolute_ohlc_difference": {
+      "open": 7.32421875682121e-06,
+      "high": 7.32421875682121e-06,
+      "low": 7.32421875682121e-06,
+      "close": 7.32421875682121e-06
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.336346064529815e-08,
+    "max_absolute_return_difference": 6.680502329103888e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 8228.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-06-12",
+        "amount": 4.0,
+        "ratio": null,
+        "provider_return": -0.0005051525560718639,
+        "vendor_return": -0.0005051833710036924,
+        "vendor_to_provider_close_ratio": 1.0000000030847647,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "TCS",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999534504742,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000476232567,
+    "max_absolute_ohlc_difference": {
+      "open": 9.765625009094947e-05,
+      "high": 9.765625009094947e-05,
+      "low": 9.765625009094947e-05,
+      "close": 9.765625009094947e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.8217696963183287e-08,
+    "max_absolute_return_difference": 9.200799211406263e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 2669.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-10-14",
+        "amount": 12.0,
+        "ratio": null,
+        "provider_return": 0.01568765698673591,
+        "vendor_return": 0.015687592098721836,
+        "vendor_to_provider_close_ratio": 0.9999999576310251,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-15",
+        "amount": 12.0,
+        "ratio": null,
+        "provider_return": -0.005180405343997108,
+        "vendor_return": -0.005180471679755327,
+        "vendor_to_provider_close_ratio": 0.999999977695905,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-05-25",
+        "amount": 31.0,
+        "ratio": null,
+        "provider_return": -0.003926983989988475,
+        "vendor_return": -0.003927026049497573,
+        "vendor_to_provider_close_ratio": 0.9999999788457998,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-01-16",
+        "amount": 11.0,
+        "ratio": null,
+        "provider_return": 0.004447924823805849,
+        "vendor_return": 0.004447909529169847,
+        "vendor_to_provider_close_ratio": 0.9999999847730924,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-01-16",
+        "amount": 46.0,
+        "ratio": null,
+        "provider_return": 0.004447924823805849,
+        "vendor_return": 0.004447909529169847,
+        "vendor_to_provider_close_ratio": 0.9999999847730924,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "TECHM",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999633339903,
+    "ratio_median": 1.0,
+    "ratio_max": 1.000000036635748,
+    "max_absolute_ohlc_difference": {
+      "open": 4.8828125045474735e-05,
+      "high": 4.8828125045474735e-05,
+      "low": 4.8828125045474735e-05,
+      "close": 4.8828125045474735e-05
+    },
+    "matched_consecutive_return_pairs": 192,
+    "mean_absolute_return_difference": 2.220245860021693e-08,
+    "max_absolute_return_difference": 7.395705248214313e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 1571.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-03",
+        "amount": 36.0,
+        "ratio": null,
+        "provider_return": -0.007880109758671705,
+        "vendor_return": -0.007880161019780507,
+        "vendor_to_provider_close_ratio": 0.9999999826862901,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "TITAN",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999524995136,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000476697501,
+    "max_absolute_ohlc_difference": {
+      "open": 0.00019531250018189894,
+      "high": 0.00019531250018189894,
+      "low": 0.00019531250018189894,
+      "close": 0.00019531250018189894
+    },
+    "matched_consecutive_return_pairs": 191,
+    "mean_absolute_return_difference": 2.6409075276245458e-08,
+    "max_absolute_return_difference": 9.686550850318554e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 64.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-09",
+        "amount": 15.0,
+        "ratio": null,
+        "provider_return": -0.006671899529042236,
+        "vendor_return": -0.006671920963676303,
+        "vendor_to_provider_close_ratio": 0.9999999571288247,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 1.0,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0,
+    "max_absolute_ohlc_difference": {
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0
+    },
+    "matched_consecutive_return_pairs": 191,
+    "mean_absolute_return_difference": 0.0,
+    "max_absolute_return_difference": 0.0,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 467.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-30",
+        "amount": 240.0,
+        "ratio": null,
+        "provider_return": -0.012585430905150852,
+        "vendor_return": -0.012585430905150852,
+        "vendor_to_provider_close_ratio": 1.0,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  },
+  {
+    "symbol": "WIPRO",
+    "overlap_sessions": 194,
+    "overlap_start": "2026-01-02",
+    "overlap_end": "2026-10-16",
+    "vendor_to_provider_close_ratio_min": 0.9999999536383165,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0000000469140324,
+    "max_absolute_ohlc_difference": {
+      "open": 1.2207031261368684e-05,
+      "high": 1.464843751364242e-05,
+      "low": 1.2207031261368684e-05,
+      "close": 1.2207031261368684e-05
+    },
+    "matched_consecutive_return_pairs": 191,
+    "mean_absolute_return_difference": 2.7466299501803942e-08,
+    "max_absolute_return_difference": 8.872376555668637e-08,
+    "matching_volume_count": 193,
+    "volume_max_absolute_difference": 15552.0,
+    "vendor_only_dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02"
+    ],
+    "provider_dates_missing_in_vendor": [
+      "2026-02-01",
+      "2026-10-19",
+      "2026-10-21",
+      "2026-10-22"
+    ],
+    "events": [
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-07-27",
+        "amount": 2.0,
+        "ratio": null,
+        "provider_return": 0.00796070460704601,
+        "vendor_return": 0.007960725502371924,
+        "vendor_to_provider_close_ratio": 0.9999999931624762,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      },
+      {
+        "event_type": "Dividend",
+        "ex_date": "2026-01-27",
+        "amount": 6.0,
+        "ratio": null,
+        "provider_return": -0.015100671140939603,
+        "vendor_return": -0.015100633124553342,
+        "vendor_to_provider_close_ratio": 1.0000000129972648,
+        "interpretation": "Observed event-day price return is not a mechanical dividend correction; no adjusted/total return inferred"
+      }
+    ],
+    "implication": "Cross-source corroboration only, not independent adjustment or identity certification"
+  }
+]

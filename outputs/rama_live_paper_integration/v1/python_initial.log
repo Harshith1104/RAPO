@@ -1,0 +1,275 @@
+......................................F.EEEEEEEEEEEEEEEE                 [100%]
+==================================== ERRORS ====================================
+_____ ERROR at setup of test_actual_api_account_and_shadow_routes_coexist ______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_explicit_evaluation_only_and_idempotent_no_ledger_write _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body0] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body1] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body2] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body3] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body4] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[execute] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_________ ERROR at setup of test_no_strategy_execution_surface[orders] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[activate] ________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[collect] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[approve] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_local_origin_guard_and_bounded_payload _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_catalog_tamper_fails_closed_without_leaking_exception _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_pinned_model_tamper_refusal_without_touching_original _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+______ ERROR at setup of test_existing_manual_order_workflow_not_removed _______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_paper_integration/v1/scratch/initial'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+=================================== FAILURES ===================================
+_______________ test_preview_refuses_unsafe_proposals[threshold] _______________
+
+case = 'threshold'
+
+    @pytest.mark.parametrize('case',['cash','short','cap','nan','missing_quote','ineligible_quote','reserved','outside_holding','negative_fee','quantity_limit','turnover','threshold'])
+    def test_preview_refuses_unsafe_proposals(case):
+        s,o,p,w=preview_fixture()
+        if case=='cash':p['cash_paise']=-1
+        if case=='short':p['holdings'][s[0]]=-1
+        if case=='cap':w[0]=.2
+        if case=='nan':w[0]=np.nan
+        if case=='missing_quote':o.pop(s[0])
+        if case=='ineligible_quote':o[s[0]]=o[s[0]].model_copy(update={'eligible':False})
+        if case=='reserved':p['reserved_paise']=1
+        if case=='outside_holding':p['holdings']['OUTSIDE']=1
+        if case=='quantity_limit':p['cash_paise']=10**14
+        if case=='turnover':p['holdings']={};p['cash_paise']=10000000;w=np.full(15,.06)
+        if case=='threshold':w[0]=.051;w[1]=.05
+>       with pytest.raises(ValueError):preview_orders(s,w,o,p,fee_bps=-1 if case=='negative_fee' else 50)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+research/rama_live_paper_integration/v1/test_shadow.py:132: Failed
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED research/rama_live_paper_integration/v1/test_shadow.py::test_preview_refuses_unsafe_proposals[threshold]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_actual_api_account_and_shadow_routes_coexist
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_explicit_evaluation_only_and_idempotent_no_ledger_write
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body0]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body1]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body2]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body3]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body4]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[execute]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[orders]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[activate]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[collect]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[approve]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_local_origin_guard_and_bounded_payload
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_catalog_tamper_fails_closed_without_leaking_exception
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_pinned_model_tamper_refusal_without_touching_original
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_existing_manual_order_workflow_not_removed
+1 failed, 39 passed, 1 warning, 16 errors in 7.18s

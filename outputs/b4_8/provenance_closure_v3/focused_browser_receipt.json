@@ -1,0 +1,56 @@
+{
+  "actual_firefox": true,
+  "receipts": [
+    {
+      "kind": "ACTION_CONTROLS_INSPECTED",
+      "observed_at": "2026-10-24T10:57:40.761920+00:00",
+      "custom_clicked": true,
+      "date_range_verified": false,
+      "export_obtained": false
+    },
+    {
+      "filename": "EQUITY_L.csv",
+      "source_page": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "observed_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+      "requested_at": "2026-10-24T10:57:42.460433+00:00",
+      "normal_anchor_click": true,
+      "original_download_time": null,
+      "status": "INDEPENDENTLY_AUTHENTICATED_AT_NEW_VERIFICATION_TIME",
+      "independent_copy": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/EQUITY_L.csv",
+      "received_sha256": "6d8b5e219f2877136346831610975a1286f6aac3591d7566d78a22556adbab6a",
+      "local_sha256": "6d8b5e219f2877136346831610975a1286f6aac3591d7566d78a22556adbab6a",
+      "exact_byte_match": true,
+      "verification_time": "2026-10-24T10:57:42.784414+00:00"
+    },
+    {
+      "filename": "namechange.csv",
+      "source_page": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "observed_url": "https://nsearchives.nseindia.com/content/equities/namechange.csv",
+      "requested_at": "2026-10-24T10:57:42.784523+00:00",
+      "normal_anchor_click": true,
+      "original_download_time": null,
+      "status": "INDEPENDENTLY_AUTHENTICATED_AT_NEW_VERIFICATION_TIME",
+      "independent_copy": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+      "received_sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0",
+      "local_sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0",
+      "exact_byte_match": true,
+      "verification_time": "2026-10-24T10:57:43.353300+00:00"
+    },
+    {
+      "filename": "symbolchange.csv",
+      "source_page": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "observed_url": "https://nsearchives.nseindia.com/content/equities/symbolchange.csv",
+      "requested_at": "2026-10-24T10:57:43.353382+00:00",
+      "normal_anchor_click": true,
+      "original_download_time": null,
+      "status": "INDEPENDENTLY_AUTHENTICATED_AT_NEW_VERIFICATION_TIME",
+      "independent_copy": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+      "received_sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e",
+      "local_sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e",
+      "exact_byte_match": true,
+      "verification_time": "2026-10-24T10:57:43.661841+00:00"
+    }
+  ],
+  "saved_originals_untouched": true,
+  "no_api_parameter_forging": true
+}

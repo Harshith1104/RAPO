@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE239A01024/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:21.281595+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "NESTLEIND",
+  "instrument_key": "NSE_EQ|INE239A01024",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:20.788695+00:00",
+  "sha256": "f7c10328858c1a38e78cfd48f330d1c628b3c075d0bc26609e706804810e6577",
+  "file": "private/f7c10328858c1a38e78cfd48f330d1c628b3c075d0bc26609e706804810e6577.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

@@ -1,0 +1,98 @@
+{
+  "passed": 21,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "actual terminal shell and navigation",
+      "status": "PASS"
+    },
+    {
+      "check": "all five shadow panels",
+      "status": "PASS"
+    },
+    {
+      "check": "no evaluation on page load",
+      "status": "PASS"
+    },
+    {
+      "check": "explicit evaluation produces four blocked decisions",
+      "status": "PASS"
+    },
+    {
+      "check": "no fake predictions or proposals",
+      "status": "PASS"
+    },
+    {
+      "check": "HMM Regime honest unavailable state",
+      "status": "PASS"
+    },
+    {
+      "check": "Portfolio Targets honest unavailable state",
+      "status": "PASS"
+    },
+    {
+      "check": "Paper Trade Preview honest unavailable state",
+      "status": "PASS"
+    },
+    {
+      "check": "Strategy Monitoring honest unavailable state",
+      "status": "PASS"
+    },
+    {
+      "check": "lookbacks and frozen hashes exposed",
+      "status": "PASS"
+    },
+    {
+      "check": "existing route /markets preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing route /portfolio preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing route /orders preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing route /quant preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing route /settings preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "return preserves bounded server history",
+      "status": "PASS"
+    },
+    {
+      "check": "no page overflow 390",
+      "status": "PASS"
+    },
+    {
+      "check": "no page overflow 1500",
+      "status": "PASS"
+    },
+    {
+      "check": "refresh does not evaluate",
+      "status": "PASS"
+    },
+    {
+      "check": "only evaluation was posted",
+      "status": "PASS"
+    },
+    {
+      "check": "no JavaScript runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "javascript_errors": [],
+  "explicit_shadow_decisions": 1,
+  "strategy_results": 4,
+  "actual_provider_observations": 0,
+  "virtual_orders_executed": 0,
+  "credentials_loaded": false,
+  "synthetic_quotes_consumed": false,
+  "verification": "Real Firefox, actual QuantLab factory with disabled provider settings and isolated DBs"
+}

@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "scratch": "/tmp/rama_dual_cpp_preservation_v1",
+  "copied_executables": [
+    "hft_tests",
+    "phase_a1_adversarial_regressions",
+    "nse_a2_tests",
+    "nse_a3_1_tests",
+    "nse_a3_2_tests"
+  ],
+  "original_build_logs_unchanged": true,
+  "application_account_or_broker_calls": false
+}

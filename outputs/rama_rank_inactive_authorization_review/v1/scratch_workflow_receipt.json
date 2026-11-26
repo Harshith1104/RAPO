@@ -1,0 +1,12 @@
+{
+  "qa_checkpoint_hash": "b058a6a79b32cd722819caa4337047e817b59bc9bafd6eecc4b56e9f3bef363d",
+  "retry_hash": "b058a6a79b32cd722819caa4337047e817b59bc9bafd6eecc4b56e9f3bef363d",
+  "events": 2,
+  "checkpoint_count": 1,
+  "all_events_synthetic": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "settings_only_synthetic": true,
+  "accepted_candidate_constructor_called": false,
+  "limitation": "Exercises accepted inherited write/commit path under synthetic scope, not a registered genuine entrypoint"
+}

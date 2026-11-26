@@ -1,0 +1,110 @@
+{
+  "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+  "documents": [
+    {
+      "id": "BRITANNIA_SPLIT",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMPT39438.pdf",
+      "document_date": "2018-11-20",
+      "fact": "NSE Clearing announces 2-to-1 split, ex-date 2018-11-29, record date 2018-11-30; old ISIN INE216A01022. New ISIN value not specified. Old-ISIN early-pay-in persists over the ex/record dates.",
+      "limitation": "New code INE216A01030 is observed in source rows; this notice alone does not name it or certify all history.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    },
+    {
+      "id": "HDFCBANK_SPLIT",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMPT42091.pdf",
+      "document_date": "2019-09-09",
+      "fact": "NSE Clearing announces 2-to-1 split, ex-date 2019-09-19, record date 2019-09-20; old ISIN INE040A01026.",
+      "limitation": "Positive split fact, not complete action history.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    },
+    {
+      "id": "HDFCBANK_IDENTITY",
+      "url": "https://www.msei.in/SX-Content/Circulars/2019/September/Circular-8106.pdf",
+      "document_date": "2019-09-11",
+      "fact": "MSE listing notice names old INE040A01026 and new INE040A01034; new code effective for trades from ex-date 2019-09-19, record date 2019-09-20.",
+      "limitation": "Other-exchange primary identity corroboration; not a complete NSE dated security master.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    },
+    {
+      "id": "EICHERMOT_SPLIT",
+      "url": "https://archives.nseindia.com/content/circulars/CMPT45406.pdf",
+      "document_date": "2020-08-20",
+      "fact": "NSE Clearing announces 10-to-1 split, ex-date 2020-08-24, record date 2020-08-25; old ISIN INE066A01013.",
+      "limitation": "Positive split fact only; NSE listing CML45409 could not be fetched.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    },
+    {
+      "id": "EICHERMOT_IDENTITY",
+      "url": "https://www.msei.in/SX-Content/Circulars/2020/August/Circular-9380.pdf",
+      "document_date": "2020-08-21",
+      "fact": "MSE listing notice explicitly names INE066A01013 to INE066A01021 and states new identity applies to trades from ex-date 2020-08-24; record date 2020-08-25.",
+      "limitation": "Other-exchange primary corroboration, not complete action/availability scope.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    },
+    {
+      "id": "TATASTEEL_SPLIT_IDENTITY",
+      "url": "https://archives.nseindia.com/content/circulars/CML53019.pdf",
+      "document_date": "2022-07-20",
+      "fact": "NSE listing notice names new INE081A01020, split from Rs10 to Re1, record-date identity change 2022-07-29 and applicability to trades from ex-date 2022-07-28.",
+      "limitation": "Old code INE081A01012 independently observed in supplied raw rows; this notice names only the new code.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    },
+    {
+      "id": "HDFCBANK_2025_BONUS",
+      "url": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=%2FFooter%2FAbout+Us%2FOther+stakeholders%27+Information%2F2025%2Faug%2F28%2FSE-Disclosure-Allotment-Aug-28-2025.pdf",
+      "document_date": "2025-08-28",
+      "fact": "Issuer confirms allotment of one bonus share per existing share, record date 2025-08-27. This is outside the AX2 research period.",
+      "limitation": "The six provider discrepancies are numerically consistent with a later 1:1 bonus adjustment. Causation and provider adjustment policy remain unproved; no factors are applied.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    },
+    {
+      "id": "NSE_DATA_DICTIONARY",
+      "url": "https://archives.nseindia.com/content/press/Data_details_CM.pdf",
+      "document_date": null,
+      "fact": "NSE distinguishes official close from last traded price; traded quantity counts shares and turnover is rupee value. Symbol/series/ISIN masters are separate records.",
+      "limitation": "General historical specification uses an older layout; not proof of historical release vintage or complete unit continuity of these files.",
+      "inspected_at": "2026-10-28T10:24:04.130111+00:00",
+      "retrieval_method": "web tool primary-source text inspection",
+      "original_pdf_bytes_saved": false,
+      "evidence_kind": "STRUCTURED_PARAPHRASE; NOT_ORIGINAL_PDF",
+      "historical_dissemination_timestamp_verified": false,
+      "historical_ohlcv_availability_qualified": false
+    }
+  ],
+  "full_action_scope_certified": false
+}

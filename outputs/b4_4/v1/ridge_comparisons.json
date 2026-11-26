@@ -1,0 +1,82 @@
+[
+  {
+    "baseline": "xgb",
+    "n": 544,
+    "mean": 0.0338175903063969,
+    "median": 0.02938049853372434,
+    "sd": 0.17891503746224777,
+    "se_hac": 0.017951205307639783,
+    "p": 0.05958366878918963,
+    "low": -0.0026146590729301624,
+    "high": 0.06777004640153139,
+    "approximate_effective_n": 99.3359522818257,
+    "approximate_mde_80pct_bonferroni4": 0.059944939324328796,
+    "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power",
+    "folds": {
+      "2021": 0.04483189597784814,
+      "2022": 0.0032597476010536724,
+      "2023": 0.053901579829506864
+    },
+    "audit_holm4": 0.11916733757837926
+  },
+  {
+    "baseline": "momentum",
+    "n": 544,
+    "mean": 0.11427492210854513,
+    "median": 0.1082044517675611,
+    "sd": 0.38681461917228205,
+    "se_hac": 0.046855975135654274,
+    "p": 0.014733885128917415,
+    "low": 0.02072800725961328,
+    "high": 0.20096520434018464,
+    "approximate_effective_n": 68.15155940326095,
+    "approximate_mde_80pct_bonferroni4": 0.15646740919918492,
+    "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power",
+    "folds": {
+      "2021": 0.05919108735216939,
+      "2022": 0.057350795650864116,
+      "2023": 0.23847332939598392
+    },
+    "audit_holm4": 0.04420165538675225
+  },
+  {
+    "baseline": "reversal",
+    "n": 544,
+    "mean": 0.04029311391891842,
+    "median": 0.05492610837438423,
+    "sd": 0.2614332823413432,
+    "se_hac": 0.02534276889671368,
+    "p": 0.11185160421375777,
+    "low": -0.009156378520450986,
+    "high": 0.09056706133630923,
+    "approximate_effective_n": 106.41764031076505,
+    "approximate_mde_80pct_bonferroni4": 0.08462778503109486,
+    "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power",
+    "folds": {
+      "2021": 0.0022063422864516775,
+      "2022": 0.046011284878756574,
+      "2023": 0.07788982843352103
+    },
+    "audit_holm4": 0.11916733757837926
+  },
+  {
+    "baseline": "volmom",
+    "n": 544,
+    "mean": 0.12682048739883162,
+    "median": 0.13827440033085195,
+    "sd": 0.3532500131521077,
+    "se_hac": 0.04553645108784706,
+    "p": 0.005352239012970044,
+    "low": 0.03300674436368723,
+    "high": 0.21638294447333317,
+    "approximate_effective_n": 60.17914486708528,
+    "approximate_mde_80pct_bonferroni4": 0.15206108730451343,
+    "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power",
+    "folds": {
+      "2021": 0.04132486792336914,
+      "2022": 0.05866209077206153,
+      "2023": 0.29796143395318136
+    },
+    "audit_holm4": 0.021408956051880177
+  }
+]

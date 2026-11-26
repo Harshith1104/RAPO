@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE089A01031/corporate-actions",
+  "retrieved_at": "2026-10-23T17:00:38.873712+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "DRREDDY",
+  "instrument_key": "NSE_EQ|INE089A01031",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:00:38.419892+00:00",
+  "sha256": "168c151ab8bcd12a682a65da648e602017d71f15fae5af84f208e3a8d6d92a36",
+  "file": "private/168c151ab8bcd12a682a65da648e602017d71f15fae5af84f208e3a8d6d92a36.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

@@ -1,0 +1,18 @@
+{
+  "selected": [
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_original_race_unchanged",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_harness_exclusive_create_and_denied_writes",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_harness_original_assertions",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_correction_after_source_integrity_check_suppresses_current_metrics",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_control_change_during_calculation_without_ledger_advance",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_configuration_read_and_digest_must_describe_same_version",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_validation_probe_failure_then_restart_recovery",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_terminal_correction_at_calculation_end_never_mutates_sample",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_tampered_receipt_cross_fields_and_prefix_reject"
+  ],
+  "deselected": [],
+  "baseline_temp": "/tmp/c8_control_capture_before",
+  "old_tests_modified": false,
+  "legacy_expected_failures_unchanged": true,
+  "isolation": "Real protected state write-fused;all fixture mutations must be under scratch /tmp"
+}

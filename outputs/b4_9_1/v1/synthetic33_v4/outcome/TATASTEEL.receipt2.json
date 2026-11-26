@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE081A01020",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33_v4/outcome/TATASTEEL.SYNTHETIC.json",
+  "payload_sha256": "6f47c5c7dfaa0ed80e643b02afa962f6a42eca4ed7676ff5f5ada71d6182fc66",
+  "retrieved_at": "2026-11-30T17:00:06+05:30"
+}

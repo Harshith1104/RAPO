@@ -1,0 +1,17 @@
+{
+  "selected": [],
+  "rejections": [
+    {
+      "security_id": "ENTIRE_CANDIDATE_POOL",
+      "reason": [
+        "COMPLETE_DATED_UNIVERSE_SCOPE_REQUIRED",
+        "COMPLETION_UNKNOWN",
+        "MEMBERSHIP_EXPORT_COMPLETE"
+      ]
+    }
+  ],
+  "performance_used": false,
+  "membership_cutoff": "2022-01-03T09:00:00+05:30",
+  "information_session": "2021-12-30",
+  "historical_source_authentication_performed": false
+}

@@ -1,0 +1,28 @@
+{
+  "version": "v1",
+  "canonical_sessions": 1731,
+  "admitted_archive_sessions": 2,
+  "actual_existing_candidate_files": 2,
+  "valid_source_files": 2,
+  "missing_session_archives": 1729,
+  "pilot_rows": 10,
+  "five_stock_expected_rows": 8655,
+  "forty_stock_expected_rows": 69240,
+  "forty_stock_certified_rows": 0,
+  "missing_archive_count_same_for_5_and_40": true,
+  "average_local_archive_bytes": 90313.5,
+  "estimated_additional_archive_bytes_linear": 156152042,
+  "panel_bytes_measured": 15381,
+  "measured_import_seconds": 1.658778287999894,
+  "estimated_five_stock_processing_seconds_LINEAR_NOT_BENCHMARK": 1435.6726082639084,
+  "free_disk_bytes": 325704155136,
+  "states": [
+    "OFFICIAL_REFERENCE_PRICE_VERIFIED",
+    "ADJUSTED_ANALYTICAL_RETURN_VERIFIED",
+    "CORPORATE_ACTION_RECONCILIATION_PENDING",
+    "UNVERIFIED",
+    "REJECTED"
+  ],
+  "historical_execution": "BLOCKED",
+  "full_download_started": false
+}

@@ -1,0 +1,73 @@
+{
+  "receipts": [
+    {
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261030_F_0000.csv.zip",
+      "file": "outputs/rama_live_cutoff_extension/v1/official_browser/independent_copies/selection_v3/BhavCopy_NSE_CM_0_0_0_20261030_F_0000.csv.zip",
+      "sha256": "ce2b0e6615bbc48990bb32ab081f85568451bb6f16fc54bff7d786faa7d2ca44",
+      "bytes": 203326,
+      "official_source_page": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "selection_context": "outputs/rama_live_cutoff_extension/v1/official_browser/verified_selection_browser_v3/bhavcopy_oct30_download_context.json",
+      "context_sha256": "0623cc749239166f4bf5676f666a86ebd5eb12eb3372d4c533008764eced3150",
+      "selection_observed_at": "2026-10-31T06:15:42.303109+00:00",
+      "download_confirmed_at": "2026-10-31T06:19:59.941759+00:00",
+      "actual_retrieval_date": "2026-10-31",
+      "source_publication_timestamp": null,
+      "original_publication_or_correction_time_inferred": false,
+      "method": "Normal Firefox official-page controls and download links",
+      "normal_download": true,
+      "private_credentials_used": false
+    },
+    {
+      "filename": "NSE_CM_security_30102026.csv.gz",
+      "file": "outputs/rama_live_cutoff_extension/v1/official_browser/independent_copies/selection_v3/NSE_CM_security_30102026.csv.gz",
+      "sha256": "ee3e9a578fd8ea71aab1af5ba82e7b05490700da1e99974a6a3a5d48f0dbc209",
+      "bytes": 1277713,
+      "official_source_page": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "selection_context": "outputs/rama_live_cutoff_extension/v1/official_browser/verified_selection_browser_v3/security_oct30_download_context.json",
+      "context_sha256": "f50cfc946e952b6c0ddf6037f2f10ce343f760951b117737e17d4db0fd0e4e22",
+      "selection_observed_at": "2026-10-31T06:15:50.496868+00:00",
+      "download_confirmed_at": "2026-10-31T06:19:59.941759+00:00",
+      "actual_retrieval_date": "2026-10-31",
+      "source_publication_timestamp": null,
+      "original_publication_or_correction_time_inferred": false,
+      "method": "Normal Firefox official-page controls and download links",
+      "normal_download": true,
+      "private_credentials_used": false
+    },
+    {
+      "filename": "CF-CA-equities-24-10-2026-to-30-10-2026.csv",
+      "file": "outputs/rama_live_cutoff_extension/v1/official_browser/independent_copies/selection_v3/CF-CA-equities-24-10-2026-to-30-10-2026.csv",
+      "sha256": "146f7cadb901b0d14682838b8d4ead71dd90db7636150d791828d60007b36212",
+      "bytes": 3821,
+      "official_source_page": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "selection_context": "outputs/rama_live_cutoff_extension/v1/official_browser/verified_selection_browser_v3/actions_extension_scope.json",
+      "context_sha256": "247716f1b276dde431403a454b5ec0c7db5cf7b363d76893ac267bfdf0e4950e",
+      "selection_observed_at": "2026-10-31T06:14:00.022192+00:00",
+      "download_confirmed_at": "2026-10-31T06:19:59.941759+00:00",
+      "actual_retrieval_date": "2026-10-31",
+      "source_publication_timestamp": null,
+      "original_publication_or_correction_time_inferred": false,
+      "method": "Normal Firefox official-page controls and download links",
+      "normal_download": true,
+      "private_credentials_used": false
+    }
+  ],
+  "action_scope": {
+    "start": "2026-10-24",
+    "end": "2026-10-30",
+    "rows": 27,
+    "all_company_and_purpose_filters_blank": true,
+    "full_observed_query": true,
+    "no_truncation_observed": true,
+    "not_omniscient_absence_certificate": true
+  },
+  "zip_integrity": "CRC_PASSED",
+  "gzip_integrity": {
+    "integrity": "GZIP_CRC_PASSED",
+    "expanded_bytes": 11481537,
+    "expanded_sha256": "09e103db220a49b5e92467fec45b78c03e2d32b520d3d64cf3b9a863ae3a65a3",
+    "gzip_header_mtime_untrusted": 0
+  },
+  "source_origin": "Actual normal Firefox official source selections",
+  "prior_direct_timeouts_preserved": true
+}

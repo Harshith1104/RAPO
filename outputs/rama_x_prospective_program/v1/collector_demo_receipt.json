@@ -1,0 +1,17 @@
+{
+  "collector": "INACTIVE",
+  "prepared_request": "qa_request_1",
+  "recovered_intents": 0,
+  "manifest_events": 1,
+  "same_retry_hash": true,
+  "fixture_format": "PASS",
+  "historical_sample_sha256": "3c6b0e631b0ff18946537ba98dd78a4307a9fbc60d70c85e8e529e8acd1de1d8",
+  "historical_sample_format": "PASS",
+  "historical_sample_first_local_ingest": "2026-10-30T05:52:05.527021+00:00",
+  "historical_sample_prior_receipt": "outputs/rama_x_exploratory_b2_v1/v1/archive_refetch_receipt.json",
+  "historical_sample_backdated": false,
+  "qualified_forward_rows": 0,
+  "network_calls": 0,
+  "predictions": 0,
+  "outcomes": 0
+}

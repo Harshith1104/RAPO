@@ -1,0 +1,22 @@
+{
+  "schema_version": "stage1-reference-definition-v1",
+  "origin": "User-required original A3.3 raw-return reversal reference",
+  "formula": "rank of negative compounded adjusted return over 3 or 5 sessions",
+  "reason_for_separate_version": "initial matched controls summed arithmetic daily returns",
+  "horizons": [
+    1,
+    5
+  ],
+  "reversal_windows": [
+    3,
+    5
+  ],
+  "folds": [
+    2021,
+    2022,
+    2023
+  ],
+  "parameter_selection": "none",
+  "changes_primary_research": false,
+  "label": "NON_EXECUTABLE_FIXED_PANEL_HISTORICAL_EXPLORATORY"
+}

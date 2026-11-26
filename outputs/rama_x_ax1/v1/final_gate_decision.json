@@ -1,0 +1,41 @@
+{
+  "schema_version": "AX1_FINAL_GATE_V1",
+  "decision": "INCONCLUSIVE",
+  "execution_status": "BLOCKED_REQUIRED_DATA",
+  "recorder": "OFF",
+  "paused": true,
+  "registered_RAMA_Rank_changed": false,
+  "safety": "B496_FAIL_UNREPAIRED",
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "market_model_fits": 0,
+  "executed_market_configurations": 0,
+  "new_market_forecasts": 0,
+  "out_of_sample_dates": 0,
+  "primary_rank_IC": null,
+  "paired_incremental_IC": null,
+  "uncertainty": null,
+  "net_cost_sensitivity": null,
+  "best_candidate": null,
+  "model_promotion": false,
+  "prospective_activation": false,
+  "measured": {
+    "raw_rows": 69000,
+    "screened_returns": 67336,
+    "missing_raw_rows": 320,
+    "structural_volume_windows": 51804,
+    "official_sample_volume_matches": 10
+  },
+  "qualified": {
+    "price_rows": 0,
+    "volume_rows": 0,
+    "sector_rows": 0
+  },
+  "tests": {
+    "passed": 181,
+    "failed": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "next_experiment": "AX2qualified-volume-only ablation versus matched B2on a source-qualified fixed16pilot;no fit until availability/action/unit evidence is supported;C1/C2still require dated sectors"
+}

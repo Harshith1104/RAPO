@@ -1,0 +1,53 @@
+{
+  "schema": "RAMA_X_PROSPECTIVE_VERSION_CAPTURE_DATA_DESIGN_PROPOSAL_V1",
+  "status": "INACTIVE_UNREGISTERED_NOT_COLLECTING",
+  "different_from_original_historical_study": true,
+  "prior_scientific_results_preserved": true,
+  "universe_rules": {
+    "exchange": "NSE_CM",
+    "instrument": "ORDINARY_FULLY_PAID_EQUITY",
+    "series": "EQ",
+    "exclude": [
+      "ETFs",
+      "REITs",
+      "InvITs",
+      "SME",
+      "partly_paid",
+      "preference",
+      "warrants",
+      "debt"
+    ],
+    "historical_membership": "Complete dated security/status/identity master required; include later disappeared/delisted firms; no current-member or future-survival filter",
+    "rebalance": "First actual NSE session of each calendar month; rank candidate pool using information through d-2",
+    "count": 100,
+    "liquidity": "Median raw INR traded value on60 exact canonical sessions ending d-2; positive actual shares; no gap/zero filling",
+    "minimum_median_turnover_inr": 20000000,
+    "minimum_listing_sessions": 252,
+    "tie_break": "Stable security_id ascending",
+    "daily_status": "Known effective suspension/delisting/series changes remove admission prospectively; no midmonth replacement or outcome-driven substitution",
+    "master_completeness_gate": true,
+    "minimum_selected_names": 100,
+    "listing_age_and_unit_scopes_required": true
+  },
+  "hypothesis_reference": "On a dated liquid NSE universe, adding one fixed skipped-month12-2 total-return momentum feature to a matched15-feature Ridge improves20-session future total-return rank IC by at least0.005.",
+  "model_parameters_not_changed_or_fitted": true,
+  "activation_requires": "Separate review/preregistration and explicit research data-capture authorization; no rank authority implied",
+  "data_namespace": "A new versioned research archive, never a genuine ledger or recorder destination",
+  "sources": "Free official dated instrument/status master plus change/action/exit notices and canonical CM bars; validate completeness scope before use",
+  "timing": "Use actual receiver first-seen UTC for exact response bytes; before09:00 IST cutoff only; bars through d-2",
+  "versions": "Append raw bytes+URL+response headers+SHA256+observed time+embedded date+effective dates; immutable retrieval chain; no historical backfill availability claims",
+  "identity": "Separate stable security lineage from time-varying symbols, ISINs and share units; unknown merges block",
+  "scope": "Complete historical pool from each qualified captured date; keep subsequent disappearances and suspensions",
+  "warmup": "No predictor admission before253 compatible captured daily price levels supporting252 return intervals and required listing/identity/action scopes; no assumed old vintage",
+  "first_scoring_date": "First prespecified monthly universe decision after all warmup/scope gates pass; never choose date using returns",
+  "exits": "Track all held/selected identities forward; unknown terminal entitlement remains unknown and counts against coverage",
+  "future_experiment": "Separate prospective statistical preregistration with fixed matched arms, chronological fit/label availability and sample gates; this dataset proposal authorizes no fitting",
+  "costs": {
+    "purchases": 0,
+    "subscriptions": 0,
+    "messages": 0
+  },
+  "capture_jobs_installed": 0,
+  "collector_run": false,
+  "model_fits": 0
+}

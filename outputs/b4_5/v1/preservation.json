@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-10-23T16:44:41.404235+00:00",
+  "checks": {
+    "b45_checkpoint": {
+      "total": 212,
+      "matched": 212,
+      "mismatches": []
+    },
+    "b43": {
+      "total": 122,
+      "matched": 122,
+      "mismatches": []
+    },
+    "b44": {
+      "total": 58,
+      "matched": 58,
+      "mismatches": []
+    },
+    "pre_b0": {
+      "total": 1260,
+      "matched": 1259,
+      "mismatches": [
+        ".gitignore"
+      ]
+    },
+    "b4": {
+      "total": 63,
+      "matched": 63,
+      "mismatches": []
+    },
+    "b42": {
+      "total": 116,
+      "matched": 110,
+      "mismatches": [
+        "paper_trading/frontend/dist/assets/RamaResearch-_FDJa-e7.js",
+        "paper_trading/frontend/dist/assets/TradingChart-DZp1hhws.js",
+        "paper_trading/frontend/dist/assets/index-CYY6-DYt.js",
+        "paper_trading/frontend/dist/assets/index-CZyVrNQL.css",
+        "paper_trading/frontend/dist/index.html",
+        "paper_trading/frontend/src/QuantTerminal.tsx"
+      ]
+    },
+    "runtime_before_browser": {
+      "total": 93,
+      "matched": 93,
+      "mismatches": []
+    }
+  },
+  "env_metadata_unchanged": true,
+  "no_env_contents_read_by_verifier": true,
+  "runtime_snapshot_scope": "Before browser QA, not a pre-task account snapshot; collector opened only new research DB",
+  "authorized_application_edit": "Unsealed main.tsx composition plus new UI; no sealed B4.3 frontend file modified",
+  "services_listening": {
+    "8010": false,
+    "5174": false,
+    "9232": false
+  }
+}

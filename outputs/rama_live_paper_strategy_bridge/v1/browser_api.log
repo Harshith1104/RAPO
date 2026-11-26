@@ -1,0 +1,102 @@
+INFO:     Started server process [34249]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:33922 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33944 - "GET /bridge-assets/paper-strategy-bridge.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33922 - "GET /markowitz-assets/assets/live-markowitz-GpetaJce.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /markowitz-assets/assets/live-markowitz-DvC7bg7F.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /markowitz-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:33922 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33944 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33946 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33954 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33962 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:33954 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33946 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33958 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33922 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33944 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33974 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33946 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33958 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33922 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33958 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33922 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33958 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33922 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33958 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46120 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46120 - "GET /markowitz-assets/assets/live-markowitz-GpetaJce.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46134 - "GET /bridge-assets/paper-strategy-bridge.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /markowitz-assets/assets/live-markowitz-DvC7bg7F.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /markowitz-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46120 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46134 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46138 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46152 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46170 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:46138 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46126 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46152 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46120 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46134 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46180 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46120 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46120 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46120 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "GET /markowitz-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46120 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "GET /markowitz-assets/assets/live-markowitz-GpetaJce.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44750 - "GET /markowitz-assets/assets/live-markowitz-DvC7bg7F.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44762 - "GET /bridge-assets/paper-strategy-bridge.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44750 - "GET /markowitz-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44750 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44750 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:44742 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44750 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44762 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44768 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44784 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44784 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44750 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44800 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:44768 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44784 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44750 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44796 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44762 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44810 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44796 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44796 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44796 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44796 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44796 - "GET /markowitz-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "GET /api/v2/live-markowitz HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34249]

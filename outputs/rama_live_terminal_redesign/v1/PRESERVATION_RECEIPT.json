@@ -1,0 +1,50 @@
+{
+  "status": "PASS_WITH_AUTHORIZED_FRONTEND_AMENDMENTS",
+  "protected_entry_files": 7388,
+  "unchanged_files": 7386,
+  "authorized_amendments": [
+    "paper_trading/frontend/src/QuantTerminal.tsx",
+    "paper_trading/frontend/src/ui/AppShell.tsx"
+  ],
+  "original_source_bytes_preserved": true,
+  "preexisting_changes_vs_previous_mission": [
+    "paper_trading/runtime/b0.sqlite3"
+  ],
+  "runtime_files": 130,
+  "runtime_unchanged": true,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "predictions": 0,
+    "outcomes": 0,
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    }
+  },
+  "recorder": "OFF_PAUSED",
+  "candidate9": "INACTIVE",
+  "approvals_unchanged": true,
+  "frozen_models_and_S1_S2_artifacts_unchanged": true,
+  "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "credentials_read": false,
+  "credentials_modified": false,
+  "virtual_orders": 0,
+  "brokerage_orders": 0,
+  "genuine_writes": 0,
+  "model_fits": 0,
+  "new_inference": 0,
+  "provider_requests": 0,
+  "collection_enabled": false,
+  "prior_outputs_and_seal_files_unchanged": true
+}

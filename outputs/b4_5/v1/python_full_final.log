@@ -1,0 +1,79 @@
+...........................................F............................ [  9%]
+........................................................................ [ 19%]
+........................................................................ [ 29%]
+........................................................................ [ 39%]
+........................................................................ [ 49%]
+........................................................................ [ 59%]
+........................................................................ [ 68%]
+........................................................................ [ 78%]
+........................................................................ [ 88%]
+...FF................................................................... [ 98%]
+............                                                             [100%]
+=================================== FAILURES ===================================
+_______________________ test_every_pre_b0_file_preserved _______________________
+
+    def test_every_pre_b0_file_preserved():
+        baseline=json.loads((ROOT/'outputs/b0/v1/protected_before.json').read_text())
+        assert len(baseline['files'])>=1260
+        for path,expected in baseline['files'].items():
+>           assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==expected,path
+E           AssertionError: .gitignore
+E           assert '60a7d47387e4...054ea63ebb355' == '3f67a50b515f...ec4b079128411'
+E             
+E             - 3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411
+E             + 60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355
+
+paper_trading/tests/test_b0.py:239: AssertionError
+_______________________ test_snapshot_race_cannot_commit _______________________
+
+system = (<research.prospective_b45.service.ResearchService object at 0x7f6478058fb0>, <test_prospective.Clock object at 0x7f64...5864645, 101.7959902985737, 102.09363174126962, 102.30569091145709, 102.42928011598609, 102.46601129739871, ...], ...})
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f64b0257f50>
+
+    def test_snapshot_race_cannot_commit(system,monkeypatch):
+        s,t,f,dates,_=system;original=s.features
+        def changed(*a):
+            result=original(*a);s.ledger.append('TEST','concurrent-source-revision',{});return result
+        monkeypatch.setattr(s,'features',changed)
+>       with pytest.raises(ValueError,match='SNAPSHOT_CHANGED'):s.predict(dates[160])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'SNAPSHOT_CHANGED'
+E         Actual message: 'PROCESSING_CODE_CHANGED'
+
+research/prospective_b45/tests/test_prospective.py:204: AssertionError
+__________________ test_readonly_api_pagination_and_no_trades __________________
+
+system = (<research.prospective_b45.service.ResearchService object at 0x7f647805a810>, <test_prospective.Clock object at 0x7f64...5864645, 101.7959902985737, 102.09363174126962, 102.30569091145709, 102.42928011598609, 102.46601129739871, ...], ...})
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-7/test_readonly_api_pagination_a0')
+
+    def test_readonly_api_pagination_and_no_trades(system,tmp_path):
+        from fastapi.testclient import TestClient
+        from paper_trading.prospective_api import create_app
+>       s,t,f,dates,_=system;p=s.predict(dates[160]);before=s.ledger.path.read_bytes()
+                               ^^^^^^^^^^^^^^^^^^^^^
+
+research/prospective_b45/tests/test_prospective.py:210: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.prospective_b45.service.ResearchService object at 0x7f647805a810>
+signal_session = '2030-08-13'
+
+    def predict(self,signal_session):
+        from pathlib import Path
+        from research.nse_data_recovery.controls import digest
+        frozen=self.data.latest('FREEZE')
+        if not frozen:raise ValueError('MODEL_NOT_FROZEN')
+        f=frozen['payload'];now=instant(self.ledger.now())
+        if now<=instant(frozen['created_at']):raise ValueError('PREDICTION_MUST_FOLLOW_FREEZE')
+        if self.state() not in ('DRY_RUN' if self.ledger.test else 'PASSIVE',):raise ValueError('RECORDING_OFF')
+        for path,h in f['code_hashes'].items():
+>           if digest(Path(path))!=h:raise ValueError('PROCESSING_CODE_CHANGED')
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           ValueError: PROCESSING_CODE_CHANGED
+
+research/prospective_b45/service.py:83: ValueError
+=========================== short test summary info ============================
+FAILED paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...
+FAILED research/prospective_b45/tests/test_prospective.py::test_snapshot_race_cannot_commit
+FAILED research/prospective_b45/tests/test_prospective.py::test_readonly_api_pagination_and_no_trades
+3 failed, 729 passed, 31 warnings in 152.81s (0:02:32)

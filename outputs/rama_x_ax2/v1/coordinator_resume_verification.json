@@ -1,0 +1,81 @@
+{
+  "status": "VERIFIED_BLOCKED",
+  "focused_tests_retained": 37,
+  "focused_tests_rerun": false,
+  "source_hashes_match": true,
+  "frozen_spec_registry_and_source_bindings_match": true,
+  "pilot": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ],
+  "gap_rows": 128,
+  "recovered_content_rows": 12,
+  "remaining_payload_rows": 116,
+  "recovered_by_symbol": {
+    "ICICIBANK": 6,
+    "INFY": 6
+  },
+  "by_session": [
+    {
+      "session": "2017-10-19",
+      "recovered": 0,
+      "missing": 16
+    },
+    {
+      "session": "2018-11-07",
+      "recovered": 0,
+      "missing": 16
+    },
+    {
+      "session": "2019-10-27",
+      "recovered": 2,
+      "missing": 14
+    },
+    {
+      "session": "2020-02-01",
+      "recovered": 2,
+      "missing": 14
+    },
+    {
+      "session": "2020-11-14",
+      "recovered": 2,
+      "missing": 14
+    },
+    {
+      "session": "2021-11-04",
+      "recovered": 2,
+      "missing": 14
+    },
+    {
+      "session": "2022-10-24",
+      "recovered": 2,
+      "missing": 14
+    },
+    {
+      "session": "2023-11-12",
+      "recovered": 2,
+      "missing": 14
+    }
+  ],
+  "annual_source_hashes_verified": 8,
+  "qualified_symbols": 0,
+  "qualified_rows": 0,
+  "market_fits": 0,
+  "spec_gate_passed": false,
+  "historical_availability_from_later_content": false,
+  "existing_artifacts_overwritten": false
+}

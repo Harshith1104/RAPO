@@ -1,0 +1,23 @@
+{
+  "symbol": "INDUSINDBK",
+  "instrument_key": "NSE_EQ|INE095A01012",
+  "kind": "daily",
+  "part": 2,
+  "snapshot": 2,
+  "start": "2025-01-16",
+  "end": "2026-01-16",
+  "started_at": "2026-10-31T07:13:51.761708+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE095A01012/days/1/2026-01-16/2025-01-16",
+  "retrieved_at": "2026-10-31T07:13:51.927591+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/41d088850d325e19f33c7ab3e74edea8e5f77dea3eaab36a22dd71a31b993143.json",
+  "sha256": "41d088850d325e19f33c7ab3e74edea8e5f77dea3eaab36a22dd71a31b993143",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 249,
+  "earliest": "2025-01-16",
+  "latest": "2026-01-16",
+  "bytes": 16461
+}

@@ -1,0 +1,43 @@
+{
+  "manifest": "outputs/rama_live_completion/v1/entry_preservation.json",
+  "total": 7526,
+  "exact_matches": 7520,
+  "differences": [
+    {
+      "path": "paper_trading/frontend/src/QuantTerminal.tsx",
+      "expected": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "current": "053bf2be1e8f16260fd3fd61ae1b29436307e535ce8ad3049539d67413a76583",
+      "classification": "THIS_EVALUATION_AUTHORIZED_FRONTEND_FIX"
+    },
+    {
+      "path": "paper_trading/frontend/src/ui/AppShell.tsx",
+      "expected": "59ed7c3c2779825ef7f74994193e99637f74d0a99210f37f60e1b2b64006f83d",
+      "current": "9bc47ec2ef7e5306ae4f78cf86eacb97051be596ac9528f6f66625ad4324215b",
+      "classification": "OLDER_COMPLETION_AUTHORIZED_SOURCE_CHANGE"
+    },
+    {
+      "path": "paper_trading/frontend/src/ui/StrategyTerminal.tsx",
+      "expected": "4be3cceca59ba5b9fffb3d04b7212e0b1af61d776f713dd50096d4c1be91311d",
+      "current": "6ee42d1321d9aff4318cad537c44f2dd1aa49defa431a1898d4bd5b4dd2e0961",
+      "classification": "OLDER_COMPLETION_AUTHORIZED_SOURCE_CHANGE"
+    },
+    {
+      "path": "paper_trading/frontend/src/ui/strategy-terminal.css",
+      "expected": "8106c817c0af769da46ed76e6e95a1a6601344defb9c6cf1a5f9e06df0481fb1",
+      "current": "7527e647b88d731efe7a319d715f2b6026834bf58b061f5e12eb4b1d72aa7b28",
+      "classification": "OLDER_COMPLETION_AUTHORIZED_SOURCE_CHANGE"
+    },
+    {
+      "path": "paper_trading/runtime/b0.sqlite3",
+      "expected": "d82d06af9a5eb945e73e001b505f34a4e2ed206f8b6b5f14e21fb4fd098705e5",
+      "current": "a7f8b9ce60cfb99f7335e5de877f8d989baba5ce8711adf63801451511705655",
+      "classification": "OTHER_CHANGE"
+    },
+    {
+      "path": "paper_trading/strategy_terminal_api.py",
+      "expected": "d96c50ac3181d892ff1da24f7cf9798daf1ffe3d2548d0e3cd39e2a349dc5206",
+      "current": "3b0aaba038f3d308e1f4c5bdf5ec4549b50be0829d3d9bb9ea96ac729d038337",
+      "classification": "OLDER_COMPLETION_AUTHORIZED_SOURCE_CHANGE"
+    }
+  ]
+}

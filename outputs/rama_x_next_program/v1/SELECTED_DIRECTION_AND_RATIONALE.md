@@ -1,0 +1,9 @@
+# One next program: longer-horizon momentum on a dated liquid universe
+
+The selected hypothesis is one skipped-month 12-2 momentum feature added to a matched baseline on a historically defined liquid 100-name NSE universe. A dynamic universe is the common sampling foundation, not a separately selected alpha strategy. The paired test isolates one feature; it does not attribute changes versus old B2 to universe expansion or claim that survivor correction itself generates alpha.
+
+[French's primary daily-momentum methodology](https://mba.tuck.dartmouth.edu/pages/Faculty/ken.french/Data_Library/det_mom_factor_daily.html) supplies an established skipped-month/longer-horizon rationale. It concerns US securities and does not demonstrate an Indian signal. This proposal's exact 231-interval daily approximation, matched Ridge and universe rules are separately declared. No academic coefficient, foreign return series or new backtest selects this direction.
+
+The tradeoff is deliberate: one interpretable price feature requires fewer new predictor-release sources than fundamentals or alternative data, yet changes the information horizon beyond the current 60-session baseline. Broader dated membership addresses a known inference limitation rather than repeating nearby volume variants. It still needs substantially better membership, vintage, action and exit data; low computation does not make the evidence free or easy.
+
+Sector-neutral/residual momentum is deferred because dated classifications/factor clocks add unresolved dependencies. Liquidity is used for common tradability eligibility, not another alpha feature selected after negativeV1. Broader nonprice and HMM/nonlinear directions are deferred. `DIRECTION_COMPARISON.csv` records rationale, incremental information, feasibility, leakage, statistical testing, cost and selection risks for the small conceptual candidate set.

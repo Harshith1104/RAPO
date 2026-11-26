@@ -1,0 +1,23 @@
+{
+  "symbol": "LT",
+  "instrument_key": "NSE_EQ|INE018A01030",
+  "kind": "daily",
+  "part": 2,
+  "snapshot": 1,
+  "start": "2025-01-16",
+  "end": "2026-01-16",
+  "started_at": "2026-10-31T07:14:00.363625+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE018A01030/days/1/2026-01-16/2025-01-16",
+  "retrieved_at": "2026-10-31T07:14:00.893924+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/90bf74591b4fea07b18c899327529f27cefe89af981668c36333ca6c63ef0b95.json",
+  "sha256": "90bf74591b4fea07b18c899327529f27cefe89af981668c36333ca6c63ef0b95",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 249,
+  "earliest": "2025-01-16",
+  "latest": "2026-01-16",
+  "bytes": 17035
+}

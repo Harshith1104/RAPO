@@ -1,0 +1,18 @@
+{
+  "sealed_at_utc": "2026-10-30T04:26:34.365787+00:00",
+  "status": "PROPOSED_ONLY_NOT_REGISTERED_OR_EXECUTED",
+  "config_sha256": "ad53b56672682be94687755975fbbea6d4157b4437d7ba964c30d817fa4ff131",
+  "protocol_sha256": "e272ad1e1fddb131da244be38c0048594ee4a20f2894769281cb62a9dc9a2e0b",
+  "source_sha256": {
+    "research/rama_x_next_program/v1/test_eligibility.py": "1a342c2691b40e12d4682f5acec619394025846f474e0edfe925570baa703cd4",
+    "research/rama_x_next_program/v1/propose.py": "92f6ac6b728ca2cc6f6d0472b8380456d48139e49a7051a254dec1ab52ea6535",
+    "research/rama_x_next_program/v1/eligibility.py": "9798fa31a0c1ea02264f6328bde9771975525c3dfcdbf1478513c870c45a55b8"
+  },
+  "primary_hypotheses": 1,
+  "new_candidate_performance_calculations": 0,
+  "model_fits": 0,
+  "data_gate": "BLOCKED",
+  "test_cases": 22,
+  "prior_V1_result_unchanged": true,
+  "strict_AX2_unchanged": true
+}

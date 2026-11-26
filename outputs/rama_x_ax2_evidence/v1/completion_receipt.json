@@ -1,0 +1,33 @@
+{
+  "schema_version": "RAMA_BOUNDED_REVIEW_ADDITIVE_SEAL_V1",
+  "recorded_at": "2026-10-28T08:58:34.375152+00:00",
+  "sha256": {
+    "outputs/rama_x_ax2_evidence/v1/ACQUISITION_AND_PROVENANCE.md": "94f64c4a468038d11e89c797189200c56831d47d78947e9c3ac4cba8fd82ab9b",
+    "outputs/rama_x_ax2_evidence/v1/ACQUISITION_REQUEST.txt": "830209c411c5963d50fd5b8e49efaf18393c7d5c69d363eaf610c285d6d69d26",
+    "outputs/rama_x_ax2_evidence/v1/EIGHT_SESSION_CALENDAR_AND_SOURCE_DIAGNOSIS.md": "77d0bac10d14d7784d4cde647fe75d9000250aedc08a782d8b48d9b3f351ec44",
+    "outputs/rama_x_ax2_evidence/v1/EXACT_MISSING_INPUTS_AND_NEXT_ACTION.md": "e13f042c47d71bb7424c72c92b1f7363da4f79f0e79b9d5b91aa3b7fd2c84344",
+    "outputs/rama_x_ax2_evidence/v1/FINAL_SCIENTIFIC_VERDICT.md": "4a67f7cbc5c32a85a2d38e7fb0704760f730d63558659e114a0c73162c562c2f",
+    "outputs/rama_x_ax2_evidence/v1/PILOT16_HISTORICAL_QUALIFICATION.md": "b41eaf6c68e54729b71411705f5f000571bec22b3cb04ea07f9991a21111b4f9",
+    "outputs/rama_x_ax2_evidence/v1/acquisition_manifest.json": "fcd4fd3c8e1e7a62720eccc6c5e9a9bbaff338a1916937fb22c1c12a0492349c",
+    "outputs/rama_x_ax2_evidence/v1/build_evidence.py": "24422c29e32fa3916af0f8ebebbd775be50b398cfbfa881b26d8b49663045f54",
+    "outputs/rama_x_ax2_evidence/v1/eight_session_diagnosis.csv": "776fbcd57d1284daf0c34bc31e92c9b06c273e09c8ec6507c37053f7fa33bba0",
+    "outputs/rama_x_ax2_evidence/v1/evidence.log": "0865e4547e8b2551cd90c4b661e5c47e0af8c4708a5d7bc92c0de1ac49bf4887",
+    "outputs/rama_x_ax2_evidence/v1/evidence.xml": "1811d645c6cc5c960dd7256a799bcf75e6eddf85c464fac723bb43e57731b884",
+    "outputs/rama_x_ax2_evidence/v1/identity_transitions_5_SCOPE_UNQUALIFIED.csv": "5a54e257761fe65c2de6e08b360ae7732471e644968cb466d667dbd8fe9345bb",
+    "outputs/rama_x_ax2_evidence/v1/local_archive_corroboration.csv": "86dfb5964c6b8b8ba56dad084fb189d8616e9fc656544eaa9284e9f5b56ece80",
+    "outputs/rama_x_ax2_evidence/v1/per_stock_per_date_qualification.csv": "6deeb1f0d19f63656019217704851b860d602509235d2950dc6a25e4bf47f286",
+    "outputs/rama_x_ax2_evidence/v1/pilot16_qualification.csv": "b544c14e0805ef7bdd092b170e88e33a7fc96ef5198141effd0518883a73cc53",
+    "outputs/rama_x_ax2_evidence/v1/pilot_gap_qualification_128.csv": "13eab35fbac2f479019a2131037a011d69c0d4c101ca6271a6fbe6286fe53c56",
+    "outputs/rama_x_ax2_evidence/v1/preservation_final.json": "e7bb5e64234c381ffa8f4a5c01310345ccabde064ba1d03639e279ffc2688293",
+    "outputs/rama_x_ax2_evidence/v1/qualification_result.json": "81f1de033016752bde3ab999cc36a5a7ecaf8b9ea1318fcbd2328a35aeebdce2",
+    "outputs/rama_x_ax2_evidence/v1/retrospective_actions_150_SCOPE_UNQUALIFIED.csv": "3e611d1ecf0532f488555089c1c914cb0ea2b92d3bed5bd2f31687e05921bc8c",
+    "outputs/rama_x_ax2_evidence/v1/scientific_verdict.json": "9bba91b442909f0da889878c1c62af646f43ba3dfd54a183b6edb327fda4d987",
+    "outputs/rama_x_ax2_evidence/v1/source_provenance_manifest.json": "4662af97bf31c8add9462e3696c22c6c0c3a0cbe5f1695f381ad2d59a807bc39",
+    "outputs/rama_x_ax2_evidence/v1/still_missing_payloads_110.csv": "a1a579257962aab119900236b7ae2df4ea01eb18dda54e2fb4aedd78ede382e0",
+    "outputs/rama_x_ax2_evidence/v1/test_evidence.py": "86f6ea36a9a8474f19cf835ee4252ac0cac16b931efb987bcc199578fe9c2a1e",
+    "research_data/rama_x_ax2_evidence/v1/completion_receipt.json": "f6cfcbcc396fc72224f57c49c4b9de9fdd2e9aea83ec63d473d3b4b52f1bd345"
+  },
+  "manifest_hash": "6965542bb583fb78c1383a8cdb40e562b1f1691d87d2e22e8a9a9ca9ca50c70b",
+  "integrity_seal_not_operational_approval": true,
+  "prior_seals_untouched": true
+}

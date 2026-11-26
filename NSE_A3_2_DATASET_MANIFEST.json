@@ -1,0 +1,25 @@
+{
+  "manifest_version": "nse-dataset-manifest-v1",
+  "sessions": [
+    {
+      "session_id": "CM-20240410",
+      "provider": "NSE Data & Analytics Limited",
+      "data_product": "Official CM Order & Trade Sample",
+      "license_identifier": null,
+      "source_provenance": "https://www.nseindia.com/static/market-data/eod-historical-data-subscription",
+      "trading_date": 20240410,
+      "market_segment": "CM",
+      "symbol": null,
+      "series": null,
+      "record_schema_version": "nse-cm-full-pre-v1.13",
+      "processing_status": "complete",
+      "data_quality_status": "PARTIAL",
+      "complete_session": null,
+      "status_detail": "validated and catalogued",
+      "files": [
+        {"kind": "order", "path": "/tmp/nse_a31.ua6RZ3/CM segment/CASH_Orders_DDMMYYYY.txt", "size_bytes": 26400000, "checksum_algorithm": "sha256", "expected_checksum": null, "actual_checksum": "d91b3c7949db616a0fae05267006295613a1cff4be022b636f690ec0b0e2b108", "record_count": 300000},
+        {"kind": "trade", "path": "/tmp/nse_a31.ua6RZ3/CM segment/CASH_Trades_DDMMYYYY.txt", "size_bytes": 30300000, "checksum_algorithm": "sha256", "expected_checksum": null, "actual_checksum": "d0567d230235847435b7ff71738d1a08f31e6814aba74855c6a406565de0512e", "record_count": 300000}
+      ]
+    }
+  ]
+}

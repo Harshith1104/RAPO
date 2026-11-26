@@ -1,0 +1,19 @@
+{
+  "schema_version": "recovery-final-artifacts-v1",
+  "json_parsing": "PASS",
+  "source_matrix_registry_agreement": "PASS",
+  "captured_document_hashes": "PASS",
+  "exact_reference_rows_read": 10,
+  "unproven_rows_rejected": 15,
+  "market_downloads": 0,
+  "preservation": {
+    "protected_files": 925,
+    "unchanged": 925,
+    "changed": [],
+    "baseline_sha256": "be5559c4c5c8c01e9e8e15a2d4b5de9a6ed7547874ba71afc772c8cdf7c5ada7",
+    "excluded_new_bootstrap_files": [
+      "research/nse_data_recovery/__init__.py",
+      "research/nse_data_recovery/controls.py"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent_revision2_hash": "689b7c92e3c2b3d4cd29626cf6fa7bb8bb8d7608f944e22dada67e9eb6ba1045",
+  "parent_revision3_hash": "b29dd5b07dad31fe39abf2efee3532fd78fbca3d3a3ee476275eb4644e8b2972",
+  "revision": 4,
+  "protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+  "unchanged_scientific_sections": {
+    "population": true,
+    "robustness_cohort": true,
+    "model": true,
+    "eligibility": true,
+    "schedule": true,
+    "ranking": true,
+    "analysis": true,
+    "top10": true
+  },
+  "processing_version": "B491_MONTHLY_REAL_ADAPTER_V2",
+  "processing_hash": "6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4",
+  "no_refit": true,
+  "no_genuine_observations": true,
+  "amendment_scope": "Mechanism-complete calendar and genuine orchestration;fresh review/source-byte/under-lock checks;no hypothesis or Top10 change",
+  "revision3_hash_bound_code_no_longer_active": true,
+  "old_revision3_bytes_preserved": true
+}

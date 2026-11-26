@@ -1,0 +1,169 @@
+{
+  "schema_version": "B47_NSE_RECHECK_V1",
+  "archives": [
+    {
+      "file": "cm16JAN2023bhav.csv.zip",
+      "sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "internal_name": "cm16JAN2023bhav.csv",
+      "trading_date": "2023-01-16",
+      "zip_integrity": "PASS",
+      "columns": [
+        "SYMBOL",
+        "SERIES",
+        "OPEN",
+        "HIGH",
+        "LOW",
+        "CLOSE",
+        "LAST",
+        "PREVCLOSE",
+        "TOTTRDQTY",
+        "TOTTRDVAL",
+        "TIMESTAMP",
+        "TOTALTRADES",
+        "ISIN",
+        "Unnamed: 13"
+      ],
+      "records": 2390,
+      "source": "NSE official All Reports; source attribution preserved from prior ingestion"
+    },
+    {
+      "file": "cm15JUN2023bhav.csv.zip",
+      "sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "internal_name": "cm15JUN2023bhav.csv",
+      "trading_date": "2023-06-15",
+      "zip_integrity": "PASS",
+      "columns": [
+        "SYMBOL",
+        "SERIES",
+        "OPEN",
+        "HIGH",
+        "LOW",
+        "CLOSE",
+        "LAST",
+        "PREVCLOSE",
+        "TOTTRDQTY",
+        "TOTTRDVAL",
+        "TIMESTAMP",
+        "TOTALTRADES",
+        "ISIN",
+        "Unnamed: 13"
+      ],
+      "records": 2436,
+      "source": "NSE official All Reports; source attribution preserved from prior ingestion"
+    }
+  ],
+  "records": [
+    {
+      "symbol": "RELIANCE",
+      "session": "2023-01-16",
+      "series": "EQ",
+      "nse_close": 2444.1,
+      "training_source_close": 2444.1,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "training_file_sha256": "4269a2b2ffb3f359ee7d400f91d2e1a197923a7ff4b47cfe0b24bb8c5b5bdd61",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2023-01-16",
+      "series": "EQ",
+      "nse_close": 1585.3,
+      "training_source_close": 1585.3,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "training_file_sha256": "ecff123b3a46871580334889a00a179435a590bf02d386b48c63439440f014d6",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2023-01-16",
+      "series": "EQ",
+      "nse_close": 865.25,
+      "training_source_close": 865.25,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "training_file_sha256": "1a20b687682ae8a1a3e8dc479ff0fc6deb648360784e96ecfd47c0985f2a7116",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "INFY",
+      "session": "2023-01-16",
+      "series": "EQ",
+      "nse_close": 1525.5,
+      "training_source_close": 1525.5,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "training_file_sha256": "6c75e6715f22711e8cdd4f268128be0ea49eb71353a201f00d12815c7163c04b",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "TCS",
+      "session": "2023-01-16",
+      "series": "EQ",
+      "nse_close": 3334.05,
+      "training_source_close": 3334.05,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "training_file_sha256": "4161012e102a0ea34c9a089a0111382514dfd627e6a94a02502e996fa6981698",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "RELIANCE",
+      "session": "2023-06-15",
+      "series": "EQ",
+      "nse_close": 2552.55,
+      "training_source_close": 2552.55,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "training_file_sha256": "4269a2b2ffb3f359ee7d400f91d2e1a197923a7ff4b47cfe0b24bb8c5b5bdd61",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2023-06-15",
+      "series": "EQ",
+      "nse_close": 1582.05,
+      "training_source_close": 1582.05,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "training_file_sha256": "ecff123b3a46871580334889a00a179435a590bf02d386b48c63439440f014d6",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2023-06-15",
+      "series": "EQ",
+      "nse_close": 926.6,
+      "training_source_close": 926.6,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "training_file_sha256": "1a20b687682ae8a1a3e8dc479ff0fc6deb648360784e96ecfd47c0985f2a7116",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "INFY",
+      "session": "2023-06-15",
+      "series": "EQ",
+      "nse_close": 1286.8,
+      "training_source_close": 1286.8,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "training_file_sha256": "6c75e6715f22711e8cdd4f268128be0ea49eb71353a201f00d12815c7163c04b",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    },
+    {
+      "symbol": "TCS",
+      "session": "2023-06-15",
+      "series": "EQ",
+      "nse_close": 3216.3,
+      "training_source_close": 3216.3,
+      "absolute_difference": 0.0,
+      "nse_zip_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "training_file_sha256": "4161012e102a0ea34c9a089a0111382514dfd627e6a94a02502e996fa6981698",
+      "certification": "EXACT_CLOSE_OBSERVATION_ONLY; NOT ADJACENT_RETURN_OR_COMPLETE_HISTORY"
+    }
+  ],
+  "no_new_downloads": true,
+  "no_series_certification": true
+}

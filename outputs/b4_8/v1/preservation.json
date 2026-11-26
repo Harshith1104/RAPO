@@ -1,0 +1,54 @@
+{
+  "checkpoint": {
+    "total": 1233,
+    "matched": 1233,
+    "mismatches": []
+  },
+  "b47_original_checkpoint": {
+    "total": 1072,
+    "matched": 1072,
+    "mismatches": []
+  },
+  "seals": {
+    "B43": {
+      "total": 122,
+      "matched": 122,
+      "mismatches": []
+    },
+    "B44": {
+      "total": 58,
+      "matched": 58,
+      "mismatches": []
+    },
+    "B45": {
+      "total": 118,
+      "matched": 118,
+      "mismatches": []
+    },
+    "B46": {
+      "total": 134,
+      "matched": 134,
+      "mismatches": []
+    },
+    "B47_V2": {
+      "total": 160,
+      "matched": 160,
+      "mismatches": []
+    }
+  },
+  "runtime": {
+    "total": 120,
+    "matched": 120,
+    "mismatches": []
+  },
+  "pre_b0": {
+    "total": 1260,
+    "matched": 1259,
+    "mismatches": [
+      ".gitignore"
+    ]
+  },
+  "env_metadata_unchanged": true,
+  "env_contents_not_printed_or_hashed": true,
+  "credentials_used_only_via_existing_secure_loader": true
+}

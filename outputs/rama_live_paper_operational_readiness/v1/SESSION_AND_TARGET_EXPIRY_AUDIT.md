@@ -1,0 +1,7 @@
+# Intended session not yet eligible; no stale-signal promotion
+
+The qualified targets use completed inputs through **30 October 2026**, actual S1 inference **31 October 06:20:01.902492 UTC** and S2 calculation **31 October 08:02:19.013760 UTC**. Intended decision session is **2 November 2026**. The actual check took place on **31 October**, before that session; it is not an expired-session failure today. `BEFORE_INTENDED_SESSION` and provider-confirmed closed market block current review.
+
+The bridge distinguishes target availability from execution timing. Before the actual computation/source availability it rejects future information; before 09:15 IST on the intended day it rejects continuous-session review. The target can only be considered within that intended day’s regular window, subject to provider-verified continuous market, no pre-open/CAS, fresh quotes and all account/portfolio guards. At/after **15:30 IST** or on another later day, executable review is rejected as `DATED_STRATEGY_SESSION_EXPIRED`. A saved pre-open decision is not a new intraday inference.
+
+Tests cover before availability, current session, pre-open, expired intended session, later dates, future/stale quote clocks, missing timestamps and provider disconnection. There is no weekday-only execution assumption. Refreshing saved verification evidence does not refresh its time or activate the provider. If the intended day is missed, a newly qualified actual strategy decision is needed; no backdated solve or stale-signal rebranding is allowed.

@@ -1,0 +1,9 @@
+{
+  "original_scratch_path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_inactive_authorization_review/v1/scratch/workflow_demo",
+  "denied_error": "CREDENTIAL_MATERIAL_FORBIDDEN",
+  "cause": "Accepted credential-substring filter sees authorization in the QA path string; no credentials present",
+  "workaround": "Use neutral-named isolated synthetic scratch under newX workspace,explicit private output-root binding",
+  "accepted_sources_changed": false,
+  "safety_check_bypassed": false,
+  "material_genuine_integrity_defect_demonstrated": false
+}

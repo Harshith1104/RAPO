@@ -1,0 +1,21 @@
+{
+  "rank": {
+    "xml": "outputs/rama_rank_guard_unblock/v1/guard_tests.xml",
+    "sha256": "dd7e120989fc8bc999697543a477411925bc6ebdf5806e3e569479397ad26960",
+    "passed": 18,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "scope": "Fresh authored scratch/adversarial tests; not a new external independent-acceptance verdict"
+  },
+  "universe": {
+    "xml": "outputs/rama_x_20220103_bridge/v1/bridge_tests.xml",
+    "sha256": "d2e4c10d7b737203cc33b3580155d00b2d54ec16c23a3c8b311f5f74165c4daf",
+    "passed": 22,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "scope": "Fresh authored scratch/adversarial tests; not a new external independent-acceptance verdict"
+  },
+  "unique_passed": 40
+}

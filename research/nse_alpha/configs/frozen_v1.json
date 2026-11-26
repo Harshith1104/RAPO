@@ -1,0 +1,68 @@
+{
+  "schema_version": "nse-a3.3-config-v1",
+  "status": "FROZEN_BEFORE_FINAL_HOLDOUT",
+  "sha256": "226fcce9570ce506702e84314c68b6641a9e51fd12a452965e98494ce43fa42c",
+  "configuration": {
+    "protocol_version": "nse-a3.3-frozen-v1",
+    "seed": 20250303,
+    "qualified_start": "2017-01-02",
+    "development_end": "2022-12-31",
+    "validation_start": "2023-01-01",
+    "validation_end": "2023-12-31",
+    "holdout_start": "2024-01-01",
+    "holdout_end": "2025-12-31",
+    "source_id": "aswinv90_indian_market_historical_data",
+    "manifest_path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/FREE_NSE_DATA_MANIFEST.json",
+    "output_dir": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_3",
+    "rebalance": "monthly",
+    "top_n": 10,
+    "max_weight": 0.1,
+    "max_one_way_turnover": 0.5,
+    "max_participation": 0.01,
+    "liquidity_lookback": 20,
+    "minimum_adv_inr": 5000000.0,
+    "min_trade_inr": 1000.0,
+    "initial_cash_inr": 10000000.0,
+    "risk_free_rate": 0.06,
+    "trading_days": 252,
+    "momentum_horizon": "12-1",
+    "reversal_horizon": 3,
+    "volatility_horizon": 21,
+    "factor_weights": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "mvo_lookback": 252,
+    "mvo_risk_aversion": 8.0,
+    "mvo_mean_shrinkage": 0.75,
+    "hmm_states": 2,
+    "hmm_min_train": 504,
+    "hmm_retrain_months": 12,
+    "hmm_initializations": 4,
+    "defensive_exposures_2": [
+      1.0,
+      0.5
+    ],
+    "defensive_exposures_3": [
+      1.0,
+      0.7,
+      0.4
+    ],
+    "risk_matched_exposure": 0.9902996972671503,
+    "cost": {
+      "name": "illustrative_current_like",
+      "brokerage_bps": 0.0,
+      "stt_buy_bps": 10.0,
+      "stt_sell_bps": 10.0,
+      "exchange_bps": 0.297,
+      "sebi_bps": 0.01,
+      "stamp_buy_bps": 1.5,
+      "gst_rate": 0.18,
+      "slippage_bps": 5.0,
+      "impact_bps": 0.0,
+      "verified_historical_schedule": false
+    },
+    "retrospective_fixed_panel": true
+  }
+}

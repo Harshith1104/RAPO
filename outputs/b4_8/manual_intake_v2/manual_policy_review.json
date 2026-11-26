@@ -1,0 +1,25 @@
+{
+  "schema_version": "B48_MANUAL_REVIEW_V2",
+  "recorded_at": "2026-10-24T10:13:49.819579+00:00",
+  "status": "REVIEWED_EVIDENCE_PROJECTION_BLOCKED",
+  "source_byte_verified_pdfs": 4,
+  "official_source_pages_verified": [
+    "https://www.bajajauto.com/investors/share-buyback-2026",
+    "https://www.nseindia.com/all-reports",
+    "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+    "https://www.nseindia.com/static/market-data/securities-available-for-trading"
+  ],
+  "inference_processing_version": "B48_EVENT_SCREENED_PROSPECTIVE_V1",
+  "inference_protocol_status": "PREPARED_NOT_APPROVED_INPUT_GATES_FAILED",
+  "old_protocol_not_silently_amended": true,
+  "independent_certification_not_upgraded": true,
+  "publication_rule": "All consumed bytes must be obtained/validated before new inference; do not require original historical publication timestamps or backdate predictions",
+  "export_bounds_not_coverage_proof": true,
+  "no_lifetime_certificate_required": true,
+  "original_download_timestamps_not_invented": true,
+  "no_credentials_read": true,
+  "no_provider_calls": true,
+  "no_recorder_activation": true,
+  "no_account_writes": true,
+  "no_virtual_strategy_or_broker_orders": true
+}

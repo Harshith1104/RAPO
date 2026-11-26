@@ -1,0 +1,7 @@
+# BLOCKED — current conditioned covariance not constructed
+
+S2's admitted537x15raw-return matrix and conventional Ledoit-Wolf covariance remain unchanged. S3requires state weights `filtered_s` at each of those exact stock/date rows, plus the cutoff state's one-transition-ahead probabilities. Those matched causal weights are unqualified, so current HMMcovariance, state mass/effective support, eigenvalues and condition number remain null. No archived matrix or unrelated volatility multiplier is substituted.
+
+Frozen construction in `research/rama_rank/risk.py::conditional`:>=126matched finite observations; for each state's weights require mass and effective support>=50; estimate the weighted state mean/covariance; pool using126prior rows toward the same global covariance. `core.py::mixture` combines within-state covariances plus between-state-mean dispersion using the next-session probability. Stock order, date alignment, finite values and PSDmust pass. Numerical validation cannot replace source admission.
+
+The unchanged allocator also computes its regularization reference from the covariance supplied to it. Replacing C2with an admissible C3would therefore change that minimum-variance reference. Holding it artificially constant would amend the frozen constructor; this mission preserves the rule and discloses the confound. Any future qualified result must be labeled a covariance-plus-reference change, not covariance-only isolation. No present common-matrix risk improvement or HMMbenefit is established.

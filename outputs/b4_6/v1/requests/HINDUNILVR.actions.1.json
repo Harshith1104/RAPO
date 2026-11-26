@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE030A01027/corporate-actions",
+  "retrieved_at": "2026-10-23T17:00:58.310991+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "HINDUNILVR",
+  "instrument_key": "NSE_EQ|INE030A01027",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:00:57.779244+00:00",
+  "sha256": "3c7072c0dffc7c7a11cb4882c5a395117ef578a2f20ba53037bc41a0d57adddc",
+  "file": "private/3c7072c0dffc7c7a11cb4882c5a395117ef578a2f20ba53037bc41a0d57adddc.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

@@ -1,0 +1,54 @@
+{
+  "scope_supported": true,
+  "interval": [
+    "2026-01-16",
+    "2026-10-23"
+  ],
+  "original_export_settings_recovered": false,
+  "verification": "NEW_RECORDED_EXPORT_EXACT_BYTE_MATCHES_OLD_EXPORT",
+  "tab": "Equity",
+  "company_filter": "",
+  "purpose_filter": "",
+  "date_selection": "Custom then GO",
+  "residual_select_value": "",
+  "residual_select_note": "UI retains All Forthcoming label; actual custom result has1856 historical rows, not the six-row default.",
+  "original_csv_rows": 1856,
+  "first_page_rows": 50,
+  "pages": 38,
+  "last_page_rows": 6,
+  "no_export_truncation_observed": true,
+  "all_purpose_values_retained": true,
+  "limitation": "Complete observed query/export, not an omniscient guarantee that no issuer or exchange filing is absent/misclassified.",
+  "schema_version": "B48_V3_ACTION_SCOPE_V1",
+  "observed_at": "2026-10-24T11:01:55.756330+00:00",
+  "reviewed_at": "2026-10-24T11:11:50.128540+00:00",
+  "source_sha256": "6882f9824d555cc76fb4c1ed8e506361b6819cb9f511716e12ccf9e381a85e63",
+  "csv_schema": [
+    "SYMBOL",
+    "COMPANY NAME",
+    "SERIES",
+    "PURPOSE",
+    "FACE VALUE",
+    "EX-DATE",
+    "RECORD DATE",
+    "BOOK CLOSURE START DATE",
+    "BOOK CLOSURE END DATE"
+  ],
+  "original_file": "CF-CA-equities-16-01-2026-to-23-10-2026.csv",
+  "authenticated_export": true,
+  "recorded_context": [
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_range_verified.json",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_last_page.json"
+  ],
+  "screenshots": [
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_range_verified.png",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_last_page.png"
+  ],
+  "all_series": [
+    "EQ",
+    "GS",
+    "IV",
+    "RR"
+  ],
+  "cohort_series": "EQ"
+}

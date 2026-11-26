@@ -1,0 +1,135 @@
+[
+  {
+    "check": "health_local_proxy_and_restricted_cors",
+    "status": "PASS",
+    "broker": false
+  },
+  {
+    "check": "actual_provider_ticks_visible",
+    "status": "PASS",
+    "observations": [
+      {
+        "price": "\u20b91,173.10",
+        "time": "23 Oct, 13:01:16"
+      },
+      {
+        "price": "\u20b91,173.10",
+        "time": "23 Oct, 13:01:16"
+      },
+      {
+        "price": "\u20b91,173.10",
+        "time": "23 Oct, 13:01:16"
+      },
+      {
+        "price": "\u20b91,173.10",
+        "time": "23 Oct, 13:01:19"
+      },
+      {
+        "price": "\u20b91,173.10",
+        "time": "23 Oct, 13:01:19"
+      },
+      {
+        "price": "\u20b91,173.10",
+        "time": "23 Oct, 13:01:19"
+      },
+      {
+        "price": "\u20b91,173.00",
+        "time": "23 Oct, 13:01:22"
+      },
+      {
+        "price": "\u20b91,173.00",
+        "time": "23 Oct, 13:01:22"
+      }
+    ],
+    "provider": {
+      "provider": "Upstox V3 LTPC",
+      "status": "CONNECTED",
+      "configured": true,
+      "market_state": "MARKET_OPEN",
+      "last_message": 1792740686160,
+      "instruments": 5,
+      "dropped": 12,
+      "reconnects": 0,
+      "gaps": 0,
+      "permissions": "Private localhost display and virtual ledger only; no public redistribution; optional bounded audit recording off by default",
+      "real_order_endpoints": false,
+      "live_connection_verified": true,
+      "error": null,
+      "authentication_verified": true,
+      "socket_verified": true,
+      "decoded_messages": 34,
+      "observations": 56,
+      "price_changes": 35,
+      "optional_audit_enabled": false,
+      "audit_max_rows": 2000,
+      "audit_retention_hours": 24,
+      "pilot_symbols": [
+        "HDFCBANK",
+        "ICICIBANK",
+        "INFY",
+        "RELIANCE",
+        "TCS"
+      ],
+      "cas_status": null,
+      "preopen_status": null
+    }
+  },
+  {
+    "check": "chart_survives_quote_ticks",
+    "status": "PASS",
+    "raf_samples": 181,
+    "median_ms": 16.44000000000051,
+    "p95_ms": 17.26000000000022,
+    "max_ms": 17.360000000000582,
+    "longtask_api_supported": false
+  },
+  {
+    "check": "desktop_browser_buy5",
+    "status": "PASS",
+    "order": {
+      "id": "79cbf911-b5cd-4d1c-a30b-e6caa3359858",
+      "epoch": 1,
+      "idempotency_key": "0c182bce-64d0-4e01-afb1-14bc3cfc225e",
+      "fingerprint": "45a3afa869cf766d2e157de4df39ef263d3490c859222c74c3cafec5e0f8ae50",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "quantity": 5,
+      "quote_id": "229a0f75-1b20-444b-8630-c85be154df30",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 117250,
+      "fee_paise": 587,
+      "gross_realized_paise": 0,
+      "created_at": "2026-10-23T07:31:29.992909+00:00",
+      "filled_at": "2026-10-23T07:31:29.992909+00:00",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+    },
+    "cash_paise": 99413163
+  },
+  {
+    "check": "desktop_browser_sell2",
+    "status": "PASS",
+    "order": {
+      "id": "14cf7d98-6e91-4734-ac53-58ff58a8ca74",
+      "epoch": 1,
+      "idempotency_key": "6912f959-53ac-4f8b-b442-98d2de8c852b",
+      "fingerprint": "8733886132bca0f0da9e00c98d0c5dfecaa50cd11479f2cff36d4529736dc9d3",
+      "symbol": "RELIANCE",
+      "side": "SELL",
+      "quantity": 2,
+      "quote_id": "229a0f75-1b20-444b-8630-c85be154df30",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 117250,
+      "fee_paise": 235,
+      "gross_realized_paise": 0,
+      "created_at": "2026-10-23T07:31:30.988483+00:00",
+      "filled_at": "2026-10-23T07:31:30.988483+00:00",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+    },
+    "cash_paise": 99647428,
+    "remaining": 3
+  }
+]

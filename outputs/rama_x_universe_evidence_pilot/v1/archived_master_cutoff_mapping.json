@@ -1,0 +1,114 @@
+[
+  {
+    "pilot_date": "2017-01-02",
+    "historical_cutoff_utc": "2017-01-02T03:30:00+00:00",
+    "nearest_prior_capture": "20160722160357",
+    "original_url": "https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 163.4764236111111,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2017-07-03",
+    "historical_cutoff_utc": "2017-07-03T03:30:00+00:00",
+    "nearest_prior_capture": "20160722160357",
+    "original_url": "https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 345.4764236111111,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2018-01-01",
+    "historical_cutoff_utc": "2018-01-01T03:30:00+00:00",
+    "nearest_prior_capture": "20170704082238",
+    "original_url": "https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 180.79678240740742,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2018-07-02",
+    "historical_cutoff_utc": "2018-07-02T03:30:00+00:00",
+    "nearest_prior_capture": "20170704082238",
+    "original_url": "https://www.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 362.7967824074074,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2019-01-01",
+    "historical_cutoff_utc": "2019-01-01T03:30:00+00:00",
+    "nearest_prior_capture": "20181219143033",
+    "original_url": "https://nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 12.541284722222223,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2019-07-01",
+    "historical_cutoff_utc": "2019-07-01T03:30:00+00:00",
+    "nearest_prior_capture": "20181219143033",
+    "original_url": "https://nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 193.54128472222223,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2020-01-01",
+    "historical_cutoff_utc": "2020-01-01T03:30:00+00:00",
+    "nearest_prior_capture": "20181219143033",
+    "original_url": "https://nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 377.5412847222222,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2020-07-01",
+    "historical_cutoff_utc": "2020-07-01T03:30:00+00:00",
+    "nearest_prior_capture": "20181219143033",
+    "original_url": "https://nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 559.5412847222223,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2021-01-01",
+    "historical_cutoff_utc": "2021-01-01T03:30:00+00:00",
+    "nearest_prior_capture": "20181219143033",
+    "original_url": "https://nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 743.5412847222223,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2021-07-01",
+    "historical_cutoff_utc": "2021-07-01T03:30:00+00:00",
+    "nearest_prior_capture": "20181219143033",
+    "original_url": "https://nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 924.5412847222223,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2022-01-03",
+    "historical_cutoff_utc": "2022-01-03T03:30:00+00:00",
+    "nearest_prior_capture": "20220102154932",
+    "original_url": "https://www1.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 0.4864351851851852,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2022-07-01",
+    "historical_cutoff_utc": "2022-07-01T03:30:00+00:00",
+    "nearest_prior_capture": "20220102154932",
+    "original_url": "https://www1.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 179.48643518518517,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2023-01-02",
+    "historical_cutoff_utc": "2023-01-02T03:30:00+00:00",
+    "nearest_prior_capture": "20220102154932",
+    "original_url": "https://www1.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 364.4864351851852,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  },
+  {
+    "pilot_date": "2023-07-03",
+    "historical_cutoff_utc": "2023-07-03T03:30:00+00:00",
+    "nearest_prior_capture": "20220102154932",
+    "original_url": "https://www1.nseindia.com/content/equities/EQUITY_L.csv",
+    "capture_age_days": 546.4864351851852,
+    "complete_changes_between_capture_and_cutoff_proven": false
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "added_source_files": [
+    "research/rama_live_s2_reconciliation/v1/core.py",
+    "research/rama_live_s2_reconciliation/v1/audit.py",
+    "research/rama_live_s2_reconciliation/v1/test_reconciliation.py",
+    "research/rama_live_s2_reconciliation/v1/preserve.py",
+    "research/rama_live_s2_reconciliation/v1/finalize.py"
+  ],
+  "existing_files_modified": [],
+  "added_source_sha256": {
+    "research/rama_live_s2_reconciliation/v1/core.py": "61b89615995b003be91ce0b851a8aef69daae9052df1677034d1604d8e607932",
+    "research/rama_live_s2_reconciliation/v1/audit.py": "96ee5c234171da5a79af156507169ea954c45819ae3be0195d68991485086c78",
+    "research/rama_live_s2_reconciliation/v1/test_reconciliation.py": "13ea9f46536e2826874872467152ae81bcc443d64d97a8abaf98e435f6033ab7",
+    "research/rama_live_s2_reconciliation/v1/preserve.py": "c952b37556004da15e0167ea63504c1bfcd1c13a2c55d5c0bf0df079f29c91e3",
+    "research/rama_live_s2_reconciliation/v1/finalize.py": "fc2868705f1b46ae4ffd61d332b2ba38b63708889b3d194f9fe2be08ed324061"
+  },
+  "output_namespace": "outputs/rama_live_s2_reconciliation/v1"
+}

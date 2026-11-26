@@ -1,0 +1,281 @@
+{
+  "schema_version": "AX1_DATA_AUDIT_V1",
+  "source_run": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2",
+  "source_capability": "FREE_SOURCE_EXPLORATORY_RETURN",
+  "source_receipt_sha256": "5b0a1c0d75404472b4210cedab1869a2c36b68e3d9454658eb03126f82757b18",
+  "source_gate": {
+    "schema_version": "free-source-audit-gate-v1",
+    "audit_pass": true,
+    "capability": "FREE_SOURCE_EXPLORATORY_RETURN",
+    "eligible_assets": [
+      "ADANIPORTS",
+      "APOLLOHOSP",
+      "ASIANPAINT",
+      "AXISBANK",
+      "BAJAJ-AUTO",
+      "BAJAJFINSV",
+      "BAJFINANCE",
+      "BHARTIARTL",
+      "BRITANNIA",
+      "CIPLA",
+      "COALINDIA",
+      "DIVISLAB",
+      "DRREDDY",
+      "EICHERMOT",
+      "GRASIM",
+      "HCLTECH",
+      "HDFCBANK",
+      "HINDALCO",
+      "HINDUNILVR",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "ITC",
+      "JSWSTEEL",
+      "KOTAKBANK",
+      "LT",
+      "MARUTI",
+      "NESTLEIND",
+      "NTPC",
+      "ONGC",
+      "POWERGRID",
+      "RELIANCE",
+      "SBIN",
+      "SUNPHARMA",
+      "TATASTEEL",
+      "TCS",
+      "TECHM",
+      "TITAN",
+      "ULTRACEMCO",
+      "WIPRO"
+    ],
+    "admitted_returns": 67336,
+    "label": "PROVISIONAL_FREE_SOURCE_EXPLORATORY_RESEARCH_NOT_CERTIFIED_PERFORMANCE",
+    "independently_verified_returns": 0,
+    "execution": false,
+    "certified_performance": false,
+    "return_basis": "raw exchange-derived close price ratio; action/identity/series transition and next session excluded; not total return",
+    "publication": "observe only through prior session close; forecast next session; actual vintage unverified",
+    "limitations": "retrospective snapshot/action list; no complete historical publication vintage; fixed survivor universe; action feeds may be incomplete",
+    "excluded_rows": 1984,
+    "source_manifest_sha256": "61d987c61d278e03f32aec9f94d7da936c06a4efdee466b9635bee25664ae10b",
+    "calendar_version": "direct-calendar-v2",
+    "session_slots": 1733
+  },
+  "sessions": 1733,
+  "source_sessions": 1725,
+  "raw_rows": 69000,
+  "expected_rows": 69320,
+  "assets": 40,
+  "screened_return_observations": 67336,
+  "raw_duplicate_keys": 0,
+  "minimum_date": "2017-01-02",
+  "maximum_date": "2023-12-29",
+  "missing_sessions": [
+    "2017-10-19",
+    "2018-11-07",
+    "2019-10-27",
+    "2020-02-01",
+    "2020-11-14",
+    "2021-11-04",
+    "2022-10-24",
+    "2023-11-12"
+  ],
+  "missing_raw_records": 320,
+  "raw_timestamp_fields": [],
+  "missing_timestamp_fields": [
+    "available_at",
+    "first_observed_at",
+    "observed_at",
+    "publication_time",
+    "published_at",
+    "retrieved_at"
+  ],
+  "sector_candidate_files": [],
+  "qualified_price_rows": 0,
+  "qualified_sector_rows": 0,
+  "qualified_volume_rows": 0,
+  "qualified_OOS_dates": 0,
+  "actions_total": 15068,
+  "actions_for40": 475,
+  "action_types": {
+    "dividend": 8593,
+    "agm": 5485,
+    "bonus": 243,
+    "split": 241,
+    "buyback": 231,
+    "rights": 132,
+    "other": 82,
+    "demerger": 58,
+    "merger": 3
+  },
+  "action_publication_fields": [],
+  "evidence": {
+    "scope": "RETROSPECTIVE_FREE_SOURCE_EXPLORATORY_ONLY",
+    "source_hashes_verified": true,
+    "price_basis_supported": false,
+    "identity_scope_supported": false,
+    "actions_complete": false,
+    "action_publication_supported": false,
+    "bar_availability_supported": false,
+    "calendar_completion_supported": false,
+    "historical_sector_supported": false,
+    "volume_units_supported": false,
+    "volume_availability_supported": false
+  },
+  "catalog": [
+    {
+      "dataset": "Screened close returns",
+      "classification": "B_VERIFIED_BUT_LIMITED",
+      "scope": "Existing hash-screened retrospective exploratory capability only;not newly PIT-qualified",
+      "rows": 67336,
+      "hash": "5b0a1c0d75404472b4210cedab1869a2c36b68e3d9454658eb03126f82757b18"
+    },
+    {
+      "dataset": "Daily raw OHLCV",
+      "classification": "B_VERIFIED_BUT_LIMITED",
+      "scope": "Actual supplied volume and dated quote contents;historical availability and full unit chain unresolved",
+      "rows": 69000,
+      "hash": "2d93bef37cc30b2e18e5d206be324cf123f7a23b9fc3f6c0e3f0ef1132348659"
+    },
+    {
+      "dataset": "Historical PIT evidence for2017\u20132023",
+      "classification": "C_INCOMPLETE_OR_AMBIGUOUS",
+      "scope": "No per-bar availability or original action-publication fields",
+      "rows": 0
+    },
+    {
+      "dataset": "Historical sector membership",
+      "classification": "D_UNAVAILABLE",
+      "scope": "No dated mapping found in repository;current classifications cannot substitute",
+      "rows": 0
+    },
+    {
+      "dataset": "Two original NSE archives",
+      "classification": "B_VERIFIED_BUT_LIMITED",
+      "scope": "10sampled pilot rows;ZIP/hash/content proof,not whole-history vintage",
+      "rows": 10
+    },
+    {
+      "dataset": "Authenticated2026evidence",
+      "classification": "B_VERIFIED_BUT_LIMITED",
+      "scope": "Current bounded interval support;cannot certify2017\u20132023or AX1sector mapping",
+      "rows": null
+    }
+  ],
+  "models_fit": 0,
+  "verdict": "BLOCKED_PIT_AND_SECTOR_QUALIFICATION",
+  "scope_warning": "Existing lower-trust retrospective research permission is preserved;it does not certify historical PIT availability. No B49approval prerequisite was imposed on AX1.",
+  "data_sources": [
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2023/nse_2023.parquet",
+      "sha256": "b83d4a68ea1a8a8e5a277fccb5802c2535371c903a7dbc88bf6f0054c2f5e887",
+      "filename": "nse/year=2023/nse_2023.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2017/nse_2017.parquet",
+      "sha256": "2f8f620f4087ca92085e2bf2e07761654e009b5f34c985dfdef6367bad7b0c59",
+      "filename": "nse/year=2017/nse_2017.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2018/nse_2018.parquet",
+      "sha256": "5107b627a08681514aa2597a7798e756f27daf849960cb5ae4bae44c257c5f66",
+      "filename": "nse/year=2018/nse_2018.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2019/nse_2019.parquet",
+      "sha256": "0f650f62021d4e95e1728b665c42940d3de58cae7f9d9c9cff85141ed96fcf29",
+      "filename": "nse/year=2019/nse_2019.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2020/nse_2020.parquet",
+      "sha256": "082b50730767c7c316fccb3d849d0d2b29a1864fe0769307be7baaa3bd30397d",
+      "filename": "nse/year=2020/nse_2020.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2021/nse_2021.parquet",
+      "sha256": "3f5be5d8f684cd531786ebf95aa078642842572e17d83240073b45d79372b18d",
+      "filename": "nse/year=2021/nse_2021.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2022/nse_2022.parquet",
+      "sha256": "23c40086ca1936f86957708c092b4a3ca777735522030060f20770925b6f143e",
+      "filename": "nse/year=2022/nse_2022.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2017.parquet",
+      "sha256": "c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0",
+      "filename": "actions/nse_2017.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2018.parquet",
+      "sha256": "9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161",
+      "filename": "actions/nse_2018.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2019.parquet",
+      "sha256": "c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545",
+      "filename": "actions/nse_2019.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2020.parquet",
+      "sha256": "941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668",
+      "filename": "actions/nse_2020.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2021.parquet",
+      "sha256": "6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7",
+      "filename": "actions/nse_2021.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2022.parquet",
+      "sha256": "a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678",
+      "filename": "actions/nse_2022.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2023.parquet",
+      "sha256": "e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9",
+      "filename": "actions/nse_2023.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2017.parquet",
+      "sha256": "7d039bb18925ce827b09ad98b7fbc5732303399ec90c6a7fdd8e211288da8486",
+      "filename": "prices_adjusted/nse_2017.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2018.parquet",
+      "sha256": "b2cb72f84d11a930c548780e5ec42bbc079c826b42b43560cbabe963ba08c3e1",
+      "filename": "prices_adjusted/nse_2018.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2019.parquet",
+      "sha256": "f2ab1e487b30eaa05e385995e92a79e12361726ebfd8e0c057c2dd36d7ef72d7",
+      "filename": "prices_adjusted/nse_2019.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2020.parquet",
+      "sha256": "37e924e9b20d0b0c62ab55665a311c3fddde8e95df74e14360ae593d90f4374a",
+      "filename": "prices_adjusted/nse_2020.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2021.parquet",
+      "sha256": "8628ac9a457eb334cb4601d70fe58df186be3f44d52d502bc5d65b2d032c7f4d",
+      "filename": "prices_adjusted/nse_2021.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2022.parquet",
+      "sha256": "a8adb99b716faea2392f4ed2ceac021650ac1b8f659a2236090fc8572b72657e",
+      "filename": "prices_adjusted/nse_2022.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2023.parquet",
+      "sha256": "85cde409cb1016e4250e00c86b8ccd2d1af9fa42f839eee11b7223be7635e405",
+      "filename": "prices_adjusted/nse_2023.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/symbol_history/nse.parquet",
+      "sha256": "04045614d4936751cffb1f2f4d6bbf7ac8abf1dbfcf6440ccb18894b8637f6cd",
+      "filename": "symbol_history/nse.parquet"
+    }
+  ]
+}

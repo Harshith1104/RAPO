@@ -1,0 +1,12 @@
+# SHADOW_ONLY — GateA resolved;14 histories extended; S2 still BLOCKED
+
+- **4,277vs4,276 explained:** new same-scope official export has4,277data records, exactly the original4,276plus a20September2024COASTCORP action. No old record changed/removed; first50/last27records independently reconcile. Original omission mechanism remains unknown. Complete observed query now supported.
+- **HDFCBANK:** issuer/NSE independently verify1:1bonus,26August2025exdate,27Augustrecord,28Augustallotment. Provider close766.10versus raw1532.25 and double volume are not an exactly invertible entire-history cash-candle method. Basis remains BLOCKED; no transformation applied.
+- **Common-date losses:**84of621diagnostic dates=80action/following+2initial+2preserved-boundary exclusions;164stock-date cells. Missing candles0, unexplained losses0. Diagnostic common537; frozen minimum126, not600common.
+- **Qualified now:**14stocks have605–613returns; HDFCBANK191. Supported14-stock common543dates; required15-stock common168dates. Only14assets pass600, below minimum15.
+- **Calibration:** exact model/feature/preprocessing and20-session daily-active-return map verified; current full15-stock source/risk-cohort compatibility NOT QUALIFIED. No refit/current mean vector.
+- **S2 computed:NO.** Current estimator/optimizer calls0; weights/risk/means null; no S2portfolio CSV. Existing Rank Top-10 shadow target remains scoped to30October/2November. Actual assessment `2026-10-31T07:43:45.093441+00:00` precedes the recorded2November09:15ISTdeadline; no backdating.
+- **Sources/operations:** all12,840recovered Upstox observations reused;0newUpstoxrequests/credentialsreads. One bounded official action export. New Rank inference0, fits0, virtual orders0, brokerage orders0, scheduler0.
+- **Validation/preservation:**33new+93retained=**126tests passed**,0final failures. **7,085protected files** and130runtime files preserved. Ledger47events/unchanged head/0predictions/0outcomes; recorderOFF, candidate9inactive, approvals unchanged. Five additive research files, no existing source/UI changes.
+
+Remaining: reconcile HDFCBANK cash-history units and qualify its earlier interval, then recheck15-asset600/126admission and frozen calibration compatibility before one conditional S2 calculation. HMM still requires admitted S2 inputs and compatible30-stock causal filtering evidence; RAMA-X design/source permissions and sealed qualification gates remain independent. No alpha or independent risk/return improvement is established. See `NEXT_UNBLOCKING_ACTIONS.md` for exact scope.

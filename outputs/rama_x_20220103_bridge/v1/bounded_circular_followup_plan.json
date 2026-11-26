@@ -1,0 +1,110 @@
+{
+  "frozen_at_utc": "2026-10-30T05:18:54.204341+00:00",
+  "selection": "Series/status/exit/listing notices from saved29Dec-3Jan index only; no performance input",
+  "max_requests": 11,
+  "retries": 0,
+  "paid_cost_limit": 0,
+  "max_bytes_per_file": 10000000,
+  "tasks": [
+    {
+      "id": "NSE/SURV/50843",
+      "url": "https://nsearchives.nseindia.com/content/circulars/SURV50843.zip",
+      "name": "SURV50843.zip",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211230",
+      "effective_date": null,
+      "subject": "Trade for Trade"
+    },
+    {
+      "id": "NSE/CML/50842",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50842.pdf",
+      "name": "CML50842.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211230",
+      "effective_date": null,
+      "subject": "Listing of further issue of Reliance Industries Limited"
+    },
+    {
+      "id": "NSE/CML/50827",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50827.pdf",
+      "name": "CML50827.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211230",
+      "effective_date": null,
+      "subject": "Cancellation of Shifting to Z Category"
+    },
+    {
+      "id": "NSE/CML/50803",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50803.pdf",
+      "name": "CML50803.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211229",
+      "effective_date": null,
+      "subject": "Suspension of trading in securities"
+    },
+    {
+      "id": "NSE/CML/50882",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50882.pdf",
+      "name": "CML50882.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20220103",
+      "effective_date": null,
+      "subject": "Suspension of trading in equity shares - Gateway Distriparks Limited"
+    },
+    {
+      "id": "NSE/CML/50866",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50866.pdf",
+      "name": "CML50866.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20220103",
+      "effective_date": null,
+      "subject": "Suspension of trading in Equity Shares - Mangalam Timber Products Limited"
+    },
+    {
+      "id": "NSE/CML/50811",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50811.pdf",
+      "name": "CML50811.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211229",
+      "effective_date": null,
+      "subject": "Voluntary Delisting - GTN Textiles Limited"
+    },
+    {
+      "id": "NSE/CML/50806",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50806.pdf",
+      "name": "CML50806.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211229",
+      "effective_date": null,
+      "subject": "Voluntary Delisting - Patspin India Limited"
+    },
+    {
+      "id": "NSE/CML/50825",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50825.pdf",
+      "name": "CML50825.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211229",
+      "effective_date": null,
+      "subject": "Listing of Equity Shares of CMS Info Systems Limited (IPO)"
+    },
+    {
+      "id": "NSE/CML/50808",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50808.zip",
+      "name": "CML50808.zip",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211229",
+      "effective_date": null,
+      "subject": "Listing of equity shares of United Polyfab Gujarat Limited on Capital Market Segment (Main Board) pursuant to migration from SME Emerge platform"
+    },
+    {
+      "id": "NSE/CML/50815",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML50815.pdf",
+      "name": "CML50815.pdf",
+      "kind": "OFFICIAL_DATED_CIRCULAR_CURRENT_DOWNLOAD",
+      "embedded_document_date": "20211229",
+      "effective_date": null,
+      "subject": "Listing of further issue of Tata Steel Limited"
+    }
+  ],
+  "index_sha256": "ec0ef6b03d7c68e180d7be2dc7cc990ccbdd29d1d5f67439e20eb08f8183ef89"
+}

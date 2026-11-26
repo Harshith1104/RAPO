@@ -1,0 +1,15 @@
+{
+  "schema_version": "RAMA_RANK_FORWARD_V1",
+  "state": "INACTIVE",
+  "candidate_frozen": false,
+  "prospective_observations": 0,
+  "shadow_account_created": false,
+  "automatic_orders": false,
+  "broker_orders": false,
+  "reason": "Ranking must beat both matched controls after correction and all folds; executable price/actions and genuinely new completed bars remain unqualified",
+  "evidence_level": 0,
+  "net_return": null,
+  "sharpe": null,
+  "cagr": null,
+  "execution": false
+}

@@ -1,0 +1,21 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________ test_reporting_denominator_regression _____________________
+
+    def test_reporting_denominator_regression():
+        d=pd.DataFrame([dict(decision='a',model='main',status='SUCCESS'),dict(decision='b',model='main',status='SUCCESS'),dict(decision='a',model='sensitivity',status='SUCCESS')])
+        old_counts={m:2 for m in d.model.unique()}
+        corrected=corrected_counts(d,{'a','b'})
+        assert old_counts['sensitivity']!=1 # minimal reproduction of old assign(len(common)) defect
+>       assert corrected=={'main':2,'sensitivity':1}
+E       AssertionError: assert {'main': 2, 'sensitivity': 2} == {'main': 2, 'sensitivity': 1}
+E         
+E         Omitting 1 identical items, use -vv to show
+E         Differing items:
+E         {'sensitivity': 2} != {'sensitivity': 1}
+E         Use -v to get more diff
+
+research/forensic_b44/tests/test_audit.py:26: AssertionError
+=========================== short test summary info ============================
+FAILED research/forensic_b44/tests/test_audit.py::test_reporting_denominator_regression
+1 failed in 0.06s

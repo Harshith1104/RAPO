@@ -1,0 +1,220 @@
+[
+  {
+    "observed_at": "2026-10-31T06:13:27.564394+00:00",
+    "operation": "navigate",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:37.399399+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:43.181673+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:43.262282+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:48.543196+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:48.591111+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:53.204378+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:53.230625+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:53.260394+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:53.281294+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:59.952524+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:13:59.960713+00:00",
+    "operation": "snapshot",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:06.330965+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:06.335381+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:06.394103+00:00",
+    "operation": "files",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:06.394196+00:00",
+    "operation": "navigate",
+    "url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:15.230520+00:00",
+    "operation": "files",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:15.231048+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:20.506546+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:20.510886+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:27.460161+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:27.510226+00:00",
+    "operation": "click",
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:27.512773+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:33.340977+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:40.603573+00:00",
+    "operation": "click",
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:40.606109+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:14:45.482126+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:07.104566+00:00",
+    "operation": "navigate",
+    "url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:11.779243+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:16.605818+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:16.660449+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:23.337287+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:23.400922+00:00",
+    "operation": "snapshot",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:38.682902+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:38.686378+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:42.252777+00:00",
+    "operation": "snapshot",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:42.311621+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:42.351121+00:00",
+    "operation": "files",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:45.749917+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:45.752751+00:00",
+    "operation": "files",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:50.450368+00:00",
+    "operation": "snapshot",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:15:50.506498+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T06:16:18.313063+00:00",
+    "operation": "files",
+    "status": "OBSERVED"
+  }
+]

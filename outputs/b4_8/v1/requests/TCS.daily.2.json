@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE467B01029/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:08:42.493132+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "TCS",
+  "instrument_key": "NSE_EQ|INE467B01029",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/1a0ae277049b7fc4287513e8b7eb3f604bc6f74f21e0508e28902762d0734823.json",
+  "sha256": "1a0ae277049b7fc4287513e8b7eb3f604bc6f74f21e0508e28902762d0734823",
+  "started_at": "2026-10-24T08:08:42.212898+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

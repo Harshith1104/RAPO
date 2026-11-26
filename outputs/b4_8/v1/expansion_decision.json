@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-10-24T08:07:43.511499+00:00",
+  "rule_unchanged": true,
+  "order": [
+    "TITAN",
+    "ULTRACEMCO",
+    "APOLLOHOSP",
+    "ITC",
+    "NTPC",
+    "ONGC",
+    "POWERGRID",
+    "SUNPHARMA",
+    "WIPRO",
+    "COALINDIA",
+    "HCLTECH",
+    "TCS"
+  ],
+  "reason": "Primary cohort current bars refreshed; independent full-window identity/basis not established by sampled anchor. Assess remaining frozen candidates without performance selection.",
+  "additional_calls_bound": 36,
+  "additional_official_queries": 0,
+  "scope": "Same existing authorized GETs; no new search budget or model changes"
+}

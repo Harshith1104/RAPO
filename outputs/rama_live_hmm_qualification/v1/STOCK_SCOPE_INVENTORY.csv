@@ -1,0 +1,37 @@
+symbol,status,scope,current_cutoff_valid,qualified_returns_in_retained_suffix,original_frozen_universe,prior_data_qualified,prior_blockers,current_S2_investment_member,source_claim
+ADANIPORTS,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+APOLLOHOSP,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,185,True,True,[],False,B48 V3 exact prior scope only
+ASIANPAINT,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,607,True,True,[],True,S2final receipt
+AXISBANK,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+BAJAJ-AUTO,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,609,True,True,[],True,S2final receipt
+BAJAJFINSV,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+BHARTIARTL,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+BRITANNIA,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+CIPLA,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+COALINDIA,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,183,True,True,[],False,B48 V3 exact prior scope only
+DIVISLAB,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+EICHERMOT,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+GRASIM,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+HCLTECH,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,182,True,True,['FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS'],False,B48 V3 exact prior scope only
+HDFCBANK,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,607,True,True,[],True,S2final receipt
+HINDALCO,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+HINDUNILVR,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+ICICIBANK,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+INDUSINDBK,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,613,True,True,[],True,S2final receipt
+INFY,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,605,True,True,[],True,S2final receipt
+ITC,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,185,True,True,[],False,B48 V3 exact prior scope only
+JSWSTEEL,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+LT,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+MARUTI,QUALIFIED_S2_CURRENT_HISTORY,"['2024-05-02', '2026-10-30']",True,611,True,True,[],True,S2final receipt
+NTPC,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,185,True,True,[],False,B48 V3 exact prior scope only
+ONGC,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,185,True,True,[],False,B48 V3 exact prior scope only
+POWERGRID,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,185,True,True,[],False,B48 V3 exact prior scope only
+RELIANCE,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+SBIN,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+SUNPHARMA,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,185,True,True,[],False,B48 V3 exact prior scope only
+TATASTEEL,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+TCS,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,182,True,True,['FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS'],False,B48 V3 exact prior scope only
+TECHM,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,186,True,True,['FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS'],False,B48 V3 exact prior scope only
+TITAN,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+ULTRACEMCO,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,187,True,True,[],False,B48 V3 exact prior scope only
+WIPRO,QUALIFIED_ONLY_PRIOR_B48_SCOPE,"['2026-01-16', '2026-10-23']",False,183,True,True,[],False,B48 V3 exact prior scope only

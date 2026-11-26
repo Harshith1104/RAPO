@@ -1,0 +1,17 @@
+{
+  "symbol": "HINDALCO",
+  "instrument_key": "NSE_EQ|INE038A01020",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:13:59.062452+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE038A01020/corporate-actions",
+  "retrieved_at": "2026-10-31T06:13:59.576653+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/b1042723f8759bd0ae9be3d4a8243ad50cfcad2ad076cc317f7f71003cadd206.json",
+  "sha256": "b1042723f8759bd0ae9be3d4a8243ad50cfcad2ad076cc317f7f71003cadd206",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "records": 1
+}

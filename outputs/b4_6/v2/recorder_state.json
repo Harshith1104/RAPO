@@ -1,0 +1,33 @@
+{
+  "schema_version": "B45_STATUS_V1",
+  "mode": "OFF",
+  "namespace": "REAL_OBSERVATION",
+  "genuine_predictions": 0,
+  "dry_run_predictions": 0,
+  "pending": 0,
+  "scored": 0,
+  "invalidated": 0,
+  "latest_completed_session": "2026-10-22",
+  "source": "Upstox daily history, not LTPC",
+  "bar_events": 28,
+  "revisions": 0,
+  "latest_event": "2026-10-23T16:34:50.704328+00:00",
+  "model": {
+    "version": "B45_RIDGE_2023_FROZEN_V1",
+    "training_cutoff": "2020-11-13",
+    "freeze_at": "2026-10-23T16:34:50.704328+00:00",
+    "hash": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "horizon": 20
+  },
+  "historical_ridge_ic": 0.0495663359691228,
+  "prospective_ic": null,
+  "engineering": "IMPLEMENTED",
+  "model_input_eligibility": "BLOCKED",
+  "trading": "NOT AUTHORIZED IN B4.5",
+  "pnl": null,
+  "warnings": [
+    "Observation only. No automated trading. No brokerage order placement.",
+    "Observed availability is not original historical publication time.",
+    "No live quote or synthetic replacement for missing completed bars."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "recorded_at": "2026-10-24T11:17:29.511009+00:00",
+  "model": {
+    "file": "outputs/b4_3/v2/models/ridge_2023.json",
+    "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+    "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+    "unchanged": true,
+    "feature_schema_unchanged": true,
+    "processing_policy": "NEW separately reviewed preview-only policy; old freeze not overwritten or activated",
+    "reviewed_policy_sha256": "4e3f22d48a64230c940e79ee8f5df71052a028372dde3a510bdd41dc3e14c01b"
+  },
+  "preservation": {
+    "checkpoint": {
+      "total": 1643,
+      "matched": 1643,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 126,
+      "matched": 126,
+      "mismatches": []
+    },
+    "runtime_file_set_unchanged": true,
+    "env_metadata_unchanged": true,
+    "env_contents_not_read": true,
+    "source_originals_unchanged": true,
+    "all_root_evidence_and_prior_research_in_checkpoint": true,
+    "old_seals": {
+      "B43": {
+        "total": 122,
+        "matched": 122,
+        "mismatches": []
+      },
+      "B44": {
+        "total": 58,
+        "matched": 58,
+        "mismatches": []
+      },
+      "B45": {
+        "total": 118,
+        "matched": 118,
+        "mismatches": []
+      },
+      "B46": {
+        "total": 134,
+        "matched": 134,
+        "mismatches": []
+      }
+    },
+    "b47_seal": {
+      "total": 160,
+      "matched": 160,
+      "mismatches": []
+    },
+    "b48_v1_seal": {
+      "total": 333,
+      "matched": 333,
+      "mismatches": []
+    },
+    "b48_manual_v2_seal": {
+      "total": 44,
+      "matched": 44,
+      "mismatches": []
+    }
+  },
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "recorder": "OFF",
+    "genuine_predictions": 0,
+    "genuine_outcomes": 0,
+    "read_only": true
+  },
+  "provider_requests": 0,
+  "credentials_read": false,
+  "account_writes": false,
+  "broker_orders": false,
+  "new_research_fits": false,
+  "backtest": false,
+  "optimization": false,
+  "pnl": null
+}

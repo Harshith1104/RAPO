@@ -1,0 +1,23 @@
+# New data validation — current version2
+
+Raw annual files have no duplicate symbol/series/date keys, invalid OHLC, invalid traded quantities or missing ISINs under the recorded checks. Full schemas, null counts and per-pilot dates are in `v1/annual_source_validation.json` and `pilot_schema_validation.json`. Normalized40-stock raw bars and publisher-adjusted reference values remain physically separate. Wider annual identity/session summaries are retained; today's40 survivors are NOT a survivorship-free historical universe.
+
+The three local June ZIPs retained these hashes:
+
+-14June: `041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf`
+-15June: `872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4`
+-16June: `707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b`
+
+`v1/official_price_comparison.csv` retains all15 comparisons and differences, all zero to the existing tolerance. This corroborates sampled exchange units (e.g.HDFCBANK1582.05 and RELIANCE2552.55 on15June), unlike earlier vendor-adjusted raw aliases. The sources share exchange origin; this is not full-series independent verification. Missing original browser provenance remains unknown and does not prevent this lower-trust comparison.
+
+Corporate-action tables contain15,068 rows across the full-market2017–2023 sample:8,593 dividends,241 splits,243 bonuses,132 rights,58 demergers,3 mergers and82 unclassified actions, plus AGM/buyback entries. Some ISIN/record-date/ratio/cash fields are null. All event dates and following sessions are excluded from predictive returns; unknown/complex actions are not guessed. Raw row ISIN changes, missing endpoints, inconsistent previous close, bad bars, extreme returns and causal flat runs also quarantine intervals. Complete exclusion flags are machine-readable. Today's adjusted factors and symbol history may embed later information; they are reference-only, not point-in-time features. No dividend-inclusive total-return or reinvestment label is applied.
+
+## Calendar defect found and repaired in the new track
+
+The source omits eight identified live sessions: 2017-10-19, 2018-11-07, 2019-10-27, 2020-02-01, 2020-11-14, 2021-11-04, 2022-10-24, 2023-11-12. The reused archive calendar itself omitted1-Feb-2020 and12-Nov-2023. New version2 adds those sessions without manufacturing their bars. [NSE CMTR59124](https://nsearchives.nseindia.com/content/circulars/CMTR59124.pdf) was read on the official host. For2020, the official CMTR43290 PDF open failed; indexed NSE-authored circular text and an [issuer announcement on NSE](https://nsearchives.nseindia.com/corporate/SUPPETRO_16032020140431_Supreme.pdf) support actual1-Feb trading. Retrieval limitations are explicitly recorded in `calendar_evidence_availability.json`; no original-download claim is made. This is an additive working-calendar repair, not exhaustive independent calendar certification.
+
+Two previously admitted WIPRO observations (3/4-Feb-2020) are now excluded. Version1 outputs are preserved but its analytical loader is explicitly revoked; `current.json` points to version2. Archived project calendars, gates, results and modules were NOT repaired or rewritten in this task. New return products contain **67,336 admitted observations**,40 stocks over1,733 calendar slots, with1,984 missing/excluded stock-date slots. Asset coverage ranges94.58%–97.92%; missing data are never filled. Price returns on action-free admitted intervals are usable provisionally; the full adjusted/total-return chain is not certified.
+
+The downloaded [TickBytes demonstration](https://github.com/QuantDev-stack/TickBytes) is50 rows of NIFTY AUG2026 futures on3-Aug-2026, five-level aggregated quotes/LTP, NOT individual order events or complete trade prints. Eight rows have crossed/locked or non-ordered levels, seven carry earlier-day last-trade times, and the largest sample gap is6,297.017seconds. Auction/stale states and sparse sampling prevent continuous quote replay. Its audited normalized sample retains timestamps and anomaly flags; it grants no MBO/CM execution capability. Publisher invitation/licence is recorded for private sample inspection; exchange redistribution authority remains unverified. Shabbir's known broker-capture repository remains a documentation-only candidate; code GPL does not establish its upstream data rights. No fabricated order IDs were added.
+
+Current results: `outputs/nse_a3_5_direct/v2/`; acquired originals and initial inspection: `outputs/nse_a3_5_direct/v1/` and `research_data/free_sources/v1/`. Label: PROVISIONAL_FREE_SOURCE_EXPLORATORY_RESEARCH_NOT_CERTIFIED_PERFORMANCE. No execution, portfolio P&L, HMM activation or independent return certification.

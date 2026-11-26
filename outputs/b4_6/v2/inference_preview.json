@@ -1,0 +1,19 @@
+{
+  "status": "ABSTAIN",
+  "requested_signal_session": "2026-10-26",
+  "cutoff": "2026-10-23",
+  "eligible_stocks": 0,
+  "minimum_stocks": 15,
+  "blockers": [
+    "BOUNDED_IDENTITY_WINDOW_NOT_INDEPENDENTLY_SUPPORTED",
+    "CURRENT_CUTOFF_2026_10_23_MISSING",
+    "DOCUMENTED_ACTION_IN_CANDIDATE_WINDOW",
+    "FROZEN_FEATURE_SEMANTICS_NOT_VERIFIED",
+    "KNOWN_ISIN_CHAIN_EXCLUDED",
+    "PROVIDER_ADJUSTMENT_BASIS_NOT_VERIFIED_AGAINST_TRAINING_SOURCE"
+  ],
+  "prediction": null,
+  "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "no_model_inference": true,
+  "mode": "OFF"
+}

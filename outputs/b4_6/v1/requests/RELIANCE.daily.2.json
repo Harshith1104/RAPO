@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE002A01018/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:33.804004+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "RELIANCE",
+  "instrument_key": "NSE_EQ|INE002A01018",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:01:33.676579+00:00",
+  "sha256": "b4da6c71939f4d5e650f34ac52540c6f976cbc4091ecb6972da6087b9fdab0e3",
+  "file": "private/b4da6c71939f4d5e650f34ac52540c6f976cbc4091ecb6972da6087b9fdab0e3.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

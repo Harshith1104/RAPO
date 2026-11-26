@@ -1,0 +1,2331 @@
+{
+  "schema_version": "B491_SCOPED_REVIEW_V1",
+  "namespace": "REAL_OBSERVATION",
+  "reviewed_at": "2026-10-24T13:04:29.324991+00:00",
+  "classification": "HISTORICAL_REAL_INPUT_DRY_RUN",
+  "source_refs": [
+    {
+      "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+      "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+    },
+    {
+      "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json",
+      "sha256": "e4f5c722269b32976740a162f369e32bd4aaa1f9ff615181d421af3e8e9cfa4f"
+    }
+  ],
+  "rows": [
+    {
+      "symbol": "ICICIBANK",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "ICICIBANK",
+            "series": "EQ",
+            "issuer": "ICICI Bank Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-08-03",
+            "record_date": "2026-08-03",
+            "announcement_date": null,
+            "amount": 12.0,
+            "purpose": "Dividend - Rs 12 Per Share",
+            "line": 972,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "INFY",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "INFY",
+            "series": "EQ",
+            "issuer": "Infosys Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-10",
+            "record_date": "2026-06-10",
+            "announcement_date": null,
+            "amount": 25.0,
+            "purpose": "Dividend - Rs 25 Per Share",
+            "line": 487,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "instrument_key": "NSE_EQ|INE742F01042",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "ADANIPORTS",
+            "series": "EQ",
+            "issuer": "Adani Ports and Special Economic Zone Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-12",
+            "record_date": "2026-06-12",
+            "announcement_date": null,
+            "amount": 7.5,
+            "purpose": "Dividend - Rs 7.50 Per Share",
+            "line": 511,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "instrument_key": "NSE_EQ|INE437A01024",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "APOLLOHOSP",
+            "series": "EQ",
+            "issuer": "Apollo Hospitals Enterprise Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-16",
+            "record_date": "2026-02-16",
+            "announcement_date": null,
+            "amount": 10.0,
+            "purpose": "Interim Dividend - Rs 10 Per Sh",
+            "line": 192,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "APOLLOHOSP",
+            "series": "EQ",
+            "issuer": "Apollo Hospitals Enterprise Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-08-14",
+            "record_date": "2026-08-14",
+            "announcement_date": null,
+            "amount": 10.0,
+            "purpose": "Dividend - Rs 10 Per Sh",
+            "line": 1158,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "instrument_key": "NSE_EQ|INE021A01026",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "ASIANPAINT",
+            "series": "EQ",
+            "issuer": "Asian Paints Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-23",
+            "record_date": "2026-06-23",
+            "announcement_date": null,
+            "amount": 23.0,
+            "purpose": "Dividend - Rs 23 Per Share",
+            "line": 559,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "AXISBANK",
+      "instrument_key": "NSE_EQ|INE238A01034",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "AXISBANK",
+            "series": "EQ",
+            "issuer": "Axis Bank Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-10",
+            "record_date": "2026-07-10",
+            "announcement_date": null,
+            "amount": 1.0,
+            "purpose": "Dividend - Re 1 Per Share",
+            "line": 654,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "instrument_key": "NSE_EQ|INE917I01010",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "BAJAJ-AUTO",
+            "series": "EQ",
+            "issuer": "Bajaj Auto Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-05-29",
+            "record_date": "2026-05-29",
+            "announcement_date": null,
+            "amount": 150.0,
+            "purpose": "Dividend - Rs 150 Per Share",
+            "line": 447,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "BAJAJ-AUTO",
+            "series": "EQ",
+            "issuer": "Bajaj Auto Limited",
+            "event_type": "BuyBack",
+            "ex_date": "2026-06-24",
+            "record_date": "2026-06-24",
+            "announcement_date": null,
+            "amount": null,
+            "purpose": "Buy Back",
+            "line": 563,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "instrument_key": "NSE_EQ|INE918I01026",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "BAJAJFINSV",
+            "series": "EQ",
+            "issuer": "Bajaj Finserv Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-30",
+            "record_date": "2026-06-30",
+            "announcement_date": null,
+            "amount": 1.5,
+            "purpose": "Dividend - Rs 1.50 Per Share",
+            "line": 596,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "instrument_key": "NSE_EQ|INE296A01032",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": false,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "BAJFINANCE",
+            "series": "EQ",
+            "issuer": "Bajaj Finance Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-30",
+            "record_date": "2026-06-30",
+            "announcement_date": null,
+            "amount": 6.0,
+            "purpose": "Dividend - Rs 6 Per Share",
+            "line": 592,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "instrument_key": "NSE_EQ|INE397D01024",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "BHARTIARTL",
+            "series": "EQ",
+            "issuer": "Bharti Airtel Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-24",
+            "record_date": "2026-07-24",
+            "announcement_date": null,
+            "amount": 24.0,
+            "purpose": "Dividend - Rs 24 Per Share",
+            "line": 850,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "BRITANNIA",
+      "instrument_key": "NSE_EQ|INE216A01030",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "BRITANNIA",
+            "series": "EQ",
+            "issuer": "Britannia Industries Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-31",
+            "record_date": "2026-07-31",
+            "announcement_date": null,
+            "amount": 90.5,
+            "purpose": "Dividend - Rs 90.50 Per Share",
+            "line": 911,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "CIPLA",
+      "instrument_key": "NSE_EQ|INE059A01026",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "CIPLA",
+            "series": "EQ",
+            "issuer": "Cipla Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-05",
+            "record_date": "2026-06-05",
+            "announcement_date": null,
+            "amount": 13.0,
+            "purpose": "Dividend - Rs 13 Per Share",
+            "line": 481,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "COALINDIA",
+      "instrument_key": "NSE_EQ|INE522F01014",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "COALINDIA",
+            "series": "EQ",
+            "issuer": "Coal India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-18",
+            "record_date": "2026-02-18",
+            "announcement_date": null,
+            "amount": 5.5,
+            "purpose": "Interim Dividend - Rs 5.50 Per Share",
+            "line": 205,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "COALINDIA",
+            "series": "EQ",
+            "issuer": "Coal India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-31",
+            "record_date": "2026-07-31",
+            "announcement_date": null,
+            "amount": 5.5,
+            "purpose": "Interim Dividend - Rs 5.50 Per Share",
+            "line": 915,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "COALINDIA",
+            "series": "EQ",
+            "issuer": "Coal India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-09-04",
+            "record_date": "2026-09-04",
+            "announcement_date": null,
+            "amount": 5.25,
+            "purpose": "Dividend - Rs 5.25 Per Share",
+            "line": 1358,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "DIVISLAB",
+      "instrument_key": "NSE_EQ|INE361B01024",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "DIVISLAB",
+            "series": "EQ",
+            "issuer": "Divi's Laboratories Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-24",
+            "record_date": "2026-07-24",
+            "announcement_date": null,
+            "amount": 30.0,
+            "purpose": "Dividend - Rs 30 Per Share",
+            "line": 836,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "DRREDDY",
+      "instrument_key": "NSE_EQ|INE089A01031",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": false,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "DRREDDY",
+            "series": "EQ",
+            "issuer": "Dr. Reddy's Laboratories Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-10",
+            "record_date": "2026-07-10",
+            "announcement_date": null,
+            "amount": 8.0,
+            "purpose": "Dividend - Rs 8 Per Share",
+            "line": 663,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "EICHERMOT",
+      "instrument_key": "NSE_EQ|INE066A01021",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "EICHERMOT",
+            "series": "EQ",
+            "issuer": "Eicher Motors Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-31",
+            "record_date": "2026-07-31",
+            "announcement_date": null,
+            "amount": 82.0,
+            "purpose": "Dividend - Rs 82 Per Share",
+            "line": 948,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "GRASIM",
+      "instrument_key": "NSE_EQ|INE047A01021",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "GRASIM",
+            "series": "EQ",
+            "issuer": "Grasim Industries Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-08-07",
+            "record_date": "2026-08-07",
+            "announcement_date": null,
+            "amount": 10.0,
+            "purpose": "Dividend - Rs 10 Per Share",
+            "line": 1038,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "HCLTECH",
+      "instrument_key": "NSE_EQ|INE860A01027",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "HCLTECH",
+            "series": "EQ",
+            "issuer": "HCL Technologies Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-01-16",
+            "record_date": "2026-01-17",
+            "announcement_date": null,
+            "amount": 12.0,
+            "purpose": "Interim Dividend - Rs 12 Per Share",
+            "line": 8,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "HCLTECH",
+            "series": "EQ",
+            "issuer": "HCL Technologies Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-04-24",
+            "record_date": "2026-04-25",
+            "announcement_date": null,
+            "amount": 24.0,
+            "purpose": "Interim Dividend - Rs 24 Per Share",
+            "line": 335,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "HCLTECH",
+            "series": "EQ",
+            "issuer": "HCL Technologies Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-17",
+            "record_date": "2026-07-17",
+            "announcement_date": null,
+            "amount": 12.0,
+            "purpose": "Interim Dividend - Rs 12 Per Share",
+            "line": 726,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "HCLTECH",
+            "series": "EQ",
+            "issuer": "HCL Technologies Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-10-16",
+            "record_date": "2026-10-16",
+            "announcement_date": null,
+            "amount": 12.0,
+            "purpose": "Interim Dividend - Rs 12 Per Share",
+            "line": 1835,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "HDFCBANK",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "HDFCBANK",
+            "series": "EQ",
+            "issuer": "HDFC Bank Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-19",
+            "record_date": "2026-06-19",
+            "announcement_date": null,
+            "amount": 13.0,
+            "purpose": "Dividend - Rs 13 Per Share",
+            "line": 540,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "HINDALCO",
+      "instrument_key": "NSE_EQ|INE038A01020",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "HINDALCO",
+            "series": "EQ",
+            "issuer": "Hindalco Industries Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-10",
+            "record_date": "2026-07-10",
+            "announcement_date": null,
+            "amount": 5.0,
+            "purpose": "Dividend - Rs 5 Per Share",
+            "line": 660,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "instrument_key": "NSE_EQ|INE030A01027",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "HINDUNILVR",
+            "series": "EQ",
+            "issuer": "Hindustan Unilever Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-23",
+            "record_date": "2026-06-23",
+            "announcement_date": null,
+            "amount": 22.0,
+            "purpose": "Dividend - Rs 22 Per Share",
+            "line": 555,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "instrument_key": "NSE_EQ|INE095A01012",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "INDUSINDBK",
+            "series": "EQ",
+            "issuer": "IndusInd Bank Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-25",
+            "record_date": "2026-06-26",
+            "announcement_date": null,
+            "amount": 1.5,
+            "purpose": "Dividend - Rs 1.50 Per Share",
+            "line": 572,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ITC",
+      "instrument_key": "NSE_EQ|INE154A01025",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "ITC",
+            "series": "EQ",
+            "issuer": "ITC Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-04",
+            "record_date": "2026-02-04",
+            "announcement_date": null,
+            "amount": 6.5,
+            "purpose": "Interim Dividend - Rs 6.50 Per Share",
+            "line": 65,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "ITC",
+            "series": "EQ",
+            "issuer": "ITC Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-05-27",
+            "record_date": "2026-05-27",
+            "announcement_date": null,
+            "amount": 8.0,
+            "purpose": "Dividend - Rs 8 Per Share",
+            "line": 430,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "instrument_key": "NSE_EQ|INE019A01038",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "JSWSTEEL",
+            "series": "EQ",
+            "issuer": "JSW Steel Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-07",
+            "record_date": "2026-07-07",
+            "announcement_date": null,
+            "amount": 7.1,
+            "purpose": "Dividend - Rs 7.10 Per Share",
+            "line": 639,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "instrument_key": "NSE_EQ|INE237A01036",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": false,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "KOTAKBANK",
+            "series": "EQ",
+            "issuer": "Kotak Mahindra Bank Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-17",
+            "record_date": "2026-07-17",
+            "announcement_date": null,
+            "amount": 0.65,
+            "purpose": "Dividend - Rs 0.65 Per Share",
+            "line": 735,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "LT",
+      "instrument_key": "NSE_EQ|INE018A01030",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "LT",
+            "series": "EQ",
+            "issuer": "Larsen & Toubro Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-05-22",
+            "record_date": "2026-05-22",
+            "announcement_date": null,
+            "amount": 38.0,
+            "purpose": "Dividend - Rs 38 Per Share",
+            "line": 419,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MARUTI",
+      "instrument_key": "NSE_EQ|INE585B01010",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "MARUTI",
+            "series": "EQ",
+            "issuer": "Maruti Suzuki India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-08-07",
+            "record_date": "2026-08-07",
+            "announcement_date": null,
+            "amount": 140.0,
+            "purpose": "Dividend - Rs 140 Per Share",
+            "line": 1047,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "NESTLEIND",
+      "instrument_key": "NSE_EQ|INE239A01024",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": false,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "NESTLEIND",
+            "series": "EQ",
+            "issuer": "Nestle India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-06",
+            "record_date": "2026-02-06",
+            "announcement_date": null,
+            "amount": 7.0,
+            "purpose": "Interim Dividend - Rs 7 Per Share",
+            "line": 97,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "NESTLEIND",
+            "series": "EQ",
+            "issuer": "Nestle India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-10",
+            "record_date": "2026-07-10",
+            "announcement_date": null,
+            "amount": 5.0,
+            "purpose": "Dividend - Rs 5 Per Share",
+            "line": 670,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "NESTLEIND",
+            "series": "EQ",
+            "issuer": "Nestle India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-10",
+            "record_date": "2026-07-10",
+            "announcement_date": null,
+            "amount": 2.0,
+            "purpose": "Special Dividend - Rs 2 Per Share",
+            "line": 671,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "NTPC",
+      "instrument_key": "NSE_EQ|INE733E01010",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "NTPC",
+            "series": "EQ",
+            "issuer": "NTPC Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-06",
+            "record_date": "2026-02-06",
+            "announcement_date": null,
+            "amount": 2.75,
+            "purpose": "Interim Dividend - Rs 2.75 Per Share",
+            "line": 98,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "NTPC",
+            "series": "EQ",
+            "issuer": "NTPC Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-09-02",
+            "record_date": "2026-09-02",
+            "announcement_date": null,
+            "amount": 3.5,
+            "purpose": "Dividend - Rs 3.50 Per Share",
+            "line": 1350,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ONGC",
+      "instrument_key": "NSE_EQ|INE213A01029",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "ONGC",
+            "series": "EQ",
+            "issuer": "Oil & Natural Gas Corporation Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-18",
+            "record_date": "2026-02-18",
+            "announcement_date": null,
+            "amount": 6.25,
+            "purpose": "Interim Dividend - Rs 6.25 Per Share",
+            "line": 214,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "ONGC",
+            "series": "EQ",
+            "issuer": "Oil & Natural Gas Corporation Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-09-04",
+            "record_date": "2026-09-04",
+            "announcement_date": null,
+            "amount": 1.0,
+            "purpose": "Dividend - Re 1 Per Share",
+            "line": 1367,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "POWERGRID",
+      "instrument_key": "NSE_EQ|INE752E01010",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "POWERGRID",
+            "series": "EQ",
+            "issuer": "Power Grid Corporation of India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-09",
+            "record_date": "2026-02-09",
+            "announcement_date": null,
+            "amount": 3.25,
+            "purpose": "Interim Dividend - Rs 3.25 Per Share",
+            "line": 115,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "POWERGRID",
+            "series": "EQ",
+            "issuer": "Power Grid Corporation of India Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-08-13",
+            "record_date": "2026-08-13",
+            "announcement_date": null,
+            "amount": 1.25,
+            "purpose": "Dividend - Rs 1.25 Per Share",
+            "line": 1108,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "RELIANCE",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "RELIANCE",
+            "series": "EQ",
+            "issuer": "Reliance Industries Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-05",
+            "record_date": "2026-06-05",
+            "announcement_date": null,
+            "amount": 6.0,
+            "purpose": "Dividend - Rs 6 Per Share",
+            "line": 469,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SBIN",
+      "instrument_key": "NSE_EQ|INE062A01020",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "SBIN",
+            "series": "EQ",
+            "issuer": "State Bank of India",
+            "event_type": "Dividend",
+            "ex_date": "2026-05-15",
+            "record_date": "2026-05-16",
+            "announcement_date": null,
+            "amount": 17.35,
+            "purpose": "Dividend - Rs 17.35 Per Share",
+            "line": 382,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "instrument_key": "NSE_EQ|INE044A01036",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "SUNPHARMA",
+            "series": "EQ",
+            "issuer": "Sun Pharmaceutical Industries Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-02-05",
+            "record_date": "2026-02-05",
+            "announcement_date": null,
+            "amount": 11.0,
+            "purpose": "Interim Dividend - Rs 11 Per Share",
+            "line": 88,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "SUNPHARMA",
+            "series": "EQ",
+            "issuer": "Sun Pharmaceutical Industries Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-07",
+            "record_date": "2026-07-07",
+            "announcement_date": null,
+            "amount": 5.0,
+            "purpose": "Dividend - Rs 5 Per Share",
+            "line": 643,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TATASTEEL",
+      "instrument_key": "NSE_EQ|INE081A01020",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "TATASTEEL",
+            "series": "EQ",
+            "issuer": "Tata Steel Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-06-12",
+            "record_date": "2026-06-12",
+            "announcement_date": null,
+            "amount": 4.0,
+            "purpose": "Dividend - Rs 4 Per Share",
+            "line": 518,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TCS",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "TCS",
+            "series": "EQ",
+            "issuer": "Tata Consultancy Services Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-01-16",
+            "record_date": "2026-01-17",
+            "announcement_date": null,
+            "amount": 11.0,
+            "purpose": "Interim Dividend Rs 11 Per Share/ Special Dividend Rs 46 Per Share",
+            "line": 2,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "TCS",
+            "series": "EQ",
+            "issuer": "Tata Consultancy Services Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-01-16",
+            "record_date": "2026-01-17",
+            "announcement_date": null,
+            "amount": 46.0,
+            "purpose": "Interim Dividend Rs 11 Per Share/ Special Dividend Rs 46 Per Share",
+            "line": 2,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "TCS",
+            "series": "EQ",
+            "issuer": "Tata Consultancy Services Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-05-25",
+            "record_date": "2026-05-25",
+            "announcement_date": null,
+            "amount": 31.0,
+            "purpose": "Dividend - Rs 31 Per Share",
+            "line": 422,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "TCS",
+            "series": "EQ",
+            "issuer": "Tata Consultancy Services Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-15",
+            "record_date": "2026-07-15",
+            "announcement_date": null,
+            "amount": 12.0,
+            "purpose": "Interim Dividend - Rs 12 Per Share",
+            "line": 707,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "TCS",
+            "series": "EQ",
+            "issuer": "Tata Consultancy Services Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-10-14",
+            "record_date": "2026-10-14",
+            "announcement_date": null,
+            "amount": 12.0,
+            "purpose": "Interim Dividend - Rs 12 Per Share",
+            "line": 1830,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TECHM",
+      "instrument_key": "NSE_EQ|INE669C01036",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "TECHM",
+            "series": "EQ",
+            "issuer": "Tech Mahindra Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-03",
+            "record_date": "2026-07-03",
+            "announcement_date": null,
+            "amount": 36.0,
+            "purpose": "Dividend - Rs 36 Per Share",
+            "line": 625,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "TECHM",
+            "series": "EQ",
+            "issuer": "Tech Mahindra Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-10-23",
+            "record_date": "2026-10-23",
+            "announcement_date": null,
+            "amount": 15.0,
+            "purpose": "Interim Dividend - Rs  15 Per Share",
+            "line": 1851,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TITAN",
+      "instrument_key": "NSE_EQ|INE280A01028",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "TITAN",
+            "series": "EQ",
+            "issuer": "Titan Company Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-09",
+            "record_date": "2026-07-09",
+            "announcement_date": null,
+            "amount": 15.0,
+            "purpose": "Dividend - Rs 15 Per Share",
+            "line": 651,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "instrument_key": "NSE_EQ|INE481G01011",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "ULTRACEMCO",
+            "series": "EQ",
+            "issuer": "UltraTech Cement Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-30",
+            "record_date": "2026-07-30",
+            "announcement_date": null,
+            "amount": 240.0,
+            "purpose": "Dividend - Rs 240 Per Share",
+            "line": 901,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "WIPRO",
+      "instrument_key": "NSE_EQ|INE075A01022",
+      "cutoff": "2026-10-23",
+      "origin_verified": true,
+      "final_daily_close_supported": true,
+      "closing_class": "UNKNOWN",
+      "blockers": [],
+      "identity": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-16",
+        "end": "2026-10-23",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/provenance_closure_v3/source_authentication_table.json"
+        ],
+        "events": [
+          {
+            "symbol": "WIPRO",
+            "series": "EQ",
+            "issuer": "Wipro Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-01-27",
+            "record_date": "2026-01-27",
+            "announcement_date": null,
+            "amount": 6.0,
+            "purpose": "Interim Dividend - Rs 6 Per Share",
+            "line": 21,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "WIPRO",
+            "series": "EQ",
+            "issuer": "Wipro Limited",
+            "event_type": "BuyBack",
+            "ex_date": "2026-06-05",
+            "record_date": "2026-06-05",
+            "announcement_date": null,
+            "amount": null,
+            "purpose": "Buy Back",
+            "line": 473,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          },
+          {
+            "symbol": "WIPRO",
+            "series": "EQ",
+            "issuer": "Wipro Limited",
+            "event_type": "Dividend",
+            "ex_date": "2026-07-27",
+            "record_date": "2026-07-27",
+            "announcement_date": null,
+            "amount": 2.0,
+            "purpose": "Interim Dividend - Rs 2 Per Share",
+            "line": 871,
+            "terms_source": "USER_SUPPLIED_NSE_STYLE_CSV_NOT_AUTOMATICALLY_AUTHENTICATED"
+          }
+        ]
+      }
+    }
+  ]
+}

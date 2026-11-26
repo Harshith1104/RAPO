@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-10-30T07:59:15.925696+00:00",
+  "rank": "AWAITING_EXPLICIT_INACTIVE_REGISTRATION_AUTHORIZATION",
+  "X": "PROPOSED_INACTIVE_AWAITING_HUMAN_REVIEW",
+  "revised_objective": "C_STAGED_QUALITY_THEN_PRECISION_ESTIMATION",
+  "protocol_hash": "48277c73433117e1895498f9a229026ed44b802427e32c6cda696d9d54c08349",
+  "precision_halfwidth_target": 0.03,
+  "effective_date_proxy_min": 40,
+  "source_access": "BLOCKED_PENDING_PROVIDER_ENTITLEMENT_AND_COMPLETE_SCOPE",
+  "real_current_format_decoder": "NOT_IMPLEMENTED",
+  "economic_break_even_IC": null,
+  "stage3_confirmation": "UNSPECIFIED_REQUIRES_SEPARATE_DECISION",
+  "new_collection_authorized": false,
+  "registration_authorized": false,
+  "scientific_approved": false,
+  "new_alpha_evidence": false,
+  "tests_passed": 32
+}

@@ -1,0 +1,9 @@
+# B4.9.3 — Before/after evidence
+
+`legacy_assertion_failures.log` contains **7 actual failures** with expected-failure handling disabled. They demonstrate F01 unverified outcome provenance still scoring; F02 raw-identical historical action correction not invalidating; F03 December 1 missing deadline; F04 no durable abstention; F05 no empty-experiment cap field; F06 terminal sample shrinking after source loss; F07 omitted normalizer pin. These were isolated SYNTHETIC_QA or pure calendar/hash checks, not real predictions.
+
+The companion strict-xfail module preserves these executable witnesses against untouched legacy code. The final focused suite has **59 passed, 0 failed, 7 expected legacy failures, 0 ordinary skips**. Exact case names, changed-file links and statuses are in `finding_to_fix_matrix.json`, `targeted_final.xml` and `regression_receipt.json`. A strict unexpected legacy pass would fail, not be counted as successful reproduction.
+
+Repair cases cover every independently rejected provenance/cutoff/key/attribution/support condition and combinations; raw-identical action/unit/identity/basis corrections; unrelated-scope controls; year-end deadline loss; operational receipt retry/restart/crash and review timing; empty/cap boundaries; terminal marker rollback, historical-stop recovery, post-freeze corrections and source loss; omitted-helper/immutable-calendar tamper. General positive matching and exact Top 10 convention remain tested.
+
+Initial run:47 passed/8 failed. Seven were a new fixture helper passing a reference dictionary instead of its file path; one was a real pre-civil-month attempted-slot accounting edge, fixed without changing the 180 limit. A diagnostic run repeated the fixture error once. Both logs are retained. Subsequent runs 55/55 and 59/59 passed. No prior tests or assertions were weakened to make a suite green.

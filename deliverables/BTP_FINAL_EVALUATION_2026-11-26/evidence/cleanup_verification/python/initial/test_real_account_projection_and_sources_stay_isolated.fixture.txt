@@ -1,0 +1,13 @@
+def test_real_account_projection_and_sources_stay_isolated(app,monkeypatch):
+    def forbidden():raise AssertionError('CREDENTIALS_READ_ON_GET')
+    monkeypatch.setattr('paper_trading.strategy_completion_api.load_settings',forbidden)
+    monkeypatch.setattr(app.state.engine, "clock", _captured_master_clock(app))
+    with TestClient(app) as c:
+        a=app.state.authorized_engine.account();d=c.get('/api/v2/strategy-terminal').json()
+        assert d['account']['cash_paise']==61388927 and d['account']['positions'][0]['quantity']==50
+        assert d['completion']['last_mission_check']['exchange_status']=='CLOSING_END'
+        assert not d['provider']['live_connection_verified'] and d['completion']['latest_explicit_check'] is None
+        assert d['completion']['current_master']['valid']
+        assert 'APOLLOHOSP' in d['completion']['current_master']['identities']
+        assert d['account']['positions'][0]['identity_scope']=='HASH_VERIFIED_CURRENT_MASTER'
+        assert app.state.authorized_engine.account()==a

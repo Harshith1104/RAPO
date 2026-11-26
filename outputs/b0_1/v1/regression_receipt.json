@@ -1,0 +1,80 @@
+{
+  "schema": "b01-regressions-v1",
+  "status": "PASS",
+  "commands": [
+    {
+      "name": "b0_tests",
+      "exit_code": 0,
+      "log": "outputs/b0_1/v1/b0_tests.log",
+      "sha256": "a355e6457b823cf932b26f3a42fcc5fa1f31f404d46be8c3d9bc7fa890f25a37"
+    },
+    {
+      "name": "python_tests",
+      "exit_code": 0,
+      "log": "outputs/b0_1/v1/python_tests.log",
+      "sha256": "c96800188fb44554f6ea17a41060325163d3442400e9039eb35f2ca30171ae32"
+    },
+    {
+      "name": "frontend_tests",
+      "exit_code": 0,
+      "log": "outputs/b0_1/v1/frontend_tests.log",
+      "sha256": "a82172de7b13168d751ec9485c7696b04df458f597374ded8b623a22bb15dbaa"
+    },
+    {
+      "name": "frontend_build",
+      "exit_code": 0,
+      "log": "outputs/b0_1/v1/frontend_build.log",
+      "sha256": "832f88ed53d10e1fdfcb5bcf07641f9edce2d06d660532a5086f78f7a3b17278"
+    },
+    {
+      "name": "cpp_build",
+      "exit_code": 0,
+      "log": "outputs/b0_1/v1/cpp_build.log",
+      "sha256": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794"
+    },
+    {
+      "name": "cpp_tests",
+      "exit_code": 0,
+      "log": "outputs/b0_1/v1/cpp_tests.log",
+      "sha256": "28c901bd2c0592f3f269ad7a70e892aae5aca9f8b9cd3b6b4ec39b790712df47"
+    }
+  ],
+  "b0_tests": 44,
+  "python_tests": 511,
+  "frontend_tests": 21,
+  "cpp_targets": 5,
+  "research_preservation": {
+    "protected": 1260,
+    "unchanged": 1260,
+    "changed": [],
+    "baseline_sha256": "cbc45a90b6c1259df1a8578f3d894e432b5931753278401d7df70663210ad9fa"
+  },
+  "pre_B01_files": 1312,
+  "unchanged_files": 1308,
+  "authorized_source_changes": [
+    {
+      "path": "paper_trading/frontend/package.json",
+      "before_sha256": "522c10e03bbeddfd1d9aedc907b61f5ae618949a6d38859dcf96cc470c9393f3",
+      "after_sha256": "7b53ec9906694c300259a7a3bbd0101fbb028a5545e747ddf82b2f6c0e167454"
+    },
+    {
+      "path": "paper_trading/frontend/src/main.tsx",
+      "before_sha256": "ce8230e30fbdee3a4bee974a7e43d0585a5205954f4c925054ab5d3ca1916401",
+      "after_sha256": "05674c6b58456ce885892976bac5f7dacd43c6b4c1eb0ffb307858891d7a14bc"
+    }
+  ],
+  "expected_regenerated_build_outputs": [
+    {
+      "path": "paper_trading/frontend/dist/assets/index-CiRfLFHv.js",
+      "before_sha256": "a3f881737aa2019417f1f11ceb79dfab2f05a4254a60de513a9c56313922e5b5",
+      "after_sha256": null
+    },
+    {
+      "path": "paper_trading/frontend/dist/index.html",
+      "before_sha256": "69f6626affc9e6f19dd3200d4a53c565eeeb14c0769776c69c303839d119d900",
+      "after_sha256": "3bdd01d343ee656728073d87aa84afeca82be91c3c05a34fabbac96c967d147d"
+    }
+  ],
+  "unexpected_changes": [],
+  "audit_note": "Initial broad inventory comparison flagged normal Vite dist regeneration. Final classification preserves every research/archive/default-account file, distinguishes the two authorized frontend source edits and two rebuilt dist outputs, and retains the original baseline unchanged."
+}

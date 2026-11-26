@@ -1,0 +1,36 @@
+{
+  "gate_A": "PASS_CONDITIONAL_DAILY_VENDOR_RESEARCH",
+  "gate_B": "PASS",
+  "gate_C": "PASS",
+  "gate_D": "PASS",
+  "gate_E": "FAIL",
+  "gate_E_models": [],
+  "historical_execution": "BLOCKED_UNVERIFIED_PRICES",
+  "protected_files_unchanged": 467,
+  "python": "3.14.7 (main, Aug 10 2026, 07:46:56) [GCC 16.1.1 20260728]",
+  "platform": "Linux-7.2.6-arch2-1-x86_64-with-glibc2.44",
+  "dependencies": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "hmmlearn": "0.3.3",
+    "pytest": "9.1.1",
+    "pyarrow": "26.0.0",
+    "pandas_market_calendars": "5.5.0"
+  },
+  "code_sha256": {
+    "research/nse_risk_stage2/metrics.py": "eba9f86986da97792511f27ef4e930face1e454221b01c08c92d997c618e1563",
+    "research/nse_risk_stage2/evaluation.py": "4c11f5cdbe30277c0150166594596e6ef964e16dfc600ac1335e3b6eb2a8cf65",
+    "research/nse_risk_stage2/__init__.py": "e173ff0b17e38f6b6837276de4d290e63de2d656ed7051329a7ed314542caeb5",
+    "research/nse_risk_stage2/reporting.py": "dd4a44982c6728a6b264bc4acc75ef25035e0d95cbbcee1c86cd2208660c227e",
+    "research/nse_risk_stage2/core.py": "f42dbbc02416851998edf1add252c8ba15eb93b8e98a0eda6dace8574239069c",
+    "research/nse_risk_stage2/protocol.json": "fc761ded725d9eb1f40177aee2d2c6d0459031208721d58141bf1bc6774f2203",
+    "research/nse_risk_stage2/experiment.py": "3a8aee85e0c25222749d4d77c715cd97670690ad24d18f2c15fa31f25dddb76a",
+    "research/nse_risk_stage2/hmm.py": "82cd0adb388317205abda908bf97e13d8173175e10f86aaa23f01e19a710fb3a",
+    "research/nse_risk_stage2/tests/test_hmm_metrics.py": "b4dc59bb154577582d8148a15a87bd53db81282373c93aa26040d8cc11f51178",
+    "research/nse_risk_stage2/tests/test_baselines.py": "5cba36e5b55d2b3abe9b0e0e79bc800215bf9b811ca49e9252606b87513587a7"
+  },
+  "runner_sha256": "f2a1a64f11bee78245ba62a158104b96771e89f283147be83dc6f2aa49f7fe94",
+  "input_manifest_sha256": "61d987c61d278e03f32aec9f94d7da936c06a4efdee466b9635bee25664ae10b"
+}

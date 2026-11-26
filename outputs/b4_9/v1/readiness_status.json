@@ -1,0 +1,37 @@
+{
+  "verdict": "B4_9_READINESS_BLOCKED",
+  "design": "LOCALLY_REGISTERED_REVISION2_NOT_OPERATOR_APPROVED",
+  "dry_run_engineering": "VALIDATED_IN_ISOLATED_TEST_NAMESPACE",
+  "operational_activation": "BLOCKED",
+  "blockers": [
+    {
+      "code": "NOVEMBER8_SPECIAL_HOURS_NOT_VERIFIED",
+      "kind": "OFFICIAL_CALENDAR_DEPENDENCY",
+      "detail": "NSE announces November8 Muhurat trading but current primary sources say timing is to follow. Preserve date;do not use synthetic QA18:00\u201319:00 as official hours."
+    },
+    {
+      "code": "NOVEMBER2_INPUTS_NOT_YET_OBSERVABLE",
+      "kind": "FUTURE_DECISION_PREFLIGHT",
+      "detail": "November2 requires stable October30 cutoff and refreshed190-close evidence throughOctober30. Existing authentic sources/reviews stopOctober23. No provider requests made."
+    },
+    {
+      "code": "SEPARATE_DESIGN_AND_ACTIVATION_REVIEW_PENDING",
+      "kind": "OPERATOR_AUTHORIZATION",
+      "detail": "Local protocol hash is registered but not approved by an external/operator reviewer. B49 has no genuine-write/activation entry point;legacy generic ON switch is not B49 authorization."
+    }
+  ],
+  "protocol_hash": "689b7c92e3c2b3d4cd29626cf6fa7bb8bb8d7608f944e22dada67e9eb6ba1045",
+  "processing_hash": "80db51e2eff5b980b0d616f5e06b4877daec615bfc8fe52f6a9e1fc0c012f4e1",
+  "candidate_population": 40,
+  "initial_reference_eligible": 33,
+  "minimum": 15,
+  "secondary": 16,
+  "next_planned_decision": "2026-11-02",
+  "cutoff": "2026-10-30",
+  "planned20th_session": "2026-11-30",
+  "missing_deadline_planned": "2026-12-07",
+  "real_calendar_hours_confirmed": false,
+  "recorder": "OFF",
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0
+}

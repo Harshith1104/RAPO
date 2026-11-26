@@ -1,0 +1,83 @@
+INFO:     Started server process [34094]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57322 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57322 - "GET /api/v1/research/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57322 - "POST /api/v1/research/coverage HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:57322 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57322 - "POST /api/v1/research/prospective/status HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:57322 - "OPTIONS /api/v1/research/prospective/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:57328 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57340 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57336 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57344 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57346 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57360 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57362 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57414 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:57386 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57406 - "GET /api/v1/research/rama-rank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57408 - "GET /api/v1/research/rama-x HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57396 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35198 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35186 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35208 - "GET /api/v1/research/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35226 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35210 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35242 - "GET /api/v1/research/prospective/events?limit=10&after=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35230 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35266 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35250 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45844 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45846 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45876 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45860 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45892 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45920 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45898 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45912 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45966 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:45904 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45934 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45950 - "GET /api/v1/history/WIPRO?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45982 - "GET /api/v2/stream-history/WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45974 - "GET /api/v1/research/forecasts?symbol=WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45990 - "POST /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45994 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45996 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45844 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46008 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46020 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46026 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46042 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46060 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46044 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46068 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46068 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38176 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38190 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38200 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46068 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46068 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34094]
+INFO:     Started server process [34601]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39580 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39580 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39580 - "GET /api/v1/research/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39580 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34601]

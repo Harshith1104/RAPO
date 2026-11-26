@@ -1,0 +1,10 @@
+{
+  "classification": "IMMUTABLE_DEPENDENCY_CONSTRAINT_NOT_GUARD_DEFECT",
+  "file": "outputs/b4_9_1/v1/active_registry.json",
+  "accepted_data_pin": "3e1a96de89ad5110635e9b3a17942c24d51e9eabe35f3bd3075619f18ebe76af",
+  "validation_error_if_changed": "IMMUTABLE_PROCESSING_DATA_CHANGED",
+  "test": "test_active_registry_edit_would_break_an_accepted_immutable_data_pin",
+  "reproduction": "Digest observation substituted in memory only; no actual registry bytes changed",
+  "current_scope": "External inactive registration review; no active registry mutation",
+  "future_implication": "Any different registered runtime binding or changed closure needs new immutable identity and fresh independent acceptance under separate scope; no candidate sequence started"
+}

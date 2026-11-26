@@ -1,0 +1,157 @@
+health_local_proxy_and_restricted_cors PASS
+mode control diagnostic {"active":"<button class=\"q-secondary\">Switch to dark theme</button>","value":"AUTHORIZED_LIVE"}
+actual_provider_ticks_visible PASS
+chart_survives_quote_ticks PASS
+desktop_browser_buy5 PASS
+desktop_browser_sell2 PASS
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b2_5_browser.py", line 219, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b2_5_browser.py", line 144, in main
+    b.click("document.querySelector('.q-stock-link')");b.text('Reliance Industries');ready(b)
+                                                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 35, in text
+    def text(self,text):self.wait('!!document.body && document.body.innerText.includes('+json.dumps(text)+')')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 34, in wait
+    raise AssertionError(expr+'\n'+self.js('document.body.innerText'))
+AssertionError: !!document.body && document.body.innerText.includes("Reliance Industries")
+Skip to content
+QuantLab
+NSE research terminal
+
+Workspace
+
+Overview
+Markets
+Watchlist
+Portfolio
+Orders
+Quant Lab
+Research
+Strategy Lab
+Settings
+Private workspace
+Paper trading. No real money.
+Collapse navigation
+/
+Connected
+Upstox V3
+Virtual equity
+₹9,99,991.18
+Q
+UPSTOX · CONNECTED
+MARKET_OPEN
+Market data environment
+Authorized source selected Five-equity pilot. Genuine provider observations; all orders remain virtual. No synthetic fallback.
+Markets
+NSE equities
+ADANIPORTS
+AD
+ADANIPORTS
+
+ADANIPORTS
+· NSE EQ
+INE742F01042
+
+☆ Add to watchlist
+Unavailable
+Change unavailable
+STALE — WAITING FOR UPDATES
+No current trade timestamp
+Upstox V3 · actual last trade
+Previous actual close
+Unavailable
+Last trade age
+Unavailable
+Reference source
+Upstox LTPC
+Upstox session
+Historical 2017–2023
+Line
+Candles
+Actual Upstox observations · bounded session buffer · no interpolated candles
+Move across the chart to inspect a price
+	
+	
+
+	
+	
+
+Waiting for actual provider observations…
+
+Upstox observed quotes · bounded memory buffer ·
+Charts by TradingView
+Reset zoom
+1D
+1W
+1M
+3M
+1Y
+ALL
+0/256 observed ticks
+Overview
+Chart
+HMM Regimes
+Forecasts
+Risk
+Markowitz
+Data quality
+Know what you own.
+
+Price, identity and evidence are different things.
+
+NSE EQ
+Research identity date
+2023-12-29
+Historical observations
+1725
+Trading environment
+Provider-quote virtual cash
+
+The 2023 research identity is not presented as a current listing certification. Current B3 mapping is independent. No fabricated fundamentals, order-book depth or liquidity statistics are shown.
+
+Research should explain its uncertainty.
+
+Browse saved HMM regimes, forecasts and Markowitz targets without fitting a model or creating a trade.
+
+Paper order
+Upstox quote
+BUY
+SELL
+ADANIPORTS
+Whole shares · virtual execution
+
+Waiting for a valid reference
+
+Quantity
+Shares
+Quote price
+Unavailable
+Notional
+Unavailable
+Estimated fees
+Unavailable
+Cash required
+Unavailable
+Available cash
+₹9,96,474.28
+Shares held
+0
+No quote
+Unknown session
+I accept LTP-based virtual fills, not exchange execution or guaranteed liquidity.
+
+Waiting for an authenticated Upstox quote for ADANIPORTS; no synthetic fallback.
+
+Confirm the LTP-based virtual-fill contract; it is not exchange execution.
+
+Review BUY
+
+Accepted LTP reference only. No modeled spread, slippage, queue, liquidity or taxes. No real order is sent.
+
+QuantLab / An independent research workspace
+Local only · Virtual execution · Asia/Kolkata

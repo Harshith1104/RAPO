@@ -1,0 +1,7 @@
+scope,model,strategy,gross_pnl_paise,net_pnl_paise,fees_paise,spread_capture_paise,inventory_pnl_paise,fill_ratio,cancellation_ratio,average_abs_inventory,max_abs_inventory,maximum_drawdown,average_adverse_selection_paise,queue_uncertain_fills,average_execution_latency_micros,p95_execution_latency_micros,submissions,filled_quantity,quality_blocked_observations
+illustrative_incomplete_single_session,conservative,fixed_spread,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,184
+illustrative_incomplete_single_session,conservative,inventory_aware,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,184
+illustrative_incomplete_single_session,reference,fixed_spread,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,184
+illustrative_incomplete_single_session,reference,inventory_aware,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,184
+illustrative_incomplete_single_session,optimistic_upper_bound,fixed_spread,50,50,0,50,50,0.333333333333333,0,0.316239316239316,1,-4.99999750000125e-07,50,1,900466461,900466461,3,1,184
+illustrative_incomplete_single_session,optimistic_upper_bound,inventory_aware,50,50,0,50,50,0.333333333333333,0,0.316239316239316,1,-4.99999750000125e-07,50,1,900466461,900466461,3,1,184

@@ -1,0 +1,23 @@
+{
+  "symbol": "ASIANPAINT",
+  "instrument_key": "NSE_EQ|INE021A01026",
+  "kind": "daily",
+  "part": 1,
+  "snapshot": 1,
+  "start": "2024-05-01",
+  "end": "2025-01-16",
+  "started_at": "2026-10-31T07:13:01.481710+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE021A01026/days/1/2025-01-16/2024-05-01",
+  "retrieved_at": "2026-10-31T07:13:01.974373+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/43a5d1ec3db249fb53b8f5aecd66410824bddd81730708ebf14c2f6d5440ebd4.json",
+  "sha256": "43a5d1ec3db249fb53b8f5aecd66410824bddd81730708ebf14c2f6d5440ebd4",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 179,
+  "earliest": "2024-05-02",
+  "latest": "2025-01-16",
+  "bytes": 12393
+}

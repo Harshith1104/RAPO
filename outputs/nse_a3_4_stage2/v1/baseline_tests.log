@@ -1,0 +1,17 @@
+.F...............                                                        [100%]
+=================================== FAILURES ===================================
+__________________________ test_units_and_thresholds ___________________________
+
+config = {'version': 'stage2-risk-v1', 'research_start': '2017-01-01', 'research_end': '2023-12-31', 'evaluation_years': [2021, 2022, 2023], ...}
+
+    def test_units_and_thresholds(config):
+        r = pd.Series([0., -.01, -.01001, 0., 0., 0., 0.], index=pd.bdate_range("2020-01-01", periods=7))
+        y = targets(r, config)
+>       assert y.event_1.iloc[0] == 0  # strict inequality, not <=
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert np.float64(1.0) == 0
+
+research/nse_risk_stage2/tests/test_baselines.py:34: AssertionError
+=========================== short test summary info ============================
+FAILED research/nse_risk_stage2/tests/test_baselines.py::test_units_and_thresholds
+1 failed, 16 passed in 1.33s

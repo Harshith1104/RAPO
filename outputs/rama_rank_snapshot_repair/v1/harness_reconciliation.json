@@ -1,0 +1,14 @@
+{
+  "classification": "B_AUDIT_HARNESS_EXCEPTION_CONFLICT",
+  "original_failure_reproduced": true,
+  "original_failure_trace": "harness_original.log",
+  "exact_trigger": "Exclusive 'x' create of occupied immutable AX1 protocol expects FileExistsError; old hook preempts with PermissionError",
+  "candidate_defect": false,
+  "corrected_runner_source": "outputs/rama_rank_acceptance/v1/safe_suite_corrected.py",
+  "corrected_runner_sha256": "9c0978b2ee9ac73851ecd8de61aebf2928cb801523d708ce32d2efe93512efec",
+  "used_runner_sha256": "9c0978b2ee9ac73851ecd8de61aebf2928cb801523d708ce32d2efe93512efec",
+  "runner_bytes_identical": true,
+  "corrected_original_test_and_protected_write_guard_passed": true,
+  "earlier_original_logs_and_reports_retained": true,
+  "no_AX1_or_AX2_rule_or_source_changes": true
+}

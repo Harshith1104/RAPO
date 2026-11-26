@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE296A01032/corporate-actions",
+  "retrieved_at": "2026-10-23T17:00:19.232090+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BAJFINANCE",
+  "instrument_key": "NSE_EQ|INE296A01032",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:00:18.599567+00:00",
+  "sha256": "11853bcfc39c80a4ab896771f349bbd9de49c12830d39476673ddc799530a4de",
+  "file": "private/11853bcfc39c80a4ab896771f349bbd9de49c12830d39476673ddc799530a4de.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

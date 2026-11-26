@@ -1,0 +1,13 @@
+{
+  "id": "reports",
+  "source_url": "https://www.nseindia.com/all-reports",
+  "title": "NSE All Reports / historical Capital Market reports",
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "retrieval_method": "web.run HTTPS official/issuer text inspection",
+  "status": "WEB_TEXT_INSPECTED",
+  "observation": "Historical selector includes legacy CM bhavcopy and delivery reports. Legacy CM bhavcopy was discontinued from 2024-07-08; historical 2017\u20132023 requests use the legacy report type.",
+  "scope": "Verified UI route, not a successful payload download",
+  "original_response_bytes_saved": false,
+  "capture_kind": "STRUCTURED_PARAPHRASE_NOT_ORIGINAL_SOURCE_BYTES",
+  "qualifies_historical_OHLCV": false
+}

@@ -1,0 +1,25 @@
+{
+  "original_forecasts_sha256_unchanged": "033e3d14a3b8b70f8ba5675e5ec71981224ebd52755c6f754ae31b35ab6b5969",
+  "protected_files_unchanged": 872,
+  "output_sha256": {
+    "pair_scoring_membership.parquet": "0850296df5cf7789c2a9cce54091103bafed5f82c26e61473b548e4c40c76620",
+    "python_tests.log": "33eab1797924557eaab5e2e6a15ec17eb881cb5e30c0667b38dd55f9037a9dc4",
+    "daily_matched_metrics.parquet": "a56b6e4d9b34b12ca0e860674e34868da11af5431f1a6bc5e1a95864ccadbf9c",
+    "scoring_protocol_frozen.json": "5e9b3807a33fa61c0c2fb339153d7ce4387f2641ab5faf0e480789bd903b62ff",
+    "fold_metrics.csv": "1e8f77b6f2c59db3ef515a28c69a940e5c332c7d92b445d8a6d02da376f08a3d",
+    "native_and_matched_coverage.csv": "8088d8058faeebf17b5f2b0f53d3c627227478c271e6ab6456099704da8900e1",
+    "pooled_metrics.csv": "8c1f1577f1b8f93c8a8b5d385ed5cf0807811f5e51d224910d1aa8efaa645202",
+    "paired_comparisons.csv": "c97f8c66dfda9bb39f92b83bf7fceec73b2c5188ad233b5dac97251b7d56498c",
+    "validation_receipt.json": "642cff48c71e912f89ba5528b46dc7b7ef9078c22cd1d215b68294b0837112de",
+    "registry.json": "445ed663ae9ffd369c02e976017ea391d378ef9cbda33ac8a9bd5dc1c084874a"
+  },
+  "report_sha256": {
+    "A3_5A_2_DATA_TRUST_AUDIT.md": "864af102adb91758f12316e42de007ac5bd3394570a98616bd621e53236a13fa",
+    "A3_5A_2_RETURN_FORECAST_RESULTS.md": "69e5144b492e6fbc40a4d1ace122ec7ecda25172aa29001da6b5b5e015ea2c66",
+    "A3_5A_2_STATISTICAL_VALIDATION.md": "66a3ae99675a3cbbcb60d21046e914afe6cbcad05178e72e3fb9b4b643adbf2c",
+    "A3_5A_2_GATE_DECISION.md": "f30507112fb45c179d1900287cdc06c28290a2b7e79c5efdd905b0f1a10f0796",
+    "A3_5A_2_EXPLORATORY_CAPABILITY_POLICY.md": "824ffccb4cf6ab5d81aaeef1c9adcd67996800171bd27269f55aaed773e98bc5",
+    "A3_5A_2_ADVERSARIAL_TEST_REPORT.md": "5dab31d1c60412aa9d5409f13d4f8b4063b3730f3523f83b4843c348fdc754af"
+  },
+  "no_refits": true
+}

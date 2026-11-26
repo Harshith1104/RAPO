@@ -1,0 +1,22 @@
+offline rehearsal health
+root is explicitly non-cacheable
+served exact production asset drishtiq.svg
+served exact production asset index-BAq_O5_j.js
+served exact production asset index-Cj-QE5oW.css
+external host rejected
+offline provider check blocked
+hash-bound strategy payload
+both saved targets explicitly expired
+authorized cash and holding read from snapshot, NAV withheld
+no eligible quotes or orders authorized
+historical probability series
+dashboard opens at 1366 × 768 in historical mode
+branded browser title
+visible desktop wordmark and brand navigation
+Traceback (most recent call last):
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/browser/smoke.py", line 78, in <module>
+    check("historical and offline source banners",b.js("document.querySelector('[data-offline-banner]').textContent.includes('Offline evaluation') && document.querySelector('.q-source').innerText.includes('Historical research')"))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/browser/smoke.py", line 18, in check
+    raise AssertionError(label)
+AssertionError: historical and offline source banners

@@ -1,0 +1,18 @@
+{
+  "symbol": "MARUTI",
+  "instrument_key": "NSE_EQ|INE585B01010",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:14:09.495983+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE585B01010/days/1/2026-10-30/2026-01-16",
+  "retrieved_at": "2026-10-31T06:14:10.065537+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/cfdd67725abbe7324f0b266a9a80c4bd88aada198ae9604dd30d923c10a09570.json",
+  "sha256": "cfdd67725abbe7324f0b266a9a80c4bd88aada198ae9604dd30d923c10a09570",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "rows": 195,
+  "latest_session": "2026-10-30"
+}

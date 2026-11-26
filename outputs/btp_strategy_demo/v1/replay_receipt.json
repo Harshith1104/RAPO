@@ -1,0 +1,16 @@
+{
+  "dates": 33,
+  "strategies": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "rank_replay": "Exact serialized artifact agreement within1e-11 for every displayed date",
+  "new_model_fits": 0,
+  "new_hmm_fits": 0,
+  "new_market_performance_backtests": 0,
+  "new_numerical_Ridge_allocation_previews": true,
+  "S4": "Reused archived X4 targets with their own controls and date",
+  "sha256": "58586b2633a317b3d07bc27753f52ff5f97e05641dd897f728664c9e83dad55a"
+}

@@ -1,0 +1,28 @@
+{
+  "completed_at_utc": "2026-10-22T06:32:58.537821+00:00",
+  "output_sha256": {
+    "full_period_missing_sessions.csv": "ac597b614ce02ed6d6b50768feacda33ca09a263e0726548df415d15184fb207",
+    "python_tests.log": "0e76820619a60565063ca97a706f6ab145680b8019725b3284a76bd12a156c5e",
+    "price_reconciliation.json": "ef276baf9549ec20466a57623311ebc4a6f7d6fb0f08bbc81179299fa6d0b8bf",
+    "cpp_tests.log": "ef21c12c375aaf0086b8dadf26921c735dc62f9857b848250f382944d9d3bf92",
+    "cpp_build.log": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+    "source_manifest.json": "ffd0fb5aba571ca6fb189cdbf12d51f072ee4849cee64b7ec2c5ece8efc6ae00",
+    "reference_catalogue.csv": "3148cd6c2930e71591ea065a52a1f8b725afface38aa5202eee2ede12ac40950",
+    "acquisition_receipt.json": "683e03c33e4d0c5010de9d5002f2b60caa850b22f0b298ae2eafb35e91f0dfa3",
+    "protected_inventory.json": "ea7c49d3373e54f5848f04a8a20c8780549c0740376a646ad951f4ccc0639019",
+    "panel_source_evidence.json": "16b33a6b7225d454a3131b0d541ef028060f11149a58c626cc778f1c0fa37951",
+    "test_results.json": "e1fee36e0c107da44328c7ffaa3adf018ba21018f221aad03daa99c78a527c5c",
+    "validation_receipt.json": "4d4de4b7b7173d1645b933e95f136885fe2e8b60b2d15b620e70e8f4562df510",
+    "summary.json": "633414e1a0f11998ad22dca595679179b89e0025192dbb73148f3abf1d816c2f",
+    "exchange_reference_panel.parquet": "c68a7917a08739df00e2ff6c5e4ec233c482c212e3073287c16d07bfda60fec2"
+  },
+  "report_sha256": {
+    "A3_4_STAGE2_5E_ACQUISITION_REPORT.md": "84d771142360dfca6e43a2cd884957710b1f5add3106e4d98965b7ed2f51c21c",
+    "A3_4_STAGE2_5E_GATE_DECISION.md": "aea087b9f3b659c1d7bf8863034afac38f9fa2ea4b74f59c7beab783f526eb5d",
+    "A3_4_STAGE2_5E_PRICE_RECONCILIATION.md": "346f2da80d4a60f925939cb50a52e06c022a4fe14f2543a29b0de4c791eea614",
+    "A3_4_STAGE2_5E_COVERAGE_REPORT.md": "b2339941627c4c29c114d7a2d5093332618b53740660e495deeb065c235b66b3",
+    "A3_4_STAGE2_5E_TEST_REPORT.md": "e17203ac88148ffdd15d3b792c4c70f8a0862628968fe05a4e18218e859b6021"
+  },
+  "protected_files_unchanged": 788,
+  "historical_execution": "BLOCKED"
+}

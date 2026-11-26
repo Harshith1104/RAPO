@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE280A01028/corporate-actions",
+  "retrieved_at": "2026-10-24T08:07:48.156979+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "TITAN",
+  "instrument_key": "NSE_EQ|INE280A01028",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/9908491985b959f53c5a3b402d55b40b6e7fb85f63c7def2d3394aee1c3b9837.json",
+  "sha256": "9908491985b959f53c5a3b402d55b40b6e7fb85f63c7def2d3394aee1c3b9837",
+  "started_at": "2026-10-24T08:07:48.010205+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

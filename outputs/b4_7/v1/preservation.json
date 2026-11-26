@@ -1,0 +1,43 @@
+{
+  "checkpoint": {
+    "total": 1072,
+    "matched": 1072,
+    "mismatches": []
+  },
+  "seals": {
+    "B43": {
+      "total": 122,
+      "matched": 122,
+      "mismatches": []
+    },
+    "B44": {
+      "total": 58,
+      "matched": 58,
+      "mismatches": []
+    },
+    "B45": {
+      "total": 118,
+      "matched": 118,
+      "mismatches": []
+    },
+    "B46": {
+      "total": 134,
+      "matched": 134,
+      "mismatches": []
+    }
+  },
+  "runtime": {
+    "total": 108,
+    "matched": 108,
+    "mismatches": []
+  },
+  "env_metadata_unchanged": true,
+  "env_contents_not_read": true,
+  "pre_b0": {
+    "total": 1260,
+    "matched": 1259,
+    "mismatches": [
+      ".gitignore"
+    ]
+  }
+}

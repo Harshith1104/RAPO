@@ -1,0 +1,167 @@
+[
+  {
+    "symbol": "INFY",
+    "file": "research_data/normalized/daily/aswinv90/INFY.parquet",
+    "sha256": "f2231387301b8e9e9801e23a9c9bad91c0c307e03a4293341f07cf41fd7f5ab4",
+    "rows": 7734,
+    "start": "1996-01-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "file": "research_data/normalized/daily/aswinv90/HDFCBANK.parquet",
+    "sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e",
+    "rows": 7734,
+    "start": "1996-01-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "file": "research_data/normalized/daily/aswinv90/ASIANPAINT.parquet",
+    "sha256": "0ca882638ff9cb75343648327ea6082c8b0c8e2e5ce63dca01cb7ebb7948a10b",
+    "rows": 6036,
+    "start": "2002-07-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "file": "research_data/normalized/daily/aswinv90/BAJAJ-AUTO.parquet",
+    "sha256": "4d34ea7f0580de05f1b441c3895aee6752125dd2e2f473980b7ce01229b85a86",
+    "rows": 6039,
+    "start": "2002-07-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "file": "research_data/normalized/daily/aswinv90/BRITANNIA.parquet",
+    "sha256": "8647e87e8ee54d4c6ae250f80c871ec9f30780db72a91b74174d6fb20a1da547",
+    "rows": 7733,
+    "start": "1996-01-02",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "CIPLA",
+    "file": "research_data/normalized/daily/aswinv90/CIPLA.parquet",
+    "sha256": "ad6de132d406abebd020c0a50dd012776a9e863d243fe084bdce3fd3bfbf1ff6",
+    "rows": 7732,
+    "start": "1996-01-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "file": "research_data/normalized/daily/aswinv90/DIVISLAB.parquet",
+    "sha256": "f817f05d34f8e90bcff19b82ba02b60a2ed23100451fb8f38374f5939351da50",
+    "rows": 5856,
+    "start": "2003-03-12",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "file": "research_data/normalized/daily/aswinv90/EICHERMOT.parquet",
+    "sha256": "703c89941d277865e6420b540aed42fc77b4fb58497fdd330cfa661b6bec8c7c",
+    "rows": 7730,
+    "start": "1996-01-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "GRASIM",
+    "file": "research_data/normalized/daily/aswinv90/GRASIM.parquet",
+    "sha256": "7e445c251ece45e3d9df75cc9461e8fd99b7c3b6d63d3b19149988a078d91781",
+    "rows": 6035,
+    "start": "2002-07-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "HINDALCO",
+    "file": "research_data/normalized/daily/aswinv90/HINDALCO.parquet",
+    "sha256": "c4cd7d5f823fcb5cc95847dd4f04d822eef5e34bd48966031fbba0873d7aa212",
+    "rows": 7733,
+    "start": "1996-01-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "file": "research_data/normalized/daily/aswinv90/ICICIBANK.parquet",
+    "sha256": "3362e38284972c276d8452b70cf0f511389b04bc5a3dad2580ff60d9ca4f3efe",
+    "rows": 6036,
+    "start": "2002-07-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "file": "research_data/normalized/daily/aswinv90/INDUSINDBK.parquet",
+    "sha256": "a0a414c79596e31a244f06f33d5d1fb7fc4e4296a24c61046654afc769dc3df0",
+    "rows": 6037,
+    "start": "2002-07-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "file": "research_data/normalized/daily/aswinv90/JSWSTEEL.parquet",
+    "sha256": "b6af494170af06f104a59331291287ae88e92ddbe568432f4f423a90b5f0de93",
+    "rows": 5816,
+    "start": "2003-05-08",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "LT",
+    "file": "research_data/normalized/daily/aswinv90/LT.parquet",
+    "sha256": "6b35618a78d99dbec85f001d16eaa713534dba8beee90af799a2c6ff551e8e8c",
+    "rows": 6039,
+    "start": "2002-07-01",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  },
+  {
+    "symbol": "MARUTI",
+    "file": "research_data/normalized/daily/aswinv90/MARUTI.parquet",
+    "sha256": "483f1568b34927d50bf30a4146777fc5842e83b737263764b287c1f234c5913f",
+    "rows": 5772,
+    "start": "2003-07-09",
+    "end": "2026-10-16",
+    "basis": null,
+    "qualified_for_extension": false,
+    "reason": "Vendor/normalized history lacks admitted independent long-scope identity, action and price-unit review"
+  }
+]

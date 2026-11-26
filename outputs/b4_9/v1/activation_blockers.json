@@ -1,0 +1,17 @@
+[
+  {
+    "code": "NOVEMBER8_SPECIAL_HOURS_NOT_VERIFIED",
+    "kind": "OFFICIAL_CALENDAR_DEPENDENCY",
+    "detail": "NSE announces November8 Muhurat trading but current primary sources say timing is to follow. Preserve date;do not use synthetic QA18:00\u201319:00 as official hours."
+  },
+  {
+    "code": "NOVEMBER2_INPUTS_NOT_YET_OBSERVABLE",
+    "kind": "FUTURE_DECISION_PREFLIGHT",
+    "detail": "November2 requires stable October30 cutoff and refreshed190-close evidence throughOctober30. Existing authentic sources/reviews stopOctober23. No provider requests made."
+  },
+  {
+    "code": "SEPARATE_DESIGN_AND_ACTIVATION_REVIEW_PENDING",
+    "kind": "OPERATOR_AUTHORIZATION",
+    "detail": "Local protocol hash is registered but not approved by an external/operator reviewer. B49 has no genuine-write/activation entry point;legacy generic ON switch is not B49 authorization."
+  }
+]

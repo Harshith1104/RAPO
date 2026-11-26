@@ -1,0 +1,568 @@
+[
+  {
+    "rank": 1,
+    "symbol": "INFY",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 1,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 2,
+    "symbol": "HDFCBANK",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 3,
+    "symbol": "ADANIPORTS",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 4,
+    "symbol": "ASIANPAINT",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 5,
+    "symbol": "AXISBANK",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 6,
+    "symbol": "BAJAJ-AUTO",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 7,
+    "symbol": "BAJAJFINSV",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 8,
+    "symbol": "BHARTIARTL",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 9,
+    "symbol": "BRITANNIA",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 10,
+    "symbol": "CIPLA",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 11,
+    "symbol": "DIVISLAB",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 12,
+    "symbol": "EICHERMOT",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 13,
+    "symbol": "GRASIM",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 14,
+    "symbol": "HINDALCO",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 15,
+    "symbol": "HINDUNILVR",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 16,
+    "symbol": "ICICIBANK",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 17,
+    "symbol": "INDUSINDBK",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 18,
+    "symbol": "JSWSTEEL",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 19,
+    "symbol": "LT",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 20,
+    "symbol": "MARUTI",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 21,
+    "symbol": "RELIANCE",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 22,
+    "symbol": "SBIN",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 23,
+    "symbol": "TATASTEEL",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 24,
+    "symbol": "TECHM",
+    "selected_primary": true,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 25,
+    "symbol": "TITAN",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 26,
+    "symbol": "ULTRACEMCO",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 27,
+    "symbol": "APOLLOHOSP",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 2,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 28,
+    "symbol": "ITC",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 2,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 29,
+    "symbol": "NTPC",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 2,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 30,
+    "symbol": "ONGC",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 2,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 31,
+    "symbol": "POWERGRID",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 2,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 32,
+    "symbol": "SUNPHARMA",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 2,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 33,
+    "symbol": "WIPRO",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 2,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 34,
+    "symbol": "COALINDIA",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": true,
+      "dividend_events": 3,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 35,
+    "symbol": "HCLTECH",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": false,
+      "dividend_events": 4,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 36,
+    "symbol": "TCS",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": true,
+      "numeric_features_at_last_observed_cutoff": false,
+      "dividend_events": 5,
+      "independently_reconciled_dividends": 3,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 1
+    }
+  },
+  {
+    "rank": 37,
+    "symbol": "BAJFINANCE",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": false,
+      "numeric_features_at_last_observed_cutoff": false,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 38,
+    "symbol": "DRREDDY",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": false,
+      "numeric_features_at_last_observed_cutoff": false,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 39,
+    "symbol": "KOTAKBANK",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": false,
+      "numeric_features_at_last_observed_cutoff": false,
+      "dividend_events": 1,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [
+        {
+          "type": "Split",
+          "ex_date": "2026-01-14",
+          "ratio": "1:5"
+        }
+      ],
+      "special_dividends": 0
+    }
+  },
+  {
+    "rank": 40,
+    "symbol": "NESTLEIND",
+    "selected_primary": false,
+    "evidence_fields": {
+      "in_frozen_universe": false,
+      "numeric_features_at_last_observed_cutoff": false,
+      "dividend_events": 3,
+      "independently_reconciled_dividends": 0,
+      "unknown_ex_dates": 0,
+      "other_actions": [],
+      "special_dividends": 1
+    }
+  }
+]

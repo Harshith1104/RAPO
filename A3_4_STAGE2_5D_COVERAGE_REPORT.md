@@ -1,0 +1,11 @@
+# Stage 2.5D measured coverage and expansion estimates
+
+Canonical clock: 1731 sessions, 2017–2023, using existing NSE calendar plus documented specials. Actual historical input files: 2; admitted source files: 2; admitted session dates: 2; pilot reference rows: 10. Missing archives: **1729**.
+
+A. Five stocks need 8655 instrument/session slots, minus 10 observed references = 8645 unfilled slots (before distinguishing suspensions/nontrading periods). B. Forty stocks need 69240 slots; ZERO forty-stock rows are certified by this five-symbol parser. Existing full-market ZIP bytes may contain the other stocks, but they have not been identity/unit/action-qualified. Both require the same 1729 additional whole-market daily archives, not five/forty times that number. Suspensions/eligibility must be explicitly resolved, never manufactured as trades.
+
+Measured mean compressed size: 90314 bytes from only 2 files; linear additional archive estimate 156,152,042 bytes (~156.2 decimal MB). This is a scenario, not a guarantee; plan roughly 0.1–0.4 GB compressed plus decompression/temp space. Parquet panel measured 15,381 bytes for 10 rows; per-file metadata dominates tiny samples, so do NOT scale that ratio literally. Indicative panel budgets: 1–10 MB for five, 5–50 MB for forty, plus manifests/provenance/logs. 100–400 MB retained CSV scenario if storing full-market extracts (not necessary here). Disk free 325,704,155,136 bytes; no duplicate archive storage introduced.
+
+Measured current import+vendor audit time: 1.659 seconds (before tests); naive five-stock all-session linear extrapolation 1436 seconds. Forty-stock numerical work might scale toward 8× row-specific work, but ZIP parsing is shared and source/metadata indexing dominates current code. Practical planning range is tens of minutes to several hours locally; not a measured full-universe benchmark. Acquisition time is UNKNOWN due route access failures, manual throughput, permissions and retries. No seven-year throughput or SLA is claimed.
+
+Every missing date and candidate official URL is exported in missing_session_archives.csv; this is an import/acquisition checklist, not a download job. Coverage counts do not imply independent origin authentication, valid return chains, data publication timing, fillability or commercial usage rights.

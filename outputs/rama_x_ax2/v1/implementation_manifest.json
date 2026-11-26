@@ -1,0 +1,19 @@
+{
+  "source_hashes": {
+    "research/rama_x_ax2/__init__.py": "03b399bc2d14b810188bea570f5db2afec1945fac81171375d55edbf70d32f0d",
+    "research/rama_x_ax2/prepare.py": "a05916c94af89adc52173e782950e71f1493fa95b57b88da9e45c68adea81f8f",
+    "research/rama_x_ax2/core.py": "98eb9e1b97de2113310ba703ce2bbae4d56d53a9335b48105289a3d80f6ec640",
+    "research/rama_x_ax2/report.py": "9474551e760feaaf59055298ed7a7da2fdb93f2f016574de8bdda63f6a998d80",
+    "tests/test_rama_x_ax2.py": "3c8531592a0886bf88593fa4c3f864604ccafa7f5217b6fbf3b2fcfd78c90866"
+  },
+  "environment": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "exchange_calendars": "4.13.2"
+  },
+  "no_changed_previous_source_files": true,
+  "protocol_hash": "a03b773d33f71cafad2470b83c898e52d29c2cd26e995aedae40ad200d06f07a",
+  "market_models": []
+}

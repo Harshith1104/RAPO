@@ -1,0 +1,30 @@
+{
+  "recorded_at_utc": "2026-10-30T05:34:32.761412+00:00",
+  "decision": "FAIL",
+  "meaning": "Mandatory evidence requirements not met; UNKNOWN scopes are not asserted absent",
+  "cutoff": "2022-01-03T09:00:00+05:30",
+  "source_master_rows": 1784,
+  "distinct_source_securities": 1783,
+  "reported_EQ_rows": 1572,
+  "master_EQ_daily_EQ_matching_symbols": 1549,
+  "content_only_screen_names": 721,
+  "fully_qualified_securities": 0,
+  "selected100_verified": false,
+  "master_to_cutoff_bridge_complete": false,
+  "primary_blocker": "Complete dated master/status/instrument change scope and exact pre-cutoff version coverage remain unproved",
+  "additional_blockers": [
+    "Qualified bar versions/correction scope",
+    "Stable identity and active series",
+    "Complete action/share-unit lineage",
+    "Exit conversion/entitlement payoff scope"
+  ],
+  "free_source_limitation": "Bounded free sources provide positive facts but not complete authenticated historical versions/change logs",
+  "logically_unprovable_from_current_bytes": "Original release clocks and unseen intervening revisions cannot be deduced from filenames, embedded dates or modern retrieval alone; not claimed impossible with additional historical archives",
+  "full_expansion": "NO_GO",
+  "additional_pilot_dates_validated": 0,
+  "model_fits": 0,
+  "features_computed": 0,
+  "prior14date_qualified_count_remains": 0,
+  "prior_scientific_history_unchanged": true,
+  "next_milestone": "Review and preregister one new prospective version-capture data design before any collector is enabled"
+}

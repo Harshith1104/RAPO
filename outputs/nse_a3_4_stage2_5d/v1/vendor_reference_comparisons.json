@@ -1,0 +1,232 @@
+[
+  {
+    "symbol": "HDFCBANK",
+    "date": "2023-06-15",
+    "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": false,
+      "volume_match": false,
+      "median_vendor_price_over_exchange": 0.5,
+      "ratio_dispersion": 3.0634171532817334e-08,
+      "volume_vendor_over_exchange": 2.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+      "vendor_ohlc": {
+        "open": 802.0,
+        "high": 802.9749755859375,
+        "low": 789.5,
+        "close": 791.0250244140625
+      },
+      "vendor_volume": 35377476.0,
+      "vendor_file_sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e"
+    }
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2023-06-15",
+    "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": true,
+      "volume_match": true,
+      "median_vendor_price_over_exchange": 0.9999999932987851,
+      "ratio_dispersion": 3.938868109454319e-08,
+      "volume_vendor_over_exchange": 1.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "MATCH",
+      "vendor_ohlc": {
+        "open": 940.7000122070312,
+        "high": 942.9500122070312,
+        "low": 924.3499755859375,
+        "close": 926.5999755859375
+      },
+      "vendor_volume": 19366819.0,
+      "vendor_file_sha256": "3362e38284972c276d8452b70cf0f511389b04bc5a3dad2580ff60d9ca4f3efe"
+    }
+  },
+  {
+    "symbol": "INFY",
+    "date": "2023-06-15",
+    "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": true,
+      "volume_match": true,
+      "median_vendor_price_over_exchange": 0.9999999906491837,
+      "ratio_dispersion": 7.568110016453744e-08,
+      "volume_vendor_over_exchange": 1.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "MATCH",
+      "vendor_ohlc": {
+        "open": 1293.949951171875,
+        "high": 1293.949951171875,
+        "low": 1282.6500244140625,
+        "close": 1286.800048828125
+      },
+      "vendor_volume": 6161155.0,
+      "vendor_file_sha256": "f2231387301b8e9e9801e23a9c9bad91c0c307e03a4293341f07cf41fd7f5ab4"
+    }
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2023-06-15",
+    "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": false,
+      "volume_match": false,
+      "median_vendor_price_over_exchange": 0.4614998442408225,
+      "ratio_dispersion": 3.1453144477833206e-08,
+      "volume_vendor_over_exchange": 2.1668478258875856,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+      "vendor_ohlc": {
+        "open": 1177.6552734375,
+        "high": 1182.616455078125,
+        "low": 1170.1328125,
+        "close": 1178.00146484375
+      },
+      "vendor_volume": 11813494.0,
+      "vendor_file_sha256": "2ea115cbd1fe251f5ae001657e14892a97be2cd6aa30e565b8caab291123383c"
+    }
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-06-15",
+    "source_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": true,
+      "volume_match": true,
+      "median_vendor_price_over_exchange": 1.0000000075228985,
+      "ratio_dispersion": 3.0217294333390043e-08,
+      "volume_vendor_over_exchange": 1.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "MATCH",
+      "vendor_ohlc": {
+        "open": 3245.300048828125,
+        "high": 3247.449951171875,
+        "low": 3210.0,
+        "close": 3216.300048828125
+      },
+      "vendor_volume": 2273810.0,
+      "vendor_file_sha256": "538e51abef1e54bd789d9683028f47b25ceb5013e1373076adb065c77375ada9"
+    }
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2023-01-16",
+    "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": false,
+      "volume_match": false,
+      "median_vendor_price_over_exchange": 0.5000000152293022,
+      "ratio_dispersion": 1.5449004964196433e-08,
+      "volume_vendor_over_exchange": 2.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+      "vendor_ohlc": {
+        "open": 807.5,
+        "high": 810.6500244140625,
+        "low": 790.1500244140625,
+        "close": 792.6500244140625
+      },
+      "vendor_volume": 14748094.0,
+      "vendor_file_sha256": "168240a8f2beba6c04b5517554a400d8c8aafac351655f59279446333d1cd38e"
+    }
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2023-01-16",
+    "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": true,
+      "volume_match": true,
+      "median_vendor_price_over_exchange": 1.0,
+      "ratio_dispersion": 2.8088852688235022e-08,
+      "volume_vendor_over_exchange": 1.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "MATCH",
+      "vendor_ohlc": {
+        "open": 877.25,
+        "high": 877.4500122070312,
+        "low": 861.0499877929688,
+        "close": 865.25
+      },
+      "vendor_volume": 8319812.0,
+      "vendor_file_sha256": "3362e38284972c276d8452b70cf0f511389b04bc5a3dad2580ff60d9ca4f3efe"
+    }
+  },
+  {
+    "symbol": "INFY",
+    "date": "2023-01-16",
+    "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": true,
+      "volume_match": true,
+      "median_vendor_price_over_exchange": 1.0,
+      "ratio_dispersion": 3.250224667183943e-08,
+      "volume_vendor_over_exchange": 1.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "MATCH",
+      "vendor_ohlc": {
+        "open": 1510.0,
+        "high": 1528.0,
+        "low": 1502.300048828125,
+        "close": 1525.5
+      },
+      "vendor_volume": 6073063.0,
+      "vendor_file_sha256": "f2231387301b8e9e9801e23a9c9bad91c0c307e03a4293341f07cf41fd7f5ab4"
+    }
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2023-01-16",
+    "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": false,
+      "volume_match": false,
+      "median_vendor_price_over_exchange": 0.46149982675480233,
+      "ratio_dispersion": 3.139922433170739e-08,
+      "volume_vendor_over_exchange": 2.1668479549677633,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "DISCREPANCY_REQUIRES_ACTION_EVIDENCE",
+      "vendor_ohlc": {
+        "open": 1141.150634765625,
+        "high": 1144.3580322265625,
+        "low": 1120.06005859375,
+        "close": 1127.9517822265625
+      },
+      "vendor_volume": 13623855.0,
+      "vendor_file_sha256": "2ea115cbd1fe251f5ae001657e14892a97be2cd6aa30e565b8caab291123383c"
+    }
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-01-16",
+    "source_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "vendor_comparison": {
+      "valid": true,
+      "price_match": true,
+      "volume_match": true,
+      "median_vendor_price_over_exchange": 1.0000000073226443,
+      "ratio_dispersion": 1.4805149994856492e-08,
+      "volume_vendor_over_exchange": 1.0,
+      "reason": "cash OHLC compared; no inverse adjustment applied",
+      "status": "MATCH",
+      "vendor_ohlc": {
+        "open": 3317.0,
+        "high": 3353.0,
+        "low": 3298.050048828125,
+        "close": 3334.050048828125
+      },
+      "vendor_volume": 1843607.0,
+      "vendor_file_sha256": "538e51abef1e54bd789d9683028f47b25ceb5013e1373076adb065c77375ada9"
+    }
+  }
+]

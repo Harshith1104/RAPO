@@ -1,0 +1,59 @@
+exchange,symbol,isin,company,ex_date,record_date,type,ratio_num,ratio_den,cash_amount,face_value_from,face_value_to,raw_subject,source_sha256
+NSE,BAJFINANCE,INE296A01016,Bajaj Finance Limited,2017-07-06,,dividend,,,3.6,,,Annual General Meeting/Dividend - Rs 3.60/- Per Share,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,DRREDDY,INE089A01023,Dr. Reddy's Laboratories Limited,2017-07-17,,dividend,,,20.0,,,Annual General Meeting/Dividend - Rs 20/- Per Share,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2017-06-29,2017-06-30,dividend,,,11.0,,,Dividend - Rs 11/- Per Share,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,KOTAKBANK,INE237A01010,Kotak Mahindra Bank Limited,2017-07-12,,dividend,,,0.6,,,Annual General Meeting/Dividend-Re 0.60 Per Share,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2017-05-19,,dividend,,,38.0,,,Annual General Meeting/Dividend - Rs 23/- Per Share/Interim Dividend -Rs 15/- Per Share,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2017-08-02,2017-08-03,dividend,,,15.0,,,Interim Dividend Rs 15/- Per Share,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2017-12-11,2017-12-12,dividend,,,33.0,,,Interim Dividend - Rs 33/- Per Share (Purpose Revised),c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2017-07-13,2017-07-14,dividend,,,11.0,,,Dividend -  Rs 11/- Per Share,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2017-09-07,2017-09-09,bonus,1.0,1.0,,,,Bonus 1:1,c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0
+NSE,BAJFINANCE,INE296A01016,Bajaj Finance Limited,2018-07-05,,dividend,,,4.0,,,Annual General Meeting / Dividend- Rs 4 Per Share,9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,DRREDDY,INE089A01023,Dr. Reddy's Laboratories Limited,2018-07-16,,dividend,,,20.0,,,Annual General Meeting/Dividend- Rs 20 Per Share,9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2018-05-31,2018-06-01,dividend,,,13.0,,,Dividend- Rs 13 Per Share,9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,KOTAKBANK,INE237A01010,Kotak Mahindra Bank Limited,2018-07-11,,dividend,,,0.7,,,Annual General Meeting/Dividend- Re 0.70 Per Share,9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2018-05-16,,dividend,,,43.0,,,Annual General Meeting/ Final Dividend - Rs 23 Per Share/ Interim Dividend - Rs 20 Per Share (Purpose Revised),9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2018-08-10,2018-08-13,dividend,,,20.0,,,Interim Dividend Rs 20 Per Share,9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2018-12-12,2018-12-13,dividend,,,50.0,,,Interim Dividend - Rs 50 Per Share,9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2018-06-27,2018-06-28,dividend,,,6.0,,,Dividend- Rs 6 Per Share,9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161
+NSE,BAJFINANCE,INE296A01016,Bajaj Finance Limited,2019-07-11,,dividend,,,6.0,,,Annual General Meeting/ Dividend - Rs 6 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,DRREDDY,INE089A01023,Dr. Reddy's Laboratories Limited,2019-07-15,,dividend,,,20.0,,,Annual General Meeting/Dividend - Rs 20 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2019-06-20,2019-06-21,dividend,,,15.0,,,Dividend Rs 15 Per Sh,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2019-08-01,2019-08-02,dividend,,,5.0,,,Special Dividend - Rs 5 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2019-09-19,2019-09-20,split,,,,2.0,1.0,Face Value Split (Sub-Division) - From Rs 2 Per Share To Rs 1 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,KOTAKBANK,INE237A01010,Kotak Mahindra Bank Limited,2019-07-12,,dividend,,,0.8,,,Annual General Meeting/Dividend Rs 0.80 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2019-04-30,,dividend,,,25.0,,,Annual General Meeting/ Dividend - Rs 25 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2019-05-06,2019-05-07,dividend,,,23.0,,,Interim Dividend - Rs 23 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2019-08-09,2019-08-13,dividend,,,203.0,,,Interim Dividend - Rs 23 Per Share/ Special Dividend - Rs180 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2019-12-10,2019-12-11,dividend,,,55.0,,,Interim Dividend - Rs 55 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2019-08-02,2019-08-05,dividend,,,6.5,,,Annual General Meeting/Dividend - Rs 6.50 Per Share,c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545
+NSE,BAJFINANCE,INE296A01016,Bajaj Finance Limited,2020-03-03,2020-03-04,dividend,,,10.0,,,Interim Dividend - Rs 10 Per Share,941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2020-05-13,2020-05-14,rights,1.0,15.0,,,,Rights 1:15 @ Premium Rs 1247,941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2020-06-11,,dividend,,,61.0,,,Annual General Meeting/Dividend - Rs 61 Per Share,941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2020-07-02,2020-07-03,dividend,,,6.5,,,Dividend - Rs 6.50  Per Share,941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668
+NSE,DRREDDY,INE089A01023,Dr. Reddy's Laboratories Limited,2020-07-13,,dividend,,,25.0,,,Annual General Meeting/Dividend - Rs 25 Per Share,941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2020-10-29,2020-11-02,other,,,,,,Interim Dividned - Rs 135 Per Share,941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668
+NSE,BAJFINANCE,INE296A01016,Bajaj Finance Limited,2021-07-08,,dividend,,,10.0,,,Annual General Meeting/Dividend - Rs 10 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,DRREDDY,INE089A01023,Dr. Reddy's Laboratories Limited,2021-07-09,,dividend,,,25.0,,,Annual General Meeting/Dividend - Rs 25 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2021-06-29,2021-06-30,dividend,,,6.5,,,Dividend - Rs 6.50 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,KOTAKBANK,INE237A01010,Kotak Mahindra Bank Limited,2021-08-11,2021-08-12,dividend,,,0.9,,,Dividend - Rs 0.90 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2021-04-29,,dividend,,,25.0,,,Interim Dividend - Rs 25 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2021-04-29,,dividend,,,65.0,,,Annual General Meeting/Dividend - Rs 65 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2021-10-26,2021-10-27,dividend,,,110.0,,,Interim Dividend - Rs 110 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2021-06-11,2021-06-14,dividend,,,7.0,,,Dividend - Rs 7 Per Share,6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7
+NSE,BAJFINANCE,INE296A01016,Bajaj Finance Limited,2022-06-30,2022-07-01,dividend,,,20.0,,,Dividend - Rs 20 Per Share,a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678
+NSE,DRREDDY,INE089A01023,Dr. Reddy's Laboratories Limited,2022-07-11,,dividend,,,30.0,,,Annual General Meeting/Dividend - Rs 30 Per Share,a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2022-05-12,2022-05-13,dividend,,,15.5,,,Dividend - Rs 15.50 Per Share,a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678
+NSE,KOTAKBANK,INE237A01010,Kotak Mahindra Bank Limited,2022-08-11,2022-08-12,dividend,,,1.1,,,Dividend - Rs 1.10 Per Share,a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2022-04-21,2022-04-22,dividend,,,90.0,,,Interim Dividend - Rs 25 Per Sh/Dividend - Rs 65 Per Share,a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2022-10-31,2022-11-01,dividend,,,120.0,,,Interim Dividend - Rs 120 Per Share,a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2022-08-18,2022-08-19,dividend,,,8.0,,,Dividend - Rs 8 Per Share,a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678
+NSE,BAJFINANCE,INE296A01016,Bajaj Finance Limited,2023-06-30,2023-06-30,dividend,,,30.0,,,Dividend - Rs 30 Per Share,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,DRREDDY,INE089A01023,Dr. Reddy's Laboratories Limited,2023-07-11,,dividend,,,40.0,,,Annual General Meeting/Dividend - Rs 40 Per Share,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,HDFCBANK,INE040A01018,HDFC Bank Limited,2023-05-16,2023-05-16,dividend,,,19.0,,,Dividend - Rs 19 Per Share,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,KOTAKBANK,INE237A01010,Kotak Mahindra Bank Limited,2023-08-04,2023-08-04,dividend,,,1.5,,,Dividend - Rs 1.50 Per Sh,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2023-04-21,2023-04-21,dividend,,,75.0,,,Final Dividend - Rs 75 Per Share,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2023-04-21,2023-04-21,dividend,,,27.0,,,Interim Dividend - Rs  27 Per Share,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,NESTLEIND,INE239A01016,Nestle India Limited,2023-11-01,2023-11-01,dividend,,,140.0,,,Interim Dividend - Rs 140 Per Share,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2023-07-20,2023-07-20,demerger,,,,,,Demerger,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9
+NSE,RELIANCE,INE002A01018,Reliance Industries Limited,2023-08-21,2023-08-21,dividend,,,9.0,,,Dividend - Rs 9 Per Share,e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9

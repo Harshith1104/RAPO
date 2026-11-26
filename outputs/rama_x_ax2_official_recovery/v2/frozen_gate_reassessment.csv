@@ -1,0 +1,9 @@
+gate,status,evidence,scope
+Source-content recovery,PASS,8 valid ZIPs; 128 unique EQ pilot rows; 0 original content gaps,"Staged-file content, not remotely authenticated origin"
+Source URL and actual download provenance,UNVERIFIED,8 web routes inaccessible; direct HTTPS DNS failure; no original download receipts,"No invented retrieval dates, HTTP success or publication times"
+Historical availability/version,FAIL,No contemporary observation/version or supported conservative historical availability bound,Frozen qualified_observation remains false for every row
+Correction completeness,FAIL,150 positive retrospective action facts; complete coverage/absence not established,Known facts retained; 63 action-ISIN conflicts recorded
+Identity continuity,PARTIAL_EVIDENCE_FAIL,All 128 gap ISIN checksums and adjacent identities agree; 5 split transitions investigated,Positive identity facts do not certify an adequate complete chronological interval
+Volume units,PARTIAL_EVIDENCE_FAIL,Positive integer NSE quantities; share-volume dictionary; six exact 2x HDFCBANK provider quantity conflicts,No complete 21-slot unit/action qualification; split ex-date boundary can precede raw ISIN change
+Session/report completion,FAIL,Date confirms genuine trading; complete historical release/availability scope absent,No invented historical completion/publication timestamp
+Matched chronological B2/V1 experiment,NOT_RUN,Mandatory evidence gates fail; 0 fits; 0 predictions,Frozen Ridge and all chronology/eligibility thresholds unchanged

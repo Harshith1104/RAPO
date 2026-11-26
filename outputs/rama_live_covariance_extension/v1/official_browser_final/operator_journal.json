@@ -1,0 +1,423 @@
+[
+  {
+    "observed_at": "2026-10-31T07:15:33.702678+00:00",
+    "request": {
+      "op": "navigate",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:40.653684+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('a[data-val=\"Custom\"]')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:40.711964+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('input,button')].filter(e=>e.getClientRects().length).map(e=>({html:e.outerHTML,value:e.value})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:45.297021+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('input[aria-labelledby=\"EQfromCA\"]')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:45.341912+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('div[role=\"calendar\"],.gj-picker,.datepicker')].filter(e=>e.getClientRects().length).map(e=>e.outerHTML.slice(0,12000)))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:49.205381+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('.gj-picker [data-role=\"period\"]')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:49.246104+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('.gj-picker')].filter(e=>e.getClientRects().length).map(e=>e.outerHTML.slice(0,5000)))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:58.226470+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('.gj-picker [data-role=\"navigator\"] > div:first-child')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:58.253553+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('.gj-picker [data-role=\"navigator\"] > div:first-child')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:58.282667+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker td div')].find(e=>e.textContent==='May')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:58.312508+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('.gj-picker td[day=\"1\"][month=\"4\"][year=\"2024\"] div')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:58.336150+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('input[aria-labelledby=\"EQtoCA\"]')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:15:58.364240+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('.gj-picker')].filter(e=>e.getClientRects().length).map(e=>({html:e.outerHTML.slice(0,900),type:e.getAttribute('type')})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:03.140882+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"period\"]')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:03.165264+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...([...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length)).querySelectorAll('td div')].find(e=>e.textContent==='Jan')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:03.192829+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"15\"][month=\"0\"][year=\"2026\"] div')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:03.225720+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('input[aria-labelledby=\"EQfromCA\"],input[aria-labelledby=\"EQtoCA\"]')].map(e=>e.value))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:03.228069+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#btn-go-equity-date')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:16.723448+00:00",
+    "request": {
+      "op": "snapshot",
+      "name": "actions_long_range_before_download"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:16.796738+00:00",
+    "request": {
+      "op": "read",
+      "expression": "document.body.innerText.match(/Displaying[^\\n]+/g)?.join('; ')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:16.800186+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#CFcorpactionsEquity-download')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:24.885253+00:00",
+    "request": {
+      "op": "files"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:24.886080+00:00",
+    "request": {
+      "op": "navigate",
+      "url": "https://www.nseindia.com/all-reports#cr_equity_archives"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:43.359956+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('input,select')].filter(e=>e.getClientRects().length).map(e=>({html:e.outerHTML.slice(0,500),value:e.value})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:43.364572+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('label')].filter(e=>e.getClientRects().length&&/bhav|security/i.test(e.innerText)).map(e=>({text:e.innerText,html:e.outerHTML.slice(0,900)})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.764307+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#cr_equity_archives_date')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.850411+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"period\"]')"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.854241+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"] > div:first-child')"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.860844+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"] > div:first-child')"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.863974+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...([...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length)).querySelectorAll('td div')].find(e=>e.textContent==='May')"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.866628+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"2\"][month=\"4\"][year=\"2024\"] div')"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.868496+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('label')].find(e=>e.getClientRects().length&&e.textContent.trim()==='CM - Bhavcopy(csv)')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:16:55.912163+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('button,a')].filter(e=>e.getClientRects().length&&/download/i.test(e.innerText)).map(e=>({text:e.innerText,html:e.outerHTML.slice(0,500)})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:17:07.799233+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({value:document.querySelector('#cr_equity_archives_date').value,pickers:[...document.querySelectorAll('[data-role=\"calendar\"]')].map(e=>({visible:!!e.getClientRects().length,html:e.outerHTML.slice(0,800)})),text:document.body.innerText.slice(-2000)})"
+    },
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-31T07:17:12.662820+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({url:location.href,title:document.title,body:document.body.innerText.slice(0,600)})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:17:39.379702+00:00",
+    "request": {
+      "op": "navigate",
+      "url": "https://www.nseindia.com/all-reports#cr_equity_archives"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:17:53.811539+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('#cr_equity_archives_date'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:17:53.942694+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('.gj-picker')].filter(e=>e.getClientRects().length).map(e=>e.outerHTML.slice(0,550)))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:05.628666+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"period\"]'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:05.670218+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"] > div:first-child'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:05.701705+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"] > div:first-child'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:05.736359+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...([...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length)).querySelectorAll('td div')].find(e=>e.textContent==='May'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:05.777716+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"2\"][month=\"4\"][year=\"2024\"] div'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:05.804805+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({date:document.querySelector('#cr_equity_archives_date').value,location:location.href,rows:[...document.querySelectorAll('label')].filter(e=>e.getClientRects().length&&/CM - Bhavcopy\\(csv\\)|MII - Security File.*NSE Listed securities/.test(e.textContent)).map(e=>({text:e.textContent,checked:e.querySelector('input')?.checked,html:e.closest('tr')?.outerHTML.slice(-2500)}))})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:19.579870+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('label')].find(e=>e.getClientRects().length&&e.textContent.trim()==='CM - Bhavcopy(csv)'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:19.618148+00:00",
+    "request": {
+      "op": "snapshot",
+      "name": "bhavcopy_may2_download_context"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:19.666798+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('#cr_equity_archives_downloadbtn'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:45.890957+00:00",
+    "request": {
+      "op": "files"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:45.892036+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('label')].find(e=>e.getClientRects().length&&e.textContent.trim()==='CM - Bhavcopy(csv)'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:45.933012+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('label')].find(e=>e.getClientRects().length&&e.textContent.trim()==='CM - MII - Security File (.gz) (NSE Listed securities)'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:45.965468+00:00",
+    "request": {
+      "op": "snapshot",
+      "name": "security_may2_download_context"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:46.055985+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('#cr_equity_archives_downloadbtn'); e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:18:52.467893+00:00",
+    "request": {
+      "op": "files"
+    },
+    "status": "OBSERVED"
+  }
+]

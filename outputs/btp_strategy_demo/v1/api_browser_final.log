@@ -1,0 +1,19 @@
+INFO:     Started server process [17231]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8036 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39274 - "GET /research/strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39274 - "GET /assets/strategies-DivB403u.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39276 - "GET /assets/strategies-Cf2Uovmd.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39276 - "GET /assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39276 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39276 - "GET /api/v1/research/strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39276 - "GET /api/v1/research/strategies?date=2023-10-03 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39276 - "GET /assets/manrope-greek-wght-normal-DL7QRZyv.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39276 - "GET /api/v1/research/strategies?date=2023-10-03&strict=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39276 - "GET /api/v1/research/strategies?date=2023-10-03 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43864 - "GET /api/v1/research/strategies/report/FACULTY_DEMO_GUIDE.md HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [17231]

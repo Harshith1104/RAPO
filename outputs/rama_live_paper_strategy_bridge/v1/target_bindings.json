@@ -1,0 +1,270 @@
+{
+  "schema": "QUALIFIED_PAPER_BRIDGE_V1",
+  "strategies": {
+    "S1": {
+      "status": "QUALIFIED_SAVED_SHADOW_TARGET",
+      "version": "RAMA_RANK_CUTOFF_EXTENSION_SHADOW_V1",
+      "weights": {
+        "ASIANPAINT": 0.09,
+        "BAJAJ-AUTO": 0.09,
+        "BRITANNIA": 0.09,
+        "CIPLA": 0.09,
+        "DIVISLAB": 0.0,
+        "EICHERMOT": 0.0,
+        "GRASIM": 0.09,
+        "HDFCBANK": 0.09,
+        "HINDALCO": 0.09,
+        "ICICIBANK": 0.09,
+        "INDUSINDBK": 0.09,
+        "INFY": 0.0,
+        "JSWSTEEL": 0.0,
+        "LT": 0.0,
+        "MARUTI": 0.09
+      },
+      "cash": 0.1,
+      "computed_at": "2026-10-31T06:20:01.902492+00:00",
+      "cutoff": "2026-10-30",
+      "signal_session": "2026-11-02",
+      "identities": {
+        "ASIANPAINT": {
+          "isin": "INE021A01026",
+          "instrument_key": "NSE_EQ|INE021A01026"
+        },
+        "BAJAJ-AUTO": {
+          "isin": "INE917I01010",
+          "instrument_key": "NSE_EQ|INE917I01010"
+        },
+        "BRITANNIA": {
+          "isin": "INE216A01030",
+          "instrument_key": "NSE_EQ|INE216A01030"
+        },
+        "CIPLA": {
+          "isin": "INE059A01026",
+          "instrument_key": "NSE_EQ|INE059A01026"
+        },
+        "DIVISLAB": {
+          "isin": "INE361B01024",
+          "instrument_key": "NSE_EQ|INE361B01024"
+        },
+        "EICHERMOT": {
+          "isin": "INE066A01021",
+          "instrument_key": "NSE_EQ|INE066A01021"
+        },
+        "GRASIM": {
+          "isin": "INE047A01021",
+          "instrument_key": "NSE_EQ|INE047A01021"
+        },
+        "HDFCBANK": {
+          "isin": "INE040A01034",
+          "instrument_key": "NSE_EQ|INE040A01034"
+        },
+        "HINDALCO": {
+          "isin": "INE038A01020",
+          "instrument_key": "NSE_EQ|INE038A01020"
+        },
+        "ICICIBANK": {
+          "isin": "INE090A01021",
+          "instrument_key": "NSE_EQ|INE090A01021"
+        },
+        "INDUSINDBK": {
+          "isin": "INE095A01012",
+          "instrument_key": "NSE_EQ|INE095A01012"
+        },
+        "INFY": {
+          "isin": "INE009A01021",
+          "instrument_key": "NSE_EQ|INE009A01021"
+        },
+        "JSWSTEEL": {
+          "isin": "INE019A01038",
+          "instrument_key": "NSE_EQ|INE019A01038"
+        },
+        "LT": {
+          "isin": "INE018A01030",
+          "instrument_key": "NSE_EQ|INE018A01030"
+        },
+        "MARUTI": {
+          "isin": "INE585B01010",
+          "instrument_key": "NSE_EQ|INE585B01010"
+        }
+      },
+      "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+      "source_available_at": "2026-10-31T06:20:01.902492+00:00"
+    },
+    "S2": {
+      "status": "QUALIFIED_SAVED_SHADOW_TARGET",
+      "version": "FROZEN_S2_FINAL_V1",
+      "weights": {
+        "ASIANPAINT": 0.0974933555517721,
+        "BAJAJ-AUTO": 0.026077252319309092,
+        "BRITANNIA": 0.1,
+        "CIPLA": 0.1,
+        "DIVISLAB": 0.09999999999999999,
+        "EICHERMOT": 4.500885233031501e-17,
+        "GRASIM": 0.047986462657479835,
+        "HDFCBANK": 0.1,
+        "HINDALCO": 0.03260918213221662,
+        "ICICIBANK": 0.1,
+        "INDUSINDBK": 3.404806176090417e-18,
+        "INFY": 0.1,
+        "JSWSTEEL": 1.2386474939762625e-17,
+        "LT": 2.6382552528353787e-17,
+        "MARUTI": 0.09583374733922237
+      },
+      "cash": 0.1,
+      "computed_at": "2026-10-31T08:02:19.013760+00:00",
+      "cutoff": "2026-10-30",
+      "signal_session": "2026-11-02",
+      "identities": {
+        "ASIANPAINT": {
+          "isin": "INE021A01026",
+          "instrument_key": "NSE_EQ|INE021A01026"
+        },
+        "BAJAJ-AUTO": {
+          "isin": "INE917I01010",
+          "instrument_key": "NSE_EQ|INE917I01010"
+        },
+        "BRITANNIA": {
+          "isin": "INE216A01030",
+          "instrument_key": "NSE_EQ|INE216A01030"
+        },
+        "CIPLA": {
+          "isin": "INE059A01026",
+          "instrument_key": "NSE_EQ|INE059A01026"
+        },
+        "DIVISLAB": {
+          "isin": "INE361B01024",
+          "instrument_key": "NSE_EQ|INE361B01024"
+        },
+        "EICHERMOT": {
+          "isin": "INE066A01021",
+          "instrument_key": "NSE_EQ|INE066A01021"
+        },
+        "GRASIM": {
+          "isin": "INE047A01021",
+          "instrument_key": "NSE_EQ|INE047A01021"
+        },
+        "HDFCBANK": {
+          "isin": "INE040A01034",
+          "instrument_key": "NSE_EQ|INE040A01034"
+        },
+        "HINDALCO": {
+          "isin": "INE038A01020",
+          "instrument_key": "NSE_EQ|INE038A01020"
+        },
+        "ICICIBANK": {
+          "isin": "INE090A01021",
+          "instrument_key": "NSE_EQ|INE090A01021"
+        },
+        "INDUSINDBK": {
+          "isin": "INE095A01012",
+          "instrument_key": "NSE_EQ|INE095A01012"
+        },
+        "INFY": {
+          "isin": "INE009A01021",
+          "instrument_key": "NSE_EQ|INE009A01021"
+        },
+        "JSWSTEEL": {
+          "isin": "INE019A01038",
+          "instrument_key": "NSE_EQ|INE019A01038"
+        },
+        "LT": {
+          "isin": "INE018A01030",
+          "instrument_key": "NSE_EQ|INE018A01030"
+        },
+        "MARUTI": {
+          "isin": "INE585B01010",
+          "instrument_key": "NSE_EQ|INE585B01010"
+        }
+      },
+      "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+      "source_available_at": "2026-10-31T07:56:51.694008+00:00"
+    },
+    "S3": {
+      "status": "BLOCKED",
+      "weights": null,
+      "reasons": [
+        "CUTOFF_REQUIRES_AT_LEAST30_ADMITTED_RETURNS",
+        "FULL_SAME_MODEL_CONTINUATION_CALENDAR_UNQUALIFIED",
+        "SAME_MODEL_OBSERVATION_PATH_UNQUALIFIED",
+        "537_S2_RISK_DATES_REQUIRE_MATCHED_CAUSAL_STATE_WEIGHTS",
+        "ORIGINAL36_STOCK_FEATURE_BASIS_NOT_QUALIFIED_THROUGH_CUTOFF"
+      ]
+    },
+    "S4": {
+      "status": "BLOCKED",
+      "weights": null,
+      "reasons": [
+        "RAMA_X_PUBLICATION_CORRECTION_IDENTITY_VOLUME_UNIT_GATES",
+        "SOURCE_PERMISSION_AND_SCIENTIFIC_DESIGN_UNQUALIFIED"
+      ]
+    }
+  },
+  "comparison": {
+    "rank_target_weights": {
+      "ASIANPAINT": 0.09,
+      "BRITANNIA": 0.09,
+      "HDFCBANK": 0.09,
+      "INDUSINDBK": 0.09,
+      "MARUTI": 0.09,
+      "CIPLA": 0.09,
+      "HINDALCO": 0.09,
+      "ICICIBANK": 0.09,
+      "BAJAJ-AUTO": 0.09,
+      "GRASIM": 0.09,
+      "EICHERMOT": 0.0,
+      "LT": 0.0,
+      "JSWSTEEL": 0.0,
+      "INFY": 0.0,
+      "DIVISLAB": 0.0,
+      "CASH": 0.1
+    },
+    "S2_minus_Rank": {
+      "ASIANPAINT": 0.007493355551772107,
+      "BAJAJ-AUTO": -0.06392274768069091,
+      "BRITANNIA": 0.010000000000000009,
+      "CIPLA": 0.010000000000000009,
+      "DIVISLAB": 0.09999999999999999,
+      "EICHERMOT": 4.500885233031501e-17,
+      "GRASIM": -0.04201353734252016,
+      "HDFCBANK": 0.010000000000000009,
+      "HINDALCO": -0.05739081786778338,
+      "ICICIBANK": 0.010000000000000009,
+      "INDUSINDBK": -0.09,
+      "INFY": 0.1,
+      "JSWSTEEL": 1.2386474939762625e-17,
+      "LT": 2.6382552528353787e-17,
+      "MARUTI": 0.005833747339222373
+    },
+    "common_covariance_risk_Rank": 0.008032100588128858,
+    "common_covariance_risk_S2": 0.0070831958405738644,
+    "same_mu_active_return_Rank": 4.6163235160356e-06,
+    "same_mu_active_return_S2": 2.27484512779034e-06,
+    "stock_hhi_Rank": 0.08099999999999997,
+    "stock_hhi_S2": 0.08273514395205686,
+    "L1_stock_difference": 0.5066542057819889,
+    "half_L1_including_cash": 0.2533271028909945,
+    "source": "Same current admitted covariance and expected-return vector; comparator is saved Rank target, not account holdings",
+    "realized_returns": null,
+    "executed_orders": 0
+  },
+  "evidence_sha256": {
+    "outputs/rama_live_cutoff_extension/v1/current_ridge_result.json": "53eb937e12dcd917d2a8576394d6ae6c495c12b61d629daf0bfbbd9932f7ba0a",
+    "outputs/rama_live_cutoff_extension/v1/top10_shadow_target.json": "64eca086c32e5d640f86b990ee49b263991e530f1cbacbd297394a9852ed0b47",
+    "outputs/rama_live_cutoff_extension/v1/completion_receipt.json": "9bbe77fc0a5f9c59ac4c78e1573b8e3429e4b632ecc8a202b265b051c209ccc7",
+    "outputs/rama_live_s2_final_qualification/v1/CURRENT_S2_CALCULATION.json": "d6a6b81028bd82b2b4211156b50dce29a3226f59bdf58f42d8db254488e60cb3",
+    "outputs/rama_live_s2_final_qualification/v1/CURRENT_S2_PORTFOLIO.csv": "af5d73421b0741f324bac194293a7691d77ab7851934155980135befb423af4c",
+    "outputs/rama_live_s2_final_qualification/v1/S2_CALCULATION_RECEIPT.json": "2eca8375f5c7df5f6e137a751cf1a7833445c36ba33405fe33ac1eef7b2c6985",
+    "outputs/rama_live_s2_final_qualification/v1/completion_receipt.json": "b4fdd45caf9095ec0502b782efefda84e200d1a5fb369c9768353896a69d10f0",
+    "outputs/rama_live_s2_final_qualification/v1/final_admission.json": "70629825e674dd835f3ca67dc987d43fb84bf9f4f37cffd322f9390d0fa17aa4",
+    "outputs/rama_live_s2_final_qualification/v1/frozen_calibration_admission.json": "65707b3ec169710728caeae69ab7ac367afe4a731813c1038657c59b5d318c3b",
+    "outputs/rama_live_s2_final_qualification/v1/input_manifest.json": "fd0cfb45b544e23612997e328811343fcd3f372aaf58efb06fb93177159ece7e",
+    "outputs/rama_live_hmm_qualification/v1/completion_receipt.json": "75cf0c74fc7e9bbd388844e00c293c62b04d44fe6b9009d7ebf3b32e7b6f8a9a",
+    "outputs/rama_live_hmm_qualification/v1/qualification_payload.json": "5630fd7bd14ecb73349c2b78fefa127f37dd24805c21727f5b046ec75eb5a9a1",
+    "outputs/rama_live_hmm_qualification/v1/stock_scope_inventory.json": "3ba9f4ad7d816888a575fab744f09fe085863d922f8796b3871169910c127c28",
+    "outputs/rama_live_hmm_qualification/v1/THIRTY_STOCK_DATE_COVERAGE.csv": "65e3cefe31a6f8d6448ff56390feb6a68350ce9f2d10c8436242f86a92141eaf"
+  },
+  "execution_enabled": false,
+  "mode": "PREVIEW_ONLY",
+  "account_id": "AUTHORIZED_LIVE",
+  "automatic_collection": false
+}

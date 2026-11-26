@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "offset_sessions": 80,
+      "n": 464,
+      "mean": -0.018151995151558173,
+      "median": 0.0014705882352941176,
+      "sd": 0.2446505505066331,
+      "se_hac": 0.03270842187370906,
+      "p": 0.5789193155891492,
+      "low": -0.08513645845624246,
+      "high": 0.03903463500123157,
+      "approximate_effective_n": 55.9465374887995,
+      "approximate_mde_80pct_bonferroni4": 0.10922410673892687,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    },
+    {
+      "offset_sessions": 160,
+      "n": 449,
+      "mean": 0.0011959374084476808,
+      "median": -0.009164222873900292,
+      "sd": 0.22850600850581668,
+      "se_hac": 0.03128012295349092,
+      "p": 0.9695017960532554,
+      "low": -0.06595420517699058,
+      "high": 0.06387187356624147,
+      "approximate_effective_n": 53.365225075714896,
+      "approximate_mde_80pct_bonferroni4": 0.10445455000765588,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    },
+    {
+      "offset_sessions": 240,
+      "n": 487,
+      "mean": -0.041874959427172315,
+      "median": -0.04884004884004885,
+      "sd": 0.23607278049106717,
+      "se_hac": 0.036453787470106934,
+      "p": 0.25067411881793866,
+      "low": -0.114355764976938,
+      "high": 0.02316799143449834,
+      "approximate_effective_n": 41.93788417664513,
+      "approximate_mde_80pct_bonferroni4": 0.12173110610614754,
+      "note": "40 scored-date HAC/block intervals; approximate MDE, not guaranteed prospective power"
+    }
+  ],
+  "limitations": "circular target-date shift preserves security labels and within-date target dependence; changing missingness and nonstationarity prevent exact randomization p-values"
+}

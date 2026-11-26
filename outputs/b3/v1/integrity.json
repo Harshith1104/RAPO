@@ -1,0 +1,32 @@
+{
+  "schema_version": "B3_INTEGRITY_V1",
+  "protected": {
+    "protected": 1260,
+    "unchanged": 1259,
+    "changed": [
+      ".gitignore"
+    ],
+    "baseline_sha256": "cbc45a90b6c1259df1a8578f3d894e432b5931753278401d7df70663210ad9fa"
+  },
+  "b2_sealed_application_changes": [
+    "paper_trading/api.py",
+    "paper_trading/b2_api.py",
+    "paper_trading/b2_browser.py",
+    "paper_trading/b2_provider.py",
+    "paper_trading/frontend/src/QuantTerminal.tsx",
+    "paper_trading/frontend/src/TradingChart.tsx",
+    "paper_trading/frontend/src/api.ts",
+    "paper_trading/frontend/src/marketState.ts",
+    "paper_trading/frontend/src/orderFlow.ts",
+    "paper_trading/frontend/src/useMarketStream.ts",
+    "paper_trading/requirements.txt"
+  ],
+  "unexpected_b2_sealed_changes": [],
+  "env_mode": "0o600",
+  "env_in_ignore": true,
+  "secret_scanned_files": 104,
+  "token_leaks": 0,
+  "env_excluded_from_inventory": true,
+  "engine_unchanged": true,
+  "original_regression_files_unchanged": true
+}

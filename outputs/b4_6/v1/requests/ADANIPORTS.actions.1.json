@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE742F01042/corporate-actions",
+  "retrieved_at": "2026-10-23T16:59:59.229859+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ADANIPORTS",
+  "instrument_key": "NSE_EQ|INE742F01042",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T16:59:58.836777+00:00",
+  "sha256": "a8a49fe723bf0b9a18bc2184911d56434c7d82b4dee43e651b597fdde8405180",
+  "file": "private/a8a49fe723bf0b9a18bc2184911d56434c7d82b4dee43e651b597fdde8405180.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

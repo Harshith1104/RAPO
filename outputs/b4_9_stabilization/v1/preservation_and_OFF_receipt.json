@@ -1,0 +1,29 @@
+{
+  "protected": {
+    "total": 5610,
+    "matched": 5610,
+    "mismatches": []
+  },
+  "runtime": {
+    "total": 130,
+    "matched": 130,
+    "mismatches": []
+  },
+  "original_baseline": "outputs/rama_dual_mission/v1/before.json",
+  "genuine_ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "predictions": 0,
+    "outcomes": 0
+  }
+}

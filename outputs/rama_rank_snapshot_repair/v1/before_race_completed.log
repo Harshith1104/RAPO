@@ -1,0 +1,56 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.7, pytest-9.1.1, pluggy-1.7.0 -- /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python
+rootdir: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 16 items / 15 deselected / 1 selected
+
+outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_correction_committed_during_evaluation_is_not_unmarked_current FAILED [100%]
+
+=================================== FAILURES ===================================
+_ test_independent_correction_committed_during_evaluation_is_not_unmarked_current _
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f60c61d2cf0>, cal={'version': 'B491_NSE...ue, 'revision6_preserved': True}}, root=PosixPath('/tmp/rama_snapshot_before_race_v1/test_independent_correction_co0'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f60c613fce0>
+request = <FixtureRequest for <Function test_independent_correction_committed_during_evaluation_is_not_unmarked_current>>
+
+    def test_independent_correction_committed_during_evaluation_is_not_unmarked_current(lab, monkeypatch, request):
+        import research.safety_stabilization.adapter as adapter_module
+        pred = decision(lab)
+        out = endpoint(lab)
+        lab.a.outcome(pred['record_hash'], lab.cal, out)
+        change = revised(lab, out, 'independent_identity_correction',
+                         lambda r: r['rows'][2]['identity'].update(isin='CORRECTED_SYNTHETIC_ISIN'))
+        other = SafetyRecorder(lab.a.path, qa=True, now=lambda: lab.clock.value)
+        original = adapter_module.evaluate
+        witnessed = {}
+        def interleaved(events, *args, **kwargs):
+            witnessed['snapshot_head'] = events[-1]['record_hash']
+            other.review_inputs(lab.cal, change)
+            now_events = other._own()
+            witnessed['committed_head'] = now_events[-1]['record_hash']
+            witnessed['invalidation_committed'] = any(e['kind'] == 'B493_INVALIDATION' and e['payload']['prediction_hash'] == pred['record_hash'] for e in now_events)
+            return original(events, *args, **kwargs)
+        monkeypatch.setattr(adapter_module, 'evaluate', interleaved)
+        result = lab.a.evaluate(lab.cal)
+        monkeypatch.setattr(adapter_module, 'evaluate', original)
+        current = other.evaluate(lab.cal)
+        assert witnessed['invalidation_committed'] and current['mean_delta_ic'] is None
+        note(request, **witnessed, returned_mean_delta_ic=result['mean_delta_ic'],
+             returned_as_of_head=result.get('as_of_ledger_head'), returned_view=result.get('view'),
+             next_read_mean_delta_ic=current['mean_delta_ic'])
+        # Either suppress stale metrics, or explicitly bind the result to the older
+        # ledger snapshot. No impossible guarantee about changes AFTER return.
+>       assert result['mean_delta_ic'] is None or (
+            result.get('as_of_ledger_head') == witnessed['snapshot_head'] and
+            result.get('view') in ['HISTORICAL_AS_OF_LEDGER_HEAD', 'CURRENT_AS_OF_LEDGER_HEAD']), \
+            'Evaluation returned unmarked accepted metrics after a durable correction completed before calculation'
+E       AssertionError: Evaluation returned unmarked accepted metrics after a durable correction completed before calculation
+E       assert (0.9390243902439026 is None or (None == '319ea4122232e81a391a1f9040dc61f29950ef3275ca8c5d33ee45941378e8d5'))
+E        +  where None = <built-in method get of dict object at 0x7f60c5277e00>('as_of_ledger_head')
+E        +    where <built-in method get of dict object at 0x7f60c5277e00> = {'namespace': 'SYNTHETIC_QA', 'genuine_predictions': 0, 'mean_ridge_ic': 0.652157598499062, 'mean_momentum_ic': -0.2868667917448406, ...}.get
+
+outputs/rama_rank_acceptance/v1/test_independent_acceptance.py:120: AssertionError
+- generated xml file: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_snapshot_repair/v1/before_race.xml -
+=========================== short test summary info ============================
+FAILED outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_correction_committed_during_evaluation_is_not_unmarked_current
+====================== 1 failed, 15 deselected in 35.78s =======================

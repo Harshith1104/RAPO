@@ -1,0 +1,11 @@
+{
+  "removed_file": "outputs/b4_8/manual_intake_v2/document_content_classification.json",
+  "sha256": "937a6974efa415f9d7454935fba260c125748f9d31ac90ab6a98412d1d06cce0",
+  "bytes": 364480192,
+  "reason": "Unsealed redundant full-market JSON expansion; compact target review retained",
+  "replacement": "outputs/b4_8/manual_intake_v2/document_review.json",
+  "replacement_sha256": "6e630611315a2eb78a44a46329b574a97388f85b4b3c923e759efd5b19deae63",
+  "original_downloads_removed": false,
+  "protected_artifacts_removed": false,
+  "recoverable": "Reconstructable from untouched root compressed/CSV originals using the parser"
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": "AX1_REGISTRY_V1",
+  "protocol_hash": "dabdd87e588cf63b2d614fb009bace1f9cb95423ba54fa5c448fa456d256dac3",
+  "immutable": true,
+  "entries": [
+    {
+      "model": "B0_MOMENTUM",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "B0_REVERSAL",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "B1",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "B2",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "C1",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified",
+        "Historical dated sector assignment unavailable"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "C_VOLUME_ONLY",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified",
+        "Historical volume availability/unit chain unqualified"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "C2",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified",
+        "Historical dated sector assignment unavailable",
+        "Historical volume availability/unit chain unqualified"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "C3",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Historical bar/action availability and complete interval support unqualified",
+        "Effective qualified sample0;nonlinear gate not met"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "R0",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Primary baselines lack AX1PIT-qualified inputs",
+        "Secondary prerequisite not met"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "R1",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Primary baselines lack AX1PIT-qualified inputs",
+        "Secondary prerequisite not met"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "R2",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Primary baselines lack AX1PIT-qualified inputs",
+        "Secondary prerequisite not met"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    },
+    {
+      "model": "R3",
+      "scientific_class": "INCONCLUSIVE",
+      "execution_status": "BLOCKED_NOT_TRAINED",
+      "reasons": [
+        "Primary baselines lack AX1PIT-qualified inputs",
+        "Secondary prerequisite not met"
+      ],
+      "fit_count": 0,
+      "new_market_predictions": 0,
+      "metrics": null
+    }
+  ],
+  "unregistered_variants": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "cpp_tests",
+  "command": [
+    "ctest",
+    "--test-dir",
+    "hft_engine/build-release",
+    "--output-on-failure"
+  ],
+  "exit_code": 0,
+  "started": "2026-10-22T09:53:01.719671+00:00",
+  "finished": "2026-10-22T09:53:01.764897+00:00"
+}

@@ -1,0 +1,15 @@
+*** You are running in headless mode.
+WebDriver BiDi listening on ws://127.0.0.1:9251
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+1792846155168	RemoteAgent	INFO	Perform WebSocket upgrade for incoming connection from 127.0.0.1:43598
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+[Parent 44311, Main Thread] WARNING: g_object_get: assertion 'G_IS_OBJECT (object)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:200
+
+(firefox:44311): GLib-GObject-CRITICAL **: 18:19:16.992: g_object_get: assertion 'G_IS_OBJECT (object)' failed
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.

@@ -1,0 +1,28 @@
+{
+  "schema_version": "a35-recovery-capabilities-v1",
+  "review_date": "2026-10-22",
+  "source_validity": "PARTIAL; official local attribution evidence varies; third-party rights unresolved",
+  "integrity": "FIVE_LOCAL_ARCHIVES_CRC_SCHEMA_HASH_PASS",
+  "exact_prior_reference_observations_retained": 10,
+  "new_reference_certifications": 0,
+  "structurally_valid_diagnostic_rows": 25,
+  "vendor_comparable_rows": 20,
+  "verified_analytical_returns": 0,
+  "verified_total_returns": 0,
+  "mbo_qualified_sessions": 0,
+  "new_free_verified_mbo_sources": 0,
+  "fresh_evaluation": "NOT_AUTHORIZED; exposure ledger and prospective freeze required",
+  "execution_simulation": "BLOCKED_UNCHANGED",
+  "executable_performance": "BLOCKED_UNCHANGED",
+  "exploratory_return_capability": "UNCHANGED_LOWER_TRUST_VENDOR_QUALIFIED_EXPLORATORY_RETURN",
+  "historical_forecasts_run": false,
+  "hmm_fits_run": false,
+  "mvo_run": false,
+  "backtests_run": false,
+  "permitted": [
+    "offline evidence inspection",
+    "source metadata discovery",
+    "exact prior reference reads through existing RecoveryStore"
+  ],
+  "decision": "STOP_AFTER_DATA_RECOVERY_AUDIT; no execution or return-certification promotion"
+}

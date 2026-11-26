@@ -1,0 +1,71 @@
+{
+  "material_findings": [
+    {
+      "id": "C7-ACCEPT-01",
+      "severity": "MEDIUM",
+      "decision": "MATERIAL_ACCEPTANCE_FAILURE",
+      "title": "Late durable correction can leave direct evaluation metrics unmarked as an older ledger snapshot",
+      "code": [
+        "research/safety_stabilization/adapter.py:SafetyRecorder.evaluate",
+        "research/safety_b495/evaluation.py:evaluate",
+        "research/safety_b493/evaluation.py:evaluate"
+      ],
+      "mechanism": "evaluate reads events once, then computes from that list. A second authorized scratch recorder can append a semantic invalidation before computation. The returned metrics have neither as_of_ledger_head nor a historical-view marker.",
+      "scope": "Unversioned evaluation presentation; no second outcome, ledger corruption or authorized real operation demonstrated. The old metrics are correct for the earlier snapshot. The safety failure is their unmarked stale presentation.",
+      "acceptance_criterion": "A pre-return correction must suppress current metrics, or the read must explicitly identify its immutable earlier ledger snapshot. This matches the already adopted batch view boundary.",
+      "witnesses": [
+        {
+          "snapshot_head": "1078ab910531baec5f1f3d6ad98905d0246192c9e9bf18cca62f6bdddc31bdca",
+          "committed_head": "c97429dcfbb64cd67d81d74aa946a9ace8da467dcdf9ed126c249ef16e543129",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": 0.9390243902439026,
+          "returned_as_of_head": null,
+          "returned_view": null,
+          "next_read_mean_delta_ic": null
+        },
+        {
+          "snapshot_head": "4b489a958bb48f9531b3b9f58d7b8c2aa79b9c50ed5febec7a53fda5f3b235c0",
+          "committed_head": "799df13f75aa51d249620a0ce00e43e84e77b264444d63ed41a97cee9283d5c0",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": 0.9390243902439026,
+          "returned_as_of_head": null,
+          "returned_view": null,
+          "next_read_mean_delta_ic": null
+        }
+      ],
+      "reproductions": 2,
+      "smallest_remedy": "Bind every direct evaluate response to the ledger head actually read and document snapshot semantics. If promising current-head semantics, recheck the head and suppress/retry on change before returning. Add the exact interleaving regression. No implementation changed here."
+    }
+  ],
+  "acknowledgement_observation": {
+    "id": "C7-ACK-OBSERVATION",
+    "acceptance_defect": false,
+    "initial_stricter_probe": "Failed: immediate AuditRejection with exact durable receipt was required by the new test",
+    "actual": "PersistenceUnresolved(intent_persisted=True, business_success_claimed=False), followed by exact durable rejection receipt on explicit retry",
+    "conclusion": "Immediate read recovery is not guaranteed. Explicit uncertainty is permitted by the no-false-success/no-false-absence contract. The original red probe is retained, not xfailed or rewritten.",
+    "contract_test": {
+      "counts": {
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfail": 0
+      },
+      "cases": [
+        {
+          "id": "outputs.rama_rank_acceptance.v1.test_ack_recovery_contract::test_lost_rejection_ack_is_explicitly_unknown_then_same_receipt_recovers",
+          "status": "passed",
+          "witness": {
+            "first_state": "UNRESOLVED_REQUIRES_EXPLICIT_RECOVERY",
+            "intent_persisted": true,
+            "business_success_claimed": false,
+            "retry_state": "DURABLE_REJECTION",
+            "exact_receipt": "ae2d6131ec3a8d7429bbbbcf1329c21be3af2de42e292c5d1e45119322ecbb19"
+          },
+          "failure_message": null
+        }
+      ],
+      "sha256": "d31f4d600ff55a8bb107c72fad2cbe4123266acd86aab14683deabc3715f9125"
+    }
+  }
+}

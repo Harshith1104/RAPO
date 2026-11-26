@@ -1,0 +1,193 @@
+{
+  "authority": {
+    "access_approved": false,
+    "capture_authorized": false,
+    "prediction_recording_authorized": false,
+    "protocol_registered": false,
+    "scheduling_authorized": false,
+    "scientific_approved": false
+  },
+  "costs": {
+    "cost_rule": "Dated fee/spread/impact evidence for net claims; otherwise illustrative sensitivities. Turnover includes exits and entry/exit per sleeve,not assumed free.",
+    "diagnostic": "Long-only top20 equalweight vs same100 universe; 5 interleaved sleeves each20%capital,each held5sessions; daily new sleeve and maturity of one sleeve",
+    "one_way_bps": [
+      10,
+      25,
+      50
+    ],
+    "participation_limit_past_ADV20": 0.01,
+    "reference_capital_INR": 1000000,
+    "risks": "Sector/market/beta/liquidity concentration diagnostics from past supported data; no adaptive neutralization or borrow-based short-net claim",
+    "economic_break_even_IC": null,
+    "economic_threshold_status": "UNRESOLVED_NO_NET_ALPHA_CLAIM",
+    "benchmark": "Matched baseline sleeve plus same-universe equalweight reference;unhedged predictive diagnostic only",
+    "accounting": "5 distinct20% sleeves;each entry/exit and cashflow;consolidate holdings,fees/spread/slippage/impact without netting away forced exits;10/25/50bps illustrative only",
+    "capital_sensitivity_INR": [
+      100000,
+      1000000,
+      10000000
+    ],
+    "fully_replaced_daily_total_capital_turnover": 0.4,
+    "actual_cost_sources_required": [
+      "dated fee/tax schedule",
+      "spread/auction evidence",
+      "order-size/impact support",
+      "settlement and exit costs"
+    ]
+  },
+  "created_at_utc": "2026-10-30T07:34:04.521927+00:00",
+  "design_id": "AX_STAGED_REVERSAL5_ESTIMATION_100_R1",
+  "economic_mechanism": "Temporary weekly price pressure/liquidity demand may partially reverse; older momentum is a fixed continuation control. Mechanism is a hypothesis, not proven in NSE or net of costs.",
+  "essential_pending": [
+    "Provider entitlement/zero-cost complete scope/current UDiFF normalization",
+    "Human acceptance of .03 interval objective and budget",
+    "Human scientific approval and new version freeze",
+    "Separate source-quality capture,forecast recording andscheduler authorities",
+    "Real economic break-even and dated cost evidence for any net interpretation"
+  ],
+  "features": {
+    "baseline": "R0=rank_pct(M)-0.5",
+    "challenger": "R1=0.5*(rank_pct(M)-0.5)+0.5*(rank_pct(Q)-0.5)",
+    "liquidity_bars_required": 60,
+    "model_architecture": "Deterministic fixed rank-score models; no Ridge refit, fitted coefficients, training window,validation calibration or retraining",
+    "older_momentum": "M_i=sum(log(1+r_TR)) over20 intervals ending s-5: levels[s-5]/levels[s-25]",
+    "preprocessing": "Cross-sectional average-tie percentile ranks centred at0.5 on the identical pre-outcome admitted cohort; no fitting, scaling training or imputation",
+    "required_TR_levels": 26,
+    "reversal": "Q_i=-sum(log(1+r_TR)) over last5 intervals ending s: -log(levels[s]/levels[s-5])",
+    "s": "d-2",
+    "score_model_version": "SHA256(protocol+feature_contract+implementation_source_hashes)",
+    "tuning_budget": 0,
+    "unit_policy": "No incompatible price/volume-era concatenation. Synthetic implementation conservatively denies mixedISIN/unit changes in60-session window; real complete action/no-action scope still required."
+  },
+  "forecast": {
+    "cadence": "Every actual session after source-quality and60-session liquidity runway; membership monthly",
+    "commit": "Before09:00 and before any entryOPEN; missed/late forecast cannot be backfilled",
+    "first_decision_rule": "First monthly decision after60 captured compatible liquidity sessions throughd-2 and quality review passed; never chosen by outcomes",
+    "identifier": "SHA256(canonical immutable schema,protocol,model,evidence,monthlyuniverse,cutoff and scores)",
+    "minimum_admitted_names": 80
+  },
+  "hypothesis": "Estimate mean paired date-level rank IC increment of fixed5-session reversal blend over older20-session momentum; no powered .005 efficacy promise.",
+  "implementation_scope": "SYNTHETIC_QA_ONLY;reuse sealed inactive collector,snapshot resolver,feature/scoring/matched-IC/bootstrap functions privately;focused wrappers for retained snapshots,entitlements,precision;no network or genuine mode",
+  "inference": {
+    "NaN_gaps_retained": true,
+    "block_scheduled_sessions": 20,
+    "blocked": "Missing rights/authorization,source identity/units/snapshot,maturity,coverage,breadth,454dates,halves,stride5 or effective-date gate;no completed genuine inference in QA",
+    "bootstrap_replicates": 2000,
+    "inconclusive": "Valid sample but interval includes0 or precision target missed;negative point estimate alone is not evidence against value",
+    "minimum_practical_delta": null,
+    "multiple_testing": "One primary horizon,feature blend,universe and estimand;one descriptive126-date interim;20/60 interval union prespecified robustness not signal search;no confirmatory rejection claim",
+    "negative": "All mandatory gates,union95% upper<0 and maximum halfwidth<=.03:NEGATIVE_PREDICTIVE_ESTIMATE_ONLY",
+    "nonoverlap": "Every5 scheduled sessions offset0; no offset search",
+    "positive": "All mandatory gates,union95% lower>0 and maximum halfwidth<=.03:POSITIVE_PREDICTIVE_ESTIMATE_ONLY",
+    "power": "Minimum valid inference window does not guarantee80%power at.005. Planning scenarios use datewiseSD/design effects,never stock-days as independent.",
+    "primary": "Mean date-level paired SpearmanIC(R1,5-session wealth)-SpearmanIC(R0,same observed wealth),conditional on supported preforecast admissions and observable labels;not full-cohort estimand under informative censoring",
+    "seed": 49,
+    "two_sided": true,
+    "reference_delta_not_economic_break_even": 0.005,
+    "primary_interval": "Union of fixed circular gap-preserving block-bootstrap95% intervals at20 and60 scheduled sessions,2000 replicates each,seeds49/50;report each and union;conservative dependence sensitivity,not guaranteed nonstationary coverage",
+    "effective_dates": "HAC Bartlett lags20 and60 on scheduled grid with pairwise finite covariance;D=max(5,LRV20/variance,LRV60/variance);n_eff=usable/D,minimum40;diagnostic proxy not independence proof",
+    "confirmation": "No stage3 confirmatory study is specified or authorized;economic target,variance/dependence justification,new preregistration and untouched future sample must precede it"
+  },
+  "market_requests_this_mission": 0,
+  "milestones": {
+    "final": {
+      "maximum_unscorable_scheduled_fraction": 0.1,
+      "min_each_252_half": 200,
+      "min_matched_names": 80,
+      "min_stride5_dates": 90,
+      "min_usable_dates": 454,
+      "minimum_outcome_coverage": 0.95,
+      "scheduled_dates": 504,
+      "stopping": "Exactly504 scheduled decision slots plus label/grace;no post-result extension;misses remain denominators",
+      "min_effective_dates": 40,
+      "CI95_maximum_halfwidth": 0.03
+    },
+    "preliminary": {
+      "min_stride5_dates": 20,
+      "min_usable_dates": 110,
+      "scheduled_dates": 126,
+      "use": "One descriptive estimate/coverage/dependence report at126 scheduled matured dates;no stop,tuning,coefficient change or sample-size adaptation based on results"
+    },
+    "quality": "Separate future source-quality authorization;30-90 calendar days,>=20 scheduled cycles,>=99% objects,>=95% complete cycles,zero unresolved critical defects;budget/time stop90days if not qualified;not reliability proof or efficacy."
+  },
+  "no_alpha_evidence": true,
+  "outcome": {
+    "censor": "After close of d+9 unresolved entitlement becomes primary CENSORED_UNKNOWN; retain in denominators; later amendments are revision sensitivities",
+    "endpoint": "OfficialCLOSE on d+4",
+    "entry": "OfficialOPEN on d",
+    "grace_actual_sessions": 5,
+    "gross_wealth": "Supported cash/share entitlement ledger; dividends,split/bonus shares,rights/merger terminal conversions explicit",
+    "maturity": "After endpoint close and receipt of qualified endpoint/cashflow versions",
+    "no_survivor_removal": true,
+    "zero_or_last_price_fallback": false
+  },
+  "primary_horizon_sessions": 5,
+  "schema": "RAMA_X_STAGED_REVERSAL_ESTIMATION_REVISION1",
+  "separate_from": [
+    "strict_AX2",
+    "completed_volume_V1",
+    "long_horizon_12_2_Ridge_momentum_proposal"
+  ],
+  "state": "PROPOSED_INACTIVE_AWAITING_HUMAN_REVIEW",
+  "timing": {
+    "available": "max(actual_receiver_first_seen_UTC,durable_manifest_commit_UTC) strictly before cutoff",
+    "cutoff": "09:00 Asia/Kolkata",
+    "embedded_dates_not_availability": true,
+    "feature_information_end": "d-2",
+    "unknown_clock": "Deny if receiver uncertainty straddles cutoff"
+  },
+  "universe": {
+    "breadth": "100 retained:50 does not reduce full daily-file/master rights burden and worsens concentration/noise; neither chosen using returns",
+    "complete_pool_scope_required": true,
+    "daily_status": "Every decision re-screen current effective master/status,listing support,60 compatible bars,units/actions and unchanged liquidity threshold;intersect immutable monthly100;no replacement or midmonth additions;re-entry only for original monthly members when all timely gates recover.",
+    "exclusions": [
+      "ETF",
+      "fund",
+      "REIT",
+      "InvIT",
+      "SME",
+      "partly_paid",
+      "preference",
+      "warrant",
+      "debt"
+    ],
+    "instrument": "ORDINARY_FULLY_PAID_EQUITY",
+    "listing_age": "Contemporaneously captured authoritative listing/identity history plus canonical252-session count; does not require252 newly captured prices or old availability claims",
+    "lookback_liquidity_sessions": 60,
+    "min_listing_sessions": 252,
+    "minimum_median_turnover_INR": 20000000,
+    "positive_actual_shares": true,
+    "rebalance": "First actual session of each calendar month",
+    "series": "EQ",
+    "size": 100,
+    "ties": "stable_security_id_ascending"
+  },
+  "supersedes_for_future_consideration": {
+    "file": "outputs/rama_x_accelerated_prospective/v1/protocol_config.json",
+    "sha256": "efdf4510823fa8d258b657513bea51d7d245545d885a23ad4039c36493e26a43",
+    "canonical_hash": "f799d32d4a5510aa865373292c71de31a8cf3e471c9a9a2ea7109e00a74dc2ea"
+  },
+  "objective": "C_STAGED_QUALITY_THEN_PRECISION_ESTIMATION_THEN_SEPARATE_CONFIRMATION_IF_JUSTIFIED",
+  "actions": {
+    "schema": "EXPLICIT_UNIT_ENTITLEMENT_R1",
+    "structural_order": "Provider-supported economic_order per security/effective date;never event_id lexical",
+    "dividends": "cash_per_share times holdings in explicit entitlement_unit,with entitlement evidence;pre/post transformation basis never inferred",
+    "entry": "Official ex-open units;exclude entry-day events only with explicit EXCLUDED_OFFICIAL_EX_OPEN evidence and matching post-action unit",
+    "complex": "Rights/merger/conversion unknown unless complete terminal cash_per_original_share entitlement valuation is supplied;otherwise pending then censored",
+    "volume": "Actual traded shares in declared source unit;no pre/post-unit concatenation;structural transitions in60-session feature window excluded conservatively",
+    "terminal_scope": "TOTAL_WINDOW_WEALTH_PER_ENTRY_SHARE includes terminal proceeds and all distributions within the label;bare offer/close-out/settlement cash alone is insufficient"
+  },
+  "snapshots": {
+    "retain": [
+      "exact raw source bytes",
+      "amendment lineage and source IDs",
+      "full scope-review body and clock evidence",
+      "full canonical snapshot bytes",
+      "forecast and first-terminal assessment",
+      "receipt manifest"
+    ],
+    "source_terms_required": true,
+    "missing_retention_rights": "BLOCKED",
+    "primary_corrections": "Precutoff latest unique amendment only;no forecast backfill;first terminal assessment frozen,later version sensitivity"
+  }
+}

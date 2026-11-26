@@ -1,0 +1,38 @@
+{
+  "method": "Calendar-only function checks plus executed synthetic pytest cases;no actual forecast",
+  "November": {
+    "anchor": "2026-10-30",
+    "decision": "2026-11-02",
+    "endpoint": "2026-11-30",
+    "deadline": "2026-12-07",
+    "special_session_counted": true
+  },
+  "December": {
+    "decision": "2026-12-01",
+    "planned_endpoint": "2026-12-29",
+    "result": "CENSORING_DEADLINE_CALENDAR_COVERAGE_MISSING",
+    "unknown2027sessions_not_invented": true
+  },
+  "semantic_cases": [
+    "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[dividend]",
+    "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[buyback]",
+    "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[identity]",
+    "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[basis]",
+    "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[unit]",
+    "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[scoped_revision]",
+    "tests.test_safety_b493::test_F02_identical_prices_with_corrected_historical_semantics_invalidate[combo]",
+    "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_security]",
+    "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[future_effective]",
+    "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[coverage_extension]",
+    "tests.test_safety_b493::test_F02_scoped_noncorrections_do_not_invalidate_inputs[unrelated_interval]",
+    "tests.test_safety_b493::test_F02_matured_evaluation_invalidated_by_new_review_without_overwrite"
+  ],
+  "hash_cases": [
+    "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/prospective_b45/data.py]",
+    "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/protocol_b49/registry.py]",
+    "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/nse_data_recovery/controls.py]",
+    "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[research/safety_b493/adapter.py]",
+    "tests.test_safety_b493::test_F07_runtime_dependencies_reject_tamper[outputs/b4_6/v2/official/CMTR71775.json]",
+    "tests.test_safety_b493::test_F07_no_hash_gaps_cycles_or_runtime_evidence_in_code_closure"
+  ]
+}

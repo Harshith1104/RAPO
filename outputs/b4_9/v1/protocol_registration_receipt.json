@@ -1,0 +1,15 @@
+{
+  "schema_version": "B49_LOCAL_DESIGN_REGISTRATION_V1",
+  "registered_at": "2026-10-24T12:00:01.828316+00:00",
+  "experiment_id": "RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1",
+  "revision": 1,
+  "protocol_hash": "aca56f0dd3d67115941f50db1fd7b5646b30553bc4b0d138cee754f755ac73a3",
+  "file_sha256": "213e82e4e2fdb22082ced227718d53a34ca19e099e957b5a48c9cf02a8e1c4bd",
+  "processing_hash": "65d26145a9cafb050fd455f47371bd9920cb4877865015a76d85719c1d54bfca",
+  "design_status": "DESIGN_REGISTERED_ACTIVATION_NOT_APPROVED",
+  "external_public_preregistration": false,
+  "operator_design_approval": false,
+  "activation_approval": false,
+  "genuine_ledger_write": false,
+  "recorder": "OFF"
+}

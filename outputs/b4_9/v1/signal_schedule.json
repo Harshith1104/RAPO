@@ -1,0 +1,11 @@
+{
+  "rule": "FIRST_EXCHANGE_SESSION_OF_CALENDAR_MONTH",
+  "timezone": "Asia/Kolkata",
+  "cutoff": "Immediately preceding actual NSE CM session close",
+  "earliest": "Cutoff actual session end+30min,and after last source/review,registration and explicit future approval",
+  "latest": "Strictly before first monthly session normal/special opening",
+  "exceptional": "Include exchange-declared live special sessions; not weekday calendars; hours and complete month must be reviewed",
+  "missed": "Log ABSTAIN; NO next-day/month catch-up,score-driven date selection or backfill",
+  "cadence_amendment": "B43 rank IC daily;monthly first-session Top10. B49 monthly-only prospective rank IC is explicit NEW design,not asserted identical sampling to historical daily IC.",
+  "prior_preview": "October23 cutoff/October26 signal is an engineering preview and NOT a monthly or genuine observation"
+}

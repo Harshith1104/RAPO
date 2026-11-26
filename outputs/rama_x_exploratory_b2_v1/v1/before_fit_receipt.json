@@ -1,0 +1,33 @@
+{
+  "checked_at_utc": "2026-10-30T03:45:54.278689+00:00",
+  "passed": true,
+  "protected_files": 7648,
+  "source_hashes_verified": 33,
+  "current_nse_archive_hashes_verified": 8,
+  "dataset_sha256": "697f1642457bf7d55cd29c9c04d85f17d7a3aeb22f62079da2c59b1bc4208669",
+  "protocol_identity": "2c05b61f7e66d499f0eea522e7d666ad8505a040bffc19f78ce68b1a8ebe1bb9",
+  "strict_AX2_authorized": false,
+  "exploratory_offline_fitting_authorized": true,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    },
+    "predictions": 0,
+    "outcomes": 0
+  },
+  "recorder": "OFF",
+  "approval": false
+}

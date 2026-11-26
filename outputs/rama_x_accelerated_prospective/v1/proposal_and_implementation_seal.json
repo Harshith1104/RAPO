@@ -1,0 +1,31 @@
+{
+  "sealed_at_utc": "2026-10-30T06:37:31.884720+00:00",
+  "state": "PROPOSED_INACTIVE_AWAITING_REVIEW",
+  "sha256": {
+    "research/rama_accelerated/v1/archive.py": "7c361db8fb6f59db86bb936421dd21ceec305d19e189088cf9674134d75db920",
+    "research/rama_accelerated/v1/common.py": "10d2b3471ac0c35d274288fc441efcac66c8cf3774949db065eeff2652b263db",
+    "research/rama_accelerated/v1/evaluation.py": "ec5c4a3b53f6fd5af13e72314fa87fe9aa3df2a009127d7d985117055975f181",
+    "research/rama_accelerated/v1/fixtures.py": "05e876d38aee5dd2d7cbf9848ff69a70278e448e3e5aa678bcbfd2f4b58749e7",
+    "research/rama_accelerated/v1/prepare.py": "fbde8b45ab434fbbe2b4bcfdb791a710eb705e55453abd1410f7410a75b794fc",
+    "research/rama_accelerated/v1/readable.py": "8d18e18f01248adca9dce4e77937548b03064e868f5c4ba0fe0961f086e30183",
+    "research/rama_accelerated/v1/reports.py": "5a7a70f05989d073f30a15d3171f4d7cba972473d8fe922813de7ef5272be2bf",
+    "research/rama_accelerated/v1/review_cli.py": "381b2fde9fdfe74628c97494c30e2250c6e7e3c960ebbc99c3cf1a8a90a77805",
+    "research/rama_accelerated/v1/runway.py": "330dd37afa1d89cfb04696d4acb79790d0382021ac34da513629a81f910ac610",
+    "research/rama_accelerated/v1/seal.py": "99d61b5761dc066a6a06b985cdfbb5ea10c7b020ab178214d0a6f59f20ab8d6e",
+    "research/rama_accelerated/v1/test_accelerated.py": "2aecafce0754f014c732d37449590457c87bc0451d1f74539f16dbe984d36c7a",
+    "research/rama_accelerated/v1/verify.py": "6dd61897d2aa9fefbe7c6ea63edc39409534ca6ba72c596c5c1fa5f1ff879d2f",
+    "outputs/rama_x_accelerated_prospective/v1/protocol_config.json": "efdf4510823fa8d258b657513bea51d7d245545d885a23ad4039c36493e26a43",
+    "outputs/rama_x_prospective_program/v1/prospective_momentum_protocol_PROPOSED.json": "717ae56b6137226d44acd0b1d45fa519356d4ff7b34c608a7e5a10c34841d633",
+    "outputs/rama_x_prospective_program/v1/forward_runway_assumptions.json": "80fa7487565142028c7a5e7d1a1923c11cf678c0da9e674cdf937a4bfdd195b3",
+    "outputs/rama_x_next_program/v1/proposed_protocol_config.json": "ad53b56672682be94687755975fbbea6d4157b4437d7ba964c30d817fa4ff131",
+    "research/rama_readiness_program/v1/collector.py": "d03b22eebf0555dbdfd8e6c3e28ba629116d105347935679a464d6c987d4fe7d",
+    "research/rama_readiness_program/v1/validation.py": "3742905f644cd0546df460ad34376aafcf1d843f2dfc09c18a541d1c2d03ee8d",
+    "research/rama_readiness_program/v1/common.py": "b2af7542f3f272d7752092e6b959c0b08f22e0ce465e7eb43b7f4867dec295e8",
+    "research/rama_readiness_program/v1/rank_entrypoint.py": "3e428d835dae8aa5cdc0229b5acec43f481d5336e0f5e90e395dab814d3baecb"
+  },
+  "protocol_canonical_hash": "f799d32d4a5510aa865373292c71de31a8cf3e471c9a9a2ea7109e00a74dc2ea",
+  "protocol_approved": false,
+  "registered": false,
+  "collection_enabled": false,
+  "scientific_performance_tested": false
+}

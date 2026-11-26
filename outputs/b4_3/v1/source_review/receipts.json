@@ -1,0 +1,92 @@
+{
+  "commit": "5dd7ab2889efdf646c573acf97d62e242b4f6818",
+  "author_code_executed": false,
+  "records": [
+    {
+      "url": "https://raw.githubusercontent.com/carlospascualmiralles/Market-Regimes-Machine-Learning/5dd7ab2889efdf646c573acf97d62e242b4f6818/README.md",
+      "retrieved_at": "2026-10-23T13:32:34.878805+00:00",
+      "http_status": 200,
+      "file": "README.md.txt",
+      "sha256": "bdf44c535c69e5a21b6ba8ec503d16561d85ee4f547177bf059984cd2d089024",
+      "bytes": 3205,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/carlospascualmiralles/Market-Regimes-Machine-Learning/5dd7ab2889efdf646c573acf97d62e242b4f6818/code/baseline.py",
+      "retrieved_at": "2026-10-23T13:32:35.574538+00:00",
+      "http_status": 200,
+      "file": "code_baseline.py.txt",
+      "sha256": "60041af5da247b047079bba0107c95c6565e2bd7cab2d176be4d2325530c4da2",
+      "bytes": 33623,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/carlospascualmiralles/Market-Regimes-Machine-Learning/5dd7ab2889efdf646c573acf97d62e242b4f6818/code/baseline_different_models.py",
+      "retrieved_at": "2026-10-23T13:32:35.935370+00:00",
+      "http_status": 200,
+      "file": "code_baseline_different_models.py.txt",
+      "sha256": "ea0cd8980815ed6118bb326a89e38bd619ff05a4f9d1f3429cff490c20845803",
+      "bytes": 35051,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/carlospascualmiralles/Market-Regimes-Machine-Learning/5dd7ab2889efdf646c573acf97d62e242b4f6818/code/expanding_hmm_regimes.py",
+      "retrieved_at": "2026-10-23T13:32:36.265223+00:00",
+      "http_status": 200,
+      "file": "code_expanding_hmm_regimes.py.txt",
+      "sha256": "53f8a467b4d6c300c284472ed97e760b6f61e60f3df2d10aa27c6c3ecac7d5e6",
+      "bytes": 5905,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/carlospascualmiralles/Market-Regimes-Machine-Learning/5dd7ab2889efdf646c573acf97d62e242b4f6818/code/finalHMM.py",
+      "retrieved_at": "2026-10-23T13:32:36.701283+00:00",
+      "http_status": 200,
+      "file": "code_finalHMM.py.txt",
+      "sha256": "a967349637ecaa1b8af82cd1b9d139f6aae76c8b99ffa5d44782f20e3dfff997",
+      "bytes": 4784,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/carlospascualmiralles/Market-Regimes-Machine-Learning/5dd7ab2889efdf646c573acf97d62e242b4f6818/code/portfolio_optimization.py",
+      "retrieved_at": "2026-10-23T13:32:37.110283+00:00",
+      "http_status": 200,
+      "file": "code_portfolio_optimization.py.txt",
+      "sha256": "a41f88fd2b8137898541a7f1650c988ab0a086f54323c49a7da48c3d88ff0b45",
+      "bytes": 17428,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/carlospascualmiralles/Market-Regimes-Machine-Learning/5dd7ab2889efdf646c573acf97d62e242b4f6818/code/transaction_costs.py",
+      "retrieved_at": "2026-10-23T13:32:37.517689+00:00",
+      "http_status": 200,
+      "file": "code_transaction_costs.py.txt",
+      "sha256": "a2afd3e916605da444dd0fead5b155c52e56bab8f68b0eedce85b66ebb6bac2d",
+      "bytes": 5710,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355387",
+      "retrieved_at": "2026-10-23T13:32:37.925984+00:00",
+      "http_status": 403,
+      "status": "UNAVAILABLE",
+      "error_type": "HTTPStatusError"
+    },
+    {
+      "url": "https://jurnal.uinsu.ac.id/index.php/zero/article/download/29447/12976",
+      "retrieved_at": "2026-10-23T13:32:38.655918+00:00",
+      "http_status": 200,
+      "file": "mvf.pdf",
+      "sha256": "ab92eb9bea7e7c0eb2c3344083a4dfe64a24fe4d3616251feedcd2a467b3c8fe",
+      "bytes": 849003,
+      "status": "CAPTURED_FOR_REVIEW_ONLY"
+    },
+    {
+      "url": "https://academic.oup.com/rfs/article/39/10/3035/8524346",
+      "retrieved_at": "2026-10-23T13:32:40.005521+00:00",
+      "http_status": 403,
+      "status": "UNAVAILABLE",
+      "error_type": "HTTPStatusError"
+    }
+  ]
+}

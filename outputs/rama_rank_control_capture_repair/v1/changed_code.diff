@@ -1,0 +1,250 @@
+--- research/safety_snapshot/adapter.py
++++ research/safety_control_capture/adapter.py
+@@ -1,25 +1,47 @@
+-"""Small candidate7 subclass: new binding and read-only evaluation wrapper."""
++"""Candidate8 subclass: parse and hash each captured configuration buffer once."""
++import base64
++import hashlib
++import json
+ from pathlib import Path
+ 
+-from research.safety_stabilization.adapter import SafetyRecorder as Previous
+-from research.nse_data_recovery.controls import digest
++from research.safety_snapshot.adapter import SafetyRecorder as Previous
+ from research.prospective_b45.ledger import sha
+-from .binding import ROOT, VERSION, read, validate
++from .binding import ROOT,VERSION,validate
+ from .evaluation import snapshot_evaluate
+ 
+ 
++def read(path):
++    """Return parsed document, immutable bytes and SHA-256 of THAT buffer."""
++    path=Path(path)
++    if path.name.startswith('.env') or path.is_symlink():raise PermissionError('CONFIGURATION_PATH_FORBIDDEN')
++    raw=path.read_bytes()
++    return json.loads(raw),raw,hashlib.sha256(raw).hexdigest()
++
++
++def document(kind,path,raw,digest):
++    return dict(kind=kind,file=str(Path(path).absolute()),sha256=digest,
++                byte_length=len(raw),bytes_base64=base64.b64encode(raw).decode('ascii'))
++
++
+ class SafetyRecorder(Previous):
+-    def _settings(self):
+-        c=read(self.path);self.config_hash=digest(self.path)
++    def capture_settings(self):
++        c,raw,control_hash=read(self.path)
+         if c['schema_version']!='B491_OPERATOR_CONFIG_V1' or c['namespace']!=('SYNTHETIC_QA' if self.qa else 'REAL_OBSERVATION'):raise PermissionError('CONFIG_NAMESPACE_OR_VERSION')
+-        f=Path(c['protocol_file'])
+-        if f.name.startswith('.env') or digest(f)!=c['protocol_sha256']:raise ValueError('PROTOCOL_FILE_CHANGED')
+-        p=read(f);validate(p,c['protocol_hash'])
++        path=Path(c['protocol_file'])
++        p,protocol_raw,protocol_digest=read(path)
++        if protocol_digest!=c['protocol_sha256']:raise ValueError('PROTOCOL_FILE_CHANGED')
++        validate(p,c['protocol_hash'])
+         if sha(p['processing'])!=c['processing_hash']:raise ValueError('PROCESSING_HASH_MISMATCH')
+         target=Path(c['ledger']).resolve()
+         if self.qa and target.is_relative_to((ROOT/'paper_trading/runtime').resolve()):raise PermissionError('QA_CANNOT_TARGET_EXISTING_RUNTIME')
+         if not self.qa and target!=Path(p['recorder']['genuine_destination']).resolve():raise PermissionError('WRONG_GENUINE_DESTINATION')
+-        self.config,self.protocol=c,p;return c,p
++        self.config,self.protocol,self.config_hash=c,p,control_hash
++        docs=[document('operator',self.path,raw,control_hash),document('protocol',path,protocol_raw,protocol_digest)]
++        return c,p,control_hash,docs
++
++    def _settings(self):
++        c,p,_,_=self.capture_settings()
++        return c,p
+ 
+     def preflight(self,calendar,bundle,signal):
+         result=super().preflight(calendar,bundle,signal)
+--- research/safety_snapshot/evaluation.py
++++ research/safety_control_capture/evaluation.py
+@@ -6,7 +6,10 @@
+ validation. Such results suppress current metrics and require explicit retry.
+ The immutable terminal primary remains historical data, never rewritten.
+ """
++import base64
+ import copy
++import hashlib
++import json
+ import sqlite3
+ from pathlib import Path
+ 
+@@ -14,6 +17,7 @@
+ from research.safety_stabilization import adapter as inherited
+ from research.safety_b495.operations import observed
+ from .binding import VERSION
++from research.safety_snapshot.evaluation import verify_receipt as verify_prefix_receipt
+ 
+ 
+ class EvaluationSnapshotUnavailable(RuntimeError):
+@@ -63,20 +67,24 @@
+ 
+ def snapshot_evaluate(adapter,calendar):
+     try:
+-        adapter._settings()
+-        c=copy.deepcopy(adapter.config);p=copy.deepcopy(adapter.protocol)
++        captured_c,captured_p,control_hash,documents=adapter.capture_settings()
++        c=copy.deepcopy(captured_c);p=copy.deepcopy(captured_p)
+         c['_configuration_file']=str(adapter.path.absolute())
+-        control_hash=adapter.config_hash
+         when=instant(adapter.now()).isoformat();cal=copy.deepcopy(calendar)
+         events=copy.deepcopy(adapter._events())
+         bound=dependencies(events,c,p,control_hash)
+-        before=observe(bound)
++        captured_hashes={doc['file']:doc['sha256'] for doc in documents}
++        # Configuration capture is not reopened for a second initial hash.
++        # A distinct live read occurs only at return validation below.
++        before={path:captured_hashes[path] if path in captured_hashes else observed(path)['sha256'] for path in bound}
+     except (OSError,sqlite3.Error,ValueError,TypeError,KeyError,AttributeError) as ex:
+         raise EvaluationSnapshotUnavailable(type(ex).__name__+':'+str(ex)) from ex
+-    identity=dict(schema_version='RAMA_EVALUATION_SNAPSHOT_V1',processing_version=VERSION,
++    identity=dict(schema_version='RAMA_EVALUATION_SNAPSHOT_V2_CAPTURED_CONTROLS',processing_version=VERSION,
+         protocol_hash=c['protocol_hash'],processing_hash=c['processing_hash'],namespace=c['namespace'],
+         ledger_head=head(events),ledger_events=len(events),ledger_event_prefix_sha256=sha(events),
+         ledger_file=str(Path(c['ledger']).absolute()),evaluated_at=when,calendar_hash=sha(cal),configuration_hash=control_hash,
++        effective_controls={k:copy.deepcopy(v) for k,v in c.items() if k!='_configuration_file'},
++        captured_configuration_documents=copy.deepcopy(documents),
+         input_dependency_bindings=bound,input_dependency_fingerprint=sha(bound),
+         observed_dependencies=before,observed_dependency_fingerprint=sha(before))
+     snapshot_id=sha(identity)
+@@ -118,14 +126,34 @@
+ 
+ 
+ def verify_receipt(result,events=None):
++    verify_prefix_receipt(result,events)
+     identity=result['evaluation_snapshot']
+-    if sha(identity)!=result['evaluation_snapshot_id']:raise ValueError('EVALUATION_SNAPSHOT_ID_MISMATCH')
+-    if result['as_of_ledger_head']!=identity['ledger_head']:raise ValueError('EVALUATION_LEDGER_HEAD_MISMATCH')
+-    if sha({k:v for k,v in result.items() if k!='evaluation_result_sha256'})!=result['evaluation_result_sha256']:raise ValueError('EVALUATION_RESULT_HASH_MISMATCH')
+-    if sha(identity['input_dependency_bindings'])!=identity['input_dependency_fingerprint']:raise ValueError('EVALUATION_DEPENDENCY_FINGERPRINT_MISMATCH')
+-    if sha(identity['observed_dependencies'])!=identity['observed_dependency_fingerprint']:raise ValueError('EVALUATION_OBSERVATION_FINGERPRINT_MISMATCH')
+-    if events is not None:
+-        count=identity['ledger_events'];prefix=events[:count]
+-        if len(prefix)!=count or head(prefix)!=identity['ledger_head'] or sha(prefix)!=identity['ledger_event_prefix_sha256']:
+-            raise ValueError('EVALUATION_LEDGER_PREFIX_MISMATCH')
++    documents=identity.get('captured_configuration_documents',[])
++    if len(documents)!=2 or {d.get('kind') for d in documents}!={'operator','protocol'}:
++        raise ValueError('CAPTURED_CONFIGURATION_DOCUMENTS_REQUIRED')
++    parsed={};bykind={}
++    for doc in documents:
++        try:
++            raw=base64.b64decode(doc['bytes_base64'],validate=True)
++            value=json.loads(raw)
++        except (ValueError,TypeError,KeyError) as ex:
++            raise ValueError('CAPTURED_CONFIGURATION_BYTES_INVALID') from ex
++        if len(raw)!=doc['byte_length'] or hashlib.sha256(raw).hexdigest()!=doc['sha256']:
++            raise ValueError('CAPTURED_CONFIGURATION_DIGEST_MISMATCH')
++        if identity['input_dependency_bindings'].get(doc['file'])!=[doc['sha256']] or identity['observed_dependencies'].get(doc['file'])!=doc['sha256']:
++            raise ValueError('CAPTURED_CONFIGURATION_DEPENDENCY_MISMATCH')
++        parsed[doc['kind']]=value;bykind[doc['kind']]=doc
++    control=parsed['operator'];protocol=parsed['protocol']
++    if control!=identity.get('effective_controls'):
++        raise ValueError('EFFECTIVE_CONTROLS_CAPTURE_MISMATCH')
++    if bykind['operator']['sha256']!=identity['configuration_hash']:
++        raise ValueError('EFFECTIVE_CONFIGURATION_HASH_MISMATCH')
++    if str(Path(control['protocol_file']).absolute())!=bykind['protocol']['file'] or control['protocol_sha256']!=bykind['protocol']['sha256']:
++        raise ValueError('EFFECTIVE_PROTOCOL_FILE_MISMATCH')
++    if control['protocol_hash']!=identity['protocol_hash'] or sha(protocol)!=identity['protocol_hash']:
++        raise ValueError('EFFECTIVE_PROTOCOL_HASH_MISMATCH')
++    if control['processing_hash']!=identity['processing_hash'] or sha(protocol['processing'])!=identity['processing_hash'] or protocol['processing']['version']!=identity['processing_version']:
++        raise ValueError('EFFECTIVE_PROCESSING_HASH_MISMATCH')
++    if control['namespace']!=identity['namespace'] or str(Path(control['ledger']).absolute())!=identity['ledger_file']:
++        raise ValueError('EFFECTIVE_NAMESPACE_OR_LEDGER_MISMATCH')
+     return True
+--- research/safety_snapshot/binding.py
++++ research/safety_control_capture/binding.py
+@@ -1,58 +1,41 @@
+-"""Additive revision8 binding; candidate7 and registered science are immutable."""
+-import ast
++"""One additive candidate9 proposal; prior candidate8/registrations stay intact."""
+ import copy
+-import importlib.util
+-from functools import lru_cache
+ from pathlib import Path
+ 
+-from research.safety_stabilization.binding import ROOT, DATA as PRIOR_DATA, SCIENCE, read
++from research.safety_snapshot.binding import ROOT,DATA as PRIOR_DATA,SCIENCE,read,closure as prior_closure
+ from research.safety_b493.binding import versions
+-from research.prospective_b45.ledger import sha, clock
+-from research.nse_data_recovery.controls import digest, json_new
++from research.prospective_b45.ledger import sha,clock
++from research.nse_data_recovery.controls import digest,json_new
+ 
+-OUT = ROOT/'outputs/rama_rank_snapshot_repair/v1'
+-PARENT = ROOT/'outputs/b4_9_stabilization/v1/candidate_protocol_revision7.json'
+-VERSION = 'RAMA_RANK_EVALUATION_SNAPSHOT_CANDIDATE8_V1'
+-DATA = tuple(PRIOR_DATA)+('outputs/b4_9_stabilization/v1/candidate_protocol_revision7.json',)
++OUT=ROOT/'outputs/rama_rank_control_capture_repair/v1'
++PARENT=ROOT/'outputs/rama_rank_snapshot_repair/v1/candidate_protocol_revision8.json'
++VERSION='RAMA_RANK_CAPTURED_CONTROL_CANDIDATE9_V1'
++DATA=tuple(PRIOR_DATA)+('outputs/rama_rank_snapshot_repair/v1/candidate_protocol_revision8.json',)
++NEW_CODE=tuple('research/safety_control_capture/'+n+'.py' for n in ['__init__','adapter','evaluation','binding'])
+ 
+ 
+-@lru_cache(maxsize=1)
+ def closure():
+-    todo=['research.safety_snapshot.'+n for n in ['binding','adapter','evaluation']]
+-    seen=set();files=set()
+-    while todo:
+-        name=todo.pop()
+-        if name in seen:continue
+-        seen.add(name);base=ROOT.joinpath(*name.split('.'))
+-        path=base/'__init__.py' if (base/'__init__.py').is_file() else base.with_suffix('.py')
+-        if not path.is_file():continue
+-        files.add(str(path.relative_to(ROOT)))
+-        package=name if path.name=='__init__.py' else name.rsplit('.',1)[0]
+-        for i in range(1,len(name.split('.'))):todo.append('.'.join(name.split('.')[:i]))
+-        for node in ast.walk(ast.parse(path.read_text())):
+-            if isinstance(node,ast.Import):todo.extend(x.name for x in node.names)
+-            elif isinstance(node,ast.ImportFrom):
+-                full=importlib.util.resolve_name('.'*node.level+(node.module or ''),package) if node.level else node.module
+-                if full:todo.extend([full]+[full+'.'+x.name for x in node.names if x.name!='*'])
+-    return tuple(sorted(files))
++    # These four modules add only stdlib imports and the already bound candidate8
++    # graph. The exact union is pinned; no parent implementation is rewritten.
++    return tuple(sorted(set(prior_closure())|set(NEW_CODE)))
+ 
+ 
+ def candidate():
+     parent=read(PARENT);p=copy.deepcopy(parent)
+-    p.update(schema_version='SNAPSHOT_INACTIVE_CANDIDATE8_V1',revision=8,registered_at=clock().isoformat(),
+-             status='INACTIVE_UNREGISTERED_CANDIDATE_REQUIRES_NEW_BINDING_AND_APPROVAL',supersedes_protocol_hash=sha(parent))
++    p.update(schema_version='CAPTURED_CONTROL_INACTIVE_CANDIDATE9_V1',revision=9,registered_at=clock().isoformat(),
++        status='INACTIVE_UNREGISTERED_CANDIDATE_REQUIRES_NEW_BINDING_AND_APPROVAL',supersedes_protocol_hash=sha(parent))
+     p['processing']=dict(version=VERSION,parent_processing_hash=sha(parent['processing']),
+         code_hashes={f:digest(ROOT/f) for f in closure()},data_hashes={f:digest(ROOT/f) for f in DATA},library_versions=versions(),
+-        fixes=['C7_ACCEPT_01_VERSION_BOUND_EVALUATION_SNAPSHOT'],scientific_definitions_changed=False,
+-        evaluation_read_contract='Always historical-as-of identified snapshot; pre/post evidence and head checks; changes suppress current metrics and require retry; no implicit cache; no terminal mutation')
+-    p['safety_candidate'].update(registered=False,approved=False,activation=False,revision7_preserved=True)
++        fixes=['C8_ACCEPT_01_SAME_BUFFER_CONFIGURATION_PARSE_AND_HASH'],scientific_definitions_changed=False,
++        evaluation_read_contract='Candidate8 ledger/evidence snapshot semantics; captured operator/protocol bytes and exact effective controls; independent live return validation; no unqualified CURRENT result')
++    p['safety_candidate'].update(registered=False,approved=False,activation=False,revision8_preserved=True)
+     return p
+ 
+ 
+ def validate(p,expected):
+     if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+     parent=read(PARENT)
+-    if p['revision']!=8 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
++    if p['revision']!=9 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+     if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+     if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+     pins=p['processing']['code_hashes']
+@@ -64,13 +47,12 @@
+ 
+ 
+ def freeze():
+-    p=candidate();path=OUT/'candidate_protocol_revision8.json';json_new(path,p)
++    p=candidate();path=OUT/'candidate_protocol_revision9.json';json_new(path,p)
+     json_new(OUT/'candidate_recorder_OFF.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',mode='OFF',paused=True,
+         namespace='REAL_OBSERVATION',protocol_file=str(path),protocol_sha256=digest(path),protocol_hash=sha(p),processing_hash=sha(p['processing']),
+         ledger=p['recorder']['genuine_destination'],design_approval=None,passive_approval=None,first_signal=None,review_ack=None))
+     json_new(OUT/'candidate_binding_receipt.json',dict(protocol_hash=sha(p),processing_hash=sha(p['processing']),
+-        parent_hash=sha(read(PARENT)),registered=False,approved=False,activation=False,recorder='OFF',
+-        independent_safety_acceptance='NOT_CLAIMED_PENDING_ONE_BOUNDED_CHECK'))
++        parent8_hash=sha(read(PARENT)),registered=False,approved=False,activated=False,recorder='OFF_PAUSED',independent_acceptance='NOT_CLAIMED'))
+ 
+ 
+ if __name__=='__main__':freeze()

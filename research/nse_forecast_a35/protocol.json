@@ -1,0 +1,23 @@
+{
+  "version": "a35-stageA-v1",
+  "research_window": ["2017-01-01", "2023-12-31"],
+  "planned_folds": [2021, 2022, 2023],
+  "historical_trials_authorized_only_after": "independent adjusted analytical return capability and conservative publication availability",
+  "models": ["historical_mean", "pooled_shrinkage", "signal_reversal3", "signal_lowvol63", "signal_volmom126", "signal_residual_reversal3_NEGATIVE_CONTROL", "robust_combination"],
+  "units": "decimal_simple_return_per_session",
+  "forecast_horizon_sessions": 1,
+  "availability_lag_sessions": 1,
+  "training_window_sessions": 252,
+  "minimum_training_observations": 126,
+  "daily_forecast_absolute_bound": 0.02,
+  "signal_ridge_penalty": 10.0,
+  "combination_weights": [0.5, 0.5],
+  "mean_uncertainty": "IID standard error diagnostic only; serial/cross-sectional dependence may invalidate interval coverage",
+  "signal_uncertainty": "training residual standard deviation diagnostic, not calibrated predictive probability",
+  "shrinkage_assumption": "cross-sectional normal-normal empirical-Bayes-style moment approximation with dependence limitations; no dominance claim",
+  "seed": 20261022,
+  "historical_execution": "BLOCKED",
+  "stage_B_C_D": "DO_NOT_ADVANCE_IF_STAGE_A_INPUT_GATE_FAILS",
+  "hypothesis_selection": "NONE",
+  "exposed_2024_2025": "EXCLUDED_NOT_FRESH_HOLDOUT"
+}

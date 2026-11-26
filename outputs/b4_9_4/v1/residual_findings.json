@@ -1,0 +1,63 @@
+[
+  {
+    "id": "B494-N01",
+    "severity": "HIGH",
+    "finding": "F01",
+    "title": "Stale finality/action-scope review accepted for a later endpoint",
+    "tests": [
+      "test_F01_final_source_review_cannot_predate_the_source_session"
+    ],
+    "source": [
+      "research/monthly_b491/ingress.py:65",
+      "research/safety_b493/adapter.py:161",
+      "research/protocol_b49/core.py:198"
+    ],
+    "witness": "Review timestampOctober28supports November30final daily closes/actions;assessment MATURED,n40",
+    "required_action": "Separate static identity/basis assertions from session finality and complete action-scope review;bind their availability to relevant actual source receipts and completed session"
+  },
+  {
+    "id": "B494-N02",
+    "severity": "HIGH",
+    "finding": "F02",
+    "title": "Incomplete dependency suppresses a simultaneously known correction",
+    "tests": [
+      "test_F02_known_correction_cannot_be_suppressed_by_missing_dependency"
+    ],
+    "source": [
+      "research/safety_b493/adapter.py:129",
+      "research/safety_b493/evaluation.py:14"
+    ],
+    "witness": "changed=true,incomplete=true,no durable invalidation,previous matched_months1 and IC retained;raw archives byte-identical",
+    "required_action": "Distinguish unknown components from established scoped corrections;durably invalidate known affected conclusions without requiring every other source to be available"
+  },
+  {
+    "id": "B494-N03",
+    "severity": "MEDIUM",
+    "finding": "F04",
+    "title": "Append-time safety rejection loses authorized attempt/abstention history",
+    "tests": [
+      "test_F04_source_rejection_just_before_commit_must_leave_durable_reason"
+    ],
+    "source": [
+      "research/safety_b493/adapter.py:55",
+      "research/safety_b493/adapter.py:128"
+    ],
+    "witness": "SOURCE_CHANGED_BEFORE_APPEND raised;no prediction,START,abstention or durable attempt",
+    "required_action": "Provide an authorized durable operational intent/result path for precommit/under-lock rejections;never fabricate a prediction or bypass OFF on logging failures"
+  },
+  {
+    "id": "B494-N04",
+    "severity": "MEDIUM",
+    "finding": "F06",
+    "title": "Invalidated/no-outcome prediction prevents terminal latch at cap",
+    "tests": [
+      "test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome"
+    ],
+    "source": [
+      "research/safety_b493/lifecycle.py:64",
+      "research/safety_b493/adapter.py:168"
+    ],
+    "witness": "START,PREDICTION,INVALIDATION,CHECKPOINT;180cap_closed=true;frozen_primary=null",
+    "required_action": "Treat a definitive input invalidation as a terminally resolved exclusion under explicit reviewed rules;freeze membership/exclusions at the cap without requiring invented accepted outcomes"
+  }
+]

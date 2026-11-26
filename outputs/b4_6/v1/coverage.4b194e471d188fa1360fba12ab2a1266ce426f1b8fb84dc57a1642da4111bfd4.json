@@ -1,0 +1,1296 @@
+{
+  "version": "B46_COVERAGE_V1",
+  "stocks_requested": 40,
+  "daily_successes": 80,
+  "unique_candles": 7920,
+  "stocks_with127_raw": 40,
+  "calendar_qualified": 0,
+  "identity_action_qualified": 0,
+  "feature_qualified": 0,
+  "mode": "OFF",
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "inference": "ABSTAIN",
+  "rows": [
+    {
+      "symbol": "ICICIBANK",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "instrument_key": "NSE_EQ|INE742F01042",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "instrument_key": "NSE_EQ|INE437A01024",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "instrument_key": "NSE_EQ|INE021A01026",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "AXISBANK",
+      "instrument_key": "NSE_EQ|INE238A01034",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "instrument_key": "NSE_EQ|INE917I01010",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "instrument_key": "NSE_EQ|INE918I01026",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "instrument_key": "NSE_EQ|INE296A01032",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "instrument_key": "NSE_EQ|INE397D01024",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "instrument_key": "NSE_EQ|INE216A01030",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "instrument_key": "NSE_EQ|INE059A01026",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "instrument_key": "NSE_EQ|INE522F01014",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "instrument_key": "NSE_EQ|INE361B01024",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "DRREDDY",
+      "instrument_key": "NSE_EQ|INE089A01031",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "instrument_key": "NSE_EQ|INE066A01021",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "instrument_key": "NSE_EQ|INE047A01021",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "instrument_key": "NSE_EQ|INE860A01027",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "instrument_key": "NSE_EQ|INE038A01020",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "instrument_key": "NSE_EQ|INE030A01027",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "instrument_key": "NSE_EQ|INE095A01012",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "instrument_key": "NSE_EQ|INE154A01025",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "instrument_key": "NSE_EQ|INE019A01038",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "instrument_key": "NSE_EQ|INE237A01036",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "instrument_key": "NSE_EQ|INE018A01030",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "instrument_key": "NSE_EQ|INE585B01010",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "NESTLEIND",
+      "instrument_key": "NSE_EQ|INE239A01024",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "NTPC",
+      "instrument_key": "NSE_EQ|INE733E01010",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "instrument_key": "NSE_EQ|INE213A01029",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "instrument_key": "NSE_EQ|INE752E01010",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "instrument_key": "NSE_EQ|INE062A01020",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "instrument_key": "NSE_EQ|INE044A01036",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "instrument_key": "NSE_EQ|INE081A01020",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "instrument_key": "NSE_EQ|INE669C01036",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "instrument_key": "NSE_EQ|INE280A01028",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "instrument_key": "NSE_EQ|INE481G01011",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    },
+    {
+      "symbol": "WIPRO",
+      "instrument_key": "NSE_EQ|INE075A01022",
+      "raw_closes": 198,
+      "numeric_valid_closes": 198,
+      "at_least127": true,
+      "missing_base_schedule": [
+        "2026-01-15",
+        "2026-10-23"
+      ],
+      "unexpected_dates": [
+        "2026-02-01"
+      ],
+      "latest_returned": "2026-10-22",
+      "missing_latest": true,
+      "identical_snapshots": true,
+      "revisions": false,
+      "rejected_records": [],
+      "large_unit_jumps": [],
+      "price_basis": "UNKNOWN",
+      "identity_history": "UNSUPPORTED",
+      "action_coverage": "UNSUPPORTED",
+      "qualified_returns": 0,
+      "qualified_features": false,
+      "reasons": [
+        "IDENTITY_INTERVAL_UNSUPPORTED",
+        "ACTION_ABSENCE_AND_ADJUSTMENT_BASIS_UNSUPPORTED",
+        "VENDOR_TO_PROVIDER_FEATURE_SEMANTICS_UNVERIFIED",
+        "CALENDAR_ADDITIONAL_NOTICES_NOT_RECONCILED",
+        "LATEST_CUTOFF_MISSING"
+      ]
+    }
+  ]
+}

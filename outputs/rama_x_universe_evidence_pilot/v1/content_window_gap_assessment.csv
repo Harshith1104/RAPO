@@ -1,0 +1,15 @@
+pilot_date,information_through,required_lookback_slots,canonical_slots_in_local_scope,annual_content_slots_present,entire_annual_source_sessions_missing,prior2017_calendar_required,prior252_session_scope_complete,eight_special_sessions_retained,lookback_qualified,explanation
+2017-01-02,,60,0,0,,True,False,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2017-07-03,2017-06-29,60,60,60,,False,False,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2018-01-01,2017-12-28,60,60,59,2017-10-19,False,False,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2018-07-02,2018-06-28,60,60,60,,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2019-01-01,2018-12-28,60,60,59,2018-11-07,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2019-07-01,2019-06-27,60,60,60,,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2020-01-01,2019-12-30,60,60,59,2019-10-27,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2020-07-01,2020-06-29,60,60,60,,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2021-01-01,2020-12-30,60,60,59,2020-11-14,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2021-07-01,2021-06-29,60,60,60,,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2022-01-03,2021-12-30,60,60,59,2021-11-04,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2022-07-01,2022-06-29,60,60,60,,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2023-01-02,2022-12-29,60,60,59,2022-10-24,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery
+2023-07-03,2023-06-28,60,60,60,,False,True,True,False,An absent entire session cannot be replaced with a preceding ordinary day; pilot16 recovery is not all-symbol recovery

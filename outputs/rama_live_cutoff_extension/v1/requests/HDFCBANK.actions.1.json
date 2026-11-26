@@ -1,0 +1,17 @@
+{
+  "symbol": "HDFCBANK",
+  "instrument_key": "NSE_EQ|INE040A01034",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:13:32.416729+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE040A01034/corporate-actions",
+  "retrieved_at": "2026-10-31T06:13:32.948971+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/b58840040c99249817ebe75813ed5cec2c8fb5707b422d11c8a6a18f23ed4dc1.json",
+  "sha256": "b58840040c99249817ebe75813ed5cec2c8fb5707b422d11c8a6a18f23ed4dc1",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "records": 1
+}

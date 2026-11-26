@@ -1,0 +1,80 @@
+INFO:     Started server process [16166]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:41608 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41608 - "GET /terminal-assets/assets/index-CtQtGes2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41610 - "GET /terminal-assets/assets/index-Cj-QE5oW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41610 - "GET /terminal-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41610 - "GET /terminal-assets/assets/StrategyTerminal-OpGFa6Ej.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41608 - "GET /terminal-assets/assets/StrategyTerminal-gOyicBZt.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41610 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:41610 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41608 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41616 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41610 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41616 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41638 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41616 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41622 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41646 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41608 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41610 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41638 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41616 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41622 - "GET /terminal-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36040 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36040 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43498 - "GET /api/v2/account?mode=HISTORICAL_RESEARCH HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:43512 - "GET /api/v2/activity?mode=HISTORICAL_RESEARCH HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:43542 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43520 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43536 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43558 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:43512 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43520 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43536 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43542 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43498 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43520 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /live-strategies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /terminal-assets/assets/index-IiNH2f_M.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /terminal-assets/assets/index-Cj-QE5oW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /terminal-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /terminal-assets/assets/StrategyTerminal-YXDC-LTS.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /terminal-assets/assets/StrategyTerminal-DX7UTA3m.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51140 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51172 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51144 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51154 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51172 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51162 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51140 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51144 - "GET /terminal-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/v2/paper-strategy-bridge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51144 - "POST /api/v2/paper-strategy-bridge/preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49578 - "GET /api/v2/account?mode=HISTORICAL_RESEARCH HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:49590 - "GET /api/v2/activity?mode=HISTORICAL_RESEARCH HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:49562 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49554 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49556 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49604 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:49578 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49590 - "GET /api/v2/activity?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49562 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49554 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49556 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49554 - "GET /api/v2/strategy-terminal HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16166]

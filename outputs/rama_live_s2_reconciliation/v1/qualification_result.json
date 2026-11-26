@@ -1,0 +1,185 @@
+{
+  "evaluated_at": "2026-10-31T07:43:45.093528+00:00",
+  "gates": {
+    "A": {
+      "status": "PASS"
+    },
+    "B": {
+      "status": "BLOCKED",
+      "reason": "HDFCBANK_CASH_HISTORY_ADJUSTMENT_CONTRACT_UNVERIFIED"
+    },
+    "C": {
+      "status": "BLOCKED",
+      "supported": 14
+    },
+    "D": {
+      "status": "BLOCKED",
+      "per_asset_required": 600,
+      "common_required": 126,
+      "risk_pool_size": 14
+    },
+    "E": {
+      "status": "BLOCKED",
+      "reason": "BLOCKED_CURRENT_RISK_COHORT_AND_HDFCBANK_BASIS"
+    }
+  },
+  "covariance": {
+    "status": "BLOCKED",
+    "per_stock_valid_returns": {
+      "ASIANPAINT": 607,
+      "BAJAJ-AUTO": 609,
+      "BRITANNIA": 611,
+      "CIPLA": 611,
+      "DIVISLAB": 611,
+      "EICHERMOT": 611,
+      "GRASIM": 611,
+      "HDFCBANK": 191,
+      "HINDALCO": 611,
+      "ICICIBANK": 611,
+      "INDUSINDBK": 613,
+      "INFY": 605,
+      "JSWSTEEL": 611,
+      "LT": 611,
+      "MARUTI": 611
+    },
+    "risk_eligible_symbols": [
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI"
+    ],
+    "total_slots": 621,
+    "all_cohort_common_dates": 168,
+    "estimator_common_dates": null,
+    "required_per_stock": 600,
+    "maximum_slots": 756,
+    "required_common_dates": 126,
+    "requires_600_common_dates": false,
+    "estimator_called": false
+  },
+  "diagnostic": {
+    "status": "QUALIFIED",
+    "per_stock_valid_returns": {
+      "ASIANPAINT": 607,
+      "BAJAJ-AUTO": 609,
+      "BRITANNIA": 611,
+      "CIPLA": 611,
+      "DIVISLAB": 611,
+      "EICHERMOT": 611,
+      "GRASIM": 611,
+      "HDFCBANK": 607,
+      "HINDALCO": 611,
+      "ICICIBANK": 611,
+      "INDUSINDBK": 613,
+      "INFY": 605,
+      "JSWSTEEL": 611,
+      "LT": 611,
+      "MARUTI": 611
+    },
+    "risk_eligible_symbols": [
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HDFCBANK",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI"
+    ],
+    "total_slots": 621,
+    "all_cohort_common_dates": 537,
+    "estimator_common_dates": 537,
+    "required_per_stock": 600,
+    "maximum_slots": 756,
+    "required_common_dates": 126,
+    "requires_600_common_dates": false,
+    "estimator_called": false
+  },
+  "qualified_per_stock": {
+    "ASIANPAINT": 607,
+    "BAJAJ-AUTO": 609,
+    "BRITANNIA": 611,
+    "CIPLA": 611,
+    "DIVISLAB": 611,
+    "EICHERMOT": 611,
+    "GRASIM": 611,
+    "HDFCBANK": 191,
+    "HINDALCO": 611,
+    "ICICIBANK": 611,
+    "INDUSINDBK": 613,
+    "INFY": 605,
+    "JSWSTEEL": 611,
+    "LT": 611,
+    "MARUTI": 611
+  },
+  "qualified_all15_common": 168,
+  "supported_long_intervals": 14,
+  "discrepancy_explained": true,
+  "added_action_records": [
+    {
+      "SYMBOL": "COASTCORP",
+      "COMPANY NAME": "Coastal Corporation Limited",
+      "SERIES": "EQ",
+      "PURPOSE": "Annual General Meeting/Dividend - Rs 1.2 Per Share",
+      "FACE VALUE": "2",
+      "EX-DATE": "20-Sep-2024",
+      "RECORD DATE": "-",
+      "BOOK CLOSURE START DATE": "21-Sep-2024",
+      "BOOK CLOSURE END DATE": "27-Sep-2024",
+      "multiplicity": 1
+    }
+  ],
+  "diagnostic_lost_dates": 84,
+  "lost_date_classes": {
+    "INITIAL_RETURN_AND_FOLLOWING": 2,
+    "CORPORATE_ACTION_OR_FOLLOWING": 80,
+    "PRESERVED_HISTORY_BOUNDARY": 2
+  },
+  "S2_computed": false,
+  "weights": null,
+  "computation": {
+    "status": "BLOCKED",
+    "failed_gates": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "eligible_for_recorded_session": true,
+    "decision_at": "2026-10-31T07:43:45.093441+00:00",
+    "weights": null,
+    "covariance": null,
+    "current_optimizer_calls": 0,
+    "current_estimator_calls": 0
+  },
+  "source_requests": {
+    "new_Upstox_requests": 0,
+    "new_candles": 0,
+    "official_action_queries": 1,
+    "official_action_exports": 1,
+    "observed_pages": 2
+  },
+  "recovered_candle_observations_reused": 12840,
+  "credentials_read": false,
+  "model_fits": 0,
+  "genuine_ledger_events": 47,
+  "virtual_orders": 0,
+  "brokerage_orders": 0
+}

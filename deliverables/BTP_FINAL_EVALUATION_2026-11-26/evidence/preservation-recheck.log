@@ -1,0 +1,72 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+__________ test_real_intake_no_silent_inference_or_protected_rewrite ___________
+
+    def test_real_intake_no_silent_inference_or_protected_rewrite():
+        funnel = json.loads((OUT/'before_after_qualification_funnel.json').read_text())
+        assert funnel['new_manual_files'] == 15 and funnel['fixed16_three_price_anchors_match'] == 16
+        assert funnel['fixed16_content_identity_coherent'] == 16 and funnel['fully_qualified'] == 0
+        receipt = json.loads((OUT/'inference_receipt.json').read_text())
+        assert receipt['status'] == 'ABSTAIN' and receipt['scores'] is None and receipt['recorder'] == 'OFF'
+        assert receipt['genuine_predictions'] == receipt['genuine_outcomes'] == 0
+        baseline = json.loads((OUT/'before.json').read_text())
+>       assert not compare(baseline['files'])['mismatches'] and not compare(baseline['runtime'])['mismatches']
+E       AssertionError: assert (not ['paper_trading/frontend/src/QuantTerminal.tsx'])
+
+tests/test_manual_evidence_b48.py:140: AssertionError
+_______________ test_real_source_dry_run_and_global_preservation _______________
+
+    def test_real_source_dry_run_and_global_preservation():
+        # One-shot receipt may not exist until QA generation;actual equality is
+        # checked in that generator and again when the receipt has been created.
+        f=OUT/'historical_real_input_dry_run.json'
+        if f.exists():
+            r=read(f);assert r['classification']=='HISTORICAL_REAL_INPUT_DRY_RUN' and r['two_equal'] and r['original_preview_equal']
+            assert not r['prospective_statistical_sample_inclusion']
+>       b=read(OUT/'before.json');assert not compare(b['files'])['mismatches'] and not compare(b['runtime'])['mismatches']
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert (not ['paper_trading/frontend/src/QuantTerminal.tsx'])
+
+tests/test_monthly_b491.py:371: AssertionError
+__________________ test_preservation_and_genuine_recorder_off __________________
+
+    def test_preservation_and_genuine_recorder_off():
+        b=read(OUT/'before.json')
+>       assert not compare(b['files'])['mismatches'] and not compare(b['runtime'])['mismatches']
+E       AssertionError: assert (not ['paper_trading/frontend/src/QuantTerminal.tsx'])
+
+tests/test_protocol_b49.py:273: AssertionError
+_______ test_no_source_review_or_preview_mutated_prior_seals_or_accounts _______
+
+    def test_no_source_review_or_preview_mutated_prior_seals_or_accounts():
+        b=read(OUT/'before.json')
+>       assert not compare(b['files'])['mismatches'] and not compare(b['runtime'])['mismatches']
+E       AssertionError: assert (not ['paper_trading/frontend/src/QuantTerminal.tsx'])
+
+tests/test_provenance_closure_b48_v3.py:160: AssertionError
+_______ test_all_protected_research_models_accounts_and_ledger_preserved _______
+
+    def test_all_protected_research_models_accounts_and_ledger_preserved():
+>       result=preservation();assert result['ledger_unchanged'] and not result['protected']['mismatches']
+               ^^^^^^^^^^^^^^
+
+tests/test_rama_x_ax1.py:271: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def preservation():
+        b=read(OUT/'before.json');state=ledger_state()
+        result=dict(protected=compare(b['files']),runtime=compare(b['runtime']),ledger=state,ledger_unchanged=state==b['ledger'],
+            runtime_file_set_unchanged=set(b['runtime'])=={str(p.relative_to(ROOT)) for p in (ROOT/'paper_trading/runtime').rglob('*') if p.is_file()},env_metadata_unchanged=env_stat()==b['env_metadata'],env_contents_not_read_or_hashed=True,controls=controls())
+        result['prior_seals']={tag:compare(read(ROOT/path)['sha256']) for tag,path in [('B495','outputs/b4_9_5/v1/completion_receipt.json'),('B496','outputs/b4_9_6/v1/completion_receipt.json')]}
+>       assert not result['protected']['mismatches'] and not result['runtime']['mismatches'] and result['ledger_unchanged'] and result['runtime_file_set_unchanged'] and result['env_metadata_unchanged']
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError
+
+research/rama_x_ax1/integrity.py:68: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite
+FAILED tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation
+FAILED tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off
+FAILED tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts
+FAILED tests/test_rama_x_ax1.py::test_all_protected_research_models_accounts_and_ledger_preserved
+5 failed in 34.97s

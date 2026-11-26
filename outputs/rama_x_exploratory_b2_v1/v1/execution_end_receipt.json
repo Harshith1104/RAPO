@@ -1,0 +1,19 @@
+{
+  "finished_at_utc": "2026-10-30T03:57:05.063217+00:00",
+  "decision": "EXPLORATORY_NULL_OR_NEGATIVE",
+  "historical_exploratory_model_fits": 18,
+  "primary_model_fits": 6,
+  "predeclared_sensitivity_fits": 12,
+  "all_actions_sensitivity_fits": 0,
+  "hyperparameter_searches": 0,
+  "primary_finite_predictions": 23610,
+  "primary_identical_prediction_keys": true,
+  "primary_paired_dates": 723,
+  "scored_stock_outcomes": 11438,
+  "engineering_tests": 37,
+  "numerical_reproduction_verified": true,
+  "additional_replay_fits": 0,
+  "strict_AX2_qualified_rows": 0,
+  "strict_AX2_market_fits": 0,
+  "operational_calls": 0
+}

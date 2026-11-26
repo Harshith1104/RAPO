@@ -1,0 +1,46 @@
+[
+  {
+    "symbol": "HDFCBANK",
+    "event": "2019 split",
+    "ex_date": "2019-09-19",
+    "record_date": "2019-09-20",
+    "ratio": "two-for-one",
+    "url": "https://www.msei.in/SX-Content/Circulars/2019/August/Circular-8016.pdf",
+    "file": "hdfcbank_2019.pdf",
+    "retrieved_at": "2026-10-23T13:51:45.945806+00:00",
+    "used_for_features": false,
+    "certifies_return_chain": false,
+    "http_status": 200,
+    "status": "OFFICIAL_DOCUMENT_CAPTURED",
+    "sha256": "a37e669fd5fd1c65ad1de064c10b39f70de845525fe87dcb5742d0e2818e4418"
+  },
+  {
+    "symbol": "RELIANCE",
+    "event": "2023 demerger special pre-open",
+    "ex_date": "2023-07-20",
+    "record_date": null,
+    "ratio": null,
+    "url": "https://nsearchives.nseindia.com/web/sites/default/files/2023-07/ind_prs17072023.pdf",
+    "file": "reliance_2023.pdf",
+    "retrieved_at": "2026-10-23T13:51:48.066248+00:00",
+    "used_for_features": false,
+    "certifies_return_chain": false,
+    "status": "LOCAL_CAPTURE_UNAVAILABLE_WEB_REFERENCE_ONLY",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "event": "2025 bonus; post-development explanation only",
+    "ex_date": "2025-08-26",
+    "record_date": "2025-08-27",
+    "ratio": "one-for-one bonus",
+    "url": "https://www.msei.in/SX-Content/Circulars/2025/August/Circular-17589.pdf",
+    "file": "hdfcbank_2025.pdf",
+    "retrieved_at": "2026-10-23T13:51:58.780365+00:00",
+    "used_for_features": false,
+    "certifies_return_chain": false,
+    "http_status": 200,
+    "status": "OFFICIAL_DOCUMENT_CAPTURED",
+    "sha256": "b631523697e47ee5a7482dbd4dc3718717047d25c02747ba259592b720020c25"
+  }
+]

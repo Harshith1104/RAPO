@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE044A01036/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:08:21.934853+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "SUNPHARMA",
+  "instrument_key": "NSE_EQ|INE044A01036",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/c27f9148b0a41393fb947266098f70e6557e1d8acbf781e78ad425a4eb3bc7ff.json",
+  "sha256": "c27f9148b0a41393fb947266098f70e6557e1d8acbf781e78ad425a4eb3bc7ff",
+  "started_at": "2026-10-24T08:08:21.817153+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

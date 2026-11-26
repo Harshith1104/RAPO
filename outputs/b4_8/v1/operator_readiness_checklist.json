@@ -1,0 +1,29 @@
+{
+  "schema_version": "B48_OPERATOR_CHECKLIST_V1",
+  "prepared_at": "2026-10-24T08:22:05.530936+00:00",
+  "status": "NOT_READY_INPUTS_AND_PROTOCOL_APPROVAL_REQUIRED",
+  "recorder": "OFF",
+  "checks": {
+    "original_model_and_code_unchanged": true,
+    "corrected_event_local_protocol_prepared": true,
+    "stable_current_cutoff_for_36": true,
+    "scoped_identity_chain_for_15": false,
+    "scoped_price_basis_for_15": false,
+    "complete_scoped_action_evidence_for_15": false,
+    "coherent_qualified_frozen_feature_vectors_15": false,
+    "real_preview_repeated_identically": false,
+    "new_processing_protocol_reviewed_and_approved": false,
+    "new_append_only_processing_commitment": false,
+    "operator_activation": false,
+    "twenty_session_future_calendar_fully_reviewed": false
+  },
+  "calendar_note": "Current cutoff and next normal session reviewed. Before any future activation, confirm special Muhurat 2026-11-08 session hours and maturity calendar; never treat an unqualified calendar as an observed outcome.",
+  "current_readiness_does_not_inherit_old_freeze_approval": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "backfill": false,
+  "virtual_strategy_orders": false,
+  "broker_orders": false,
+  "user_account_mutations": false,
+  "synthetic_qa": "Only fresh isolated QA databases, never research strategy orders or existing accounts."
+}

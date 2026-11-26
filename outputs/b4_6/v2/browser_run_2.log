@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_coverage_browser.py", line 47, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--run',default='v1');main(p.parse_args().run)
+                                                                     ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_coverage_browser.py", line 40, in main
+    exec(compile(source,'<B46_additive_browser_acceptance>','exec'),namespace);namespace['main'](run)
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<B46_additive_browser_acceptance>", line 51
+    assert client.get('/v2/account').json()['positions'][0]['quantity']==2
+IndentationError: unexpected indent

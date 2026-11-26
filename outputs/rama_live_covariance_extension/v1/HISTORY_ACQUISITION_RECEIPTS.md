@@ -1,0 +1,19 @@
+# Bounded history acquisition completed; rejected admission evidence retained
+
+**Provider:60/60 successful GETs,0failed requests,0transport retries.** Actual retrieval interval `2026-10-31T07:12:24.679075+00:00` through `2026-10-31T07:14:08.757543+00:00` on31October2026. Two requested chunks:1May2024–16January2025 and16January2025–16January2026, each observed twice at least2seconds apart. The first requested date is a holiday; first received session is2May2024. The ICICIBANK pilot passed before14-name expansion. Requests never extend past the accepted16January anchor; all later195-close evidence is reused.
+
+Received **12,840 candle observations**,6,405 distinct backfill stock-dates including15 already accepted boundary dates; **6,390 newly observed stock-dates**. Combined with the accepted2,925 stock-dates, the diagnostic panel contains9,315 distinct stock-dates (621x15). Every two-observation OHLCV/key tuple agrees. All15 chunk-boundary overlaps and all15 accepted-history overlaps match exactly, including integer volumes. No provider/provider price revision or silent overwrite occurred. Request URLs, instrument keys, actual retrieval times, attempts, byte counts and SHA256 values are in `provider_receipts.json`, per-request files and30 reconciliation receipts. Original unmodified response bytes are private-mode files under `private/`.
+
+Normal official source selection at [NSE reports](https://www.nseindia.com/all-reports#cr_equity_archives) recovered:
+
+| Download | Bytes | SHA256 | Result |
+|---|---:|---|---|
+|2May2024 bhavcopy wrapper|104415|`35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b`|ZIP/inner ZIP CRC passed; legacy dated CSV has all15 unique EQ rows|
+|2May2024 security wrapper|854500|`0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923`|ZIP/GZIP CRC passed; unique EQ identity points for15 names|
+|1May2024–15January2026 action CSV|534191|`a66f403b0b985a63334746867e48b8d3bf1be78b60cfeb017d1070aff87c1805`|Received; **complete-query admission failed**|
+
+The action page showed **Displaying1–50 of4,277 records**, with the exact custom dates and blank company/purpose filters. Its CSV parses to **4,276 data records** excluding the header. This one-record cardinality discrepancy is unexplained; it may concern counting/export behavior, but neither completeness nor irrelevance to the cohort is established. No missing event was invented, no extra row added and no repeat export campaign run. Known events remain useful positive evidence, including the HDFCBANK bonus, while the export is rejected as a complete-coverage certificate. This is a content/admission failure, not an HTTP/authentication failure.
+
+The official price anchor matches all five OHLCV fields for14 names. **HDFCBANK differs in all five:** official close1532.25 versus provider766.10, volume16737503 versus33475006; price ratio approximately2.000065 and quantity ratio exactly2. Same ISIN does not resolve this price/share-volume unit difference. No factor was applied, and neither source was overwritten.
+
+Normal browser snapshots, selected dates, actual observed/confirmation times, downloads and operator journal are under `official_browser_final/`. A JSON quoting error and local fixed-port bootstrap failures in the first workstation attempts are retained separately; no source export occurred in them. An ordinary pointer-navigation mistake is also retained in the final journal and was corrected before the observed dated selections. These are operator failures, not evidence of blocked source access. The successful workstation used an ephemeral local control port, made exactly1action export/2anchor downloads and was closed. No access-control workaround occurred. Source filenames, PDF dates and file modification times are not represented as original publication timestamps.

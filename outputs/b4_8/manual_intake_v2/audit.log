@@ -1,0 +1,22 @@
+{
+  "previous_fully_qualified": 0,
+  "fully_qualified": 0,
+  "raw_history": 40,
+  "calendar_history": 40,
+  "mathematical_masked_history": 40,
+  "dated_identity_contents_coherent": 40,
+  "independent_identity_intervals": 0,
+  "price_basis_supported": 0,
+  "action_coverage_supported": 0,
+  "current_cutoff_observed": 36,
+  "exact_frozen_numerical_features": 33,
+  "fixed16_content_identity_coherent": 16,
+  "fixed16_three_price_anchors_match": 16,
+  "fixed16_known_action_event_content": 17,
+  "authenticated_pdf_files": 4,
+  "required_archive_sessions_present": 3,
+  "unique_sampled_ohlc_matches": 116,
+  "new_manual_files": 15,
+  "source_unknown_relevant_files": 12,
+  "no_full_series_certificate": true
+}

@@ -1,0 +1,62 @@
+{
+  "protocol_hash": "fe26cb5dd0e3d52e735455ee6f02c99b758cc98a96ea4c6b6a7e624383e5e219",
+  "processing_hash": "6c977cefd8d6651901eb795fbe0a0f26c11057457305f2b43faa4f213485b976",
+  "registered_revision4_protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+  "scientific_sections_equal": {
+    "question": true,
+    "population": true,
+    "robustness_cohort": true,
+    "model": true,
+    "eligibility": true,
+    "schedule": true,
+    "outcome": true,
+    "ranking": true,
+    "analysis": true,
+    "top10": true
+  },
+  "recorder_definition_equal": true,
+  "code_pin_check": {
+    "total": 91,
+    "matched": 91,
+    "mismatches": []
+  },
+  "data_pin_check": {
+    "total": 12,
+    "matched": 12,
+    "mismatches": []
+  },
+  "library_versions_match": true,
+  "frozen_model": {
+    "version": "B45_RIDGE_2023_FROZEN_V1",
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_3/v2/models/ridge_2023.json",
+    "file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+    "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+    "features": [
+      "ret1",
+      "ret5",
+      "momentum20",
+      "logsum60",
+      "vol20",
+      "vol60",
+      "downside20",
+      "beta60",
+      "relative20",
+      "momentum_rank",
+      "volatility_rank",
+      "market20",
+      "market_vol20",
+      "breadth",
+      "dispersion"
+    ],
+    "original_freeze_sha256": "0ec09deebaade0467e209dab441c32aa46e2745610f3fb82cd1ed36fb5cfb7ed",
+    "training_start": "2017-07-21",
+    "training_cutoff": "2020-11-13",
+    "alpha": 100,
+    "refit": false
+  },
+  "registered": false,
+  "approved": false,
+  "activated": false,
+  "registration_readiness": "HOLD_CANDIDATE8_INDEPENDENT_ACCEPTANCE_FAIL",
+  "approval_boundary": "Existing revision4 registry/approvals cannot authorize a different candidate8 processing hash; separate registration and distinct approvals required only after a satisfactory independent decision"
+}

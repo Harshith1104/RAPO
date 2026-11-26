@@ -1,0 +1,39 @@
+{
+  "new": {
+    "file": "outputs/rama_x_accelerated_prospective/v1/tests_complete.xml",
+    "sha256": "29094bdb879dbd5ce6e9bedd8d5c7bae7301a8fbd647f6be70b7860f3e392b59",
+    "passed": 43,
+    "failed": 0,
+    "errors": 0,
+    "skips": 0,
+    "xfail": 0
+  },
+  "preserved_guard": {
+    "file": "outputs/rama_rank_inactive_authorization_review/v1/preserved_guard_regressions.xml",
+    "sha256": "b568af82e722bff7a09abac93df31af627b699ccdc8f81de25720c7c18aa6af1",
+    "passed": 4,
+    "failed": 0,
+    "errors": 0,
+    "skips": 0,
+    "xfail": 0
+  },
+  "total_passed": 47,
+  "total_failed": 0,
+  "preserved_guard_deselected": 14,
+  "old_independent_acceptance_not_relabelled": true,
+  "development_runs_not_pooled": [
+    {
+      "file": "tests_first.xml",
+      "passed": 35
+    },
+    {
+      "file": "tests_final.xml",
+      "passed": 39
+    }
+  ],
+  "commands": [
+    "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider research/rama_accelerated/v1/test_accelerated.py --basetemp=outputs/rama_x_accelerated_prospective/v1/scratch/pytest_complete --junitxml=outputs/rama_x_accelerated_prospective/v1/tests_complete.xml",
+    "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider research/rama_unblock/v1/test_guard.py -k 'correct_synthetic_approvals_do_not_cross or control_and_approval_replacement or candidate9_exact_binding or changed_processing_source_pin' --basetemp=outputs/rama_x_accelerated_prospective/v1/scratch/preserved_guard --junitxml=outputs/rama_rank_inactive_authorization_review/v1/preserved_guard_regressions.xml"
+  ],
+  "evidence_scope": "Synthetic fixtures and exact retained binding/guard checks only; no completed prospective experiment or external independent acceptance"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+    "sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "bytes": 88815,
+    "trading_date": "2023-01-16",
+    "schema": "NSE_CM_LEGACY_CSV_v1",
+    "source_attribution": "User identifies supplied bytes as official NSE historical Capital Market bhavcopy; independently bound to user-specified SHA256",
+    "source_landing_page": "https://www.nseindia.com/all-reports#cr_equity_archives",
+    "candidate_archive_url_not_verified_download_evidence": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JAN/cm16JAN2023bhav.csv.zip",
+    "download_date": null,
+    "source_publication_timestamp": null,
+    "filesystem_birth_time": "2026-10-22 11:33:06.237430088 +0530",
+    "filesystem_modification_time": "2026-10-22 11:33:06.389430786 +0530",
+    "timestamp_scope": "local filesystem metadata only, not independently verified download/publication evidence",
+    "source_license": "Existing NSE educational/noncommercial/attribution conditions; no redistribution rights inferred",
+    "inspection": {
+      "zip_crc": "PASS",
+      "internal_filename": "cm16JAN2023bhav.csv",
+      "csv_headers": [
+        "SYMBOL",
+        "SERIES",
+        "OPEN",
+        "HIGH",
+        "LOW",
+        "CLOSE",
+        "LAST",
+        "PREVCLOSE",
+        "TOTTRDQTY",
+        "TOTTRDVAL",
+        "TIMESTAMP",
+        "TOTALTRADES",
+        "ISIN",
+        ""
+      ],
+      "trailing_empty_column": true,
+      "row_count": 2390,
+      "quote_count": 5,
+      "record_layout": "one CSV header, comma separated rows; final empty field retained; legacy TIMESTAMP date and EQ series checked"
+    }
+  },
+  {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+    "sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "bytes": 91812,
+    "trading_date": "2023-06-15",
+    "schema": "NSE_CM_LEGACY_CSV_v1",
+    "source_attribution": "User identifies supplied bytes as official NSE historical Capital Market bhavcopy; independently bound to user-specified SHA256",
+    "source_landing_page": "https://www.nseindia.com/all-reports#cr_equity_archives",
+    "candidate_archive_url_not_verified_download_evidence": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JUN/cm15JUN2023bhav.csv.zip",
+    "download_date": null,
+    "source_publication_timestamp": null,
+    "filesystem_birth_time": "2026-10-22 11:33:46.450677167 +0530",
+    "filesystem_modification_time": "2026-10-22 11:33:46.496677515 +0530",
+    "timestamp_scope": "local filesystem metadata only, not independently verified download/publication evidence",
+    "source_license": "Existing NSE educational/noncommercial/attribution conditions; no redistribution rights inferred",
+    "inspection": {
+      "zip_crc": "PASS",
+      "internal_filename": "cm15JUN2023bhav.csv",
+      "csv_headers": [
+        "SYMBOL",
+        "SERIES",
+        "OPEN",
+        "HIGH",
+        "LOW",
+        "CLOSE",
+        "LAST",
+        "PREVCLOSE",
+        "TOTTRDQTY",
+        "TOTTRDVAL",
+        "TIMESTAMP",
+        "TOTALTRADES",
+        "ISIN",
+        ""
+      ],
+      "trailing_empty_column": true,
+      "row_count": 2436,
+      "quote_count": 5,
+      "record_layout": "one CSV header, comma separated rows; final empty field retained; legacy TIMESTAMP date and EQ series checked"
+    }
+  }
+]

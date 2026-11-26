@@ -1,0 +1,27 @@
+{
+  "weights": {
+    "ASIANPAINT": 0.09,
+    "BRITANNIA": 0.09,
+    "HDFCBANK": 0.09,
+    "INDUSINDBK": 0.09,
+    "MARUTI": 0.09,
+    "CIPLA": 0.09,
+    "HINDALCO": 0.09,
+    "ICICIBANK": 0.09,
+    "BAJAJ-AUTO": 0.09,
+    "GRASIM": 0.09,
+    "EICHERMOT": 0.0,
+    "LT": 0.0,
+    "JSWSTEEL": 0.0,
+    "INFY": 0.0,
+    "DIVISLAB": 0.0,
+    "CASH": 0.1
+  },
+  "method": "Existing Ridge Top10 equal stock targets: .9 equity/.1 cash, .09 per selected stock",
+  "reference": "research/rama_rank/risk.py::B_ridge capped_proportional and deterministic score/symbol ranking",
+  "source_inference_at": "2026-10-31T06:20:01.902492+00:00",
+  "shadow_only": true,
+  "orders_enabled": false,
+  "account_read": false,
+  "executed": false
+}

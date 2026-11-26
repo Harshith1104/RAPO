@@ -1,0 +1,83 @@
+{
+  "schema_version": "UPSTOX_PILOT_MAPPING_V1",
+  "source_url": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz",
+  "source_sha256": "8333ad5c533726252fd0123eb49d2f4a354a8073b4100f15aba2598151587980",
+  "retrieved_at": "2026-10-23T06:05:54.166526+00:00",
+  "mapping": {
+    "NSE_EQ|INE002A01018": {
+      "symbol": "RELIANCE",
+      "trading_symbol": "RELIANCE",
+      "isin": "INE002A01018",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "series_evidence": "official instrument_type EQ",
+      "tick_size": 10.0,
+      "name": "RELIANCE INDUSTRIES LTD",
+      "eligible": true,
+      "cas_eligible": true
+    },
+    "NSE_EQ|INE040A01034": {
+      "symbol": "HDFCBANK",
+      "trading_symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "series_evidence": "official instrument_type EQ",
+      "tick_size": 5.0,
+      "name": "HDFC BANK LTD",
+      "eligible": true,
+      "cas_eligible": true
+    },
+    "NSE_EQ|INE090A01021": {
+      "symbol": "ICICIBANK",
+      "trading_symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "series_evidence": "official instrument_type EQ",
+      "tick_size": 10.0,
+      "name": "ICICI BANK LTD.",
+      "eligible": true,
+      "cas_eligible": true
+    },
+    "NSE_EQ|INE009A01021": {
+      "symbol": "INFY",
+      "trading_symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "series_evidence": "official instrument_type EQ",
+      "tick_size": 5.0,
+      "name": "INFOSYS LIMITED",
+      "eligible": true,
+      "cas_eligible": true
+    },
+    "NSE_EQ|INE467B01029": {
+      "symbol": "TCS",
+      "trading_symbol": "TCS",
+      "isin": "INE467B01029",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "exchange": "NSE",
+      "segment": "NSE_EQ",
+      "instrument_type": "EQ",
+      "series": "EQ",
+      "series_evidence": "official instrument_type EQ",
+      "tick_size": 10.0,
+      "name": "TATA CONSULTANCY SERV LT",
+      "eligible": true,
+      "cas_eligible": true
+    }
+  }
+}

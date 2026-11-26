@@ -1,0 +1,7 @@
+# S3 and RAMA-X readiness only; no implementation
+
+S3 remains BLOCKED. No new HMM filtering, covariance or allocation was run. It first requires admitted S2 means and plain covariance on the identical risk cohort/order and constraints. It additionally needs the archived two-state model/scaler with cutoff31December2022 and its original three-feature observation definition: cross-sectional mean return, log rolling20 market volatility and dispersion, on the qualified at-least30-stock market basis. Fifteen recovered investment histories do not supply that regime basis.
+
+Supply a same-model terminal filtered state and complete qualified sequential path through the cutoff, or justify a complete causal replay under the frozen parameters. Do not use smoothed or archived-other-date probabilities. Preserve conditional covariance requirements:126matched finite rows, state probability mass and effective support>=50,126-row pooling prior and within/between-state mixture. Original500training rows describe the frozen artifact, not permission to refit.
+
+Only after both portfolios qualify may their risk be compared under both common matrices, with the same means, ordering and constraints. A covariance-derived regularization anchor also changes with covariance and must be disclosed. The preserved33-date study established no independent HMM risk/return advantage. No new S3 or RAMA-X implementation, hypothesis test or promotion occurred in this mission.

@@ -1,0 +1,53 @@
+{
+  "schema": "DRAFT_ONLY_CANDIDATE9_REGISTRATION_REVIEW",
+  "do_not_apply": true,
+  "expected_current_registry_file": "outputs/b4_9_1/v1/active_registry.json",
+  "expected_current_registry_sha256": "3e1a96de89ad5110635e9b3a17942c24d51e9eabe35f3bd3075619f18ebe76af",
+  "proposed_protocol": {
+    "file": "outputs/rama_rank_control_capture_repair/v1/candidate_protocol_revision9.json",
+    "file_sha256": "430ccc664e383f1ba3f932c6716b4556b493e28bf3be0067081c7abe190c3781",
+    "canonical_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4"
+  },
+  "proposed_processing_hash": "a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed",
+  "adapter_entrypoint": "research.safety_control_capture.adapter.SafetyRecorder",
+  "off_configuration": {
+    "file": "outputs/rama_rank_control_capture_repair/v1/candidate_recorder_OFF.json",
+    "sha256": "d18ab6cd166b25585cfc50883304348a71780800424e759f693b0a2e07f44acd"
+  },
+  "independent_acceptance": {
+    "file": "outputs/rama_rank_candidate9_acceptance/v1/candidate9_acceptance_verdict.json",
+    "sha256": "b02c3267ae45c5b3557c08c672354139b89a05251fee81b2e19fe97cc2e871c1"
+  },
+  "frozen_scientific_protocol_reference": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/proposed_protocol_revision4.json",
+    "sha256": "67e644c53eb5c300ef5c63706fd5292fac8e2186f87dfe3ef66ba03caa43e3d1"
+  },
+  "scientific_sections_equal": {
+    "question": true,
+    "population": true,
+    "robustness_cohort": true,
+    "model": true,
+    "eligibility": true,
+    "schedule": true,
+    "outcome": true,
+    "ranking": true,
+    "analysis": true,
+    "top10": true
+  },
+  "registration_authorized": false,
+  "design_approval": null,
+  "passive_activation_approval": null,
+  "first_signal": null,
+  "mode": "OFF",
+  "paused": true,
+  "write_authorization": false,
+  "prerequisites": [
+    "Separate explicit registration authorization",
+    "Approved registration mechanism and entrypoint binding for exact immutable identities",
+    "Resolve inherited unregistered-candidate genuine-write guard through separately authorized reviewed deployment path; any pinned-code change needs a new identity and appropriate validation",
+    "Distinct operator design approval after scientific/data readiness review",
+    "Distinct passive-activation approval, future start session and namespace binding",
+    "Verified live calendar, source provenance, action/unit scope and operational monitoring"
+  ],
+  "note": "This is a review payload, not a drop-in executable registry replacement. Acceptance PASS does not mutate proposal status or grant recording rights."
+}

@@ -1,0 +1,18 @@
+{
+  "frozen_at_utc": "2026-10-30T05:21:04.378969+00:00",
+  "tasks": [
+    {
+      "id": "NSE/SURV/50857",
+      "url": "https://nsearchives.nseindia.com/content/circulars/SURV50857.zip",
+      "name": "SURV50857.zip",
+      "kind": "OFFICIAL_TARGETED_SURVEILLANCE_STATUS_NOTICE",
+      "embedded_document_date": "20211231",
+      "effective_date": null,
+      "subject": "Applicability of Additional Surveillance Measure (ASM)"
+    }
+  ],
+  "max_requests": 1,
+  "total_mission_requests_cap": 20,
+  "retries": 0,
+  "reason": "Resolve GULPOLY ASM/series discrepancy using the next indexed dated ASM notice; stop after this request"
+}

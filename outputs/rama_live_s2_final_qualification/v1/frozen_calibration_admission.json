@@ -1,0 +1,120 @@
+{
+  "status": "QUALIFIED_FROZEN_MAP_APPLICATION",
+  "candidate": {
+    "slope_20": 0.0005129248351150667,
+    "residual_sd_20": 0.0678742266585428,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2023,
+    "model": "ridge",
+    "calibration_dates": 162,
+    "prediction_error_rank_sd": 0.2881928432015318,
+    "training_end": "2020-11-13",
+    "calibration_end": "2022-12-30"
+  },
+  "model_file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "calibration_file_sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+  "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "feature_order": [
+    "ret1",
+    "ret5",
+    "momentum20",
+    "logsum60",
+    "vol20",
+    "vol60",
+    "downside20",
+    "beta60",
+    "relative20",
+    "momentum_rank",
+    "volatility_rank",
+    "market20",
+    "market_vol20",
+    "breadth",
+    "dispersion"
+  ],
+  "same_saved_preprocessing": true,
+  "population_counts": {
+    "ASIANPAINT": 118,
+    "BAJAJ-AUTO": 133,
+    "BRITANNIA": 125,
+    "CIPLA": 146,
+    "DIVISLAB": 146,
+    "EICHERMOT": 145,
+    "GRASIM": 146,
+    "HDFCBANK": 121,
+    "HINDALCO": 146,
+    "ICICIBANK": 146,
+    "INDUSINDBK": 146,
+    "INFY": 120,
+    "JSWSTEEL": 135,
+    "LT": 146,
+    "MARUTI": 146
+  },
+  "all_current_members_represented": true,
+  "minimum_calibration_cross_section": 15,
+  "maximum_calibration_cross_section": 35,
+  "mean_vector": null,
+  "application_requires_new_fit": false,
+  "requires_current_future_labels": false,
+  "current_accuracy_or_alpha_established": false,
+  "empirical_transport_assumptions": [
+    "Conditional rank-to-active-return relationship may drift in2026",
+    "Fixed survivor cohort is not independently historical listing-universe qualified",
+    "First-order daily conversion and frozen shrinkage are model assumptions, not realized returns"
+  ],
+  "scope": "Frozen forward computational SHADOW_ONLY application on same source/target convention; no accuracy or profitability certification",
+  "actual_review_at": "2026-10-31T07:59:51.097054+00:00",
+  "calibration_rows": 4400,
+  "calibration_dates": 162,
+  "historical_population_symbols": 36,
+  "current_population_size": 15,
+  "chronological_calibration_last_decision": "2022-12-05",
+  "chronological_calibration_last_label": "2022-12-30",
+  "population_size_histogram": {
+    "15": 2,
+    "16": 1,
+    "17": 7,
+    "18": 3,
+    "19": 4,
+    "20": 7,
+    "21": 9,
+    "23": 6,
+    "24": 4,
+    "25": 2,
+    "26": 5,
+    "27": 26,
+    "28": 1,
+    "29": 28,
+    "30": 16,
+    "31": 10,
+    "32": 7,
+    "33": 12,
+    "34": 10,
+    "35": 2
+  },
+  "evidence_based_applicability": "All15current names represented in original calibration, cross-sections already15\u201335; unchanged percentile rule intentionally accepts risk-eligible subsets; full current source basis now same screened raw-close convention. Frozen deployment assumption retained, without empirical current-accuracy claim.",
+  "earlier_block_resolution": "HDFCBANK direct raw source removes conversion/basis conflict for consumed inputs; a separate efficacy revalidation is not invented as a mandatory gate",
+  "refs": [
+    {
+      "path": "outputs/b4_3/v2/feature_label_panel.parquet",
+      "sha256": "1e0781d1918f87ad7edaafadefab1f5d7a310f96c13505ec206a04f42a99d44c"
+    },
+    {
+      "path": "outputs/b4_5/v1/snapshots/final-v1/frozen_experiment_manifest_v2.json",
+      "sha256": "0ec09deebaade0467e209dab441c32aa46e2745610f3fb82cd1ed36fb5cfb7ed"
+    },
+    {
+      "path": "outputs/b4_3/v2/walk_forward_splits.csv",
+      "sha256": "c6487759d39baac10b199b11651ff1315e607b2e9d0b7ba9264c8d23aeed8f30"
+    },
+    {
+      "path": "research/rama_rank/core.py",
+      "sha256": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745"
+    },
+    {
+      "path": "research/rama_rank/run.py",
+      "sha256": "06c184ffb2bacfac9ce1143339098bb454841f882e855299cc3b54206a18bcfa"
+    }
+  ]
+}

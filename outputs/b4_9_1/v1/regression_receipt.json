@@ -1,0 +1,87 @@
+{
+  "schema_version": "B491_REGRESSION_V1",
+  "recorded_at": "2026-10-24T13:30:25.970056+00:00",
+  "python": {
+    "log": "python_full_final.log",
+    "passed": 1011,
+    "failed": 5,
+    "summary": "5 failed, 1011 passed, 31 warnings in 417.32s (0:06:57)",
+    "failures": [
+      "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...",
+      "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite",
+      "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation",
+      "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off",
+      "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts"
+    ]
+  },
+  "first_full": {
+    "log": "python_full.log",
+    "passed": 1006,
+    "failed": 5,
+    "summary": "5 failed, 1006 passed, 31 warnings in 402.93s (0:06:42)",
+    "failures": [
+      "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...",
+      "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite",
+      "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation",
+      "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off",
+      "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts"
+    ]
+  },
+  "targeted_final": {
+    "log": "python_targeted_verified.log",
+    "passed": 55,
+    "failed": 1,
+    "summary": "1 failed, 55 passed in 102.89s (0:01:42)",
+    "failures": [
+      "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation"
+    ]
+  },
+  "targeted_attempt": {
+    "log": "python_targeted_final.log",
+    "passed": 54,
+    "failed": 2,
+    "summary": "2 failed, 54 passed in 93.89s (0:01:33)",
+    "failures": [
+      "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[premature_special_close]",
+      "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation"
+    ]
+  },
+  "repaired_adversaries": {
+    "log": "repaired_adversaries.log",
+    "passed": 6,
+    "failed": 0,
+    "summary": "6 passed, 50 deselected in 20.65s",
+    "failures": []
+  },
+  "pre_repair_demonstration": {
+    "log": "freshness_adversaries_before.log",
+    "failed": 3,
+    "expected": true
+  },
+  "frontend": {
+    "passed": 87,
+    "failed": 0,
+    "tests_log": "frontend_tests.log",
+    "build_log": "frontend_build.log",
+    "typescript": "PASSED",
+    "production_build": "PASSED_WITH_EXISTING_FRAMER_MOTION_WARNINGS"
+  },
+  "cpp": {
+    "passed": 5,
+    "failed": 0,
+    "log": "cpp_release.log"
+  },
+  "browser": {
+    "platform_ui_changed": false,
+    "new_platform_acceptance_claimed": false,
+    "official_source_authentication": "ACTUAL_HEADLESS_FIREFOX_EXACT_BYTE_DOWNLOAD"
+  },
+  "failure_classification": {
+    "known_pre_B0_gitignore": 1,
+    "user_confirmed_runtime_hash_assertions": 4,
+    "old_tests_unmodified": true,
+    "new_preservation_assertion_not_weakened": true,
+    "fixture_timestamp_failure": "A fixture used November30 review at November8 clock;corrected fixture to actually available October30 review;NOT_MATURE assertion retained"
+  },
+  "unexpected_functional_failures": []
+}

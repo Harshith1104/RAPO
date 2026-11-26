@@ -1,0 +1,17 @@
+{
+  "symbol": "ASIANPAINT",
+  "instrument_key": "NSE_EQ|INE021A01026",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:13:35.746313+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE021A01026/corporate-actions",
+  "retrieved_at": "2026-10-31T06:13:36.285987+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/82a99fcaf73c6f4b70f4f9423c32cd562e34bc435d41db49e84bf00c3d8332be.json",
+  "sha256": "82a99fcaf73c6f4b70f4f9423c32cd562e34bc435d41db49e84bf00c3d8332be",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "records": 2
+}

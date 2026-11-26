@@ -1,0 +1,15 @@
+health_local_proxy_and_restricted_cors PASS
+mode control diagnostic {"active":"<button class=\"q-secondary\">Switch to dark theme</button>","value":"AUTHORIZED_LIVE"}
+actual_provider_ticks_visible PASS
+chart_survives_quote_ticks PASS
+desktop_browser_buy5 PASS
+desktop_browser_sell2 PASS
+search_watchlist_timeframes_and_chart_controls PASS
+stored_research_negative_gates_and_no_order_conversion PASS
+mobile_browser_buy_sell PASS
+native_dialog_focus_trap_escape_and_restoration PASS
+disconnect_and_quote_expiry_block_review PASS
+restart_persists_cash_positions_and_full_ledger PASS
+console_network_no_credentials_or_upstream_browser_requests PASS
+mode control diagnostic {"active":"<button class=\"q-secondary\">Switch to dark theme</button>","value":"SYNTHETIC_STREAM"}
+os_reduced_motion_actual_mobile_buy_sell_and_account_isolation PASS

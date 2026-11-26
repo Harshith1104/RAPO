@@ -1,0 +1,935 @@
+{
+  "schema_version": "B491_SOURCE_SNAPSHOT_V1",
+  "namespace": "REAL_OBSERVATION",
+  "cutoff": "2026-10-23",
+  "review": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/historical_scoped_review_adapter.json",
+    "sha256": "7b25222af46ebffd9ed8a5f7ea0f738995ba7b54978339be3a02c03b83888fcb"
+  },
+  "series": [
+    {
+      "symbol": "ICICIBANK",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ICICIBANK.current1.json",
+          "sha256": "fa3b4436b02a55117d871cf6347dbddaea3c8b9ef822423aed0f8ebff60a7610"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ICICIBANK.current2.json",
+          "sha256": "a991d942b1bd0a42f911d9987c79997bfdee560028a4ff27fb6d5ca9a29c2ec5"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ICICIBANK.history1.json",
+          "sha256": "116a3349815f7332775c0f1e925465f54f5a5c9a75cb460e34e14a24a223f5f2"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ICICIBANK.history2.json",
+          "sha256": "8e218a3225cc1725f06991475f73d8bca4e77a92eb02b1a78f5c7f0e6a4f80f6"
+        }
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INFY.current1.json",
+          "sha256": "a144d2923179e4a6381006ad913977fbce6119fdb9b7de99e5ccc846190beb07"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INFY.current2.json",
+          "sha256": "727fe790fc014e40e4be94267a1e5b141de0383679f5faeedfb831e5ce857766"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INFY.history1.json",
+          "sha256": "cbd128bb7fc9572434151b401b98af5ddeaaa254157b4ce6310c89ae69762e05"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INFY.history2.json",
+          "sha256": "deb78680e26e5e5a36bc44cf78346dcce483336af9da4900d25479cf2834b1f8"
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ADANIPORTS.current1.json",
+          "sha256": "2ce0f59d63f9514a5c29f6be0919c5a98ee28b1137de256c6b2ae880a4851c1f"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ADANIPORTS.current2.json",
+          "sha256": "2ef67cffb859326b6946e41c514aa3665df993265bdd51236cf384d9671561ce"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ADANIPORTS.history1.json",
+          "sha256": "16500a59405ee8f5702f08cd5bf817df77e292722a1168486ceae0d650312d35"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ADANIPORTS.history2.json",
+          "sha256": "25936f28a01f185294105722243064f385019c1d91b1ddc787858a0d2b093365"
+        }
+      ]
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/APOLLOHOSP.current1.json",
+          "sha256": "1a673c41264ce5d3b7a0e56a7c52330d2dd071eb4788eb2a7fd48c0201018979"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/APOLLOHOSP.current2.json",
+          "sha256": "4eac0609da822d9eafd034ab3dba2fd24c878c3051bb90480494a08f8cf627ef"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/APOLLOHOSP.history1.json",
+          "sha256": "8ac3b495bcd9f51a56c92a5f3eb6104a6c850c1f71ed908ca1d3e5f81adf7cba"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/APOLLOHOSP.history2.json",
+          "sha256": "b118ad39238fa1d6b26524abf4c2c3ef467c4600e1f630603c7d96ad8f7849f1"
+        }
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ASIANPAINT.current1.json",
+          "sha256": "35ebb86c854ef0b9eb06dd4bf6256ff889aa549f2ba13106614a1640091e020e"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ASIANPAINT.current2.json",
+          "sha256": "543f47010c099fa0b3f87f62f20cb5084525d117026c5a642a2bb515f76a5b6d"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ASIANPAINT.history1.json",
+          "sha256": "20a0461a22df3d85dbeb959d7d997ca965a94224ecef8325dee0a2e9f1e96e44"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ASIANPAINT.history2.json",
+          "sha256": "0dbca976a2df4ed3363bde29e49dbdd82fdae027de10190f5730e49668d747b1"
+        }
+      ]
+    },
+    {
+      "symbol": "AXISBANK",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/AXISBANK.current1.json",
+          "sha256": "331f5ddec03e4c288c9fecdde438678937843897a0e4c57a2da998757698bed4"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/AXISBANK.current2.json",
+          "sha256": "f97f8f71aa7ac99f4b72e8e41fbce7e9503a4283e1f7eb39d68378a8c2656b67"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/AXISBANK.history1.json",
+          "sha256": "19323cc7b65fac30765c630299ba80ccd1bb4e895274fe2d71e516ec299ebe9c"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/AXISBANK.history2.json",
+          "sha256": "737f50e7c08e6602916f81ebce685d9a9ff26b4d7945f28c1077fb43d6aaf11f"
+        }
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJ-AUTO.current1.json",
+          "sha256": "09c6b5cebaf6da947c8ff7a7f0e4a8c8e82ad09c1eec74099a1f7a2cd10d7a94"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJ-AUTO.current2.json",
+          "sha256": "4251f0d9e266bd7a89f72e692908cc069f45b08981f9685b350a736d8d368d1c"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJ-AUTO.history1.json",
+          "sha256": "b429130e16e961d9b0aa31be5c1eb8ef248b8f424853ebc1c6645ae1d846f239"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJ-AUTO.history2.json",
+          "sha256": "d501cdb1e9e75802ede2f7f5f5df9dc92aeac8add16f8b1f92045f09c97baa09"
+        }
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJFINSV.current1.json",
+          "sha256": "7f5588043cb0447b0766f596bcb7eeaee9e88cd67ff5463b89e5e592b1f7394a"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJFINSV.current2.json",
+          "sha256": "5267980375dd272f53a0f9754e8857b323c7febc4b485370e6e113464e67eed0"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJFINSV.history1.json",
+          "sha256": "293348bda6a543e9bc9d902378fe7d5361044c1e4a0b7c00ca12adc6e0e51bb8"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJAJFINSV.history2.json",
+          "sha256": "2e8370404b01d92bde98f35baf29c9df8d29e8597edef29472e1220ae31a4bca"
+        }
+      ]
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJFINANCE.history1.json",
+          "sha256": "a53e044172249f34c3e48a35bae083663a54183fef99099da763afd5e0fd85bc"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BAJFINANCE.history2.json",
+          "sha256": "917ccdd556132bb5347f49c260c160d715735293b8a24ae1d1d3f6d7c4492273"
+        }
+      ],
+      "history_receipts": []
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BHARTIARTL.current1.json",
+          "sha256": "e59a0c7f6bd5373ea30761fb5ffe58a02998a8a9d0c3bbdbb9096fbd14f35351"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BHARTIARTL.current2.json",
+          "sha256": "5d11f1049ac0de3c9fa7641218641a9a84227d2f13918a2bf50f0b3c14262767"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BHARTIARTL.history1.json",
+          "sha256": "1d907d85f1e7a49ceabd352c96871055a491c0537b7ce1266c49b13f84c53222"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BHARTIARTL.history2.json",
+          "sha256": "c9c2ecb2dff441e73a25f352e08b7d7651841ee48d129e2920b119986ebb6432"
+        }
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BRITANNIA.current1.json",
+          "sha256": "3a81f4a77513ab65c8273a4293877e4b2adbbc5bcb629b97fcdc2fce6ec3a33f"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BRITANNIA.current2.json",
+          "sha256": "ba7c126a9531b9b433436027cd02933fd1e1127ca6c3cb6b8e9b388b240e90a0"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BRITANNIA.history1.json",
+          "sha256": "a4811ef29bdb01d16f50b208d1555a87b26fb61db471a660e84b86ed4a7aa702"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/BRITANNIA.history2.json",
+          "sha256": "53bd02633d727a7aeb61799ff57647848d4513cb9944ab4dde35401c7f2bdfbf"
+        }
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/CIPLA.current1.json",
+          "sha256": "c811a0239904f697638de20344781e754220c52e25d77cc07ec0ef5d5234c945"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/CIPLA.current2.json",
+          "sha256": "5fc05cd63fe05ba27a036ffaf2dade9e98eaffd3bf566cd52291df783542c0db"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/CIPLA.history1.json",
+          "sha256": "56ed83861e559944e23409a52bc6a14d2375f6d303349b4aea8ded5a33d73605"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/CIPLA.history2.json",
+          "sha256": "8cc44e2cbf0bea180d5f219ba5126be3790597b13da5347ea9874af87d86410b"
+        }
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/COALINDIA.current1.json",
+          "sha256": "a597b172b4b81ed2cb1ecd3bb7b44055f07d15454e5b401c0a8426817f38ddb2"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/COALINDIA.current2.json",
+          "sha256": "4cf9e84c9e50a9edd18120127ad8682fa063439f73f97184fc1bf55ebfa583c8"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/COALINDIA.history1.json",
+          "sha256": "918112d26a3e82e1f5a6100b1ffe34f8968d73757adbad50acd4942102273550"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/COALINDIA.history2.json",
+          "sha256": "5b42a8046058bc561f4dda4d92fc8d80dff2e8ad681f699b37bf7b6e19b152fe"
+        }
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/DIVISLAB.current1.json",
+          "sha256": "38dc3672f42b2d5a257fe825d57ec6b6cdf425b20e2286409eb5b5071c8dd499"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/DIVISLAB.current2.json",
+          "sha256": "38792183256856ebb37524c0dd414a2c4497519a24d7a0e02cad4fd3b0278368"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/DIVISLAB.history1.json",
+          "sha256": "3ddaf842556ce20c0bd2bf7b01b6f691e6368d3099ad52610ec01a71f86f2c86"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/DIVISLAB.history2.json",
+          "sha256": "b08320a795f9ccdcdf28897d3ff3fe34aa8d1900b3b0bc90b00f5262ff1cdf91"
+        }
+      ]
+    },
+    {
+      "symbol": "DRREDDY",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/DRREDDY.history1.json",
+          "sha256": "bbff2e79ad95bddb354d3a10f8416bd6c16f280bdca06e39dd4e5a199f206aea"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/DRREDDY.history2.json",
+          "sha256": "7402d2bb67c9c6b2cfc5870e91c01b100271456a319479cce5ff7cc96c11668e"
+        }
+      ],
+      "history_receipts": []
+    },
+    {
+      "symbol": "EICHERMOT",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/EICHERMOT.current1.json",
+          "sha256": "89aa2a5e48d646d1779be279bbcfd952b206296547342a5b9422a9766d8d8804"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/EICHERMOT.current2.json",
+          "sha256": "6dc13c3b1757ad402165329c77fd2bf4637b893fa05a02baf2abb1ccbc437288"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/EICHERMOT.history1.json",
+          "sha256": "0690d706f434014bf5bec421d47a574febb9d98768d951285f6d295c6ca7a7c5"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/EICHERMOT.history2.json",
+          "sha256": "97e37f30140d6121526050add149210c624f098676f42afe6952d747b908aa00"
+        }
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/GRASIM.current1.json",
+          "sha256": "239b535435bd550469e239fc693fabb75e9f8090cd1839d7221e3894343c5e83"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/GRASIM.current2.json",
+          "sha256": "00eda410f81866214faac9569ae4542414abecc5c1da23465dff9b3dc3204e1a"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/GRASIM.history1.json",
+          "sha256": "3f9008a9ae4880506d13495d1c1ddbd6fb639c0dbd78ad1548f130e61cb99c78"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/GRASIM.history2.json",
+          "sha256": "8283d2a4b268607eb1f381abcaa27da9adfffbb7bff8a510b0d60d94ac32de6b"
+        }
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HCLTECH.current1.json",
+          "sha256": "555a570ab23c3f7dc479c69023e52a575cad8b32b1472833cad05b4bd747d17c"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HCLTECH.current2.json",
+          "sha256": "c521ab294a67cd26ca951c4a6a84e6c86d0847c8b52ad0e8ace42fff5b414cf3"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HCLTECH.history1.json",
+          "sha256": "bcbd156249911a3458e2fd730d9bc28e6681911bb6be1f038731a808cca8fa8b"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HCLTECH.history2.json",
+          "sha256": "218e622622b74a5806551c1354d0db31d53d101b83ea3851bad687bc111820e4"
+        }
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HDFCBANK.current1.json",
+          "sha256": "45200043c643fee3e3c8beb22dcd9b8eae4bfad57c450548ae3e5732af1a968c"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HDFCBANK.current2.json",
+          "sha256": "74361630493b5ce1fe58967bb6ebe14f230c175bb1eb0cf06f5505f543b9bc02"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HDFCBANK.history1.json",
+          "sha256": "1ee3171ba39d967269fcd20017da8f9effc181c857c5df1156f71f2e3000110b"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HDFCBANK.history2.json",
+          "sha256": "292b61c8888803f810a891e0b1c38803754b6f46cf37c7f95158621b4802f06d"
+        }
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDALCO.current1.json",
+          "sha256": "820d21da4ea4ce0681e467d4f55f41ccad6eeb5d2cbe2f4dcfdcaf299bec29be"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDALCO.current2.json",
+          "sha256": "62dad7930162e5b7c4aa01cad091ec25e9702ee4a5e813484430dd001b4a94e0"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDALCO.history1.json",
+          "sha256": "9aba41e4a71e9a5390a4bdccbe83f33161f9af4d4ec4a27995f5f0eb785d54a0"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDALCO.history2.json",
+          "sha256": "0431b652bd5302f995a4ef65b86460e5a053e40fe984e6110439ed62a0ad2481"
+        }
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDUNILVR.current1.json",
+          "sha256": "82030f43888d06ee704c34efadf988b32ecb176c969480a4353d9d292a77ad1c"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDUNILVR.current2.json",
+          "sha256": "e190082760787a7b1f9bdb990654823ce765f777b378371c0ff62cc630b26421"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDUNILVR.history1.json",
+          "sha256": "c743f85d17d0c9bff25568a53aa9365c03793738ef9761bbae580695a98c6ee8"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/HINDUNILVR.history2.json",
+          "sha256": "d52a959b8044361ffec636740cf66407869f7a30a3facd4dce4fbaecd5782085"
+        }
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INDUSINDBK.current1.json",
+          "sha256": "c7292ab48b987acd62ecc01cea5ec4797d66f2a4d92af24da01d55249ab16e52"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INDUSINDBK.current2.json",
+          "sha256": "c5e80dbd004098cd135738eb8a223827b8757ee741b071cff8e42801f663471d"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INDUSINDBK.history1.json",
+          "sha256": "2e2a50da233c45d50aae3cbfbed0ca1f3dd3d83ea60fe46ce1bd9b1ac3dbff82"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/INDUSINDBK.history2.json",
+          "sha256": "f42fd75681ad5fe8228bf906e16c6e755b2729ada827b2261319f28de59c10a2"
+        }
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ITC.current1.json",
+          "sha256": "ba476ce92d77f074b4c74aa5c98d3eb40baf492173207d77d95119744c8c5bd1"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ITC.current2.json",
+          "sha256": "1703d34492a00b65c2e060a2959eebdca094e0631581692d648e1eb36709c969"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ITC.history1.json",
+          "sha256": "0cee4fc797a5413fea5d1b26530c59bebb292cd0a786eb7af3075aad6aec5d5e"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ITC.history2.json",
+          "sha256": "232c54177abda7fa3252d315fbad4681c273945ca38eedc3d37770299eaaac96"
+        }
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/JSWSTEEL.current1.json",
+          "sha256": "c1bf717b973dfbeebbb28f1beefee906c0ff9fdb9118d599626f056e623b4ae4"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/JSWSTEEL.current2.json",
+          "sha256": "fafc567024df709b933a364409fcb1f0e701359c5782c79d1075ca1671cacee6"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/JSWSTEEL.history1.json",
+          "sha256": "95ca547eaa717cfd86646ca80867168119e27cd681ccf381187fc7be98bf5bfc"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/JSWSTEEL.history2.json",
+          "sha256": "f2643e96e628077f9c531abdeb8cfbeb4fc361200ffea241e0e2a53126ebb3d4"
+        }
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/KOTAKBANK.history1.json",
+          "sha256": "e664fb2d7fa575e5a743af375f63039c36a30b6e331e57f21bbe1b9482939606"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/KOTAKBANK.history2.json",
+          "sha256": "4c05d40a21bb93928cef8948ef16bb6c3b9593ff38afa20c125b50158ca9d702"
+        }
+      ],
+      "history_receipts": []
+    },
+    {
+      "symbol": "LT",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/LT.current1.json",
+          "sha256": "ea3876fa39b39bd1c287a3a84330e3fa4e5ad5968d694b3275f2458899071deb"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/LT.current2.json",
+          "sha256": "cbc2c4203337a0ab6f8dcb3ced13d6b023597a62966210f7a78df1709e8714ca"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/LT.history1.json",
+          "sha256": "d78858e8c1de097a007e642d736b7754b14a529149ba8f55ba4ed9ecb0c29728"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/LT.history2.json",
+          "sha256": "69603c1013143d46e6bb313f58a08daea0367bef19960521c5b7274701982210"
+        }
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/MARUTI.current1.json",
+          "sha256": "70985dc6f0b39a0a6a85ff864f82e557ba61aea9df0762ed6874fd1896d49255"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/MARUTI.current2.json",
+          "sha256": "695b19812b2906a2951a2c4fcf6b2c608b0ec04bd1accd4d4edebaf108aff4f3"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/MARUTI.history1.json",
+          "sha256": "84c45fe32d755c5bbfb2c678b3ab7ea09b96e11bde55e7c2b04e8d9df796aa3b"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/MARUTI.history2.json",
+          "sha256": "ba110c3f26e38ebbae93886c316218534950928e30c517c92828366c96919b28"
+        }
+      ]
+    },
+    {
+      "symbol": "NESTLEIND",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/NESTLEIND.history1.json",
+          "sha256": "3595521cb6a205db9a3356d0f5e8112e67de807b0ef21042b334a2fd6450230b"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/NESTLEIND.history2.json",
+          "sha256": "f19a08d245e926a85506f6a9e248a807560f76a5c2e10310c2106771016c08d0"
+        }
+      ],
+      "history_receipts": []
+    },
+    {
+      "symbol": "NTPC",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/NTPC.current1.json",
+          "sha256": "fb0d779bef8789f5ffc299434abe52442e9f48870c7350c57c6f208d339b7310"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/NTPC.current2.json",
+          "sha256": "e2b66a0b89d6faa1d23d6384b2481f8a84c74bac1d2123b2a86f60377cf108f7"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/NTPC.history1.json",
+          "sha256": "485f7c656f2e0bf20e29af5f112b4715e4ec8c8a6a5eccb76f386cd7d18dd389"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/NTPC.history2.json",
+          "sha256": "184d081d2edd5387afd11d8b163ba1b381a94c01c69706f057fb978f64e47bd1"
+        }
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ONGC.current1.json",
+          "sha256": "094ee1fa3dabd94f76816e42d2371d7c954ec33ed0cb1c95960384ac9b1a6dda"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ONGC.current2.json",
+          "sha256": "d78c4ab9855e5c7d84aecd5be1562e60cfa8be24f42858132ebb95816fadac3b"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ONGC.history1.json",
+          "sha256": "5fb76981bec25333d116befbe9fa5bef58e8be002e273136e1c8cb436574e952"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ONGC.history2.json",
+          "sha256": "c3c45c1fc2772230bf994e8f0d174a4930cebde4f74f8b37af4d7a1fa0594cd8"
+        }
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/POWERGRID.current1.json",
+          "sha256": "f0f13c3fe93c98f6e980bd1c0cc631a0072afedf0a5d73b14c116bd68c0e1492"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/POWERGRID.current2.json",
+          "sha256": "0d584a06b0fff7e75ce48c4466812da81ae07ba7d16db498172a5e06c9d44f14"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/POWERGRID.history1.json",
+          "sha256": "267cd6fbff41ac85d1b80bfa487ec6c5c2e6a7ab7225d22e0432e0c0f0fc1764"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/POWERGRID.history2.json",
+          "sha256": "b7dfad98df8fd9e7d8218f6adc36dcd12e1535210b0ad7b34c85c53bfac6b2df"
+        }
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/RELIANCE.current1.json",
+          "sha256": "d028f7ef47b50f9eb186f9dd2cc6f506a767679b67d02535c036352defd6b997"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/RELIANCE.current2.json",
+          "sha256": "13abb3c2e5fbb6e99e6fdd67b6d5efb3d2dfed126d61f54961c2d4ed2c92947a"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/RELIANCE.history1.json",
+          "sha256": "e97f50815d33f1dd9472e10e4b605a88d722796300773e5211202322d94b02cc"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/RELIANCE.history2.json",
+          "sha256": "58e52333f4274e6ee3bfed445adbb7f750ce791630bf5f3fec9e10ab85e0dfa0"
+        }
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SBIN.current1.json",
+          "sha256": "1d7b4cc35d9237ee244d9ba12646a793e4d0a06427637817cecc527a824cdadd"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SBIN.current2.json",
+          "sha256": "eb390a1fef427dc2d23622c8c091757781a70be125a6a5107e0d1a2d2ca93465"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SBIN.history1.json",
+          "sha256": "be9fec11ca50e11ba27f4a49cea035246bc468aadaa30bb62d6b474ec21b7586"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SBIN.history2.json",
+          "sha256": "59e28098b5602f1e63f2dbd497cbe9511dc41c49b80b89bfc39eb8d0f92f4013"
+        }
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SUNPHARMA.current1.json",
+          "sha256": "266c3ef1b641ac897db3de11bd768c44e014a92d3f6897dfda3a32a87114da80"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SUNPHARMA.current2.json",
+          "sha256": "baaf4e9faeecebcc1fed4a52a85c4ae5a7563dc12e77b522f3e0042188629e3f"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SUNPHARMA.history1.json",
+          "sha256": "361a2fa9ed117cb9e0b07b2e589ca99623f3bf3164850d3347c9a943ad8782cc"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/SUNPHARMA.history2.json",
+          "sha256": "e5e8619101c14bb6eb5a023571d5c84f3f6d179998fd8b37543417b302079e27"
+        }
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TATASTEEL.current1.json",
+          "sha256": "a200b6c7a560a0686f3ce0f5fb57d966b2fd6cc016815d91e759b6035bb38e3e"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TATASTEEL.current2.json",
+          "sha256": "047b5c93f9cfec4c375ed826a350fbd9e32be3b81d889146da813a4b5c9894bb"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TATASTEEL.history1.json",
+          "sha256": "332a56cf5254e97271fa0876db9ba4b0a14b194c1c098ea4bbec4af26b934632"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TATASTEEL.history2.json",
+          "sha256": "5008114f634138f291aa3797875391022d5d472f418591480b8b388eab3ba991"
+        }
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TCS.current1.json",
+          "sha256": "d5013fd4617255eac92f048253db5baa62467a3e2c7d754787a1562b50cdf0b8"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TCS.current2.json",
+          "sha256": "f78ab776107646900dde2593e0adf6fcc354a05328a2093a413f06e6466b487a"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TCS.history1.json",
+          "sha256": "1b5e131597af0ce010ee953a7637fdd57e3cfe426900b78c6dc8e4727b9b741f"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TCS.history2.json",
+          "sha256": "aebe2848f73ffc6276ec531adb73d3be03ac7b300ef5b80aef4d752319088b85"
+        }
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TECHM.current1.json",
+          "sha256": "bf525da3dc5058dc0d01da4413f58cffbecba5605311c4ac88c67a06529457b4"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TECHM.current2.json",
+          "sha256": "8ad6a084b6b8d1bc93f1ad993e60e30237893428f0f5169dee9868326bd797a0"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TECHM.history1.json",
+          "sha256": "9fc99110a1bc184ed35bdfeb6c8b1396ea1f66d14e185a5f93dc08c39cd4bbc5"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TECHM.history2.json",
+          "sha256": "d1d8f609478e1c38bee0ef817338d3cea1689231d9f70afe3c78dd0934a3a4b9"
+        }
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TITAN.current1.json",
+          "sha256": "0d15202b533be9c36deb0e7d49058d217e18a3c910d6545ff566d1de6841d65c"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TITAN.current2.json",
+          "sha256": "125564b26e6f5c477aa4401a5a31f57d9082f0db82ef1f8795c9e1f79d259d08"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TITAN.history1.json",
+          "sha256": "565df546e32bf04fb0545445520fcf7a703c35c0e73dae8e3d09d14d04527d20"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/TITAN.history2.json",
+          "sha256": "9bbaaf30fd007fc768684e56bc5eb0ce7b781f71275fb717d3e93e14826bbe5d"
+        }
+      ]
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ULTRACEMCO.current1.json",
+          "sha256": "e2b4f83abc16b60982b20a1b485aaa7bd543da74ac01d447af94d39fc1e329f9"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ULTRACEMCO.current2.json",
+          "sha256": "17d683d8b5012d3006e424a5ce0e2eb1dddff0cbfbe9f79b0cfcb511a5b5850d"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ULTRACEMCO.history1.json",
+          "sha256": "6f3a9afdbe8e94c45273b7d7f08009a8500ccedca3f5314d3bf2e28adbb0eb7d"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/ULTRACEMCO.history2.json",
+          "sha256": "f39a4f2c58f6ce8683a59e6e2e06657b0687e3f743cc531a909f2683fb6ad078"
+        }
+      ]
+    },
+    {
+      "symbol": "WIPRO",
+      "cutoff": "2026-10-23",
+      "receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/WIPRO.current1.json",
+          "sha256": "622c3c14fd2b4929c7af6625f0471587b9a6f1bf03648df5e1c28c795bed53b9"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/WIPRO.current2.json",
+          "sha256": "a110774d7d6e9f567b83d553a400dcfeb487097b436aa2447f8427ff442736e2"
+        }
+      ],
+      "history_receipts": [
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/WIPRO.history1.json",
+          "sha256": "63b5fef7e8f9f4948a6d7af23d692f64abbd138523c85fd4e9326e07a9321968"
+        },
+        {
+          "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/historical_real_input/receipt_adapters/WIPRO.history2.json",
+          "sha256": "c6c03cba7159c34c31917d3a7e8b1c1ec007e207bd60a2d0bef477d5533ec37e"
+        }
+      ]
+    }
+  ]
+}

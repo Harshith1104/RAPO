@@ -1,0 +1,4 @@
+decision_time_micros,observations_used,imbalance,microprice_deviation_paise,momentum_paise,mean_reversion_paise,trade_flow_imbalance,spread_change_paise,depth_change,volatility
+1712701807822753,1,,,,,,,,
+1712709911142868,101,0.2,10,50,-2.5,-0.5,100,-10,0.00368543
+1712715318763366,201,0.666667,33.3333,0,-25,-1,100,-4,0.0031544

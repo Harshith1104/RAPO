@@ -1,0 +1,80 @@
+[
+  {
+    "hypothesis": "H1",
+    "model": "X2",
+    "baseline": "B4",
+    "loss_difference": {
+      "n": 720,
+      "mean": 2.556117973007833e-10,
+      "low": -6.957458970277006e-11,
+      "high": 5.812805292434967e-10,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 720,
+      "mean": 2.556117973007833e-10,
+      "se": 1.6876119136978036e-10,
+      "p_value": 0.12986457796082157
+    },
+    "fold_differences": {
+      "2021": 3.1641012160736654e-11,
+      "2022": 5.519745839429138e-10,
+      "2023": 1.8230729157808505e-10
+    },
+    "holm_p": 0.25972915592164314,
+    "passes": false,
+    "vs_conventional_mse_difference": 1.1510058011722686e-11
+  },
+  {
+    "hypothesis": "H2",
+    "model": "X3",
+    "baseline": "B4",
+    "loss_difference": {
+      "n": 720,
+      "mean": 7.11118059404499e-11,
+      "low": 7.948474554198895e-12,
+      "high": 1.6022317097596104e-10,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 720,
+      "mean": 7.11118059404499e-11,
+      "se": 3.9473703148244265e-11,
+      "p_value": 0.07162438767649389
+    },
+    "fold_differences": {
+      "2021": 8.049806794121229e-11,
+      "2022": 1.4167994339879285e-11,
+      "2023": 1.1926882045118006e-10
+    },
+    "holm_p": 0.21487316302948167,
+    "passes": false,
+    "vs_conventional_mse_difference": -1.7298993334861077e-10
+  },
+  {
+    "hypothesis": "H3",
+    "model": "X5",
+    "baseline": "B5",
+    "loss_difference": {
+      "n": 720,
+      "mean": -9.010173115673211e-09,
+      "low": -2.2321811224990627e-08,
+      "high": 4.041115639795892e-09,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 720,
+      "mean": -9.010173115673211e-09,
+      "se": 6.7261796900407e-09,
+      "p_value": 0.1803859279115848
+    },
+    "fold_differences": {
+      "2021": -6.154011070744651e-10,
+      "2022": -2.250620276261614e-08,
+      "2023": -3.844613910459143e-09
+    },
+    "holm_p": 0.25972915592164314,
+    "passes": false,
+    "vs_conventional_mse_difference": -9.010173115673211e-09
+  }
+]

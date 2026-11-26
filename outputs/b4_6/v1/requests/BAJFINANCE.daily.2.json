@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE296A01032/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:00:18.598357+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BAJFINANCE",
+  "instrument_key": "NSE_EQ|INE296A01032",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:00:18.474192+00:00",
+  "sha256": "3de2902abee8c4f2bbd0aa0b97ecfd63e981968f0c54e2ca56d2d29495212b5f",
+  "file": "private/3de2902abee8c4f2bbd0aa0b97ecfd63e981968f0c54e2ca56d2d29495212b5f.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

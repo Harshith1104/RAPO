@@ -1,0 +1,53 @@
+{
+  "recorded_at": "2026-10-23T14:06:12.582644+00:00",
+  "commands": [
+    {
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "tests",
+        "research",
+        "paper_trading/tests",
+        "-q"
+      ],
+      "exit_code": 1,
+      "log": "final_python_tests.log",
+      "sha256": "b2a6502ea3f73560669e369f2be6071100b4e9aafe5efb2ee7100a0f120ef279"
+    },
+    {
+      "command": [
+        "npm",
+        "--prefix",
+        "paper_trading/frontend",
+        "test"
+      ],
+      "exit_code": 0,
+      "log": "final_frontend_tests.log",
+      "sha256": "9c11c46d67dd8e83512859f8346ba33df938757005b27a15d7fb638270b9fac9"
+    },
+    {
+      "command": [
+        "npm",
+        "--prefix",
+        "paper_trading/frontend",
+        "run",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "final_frontend_build.log",
+      "sha256": "639f6f01e7f967e7c9802aaf76e7ae0ad9194e493ecbdbf0bf4b47a3ef9bb64c"
+    },
+    {
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "exit_code": 0,
+      "log": "final_cpp_release.log",
+      "sha256": "a798bd2fc424b70cabc10e443b3b22d6c6804cf5eb5038f47a1b9b073ad2e46e"
+    }
+  ]
+}

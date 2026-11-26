@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE019A01038",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic36_v4/input/JSWSTEEL.SYNTHETIC.json",
+  "payload_sha256": "228e8b2daf6a4df65a36240f0375d719b162fcaffbee7b065959f4681b0d338a",
+  "retrieved_at": "2026-10-30T17:00:03+05:30"
+}

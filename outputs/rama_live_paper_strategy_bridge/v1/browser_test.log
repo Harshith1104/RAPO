@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_paper_strategy_bridge/v1/browser.py", line 47, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_paper_strategy_bridge/v1/browser.py", line 31, in main
+    b.viewport(width,950);check('responsive width '+str(width),b.js('document.documentElement.scrollWidth<=innerWidth'))
+                          ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_paper_strategy_bridge/v1/browser.py", line 8, in check
+    if not condition:raise AssertionError(label)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: responsive width 390

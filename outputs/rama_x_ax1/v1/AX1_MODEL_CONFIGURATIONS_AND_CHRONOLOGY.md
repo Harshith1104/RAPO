@@ -1,0 +1,9 @@
+# AX1 — Exact models and training chronology
+
+`research_protocol.json/models`is authoritative. B0 contains complete 20-session momentum and ordinary 3-session reversal. B1 uses the unchanged frozen 2023 artifact and original 15 feature definition;`frozen_predict`does no fitting. B2 is a newly re-estimated Ridge baseline; C1, C_VOLUME_ONLY, C2 use the identical alpha 100, training-only median/missing indicators, scaler and unpenalized intercept, with only their registered feature blocks changed. These models are distinct from B1. C3 is fixed shallow histogram boosting, depth 2/100 iterations/leaf 50/rate.05/L2=10/seed 49, and is not enabled by the available qualified sample.
+
+For evaluation year y, train through y−3, validation y−2, calibration y−1; freeze for y. No tuning uses the final year. Each training label must end strictly before the next boundary. There are at least 126 distinct eligible training dates; stock rows cannot substitute. AX1 also enforces 190 prior close slots and 126 valid returns. Validation found and corrected a new-workspace warmup mismatch in the reused builder before any market fit; the original module remains unchanged.
+
+OOFexpert predictions use 21-session chronological blocks and only completed earlier labels. Their per-row training-end proof travels with the predictions. Reliability error fitting rejects plain unproven arrays, in-sample/future proofs and fewer than 126 distinct completed OOFerror dates. The same intercept treatment applies to HMM/non-HMM arms. An initial numerical minimum was aligned to the frozen 126-date requirement before final validation; no historical results or specification were retuned.
+
+**Models actually trained on market data:0. HMMfits on market data:0. Executed market configurations:0.** Synthetic unit-test Ridge/XGBoost fits exercise code only and do not count as historical evidence. No market model artifact was exported. Source/version pins are in `implementation_manifest.json`.

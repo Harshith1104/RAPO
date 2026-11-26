@@ -1,0 +1,13 @@
+{
+  "kind": "master",
+  "started_at": "2026-10-24T08:00:15.923957+00:00",
+  "provider": "Upstox",
+  "url": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz",
+  "retrieved_at": "2026-10-24T08:00:16.565923+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/b4_8/v1/private/cff324cd97a16c7603f4447f794bd304ebdcbd4a42b71ec27738a1ecc0711358.gz",
+  "sha256": "cff324cd97a16c7603f4447f794bd304ebdcbd4a42b71ec27738a1ecc0711358",
+  "status": "VALIDATED_MASTER_BYTES",
+  "records": 82013
+}

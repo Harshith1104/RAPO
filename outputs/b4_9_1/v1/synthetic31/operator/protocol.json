@@ -1,0 +1,452 @@
+{
+  "schema_version": "B491_PROPOSED_PROTOCOL_V1",
+  "experiment_id": "RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1",
+  "revision": 3,
+  "registered_at": "2026-10-24T13:04:27.567373+00:00",
+  "status": "READY_FOR_DESIGN_APPROVAL_NOT_APPROVED",
+  "question": "Prospective monthly cross-sectional frozen Ridge ranking versus fixed20-session price momentum; not tradable alpha",
+  "population": [
+    {
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021"
+    },
+    {
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "isin": "INE742F01042",
+      "instrument_key": "NSE_EQ|INE742F01042"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "isin": "INE437A01024",
+      "instrument_key": "NSE_EQ|INE437A01024"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "instrument_key": "NSE_EQ|INE021A01026"
+    },
+    {
+      "symbol": "AXISBANK",
+      "isin": "INE238A01034",
+      "instrument_key": "NSE_EQ|INE238A01034"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "instrument_key": "NSE_EQ|INE917I01010"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "isin": "INE918I01026",
+      "instrument_key": "NSE_EQ|INE918I01026"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "isin": "INE296A01032",
+      "instrument_key": "NSE_EQ|INE296A01032"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "isin": "INE397D01024",
+      "instrument_key": "NSE_EQ|INE397D01024"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "instrument_key": "NSE_EQ|INE216A01030"
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "instrument_key": "NSE_EQ|INE059A01026"
+    },
+    {
+      "symbol": "COALINDIA",
+      "isin": "INE522F01014",
+      "instrument_key": "NSE_EQ|INE522F01014"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "instrument_key": "NSE_EQ|INE361B01024"
+    },
+    {
+      "symbol": "DRREDDY",
+      "isin": "INE089A01031",
+      "instrument_key": "NSE_EQ|INE089A01031"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "instrument_key": "NSE_EQ|INE066A01021"
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "instrument_key": "NSE_EQ|INE047A01021"
+    },
+    {
+      "symbol": "HCLTECH",
+      "isin": "INE860A01027",
+      "instrument_key": "NSE_EQ|INE860A01027"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034"
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "instrument_key": "NSE_EQ|INE038A01020"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "isin": "INE030A01027",
+      "instrument_key": "NSE_EQ|INE030A01027"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "instrument_key": "NSE_EQ|INE095A01012"
+    },
+    {
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "instrument_key": "NSE_EQ|INE154A01025"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "instrument_key": "NSE_EQ|INE019A01038"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "isin": "INE237A01036",
+      "instrument_key": "NSE_EQ|INE237A01036"
+    },
+    {
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "instrument_key": "NSE_EQ|INE018A01030"
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "instrument_key": "NSE_EQ|INE585B01010"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "isin": "INE239A01024",
+      "instrument_key": "NSE_EQ|INE239A01024"
+    },
+    {
+      "symbol": "NTPC",
+      "isin": "INE733E01010",
+      "instrument_key": "NSE_EQ|INE733E01010"
+    },
+    {
+      "symbol": "ONGC",
+      "isin": "INE213A01029",
+      "instrument_key": "NSE_EQ|INE213A01029"
+    },
+    {
+      "symbol": "POWERGRID",
+      "isin": "INE752E01010",
+      "instrument_key": "NSE_EQ|INE752E01010"
+    },
+    {
+      "symbol": "RELIANCE",
+      "isin": "INE002A01018",
+      "instrument_key": "NSE_EQ|INE002A01018"
+    },
+    {
+      "symbol": "SBIN",
+      "isin": "INE062A01020",
+      "instrument_key": "NSE_EQ|INE062A01020"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "isin": "INE044A01036",
+      "instrument_key": "NSE_EQ|INE044A01036"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "isin": "INE081A01020",
+      "instrument_key": "NSE_EQ|INE081A01020"
+    },
+    {
+      "symbol": "TCS",
+      "isin": "INE467B01029",
+      "instrument_key": "NSE_EQ|INE467B01029"
+    },
+    {
+      "symbol": "TECHM",
+      "isin": "INE669C01036",
+      "instrument_key": "NSE_EQ|INE669C01036"
+    },
+    {
+      "symbol": "TITAN",
+      "isin": "INE280A01028",
+      "instrument_key": "NSE_EQ|INE280A01028"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "isin": "INE481G01011",
+      "instrument_key": "NSE_EQ|INE481G01011"
+    },
+    {
+      "symbol": "WIPRO",
+      "isin": "INE075A01022",
+      "instrument_key": "NSE_EQ|INE075A01022"
+    }
+  ],
+  "robustness_cohort": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ],
+  "model": {
+    "version": "B45_RIDGE_2023_FROZEN_V1",
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_3/v2/models/ridge_2023.json",
+    "file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+    "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+    "features": [
+      "ret1",
+      "ret5",
+      "momentum20",
+      "logsum60",
+      "vol20",
+      "vol60",
+      "downside20",
+      "beta60",
+      "relative20",
+      "momentum_rank",
+      "volatility_rank",
+      "market20",
+      "market_vol20",
+      "breadth",
+      "dispersion"
+    ],
+    "original_freeze_sha256": "0ec09deebaade0467e209dab441c32aa46e2745610f3fb82cd1ed36fb5cfb7ed",
+    "training_start": "2017-07-21",
+    "training_cutoff": "2020-11-13",
+    "alpha": 100,
+    "refit": false
+  },
+  "processing": {
+    "version": "B491_MONTHLY_REAL_ADAPTER_V1",
+    "code_hashes": {
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/calendar.py": "9a686e7030f9f18404ccd5947fb70a98a6600964e2b26500362748f4a4d0d45b",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/ingress.py": "26293f911f478400cd1b821242a3107fa4caad0a95bedd9dbd4c65c00a2ac281",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/adapter.py": "ba944628e61aae6d7a7a248417e0f70197bf70786f1fd72e11c6d611663a3f16",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/evaluation.py": "da7f0c84be520005ba8a89a5be50a8500178dfd7b454a0848c9b5411f9803659",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/registry.py": "91f2cdcc86d9b7ba9589733c2fb9b76a03584cdf54b5339643e54cd208bdd556",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/operator.py": "7f9476b6131ed292c6579717b5768c9f5b74d463e4197ca6056a57d6a1b57082"
+    },
+    "source_projection_version": "B48_EVENT_SCREENED_PROSPECTIVE_V1",
+    "source_projection_sha256": "4e3f22d48a64230c940e79ee8f5df71052a028372dde3a510bdd41dc3e14c01b",
+    "review_sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91",
+    "original_model_36_universe": [
+      "ADANIPORTS",
+      "APOLLOHOSP",
+      "ASIANPAINT",
+      "AXISBANK",
+      "BAJAJ-AUTO",
+      "BAJAJFINSV",
+      "BHARTIARTL",
+      "BRITANNIA",
+      "CIPLA",
+      "COALINDIA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HCLTECH",
+      "HDFCBANK",
+      "HINDALCO",
+      "HINDUNILVR",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "ITC",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI",
+      "NTPC",
+      "ONGC",
+      "POWERGRID",
+      "RELIANCE",
+      "SBIN",
+      "SUNPHARMA",
+      "TATASTEEL",
+      "TCS",
+      "TECHM",
+      "TITAN",
+      "ULTRACEMCO",
+      "WIPRO"
+    ],
+    "amendment": "Separate prospective40-population adapter; original36 implementation/freeze immutable. Formerly excluded original members need same NEW interval evidence,not inherited unsupported2023 identities.",
+    "screening": "Original screen_symbol: action effective return AND following return; no total-return/cash transformations",
+    "basket": "All evidence-qualified original40 members,then recompute inputs and exclude nonfinite vectors until stable; no score-based selection",
+    "lookback_closes": 190,
+    "first_return_missing": true,
+    "feature_shift": 1,
+    "base_engine": "research.protocol_b49.core.make_candidate",
+    "base_protocol_hash": "689b7c92e3c2b3d4cd29626cf6fa7bb8bb8d7608f944e22dada67e9eb6ba1045",
+    "base_code_hashes": {
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/protocol_b49/core.py": "4205c5a5046f12ef237336d098225b4894b504e0d8f168fa8efc50d4af5899fa",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/protocol_b49/recorder.py": "34b062502af97f8c5c8a61767cc78249c72ca62d066872d12f30bd8530389946",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_rank/core.py": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/nse_direct_a35/data.py": "96eff21043b9e52ec9eb28f204152b9cb9e7e908d7bc7897982bd0226e5852dc",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/qualification_b48/core.py": "37f0a6fc73ebac91df70efa641f3f2cd46f62e33c946e4330b162c7bf8c07634",
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/ledger.py": "c8f518b5f60caf80807c565860a8efd3b59340bed238a9c2604ad97b5b29ac18"
+    },
+    "completion_policy": "B491_POST_MECHANISM_STABLE_FINAL_V1",
+    "compatibility": "Exact original Ridge,feature,screen_symbol,momentum andTop10 arithmetic reused;no refit or statistical hypothesis change"
+  },
+  "eligibility": {
+    "rule": "ALL_ORIGINAL40_MEMBERS_PASSING_ALL_CURRENT_GATES",
+    "minimum_stocks": 15,
+    "minimum_history": 126,
+    "return_slots": 189,
+    "identity": "Supported instrument and full consumed interval",
+    "actions": "Source-supported complete scoped query plus conflict/structural review",
+    "basis": "UNADJUSTED_CONSISTENT_PRICE_RETURN",
+    "finite_features": true,
+    "completed_pair": "Two identical post-close+30min observations,separated>=2seconds",
+    "source": "Actual source/validation availability strictly before decision; hashes bound; no source rights inferred from links",
+    "less_than_minimum": "ABSTAIN_NO_CANDIDATE",
+    "fixed_count": null,
+    "missing_fill": false
+  },
+  "schedule": {
+    "rule": "FIRST_EXCHANGE_SESSION_OF_CALENDAR_MONTH",
+    "timezone": "Asia/Kolkata",
+    "cutoff": "Immediately preceding actual NSE CM session close",
+    "earliest": "Cutoff actual session end+30min,and after last source/review,registration and explicit future approval",
+    "latest": "Strictly before first monthly session normal/special opening",
+    "exceptional": "Include exchange-declared live special sessions; not weekday calendars; hours and complete month must be reviewed",
+    "missed": "Log ABSTAIN; NO next-day/month catch-up,score-driven date selection or backfill",
+    "cadence_amendment": "B43 rank IC daily;monthly first-session Top10. B49 monthly-only prospective rank IC is explicit NEW design,not asserted identical sampling to historical daily IC.",
+    "prior_preview": "October23 cutoff/October26 signal is an engineering preview and NOT a monthly or genuine observation"
+  },
+  "outcome": {
+    "sessions": 20,
+    "start": "Cutoff close anchor;first return is decision-session close / cutoff close -1",
+    "end": "20th subsequent exchange-session close AFTER anchor;decision session counts1;decision+19",
+    "formula": "product(1+r) on20 explicit consecutive exchange slots = endpoint_close/anchor_close-1 when all admitted",
+    "masks": "All known action effective sessions and next session plus original quality screens;masked interval censors stock,never bridge/adjust",
+    "clock": "After all applicable closing/post-close/trade-modification mechanisms +30min AND two identical supported final daily-source observations;not time alone",
+    "missing": "PENDING until5 scheduled exchange sessions after endpoint+30min;then CENSORED,never extend20-session horizon",
+    "permanent_disruption": "Suspension,delisting,unresolved identity/action/basis censored without zero-return/replacement assumptions",
+    "revisions": "Input revision invalidates affected candidate;outcome revision appends new lineage assessment,never overwrites;old and revised both retained",
+    "calendar_revision": "Changed committed20-session sequence becomes unscorable;no silent endpoint substitution",
+    "late": "After5-session deadline,late data only a revision sensitivity,never promote primary previously censored labels"
+  },
+  "ranking": {
+    "direction": "Descending high score is predicted high future return rank",
+    "metric_ties": "Spearman average ranks,finite matched labels/scores;undefined constant vectors unscorable",
+    "selection_ties": "Alphabetical symbol ascending",
+    "comparator": "Original frozen momentum20 feature,compound20 COMPLETE screened returns through cutoff,no tuning",
+    "comparator_hash": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745"
+  },
+  "analysis": {
+    "primary": "Paired monthly DELTA_IC = Spearman(Ridge,label)-Spearman(momentum,label)",
+    "valid_set": "Same committed eligible names with valid matured labels for BOTH scores;>=15;equal weight across decision dates,not pooled stock observations",
+    "secondary": [
+      "Absolute Ridge IC versus0(descriptive)",
+      "Fixed16 subgroup IC if>=15 valid same-date names(descriptive)",
+      "Coverage,censoring,monthly/year/quarter stability",
+      "Top10 target-weight non-executable20-session price-return diagnostic",
+      "Target-to-target turnover,not realized turnover",
+      "Sector concentration only if independently mapped;otherwise unavailable"
+    ],
+    "subgroup": "Subset of primary committed scores;do not recompute a favorable alternate-basket model;never promote to primary",
+    "statistics": {
+      "minimum_matched_months": 126,
+      "max_scheduled_months": 180,
+      "hac_lags_months": 2,
+      "bootstrap_block_months": 3,
+      "bootstrap_repetitions": 1000,
+      "seed": 49,
+      "primary_family": [
+        "ridge_vs_momentum"
+      ],
+      "alpha": 0.05,
+      "two_sided": true,
+      "gaps": "Keep scheduled missing months asNaN;no compression;bootstrap contiguous complete3-month windows",
+      "limitations": "2-month HAC/3-month blocks are newly registered monthly methods,not40 monthly lags. Residual longer dependence,changing survivor basket and censoring remain limitations.",
+      "interim": "Descriptive only;no early significance/promotion;one formal terminal analysis at first126matched months or180scheduled-month cap",
+      "conclusion": "INSUFFICIENT_EVIDENCE below126matched dates;positive mean and lower95%CI>0 and primary p<.05 only permits manual predictive review,never trading promotion"
+    },
+    "stopping": "Pause on tamper,source/basis/calendar conflicts,model changes or explicit operator request;3consecutive monthly abstentions trigger operational review not retuning;retain all missing/negative months",
+    "amendment": "New immutable protocol hash and separate experiment for any material change;old predictions/results retained;no post-outcome comparator/universe retuning"
+  },
+  "top10": {
+    "selection": "Top10 descending ridge,alphabetical ties;no optimization of10;minimum15",
+    "weights": "Original B43 equal risk-asset weights:9%each +10%cash(90%equity exposure)",
+    "cash_yield_assumption": 0,
+    "schedule": "Same monthly decisions;target-only,no orders",
+    "missing": "If any committed top10 label invalid/missing,portfolio diagnostic missing;no replacing/reweighting survivors",
+    "horizon": "Same20-session horizon,not next rebalance;overlaps/gaps do not form a tradable wealth path",
+    "turnover": "0.5*L1(target vectors incl cash),previous committed monthly target;after a gap report unavailable,not carry fabricated execution",
+    "costs": "Unavailable:fees/taxes/spread/slippage/impact/turnover execution evidence insufficient;no numeric net costs or net alpha"
+  },
+  "recorder": {
+    "state": "OFF",
+    "activation_approved": false,
+    "genuine_destination": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/runtime/prospective-b45.sqlite3",
+    "genuine_write_api": true,
+    "b49_adapter": "Explicit monthly adapter command;default OFF;two distinct exact-hash approvals;no automatic task or startup recording",
+    "authorization": "Future explicit instruction naming exact experiment/protocol/model/processing hash;generic old ON switch is not B49 approval",
+    "no_backfill": true,
+    "no_trading": true
+  },
+  "known_limitations": [
+    "Historical Ridge selected retrospectively;fixed survivor population;no fresh2024\u20132025 holdout",
+    "Composite scoped evidence is not independent daily/raw/total-return or execution certification",
+    "126monthly decisions take at least10.5years;not126days;small early samples cannot establish alpha",
+    "Original40 population may be observed prospectively without repairing old four historical ISIN exclusions"
+  ],
+  "ambiguity_resolutions": [
+    "Monthly prospective IC is new registered sampling,not historically daily IC",
+    "Top10 original90%equity/10%cash preserved,not silently100%equity",
+    "Original16 is secondary subset of primary scores,not a competing optimized universe",
+    "Monthly statistics separately versioned;old40-session HAC/block settings not silently reused as40months"
+  ],
+  "supersedes_protocol_hash": "689b7c92e3c2b3d4cd29626cf6fa7bb8bb8d7608f944e22dada67e9eb6ba1045",
+  "preapproval_safeguard_correction": "Commit anchor closes;late evidence cannot rescue primary censored labels;time-state outcome idempotency;no genuine data collected",
+  "amendment": "Same hypothesis/monthly cadence/population/weights;separate genuine integration,conservative mechanism-complete bar finality,and auditable approval/revision/evaluation orchestration",
+  "calendar_rules": {
+    "version": "B491_NSE_2026_MECHANISM_COMPLETE_V1",
+    "circular": "NSE/CMTR/76941",
+    "original_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/CMTR76941.pdf",
+    "sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+    "superseding_notices": "Require fresh official review at actual run;any changed dated mechanisms/session set needs a new separately hashed review"
+  },
+  "review_notes": [
+    "Original source-method Top10fully invested differs from actual NSEadaptation90/10;retain actual frozen NSErule",
+    "FutureOctober30/November data PENDING_FUTURE_DECISION_DATE,not failedengineering",
+    "No new genuine record or approval created in B491;former B49revision2preserved",
+    "Primary126matched-month terminal evaluation and180scheduled-month cap now wired;revision invalidation never fabricates alternativeprimarydata"
+  ]
+}

@@ -1,0 +1,15 @@
+# Explicit share units and entitlement evidence
+
+Each raw bar carries stable security identity, ISIN/series, unit ID, actual traded shares and INR turnover. No adjusted volume or post-split share era may be concatenated with earlier units by symbol. Structural changes/ISIN conflicts in the 60-session feature window conservatively exclude that security until a complete compatible window exists. The fixed score never silently rescales source values. Authoritative TR/no-action scope remains required for feature levels.
+
+For a five-session outcome, start with one share in the official entry OPEN unit. For each later effective action require supported source/version/effective dates, entitlement evidence and a provider-supported positive economic_order unique within that security/effective date. Apply transformations in economic order, never lexical event ID. A split/bonus edge requires explicit from_unit, to_unit and positive finite factor. Retain holdings in each historical unit basis for subsequent entitlement calculation; an unresolved or reused unit edge is unknown.
+
+Dividends specify cash_per_share and entitlement_unit explicitly. Two post-split shares can receive either cash2 per original share (=2 total) or cash2 per new share (=4 total); these are different contracts. Ordering must agree with the documented entitlement basis. Unknown basis or ambiguous simultaneous transformations blocks that label. Arbitrary event-ID renaming or source row ordering cannot change supported wealth.
+
+Entry-day events are excluded only when evidence explicitly states EXCLUDED_OFFICIAL_EX_OPEN. Structural entry actions must identify the post-action unit matching the official OPEN. Blanket skipping by date alone is forbidden. Ambiguous ex/record/effective timing remains pending/censored; dates and unit meaning are not inferred from announcement text or current adjusted prices.
+
+Rights, mergers and conversion-valued payoffs require full terms and original-share-equivalent cash/valuation evidence; generic automatic rights/merger adjustment is not implemented. The terminal-cash path requires payoff_known, entitlement_supported, basis evidence, original unit and nonnegative finite cash_per_original_share. Multiple terminal claims, unknown units or unsupported terms remain unresolved. Pending labels become primary censored after grace; later amendments are sensitivities.
+
+Feature/action information is limited by the forecast cutoff. Outcome entitlements can use later qualified versions actually received before their assessment; later evidence cannot change frozen predictors or the first terminal assessment. Actual source availability and effective date are distinct. Complete action/no-action scope and current delivery rights remain external qualification blockers; QA evidence labels confer no source authority.
+
+Terminal-path clarification: `payoff_scope=TOTAL_WINDOW_WEALTH_PER_ENTRY_SHARE` is mandatory. `cash_per_original_share` must include terminal proceeds and all distributions inside the label window, in the original entry-share basis. A bare offer, close-out quote or settlement payment alone is insufficient and remains unknown.

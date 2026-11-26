@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE216A01030/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:00:22.886854+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BRITANNIA",
+  "instrument_key": "NSE_EQ|INE216A01030",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:00:22.379693+00:00",
+  "sha256": "57b60da62531c0fbe80e6400b4b1b8def55e4c5b498038ad41f370c3bee2b6ad",
+  "file": "private/57b60da62531c0fbe80e6400b4b1b8def55e4c5b498038ad41f370c3bee2b6ad.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

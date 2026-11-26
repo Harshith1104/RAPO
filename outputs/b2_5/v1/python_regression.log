@@ -1,0 +1,38 @@
+...........................................F............................ [ 11%]
+........................................................................ [ 23%]
+........................................................................ [ 35%]
+........................................................................ [ 47%]
+........................................................................ [ 59%]
+........................................................................ [ 71%]
+........................................................................ [ 83%]
+........................................................................ [ 95%]
+.........................                                                [100%]
+=================================== FAILURES ===================================
+_______________________ test_every_pre_b0_file_preserved _______________________
+
+    def test_every_pre_b0_file_preserved():
+        baseline=json.loads((ROOT/'outputs/b0/v1/protected_before.json').read_text())
+        assert len(baseline['files'])>=1260
+        for path,expected in baseline['files'].items():
+>           assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==expected,path
+E           AssertionError: .gitignore
+E           assert '60a7d47387e4...054ea63ebb355' == '3f67a50b515f...ec4b079128411'
+E             
+E             - 3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411
+E             + 60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355
+
+paper_trading/tests/test_b0.py:239: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+research/nse_alpha_repair/tests/test_filtering.py: 30 warnings
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/hmmlearn/utils.py:27: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+  As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+    a_sum.shape = shape
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...
+1 failed, 600 passed, 31 warnings in 19.99s

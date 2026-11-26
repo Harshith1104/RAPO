@@ -1,0 +1,18 @@
+{
+  "status": "UNSEALED_PRE_PEER_REVIEW_REPORTS",
+  "reason": "Peer review corrected newAX2identity/orderandISOdateguards;37testsnowpass;realdatafindingunchanged",
+  "sha256": {
+    "AX2_FINAL_SCIENTIFIC_VERDICT.md": "ad93aa72f906521e91b653c756a52dfa359617680778e975d79266a9dedb2374",
+    "REPRODUCE.md": "abb9e7d7f525c02adf2522ba709239b6fa372da6c8e7da73f63417ccee796498",
+    "AX2_TEST_AND_ISOLATION_REPORT.md": "27a8d5e7ddcaf00d32a24aa2096abef75e37d5f5febe491d29d5ac93c6e2615e",
+    "AX2_RESULTS_UNCERTAINTY_AND_COSTS.md": "7457e219092c01d8e16f5dfdd990101469c9977f07349a969efb5bfe451842f9",
+    "AX2_AVAILABILITY_UNITS_AND_ACQUISITION.md": "be0092716ad68bdd60ce3fad4f38bf0c97cd48c15214004a287cb72ba73fd456",
+    "AX2_B2_V1_FROZEN_EXPERIMENT.md": "464e431019a36c37599926b63abea26cc7e1b45d6c178d0ca5025b0cc881a700",
+    "AX2_DATA_QUALIFICATION_AND_GAP_DIAGNOSIS.md": "2ec677fe997f192bf7dfa19abd5f94b08066456402124ea1397966135bece1a9",
+    "validation_receipt.json": "5903e850d9e1b9593214d3ab8b289406d5fd9f06f8a81636c7b6f378cb138d69",
+    "preservation_receipt.json": "46e1ebeca92f3a1e1474ecfeda854524be4080a3a1f371063462ec78c1a1847d",
+    "implementation_manifest.json": "b61a63fdda3e79d93b6c3d8d4ed86b0cba22629d37f7966fc0d887c0394f68f8",
+    "minimal_acquisition_manifest.json": "b6ca33fc5370a691a15eccd693b14948a29ec17b6da09a2e2dfadb70da9a27e7",
+    "final_scientific_verdict.json": "fd793e7d46977beacc6d2b90a9d71da3107f85e7de32d6fec161c42e51d3527a"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE522F01014/corporate-actions",
+  "retrieved_at": "2026-10-24T08:08:34.384845+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "COALINDIA",
+  "instrument_key": "NSE_EQ|INE522F01014",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/29274dbf56d29e373b9ae3750e8a638197f01099056221a8af3de3ac9c26c004.json",
+  "sha256": "29274dbf56d29e373b9ae3750e8a638197f01099056221a8af3de3ac9c26c004",
+  "started_at": "2026-10-24T08:08:34.257546+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

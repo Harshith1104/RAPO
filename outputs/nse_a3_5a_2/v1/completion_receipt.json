@@ -1,0 +1,35 @@
+{
+  "output_sha256": {
+    "python_tests.log": "ba41ca7e9b1eb2d35c6edfd0e0c8ae22009e2804e9511c14266223c1c45aea8b",
+    "data_audit_gate.json": "fa805c6b450646d6db02fd7dd6bdb19d4abc32c74906ae06c6560641a265879f",
+    "pre_experiment_tests.log": "c1f317fa13be7fb83b75a9e2fea3df889bac77f5e5ecd54f89e6d421fe716059",
+    "exploratory_returns.parquet": "f45ca1d1b71a2d9d5028c83fcfe65886a7d90cfaa7a45335988541ebaf99b6c4",
+    "cpp_tests.log": "1c9ebf71b14bcbc5cffb9cad8f02b49499e3a5613ff739db42a65aa4028569b6",
+    "frozen_protocol.json": "3cd1b012ceee45179ea9e4737d3f4e1ec053fe56f73ea66b9c24a97a3aabf57a",
+    "daily_matched_metrics.parquet": "2c559f3ea614ea05d37aabaafd0a900e4b3d1eb7e8acc3340fe648d110173b39",
+    "PROVISIONAL_VENDOR_return_forecasts.parquet": "033e3d14a3b8b70f8ba5675e5ec71981224ebd52755c6f754ae31b35ab6b5969",
+    "cpp_build.log": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+    "input_sources.json": "770650d1bf9f3d935b6149210c92f9c69523a5e423c54e5edc9552bbe86fbb74",
+    "common_origin_coverage.csv": "edb6679013ecb73d6a053db768300f303871ab09dfa615e3d21adc4335e12f53",
+    "fold_metrics.csv": "1e41fba55e86fde955c7960c7ec61f6c6cfa9af928b83ffc17bf6a7f97f13a6f",
+    "native_and_matched_coverage.csv": "dbd1e0f6f2fc167417c13c9de51be97c5274cf4d73d09543db4c22d83149f262",
+    "pooled_metrics.csv": "c1bdd23fd2f2b36881a750a796fbf382e2237c4198e954b40afb3adf3eeabed0",
+    "paired_comparisons.csv": "604325f80b281fe74a33be9aac4c892f3598a2c6951ec498dec5c8ac028e9fe2",
+    "experiment_registry.json": "ffc79b192a774b89858cab36084de2ec4160f342be1eda6141cb38f94f385cb4",
+    "test_results.json": "fffafe1653c8973fedeb27bfa040b2190458fc23ccc071726aa33d44fc14c96d",
+    "validation_receipt.json": "8c1a2cdbe80989524dabaebbce253acf7a9d31b68e928cbb11b8eb4d4b77e72b",
+    "return_quality_flags.parquet": "5a8f9f886385265bdaf60794add37998b0b64396f5e629ce61ee20a83fd6f251",
+    "per_symbol_data_audit.csv": "ce0b679cdeafa7f60ab6f66ffd5a6440a7280bc537b917980bdad86cf85cc22b"
+  },
+  "report_sha256": {
+    "A3_5A_2_DATA_TRUST_AUDIT.md": "864af102adb91758f12316e42de007ac5bd3394570a98616bd621e53236a13fa",
+    "A3_5A_2_RETURN_FORECAST_RESULTS.md": "0a5f38799237e6ac822c73ea3940e45dc36a49bca6e4129ff99d50dfd98c0ec6",
+    "A3_5A_2_STATISTICAL_VALIDATION.md": "6516e1a60c7092e2038f8387743d5d3c36ebd02969da85cd0ef2a917afd04a98",
+    "A3_5A_2_GATE_DECISION.md": "f30507112fb45c179d1900287cdc06c28290a2b7e79c5efdd905b0f1a10f0796",
+    "A3_5A_2_EXPLORATORY_CAPABILITY_POLICY.md": "824ffccb4cf6ab5d81aaeef1c9adcd67996800171bd27269f55aaed773e98bc5",
+    "A3_5A_2_ADVERSARIAL_TEST_REPORT.md": "42c4a878bbeb4b4b35ecb1c0732d86423c350076b0d6fcc59e854bc496834828"
+  },
+  "protected_files_unchanged": 872,
+  "strict_certification_changed": false,
+  "historical_execution": "BLOCKED"
+}

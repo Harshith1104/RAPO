@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE239A01024/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:20.787937+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "NESTLEIND",
+  "instrument_key": "NSE_EQ|INE239A01024",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:01:20.645228+00:00",
+  "sha256": "6e2229dd15b7f7864fd0073fae07a3c232dde0a315c36a352d8231f475240b4f",
+  "file": "private/6e2229dd15b7f7864fd0073fae07a3c232dde0a315c36a352d8231f475240b4f.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

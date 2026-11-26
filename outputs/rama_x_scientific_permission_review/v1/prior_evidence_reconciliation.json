@@ -1,0 +1,25 @@
+{
+  "source": "outputs/rama_x_exploratory_b2_v1/v1/results.json",
+  "source_sha256": "f6c65123d881d15ab2743a09dd51905cbc79ea3b5c5eab60ff160c5cb8fd08fc",
+  "B2_IC": 4.300475376873217e-05,
+  "V1_IC": -0.00037658216813696424,
+  "paired_delta_IC": -0.0004195869219056936,
+  "uncertainty": {
+    "mean": -0.0004195869219056936,
+    "CI95": [
+      -0.0029049651856418147,
+      0.002728242314937442
+    ],
+    "p_two_sided": 0.768615692153923,
+    "scheduled_dates": 742,
+    "scored_dates": 723,
+    "nonoverlap_prescheduled_dates": 37,
+    "stock_rows_are_not_independent": true,
+    "block": 63,
+    "repetitions": 2000
+  },
+  "source_result_reused_not_recomputed": true,
+  "strict_AX2_still_blocked": true,
+  "historical_universe_pilot_qualified_dates": 0,
+  "historical_universe_pilot_dates": 14
+}

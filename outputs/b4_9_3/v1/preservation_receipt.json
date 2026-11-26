@@ -1,0 +1,67 @@
+{
+  "schema_version": "B493_PRESERVATION_V1",
+  "pre_existing_files": {
+    "total": 5355,
+    "matched": 5355,
+    "mismatches": []
+  },
+  "user_runtime": {
+    "total": 130,
+    "matched": 130,
+    "mismatches": []
+  },
+  "runtime_file_set_unchanged": true,
+  "env_metadata_unchanged": true,
+  "env_contents_not_read_or_hashed": true,
+  "genuine_ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "chain_valid": true,
+    "genuine_predictions": 0,
+    "genuine_outcomes": 0
+  },
+  "ledger_before": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "ABSTAIN": 1,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "CALENDAR": 1,
+      "FREEZE": 3,
+      "IDENTITY": 2,
+      "MODE": 3,
+      "SOURCE": 7
+    }
+  },
+  "old_registration_and_OFF_files_unchanged": true,
+  "model_file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "model_artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "seals": {
+    "B49": {
+      "total": 66,
+      "matched": 66,
+      "mismatches": []
+    },
+    "B491": {
+      "total": 1496,
+      "matched": 1496,
+      "mismatches": []
+    },
+    "B492": {
+      "total": 11,
+      "matched": 11,
+      "mismatches": []
+    }
+  }
+}

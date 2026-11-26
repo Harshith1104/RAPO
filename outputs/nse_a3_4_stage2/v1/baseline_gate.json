@@ -1,0 +1,13 @@
+{
+  "gate_A": "PASS_WITH_DAILY_VENDOR_AND_TIMESTAMP_LIMITATIONS",
+  "gate_B": "PASS",
+  "completed_before_any_historical_HMM_fit": true,
+  "at_utc": "2026-10-20T19:31:50.493476+00:00",
+  "code_sha256": {
+    "research/nse_risk_stage2/__init__.py": "e173ff0b17e38f6b6837276de4d290e63de2d656ed7051329a7ed314542caeb5",
+    "research/nse_risk_stage2/core.py": "f42dbbc02416851998edf1add252c8ba15eb93b8e98a0eda6dace8574239069c",
+    "research/nse_risk_stage2/experiment.py": "3a8aee85e0c25222749d4d77c715cd97670690ad24d18f2c15fa31f25dddb76a"
+  },
+  "baselines_sha256": "e40b3b1cf6cdae17eb7100a965fcd04f4ca06caf4d5586eab4e098581391ad1e",
+  "protected_files_unchanged": 467
+}

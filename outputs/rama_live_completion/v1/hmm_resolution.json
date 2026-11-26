@@ -1,0 +1,363 @@
+{
+  "status": "BLOCKED_PENDING_EXTERNAL_SOURCE",
+  "original_universe": [
+    "ADANIPORTS",
+    "APOLLOHOSP",
+    "ASIANPAINT",
+    "AXISBANK",
+    "BAJAJ-AUTO",
+    "BAJAJFINSV",
+    "BHARTIARTL",
+    "BRITANNIA",
+    "CIPLA",
+    "COALINDIA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HCLTECH",
+    "HDFCBANK",
+    "HINDALCO",
+    "HINDUNILVR",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "INFY",
+    "ITC",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "NTPC",
+    "ONGC",
+    "POWERGRID",
+    "RELIANCE",
+    "SBIN",
+    "SUNPHARMA",
+    "TATASTEEL",
+    "TCS",
+    "TECHM",
+    "TITAN",
+    "ULTRACEMCO",
+    "WIPRO"
+  ],
+  "current_qualified": 15,
+  "minimum": 30,
+  "minimum_additional_current": 15,
+  "current_extension_candidates": [
+    "ADANIPORTS",
+    "APOLLOHOSP",
+    "AXISBANK",
+    "BAJAJFINSV",
+    "BHARTIARTL",
+    "COALINDIA",
+    "HCLTECH",
+    "HINDUNILVR",
+    "ITC",
+    "NTPC",
+    "ONGC",
+    "POWERGRID",
+    "RELIANCE",
+    "SBIN",
+    "SUNPHARMA",
+    "TATASTEEL",
+    "TCS",
+    "TECHM",
+    "TITAN",
+    "ULTRACEMCO",
+    "WIPRO"
+  ],
+  "inventory": [
+    {
+      "symbol": "ADANIPORTS",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "current_eligible": false,
+      "missing_return_dates": 436,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "current_eligible": true,
+      "missing_return_dates": 14,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "AXISBANK",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "current_eligible": true,
+      "missing_return_dates": 12,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "CIPLA",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "COALINDIA",
+      "current_eligible": false,
+      "missing_return_dates": 438,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "GRASIM",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "HCLTECH",
+      "current_eligible": false,
+      "missing_return_dates": 439,
+      "prior_blockers": [
+        "FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS"
+      ],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "current_eligible": true,
+      "missing_return_dates": 14,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "HINDALCO",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "current_eligible": true,
+      "missing_return_dates": 8,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "INFY",
+      "current_eligible": true,
+      "missing_return_dates": 16,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "ITC",
+      "current_eligible": false,
+      "missing_return_dates": 436,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "LT",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "MARUTI",
+      "current_eligible": true,
+      "missing_return_dates": 10,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "NTPC",
+      "current_eligible": false,
+      "missing_return_dates": 436,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "ONGC",
+      "current_eligible": false,
+      "missing_return_dates": 436,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "POWERGRID",
+      "current_eligible": false,
+      "missing_return_dates": 436,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "RELIANCE",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "SBIN",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "current_eligible": false,
+      "missing_return_dates": 436,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "TCS",
+      "current_eligible": false,
+      "missing_return_dates": 439,
+      "prior_blockers": [
+        "FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS"
+      ],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "TECHM",
+      "current_eligible": false,
+      "missing_return_dates": 435,
+      "prior_blockers": [
+        "FROZEN_CURRENT_FEATURES_NONFINITE_AFTER_UNCHANGED_EVENT_MASKS"
+      ],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "TITAN",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "current_eligible": false,
+      "missing_return_dates": 434,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    },
+    {
+      "symbol": "WIPRO",
+      "current_eligible": false,
+      "missing_return_dates": 438,
+      "prior_blockers": [],
+      "basis_scope": "RAW_UNADJUSTED_SCREENED_ACTION_AND_FOLLOWING_INTERVALS_MASKED"
+    }
+  ],
+  "risk_rows": 537,
+  "risk_rows_lacking30": 374,
+  "calendar_review_dates": 122,
+  "matrix_rows": 26748,
+  "unresolved_rows": 13701,
+  "prefix_is_not_invented_trading_clock": true,
+  "model_file": "outputs/b4_3/v2/hmm_diagnostics.json",
+  "model_sha256": "55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430",
+  "selected_row_sha256": "e520a871db142b81352b313f4b895fe48a39b6289ed752d805792acc10932889",
+  "current_filter_calls": 0,
+  "current_S3_solves": 0,
+  "probabilities": null,
+  "S3_weights": null,
+  "feature_order": [
+    "market_return",
+    "log_vol20",
+    "dispersion"
+  ],
+  "minimum_set_policy": "At least 15 additional eligible names at cutoff; per-date deficits in HMM_DATE_DEFICITS.csv. Use all qualified available original36 names, never select a convenient best30.",
+  "independent_risk_reduction": "NOT_ESTABLISHED",
+  "source_hashes": {
+    "outputs/rama_live_s2_final_qualification/v1/completion_receipt.json": "b4fdd45caf9095ec0502b782efefda84e200d1a5fb369c9768353896a69d10f0",
+    "outputs/rama_live_s2_final_qualification/v1/S2_CALCULATION_RECEIPT.json": "2eca8375f5c7df5f6e137a751cf1a7833445c36ba33405fe33ac1eef7b2c6985",
+    "outputs/rama_live_s2_final_qualification/v1/CURRENT_S2_CALCULATION.json": "d6a6b81028bd82b2b4211156b50dce29a3226f59bdf58f42d8db254488e60cb3",
+    "outputs/rama_live_s2_final_qualification/v1/FINAL_QUALIFIED_RETURNS.csv": "17f7172c0114992ed172c93ac68de6aa7e9be1210c03fb8fc891a285fd335d78",
+    "outputs/b4_3/v2/hmm_diagnostics.json": "55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430",
+    "outputs/b4_3/v2/hmm2_2023_filtered.csv": "7d4017b82e7026b10fdc1963937c67ffb56566423bacc782a437a68d155421dc",
+    "outputs/b4_3/v2/screened_returns.parquet": "6baa70385059b8c27fe172d093a162b393b80d9d132db9b7475a84402addfcef",
+    "outputs/b4_3/v2/risk_preregistration.json": "3557001dc10d3400ff127417d7eb046d83fcc921062ca15f1c285b95bd4fee56",
+    "research/rama_rank/risk.py": "3d80f0078e605a981ec65389cd97a475dd543befd549f467f65a754d4bf08efc",
+    "research/b4/pilot.py": "4ca3f0cd28a99c566f56e77730404635ee49f1d1f12a2b904c7060a7f5f4f13a",
+    "research/nse_alpha_repair/filtering.py": "197d44cc732de858cb83423854116d71a4099c51bb1a8edaee7c1ae53ac3a5ec",
+    "outputs/b4_8/provenance_closure_v3/completion_receipt.json": "563f0b1467fbbb8ca2177d4e1482ed39c922f66043d9d66ba0a7b75987ccae8f",
+    "outputs/b4_8/provenance_closure_v3/forty_stock_evidence_matrix.json": "d1d0ff1d0091fff0ae05b48954c7f463c5d84797766829e39569a34a073c5200",
+    "outputs/btp_hmm_markowitz_contribution/v1/HMM_CONTRIBUTION_VERDICT.md": "597ef8456852da54432c5e000b67d3f15750cedb4222b2d804638dd9d813a652"
+  }
+}

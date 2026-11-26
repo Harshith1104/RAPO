@@ -1,0 +1,47 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+______ test_current_decision_requires_calendar_review_after_actual_cutoff ______
+
+system = (<research.monthly_b491.adapter.MonthlyRecorder object at 0x7f1f1a702cf0>, {'schema_version': 'B491_PROPOSED_PROTOCOL_...t_decision_requires0/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-11/test_current_decision_requires0'))
+
+    def test_current_decision_requires_calendar_review_after_actual_cutoff(system):
+        a,p,c,t,b,_=system;c['reviewed_at']='2026-10-24T20:00:00Z'
+        result=record(system)
+>       assert result.get('status')=='ABSTAIN' and 'STALE_CALENDAR' in result['reason']
+E       AssertionError: assert (None == 'ABSTAIN')
+E        +  where None = <built-in method get of dict object at 0x7f1f1a6327c0>('status')
+E        +    where <built-in method get of dict object at 0x7f1f1a6327c0> = {'seq': 1, 'event_key': 'B491_PREDICTION:b29dd5b07dad31fe39abf2efee3532fd78fbca3d3a3ee476275eb4644e8b2972:2026-11-02', 'kind': 'B491_PREDICTION', 'created_at': '2026-10-31T10:00:00+00:00', ...}.get
+
+tests/test_monthly_b491.py:322: AssertionError
+____________ test_maturity_requires_fresh_endpoint_calendar_review _____________
+
+system = (<research.monthly_b491.adapter.MonthlyRecorder object at 0x7f1f1a7dad50>, {'schema_version': 'B491_PROPOSED_PROTOCOL_...ty_requires_fresh_e0/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-11/test_maturity_requires_fresh_e0'))
+
+    def test_maturity_requires_fresh_endpoint_calendar_review(system):
+        a,p,c,t,b,_=system;e=record(system);out=outbundle(system)
+        c['reviewed_at']='2026-10-31T00:00:00Z'
+>       with pytest.raises(ValueError,match='STALE_CALENDAR'):a.outcome(e['record_hash'],c,out)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_monthly_b491.py:329: Failed
+____ test_evaluation_fails_closed_if_committed_outcome_source_bytes_changed ____
+
+system = (<research.monthly_b491.adapter.MonthlyRecorder object at 0x7f1f1a7d9450>, {'schema_version': 'B491_PROPOSED_PROTOCOL_...tion_fails_closed_i0/input/snapshot.json'), PosixPath('/tmp/pytest-of-hxax/pytest-11/test_evaluation_fails_closed_i0'))
+
+    def test_evaluation_fails_closed_if_committed_outcome_source_bytes_changed(system):
+        a,p,c,t,b,_=system;e=record(system);out=outbundle(system);a.outcome(e['record_hash'],c,out)
+        # A previously assessed immutable source was changed;do not keep reporting
+        # its old metric as valid without a new reviewed lineage assessment.
+        manifest=read(out);path=__import__('pathlib').Path(manifest['review']['file']);value=read(path)
+        value['TEST_TAMPER']='SYNTHETIC';rewrite(path,value)
+        result=evaluate(a._events(),p,sha(p),now=t(),namespace='SYNTHETIC_QA')
+>       assert result['mean_delta_ic'] is None and result['matched_months']==0
+E       assert (0.6778074866310162 is None)
+
+tests/test_monthly_b491.py:339: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_monthly_b491.py::test_current_decision_requires_calendar_review_after_actual_cutoff
+FAILED tests/test_monthly_b491.py::test_maturity_requires_fresh_endpoint_calendar_review
+FAILED tests/test_monthly_b491.py::test_evaluation_fails_closed_if_committed_outcome_source_bytes_changed
+3 failed, 51 deselected in 14.42s

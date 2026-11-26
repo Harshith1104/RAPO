@@ -1,0 +1,114 @@
+{
+  "schema_version": "RAMA_DUAL_FAILURE_RECONCILIATION_V1",
+  "baseline": {
+    "passed": 1053,
+    "failed": 16,
+    "errors": 0,
+    "xfail": 7,
+    "skipped": 0
+  },
+  "baseline_deselected": 186,
+  "categories": {
+    "ordinary_preserved_candidate_failures": [
+      "tests.test_adversarial_b494::test_F01_final_source_review_cannot_predate_the_source_session",
+      "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+      "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+      "tests.test_adversarial_b494::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+      "tests.test_adversarial_b494::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome",
+      "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[prediction]",
+      "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[outcome]",
+      "tests.test_adversarial_b496::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]",
+      "tests.test_adversarial_b496::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current",
+      "tests.test_adversarial_b496::test_F04_intent_ack_loss_must_not_claim_intent_absent",
+      "tests.test_adversarial_b496::test_F04_namespace_initialization_race_is_explicitly_unresolved"
+    ],
+    "historical_baseline_failures": [
+      "tests.test_manual_evidence_b48::test_real_intake_no_silent_inference_or_protected_rewrite",
+      "tests.test_monthly_b491::test_real_source_dry_run_and_global_preservation",
+      "tests.test_protocol_b49::test_preservation_and_genuine_recorder_off",
+      "tests.test_provenance_closure_b48_v3::test_no_source_review_or_preview_mutated_prior_seals_or_accounts"
+    ],
+    "isolation_harness_failures": [
+      "tests.test_rama_x_ax1::test_registry_input_hashes_and_namespace_isolation"
+    ],
+    "expected_legacy_xfails": [
+      "tests.test_safety_b493_legacy::test_F01_legacy_rejected_outcome_must_not_score",
+      "tests.test_safety_b493_legacy::test_F02_legacy_historical_action_correction_must_invalidate",
+      "tests.test_safety_b493_legacy::test_F03_legacy_requires_deadline",
+      "tests.test_safety_b493_legacy::test_F04_legacy_abstention_must_be_durable",
+      "tests.test_safety_b493_legacy::test_F05_legacy_empty_cap_count",
+      "tests.test_safety_b493_legacy::test_F06_legacy_terminal_must_survive_source_loss",
+      "tests.test_safety_b493_legacy::test_F07_legacy_dependency_closure"
+    ]
+  },
+  "category_counts": {
+    "ordinary_preserved_candidate_failures": 11,
+    "historical_baseline_failures": 4,
+    "isolation_harness_failures": 1,
+    "expected_legacy_xfails": 7
+  },
+  "historical_checks": [
+    {
+      "baseline": "outputs/b4_8/manual_intake_v2/before.json",
+      "protected_matched": 1597,
+      "runtime_mismatch": [
+        "paper_trading/runtime/b0.sqlite3"
+      ],
+      "unchanged_from_prior_reconciliation": true
+    },
+    {
+      "baseline": "outputs/b4_8/provenance_closure_v3/before.json",
+      "protected_matched": 1643,
+      "runtime_mismatch": [
+        "paper_trading/runtime/b0.sqlite3"
+      ],
+      "unchanged_from_prior_reconciliation": true
+    },
+    {
+      "baseline": "outputs/b4_9/v1/before.json",
+      "protected_matched": 1733,
+      "runtime_mismatch": [
+        "paper_trading/runtime/b0.sqlite3"
+      ],
+      "unchanged_from_prior_reconciliation": true
+    },
+    {
+      "baseline": "outputs/b4_9_1/v1/before.json",
+      "protected_matched": 1801,
+      "runtime_mismatch": [
+        "paper_trading/runtime/b0.sqlite3"
+      ],
+      "unchanged_from_prior_reconciliation": true
+    }
+  ],
+  "ordinary_explanation": "Five ordinary B494 failures target preserved candidate5; six ordinary B496 failures target preserved candidate6. They remain ordinary failures, never reclassified as xfail. Candidate7 replay passes separately.",
+  "historical_explanation": "Four old before-manifests retain an earlier b0.sqlite3 account hash. The prior reconciliation records the user-confirmed app run. The current mission baseline matches exactly; no account rollback or baseline rebase was performed.",
+  "isolation_explanation": "One AX1 test expects FileExistsError from exclusive create of an occupied protected file; the coordinator write fuse rejects first with PermissionError. This remains a disclosed harness conflict, not a product failure, a passing result, or permission to weaken the fuse.",
+  "archival_gitignore": {
+    "old": "3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411",
+    "current": "60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355",
+    "status": "Previously recorded pre-B0 mismatch; unchanged in this mission"
+  },
+  "expected_legacy_explanation": "Seven pre-existing B493 legacy xfails remain separate from ordinary failures.",
+  "incomplete_runs": [
+    {
+      "path": "outputs/rama_dual_mission/v1/safe_full.xml",
+      "reason": "Zero test cases: collection/interruption artifact, not a passing suite"
+    },
+    {
+      "path": "outputs/b4_9_stabilization/v1/focused_final.log",
+      "reason": "Interrupted during resumption with 15 progress dots; no completed XML or exit result; superseded by completed focused_final_resumed.log and focused_final.xml"
+    }
+  ],
+  "broad_suite_rerun": false,
+  "broad_suite_reason": "Completed 1076-case baseline is present. Existing source/tests remain byte-identical; the added candidate has a separately completed focused regression suite.",
+  "cpp": {
+    "passed": 5,
+    "failed": 0,
+    "retained_completed_result": true,
+    "log": "cpp_release.log"
+  },
+  "intermediate_rank_runs_retained": true,
+  "pooled_test_totals": false,
+  "new_candidate_ordinary_failures": 0
+}

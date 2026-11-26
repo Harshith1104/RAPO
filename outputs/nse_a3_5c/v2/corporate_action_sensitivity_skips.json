@@ -1,0 +1,128 @@
+[
+  {
+    "date": "2021-01-01",
+    "method": "equal_weight",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 121,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-01-01",
+    "method": "inverse_volatility",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 121,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-01-01",
+    "method": "minimum_variance",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 121,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-01-01",
+    "method": "regularized_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 121,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-01-01",
+    "method": "shrinkage_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 121,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-01-01",
+    "method": "uncertainty_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 121,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-08-06",
+    "method": "equal_weight",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 118,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-08-06",
+    "method": "inverse_volatility",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 118,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-08-06",
+    "method": "minimum_variance",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 118,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-08-06",
+    "method": "regularized_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 118,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-08-06",
+    "method": "shrinkage_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 118,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2021-08-06",
+    "method": "uncertainty_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 118,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2022-03-10",
+    "method": "equal_weight",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 123,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2022-03-10",
+    "method": "inverse_volatility",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 123,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2022-03-10",
+    "method": "minimum_variance",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 123,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2022-03-10",
+    "method": "regularized_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 123,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2022-03-10",
+    "method": "shrinkage_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 123,
+    "reason": "minimum126 synchronous observations not met"
+  },
+  {
+    "date": "2022-03-10",
+    "method": "uncertainty_mvo",
+    "status": "NOT_ELIGIBLE",
+    "training_rows": 123,
+    "reason": "minimum126 synchronous observations not met"
+  }
+]

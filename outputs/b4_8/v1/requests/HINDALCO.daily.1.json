@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE038A01020/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:05:35.489349+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "HINDALCO",
+  "instrument_key": "NSE_EQ|INE038A01020",
+  "kind": "daily",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/e16eb53fa6df2648cc701b8981759e59b342fd286a117da3011e95aac864a8fc.json",
+  "sha256": "e16eb53fa6df2648cc701b8981759e59b342fd286a117da3011e95aac864a8fc",
+  "started_at": "2026-10-24T08:05:35.340481+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

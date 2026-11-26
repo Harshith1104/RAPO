@@ -1,0 +1,2078 @@
+{
+  "mode": "SHADOW_ONLY",
+  "evaluation_trigger": "EXPLICIT_LOCAL_REQUEST",
+  "automatic_evaluation": false,
+  "source": {
+    "status": "NOT_CONFIGURED",
+    "configured": false,
+    "authentication_verified": false,
+    "live_connection_verified": false,
+    "market_state": "UNKNOWN",
+    "observations": 0,
+    "connection_generation": "6cce5daffe4a45e2bb6a9419c6c7903a"
+  },
+  "observations": [
+    {
+      "symbol": "ADANIPORTS",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "AXISBANK",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "DRREDDY",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "NESTLEIND",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "NTPC",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    },
+    {
+      "symbol": "WIPRO",
+      "isin": null,
+      "instrument_key": null,
+      "quote_id": null,
+      "provider": null,
+      "source_type": null,
+      "market_timestamp": null,
+      "provider_timestamp": null,
+      "receive_timestamp": null,
+      "price_paise": null,
+      "eligible": false,
+      "reasons": [
+        "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+        "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "MISSING_AUTHORIZED_QUOTE"
+      ]
+    }
+  ],
+  "virtual_portfolio": {
+    "mode": "AUTHORIZED_LIVE",
+    "initialized": false,
+    "epoch": null,
+    "revision": null,
+    "cash_paise": null,
+    "available_paise": null,
+    "reserved_paise": null,
+    "holdings": {},
+    "snapshot_at": "2026-10-30T18:06:02.166870+00:00"
+  },
+  "model_catalog": {
+    "schema_version": "LIVE_MODEL_CATALOG_V1",
+    "artifacts": [
+      {
+        "id": "ridge",
+        "path": "outputs/b4_3/v2/models/ridge_2023.json",
+        "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+        "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+        "version": "2023 fold / frozen existing bytes"
+      },
+      {
+        "id": "rank_calibration",
+        "path": "outputs/b4_3/v2/calibration.json",
+        "sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+        "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+        "version": "2023 fold / frozen existing bytes"
+      },
+      {
+        "id": "hmm",
+        "path": "outputs/b4_3/v2/hmm_diagnostics.json",
+        "sha256": "55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430",
+        "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+        "version": "2023 fold / frozen existing bytes"
+      },
+      {
+        "id": "rama_x",
+        "path": "outputs/b4_2/v2/calibration_models.json",
+        "sha256": "c9f76ae66ceee6a72f31c003bf366a88306264353b4cb9339e798a539ec836ec",
+        "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+        "version": "2023 fold / frozen existing bytes"
+      },
+      {
+        "id": "rama_x_hmm",
+        "path": "outputs/b4_2/v2/hmm_diagnostics.json",
+        "sha256": "4af9233626d47a777ed9e9437bef670f6b501bc8813957bda2f667b18ab73106",
+        "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+        "version": "2023 fold / frozen existing bytes"
+      },
+      {
+        "id": "rank_protocol",
+        "path": "research/rama_rank/protocol.json",
+        "sha256": "ea3a02469335f61bfe004e918ceabe19032cb419a9b43d74b5f40b552c2f19e5",
+        "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+        "version": "2023 fold / frozen existing bytes"
+      },
+      {
+        "id": "x_protocol",
+        "path": "research/rama_x/protocol.json",
+        "sha256": "70d30471b856b8ede1c43223f12aaac88e2d7e7ced285e11d7813554a7fe1440",
+        "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+        "version": "2023 fold / frozen existing bytes"
+      }
+    ],
+    "trained_rank_universe": [
+      "ADANIPORTS",
+      "APOLLOHOSP",
+      "ASIANPAINT",
+      "AXISBANK",
+      "BAJAJ-AUTO",
+      "BAJAJFINSV",
+      "BHARTIARTL",
+      "BRITANNIA",
+      "CIPLA",
+      "COALINDIA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HCLTECH",
+      "HDFCBANK",
+      "HINDALCO",
+      "HINDUNILVR",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "ITC",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI",
+      "NTPC",
+      "ONGC",
+      "POWERGRID",
+      "RELIANCE",
+      "SBIN",
+      "SUNPHARMA",
+      "TATASTEEL",
+      "TCS",
+      "TECHM",
+      "TITAN",
+      "ULTRACEMCO",
+      "WIPRO"
+    ],
+    "strategies": {
+      "RAMA_RANK": {
+        "artifacts": [
+          "ridge",
+          "rank_protocol"
+        ],
+        "history": {
+          "minimum_return_observations": 126,
+          "minimum_close_observations": 127,
+          "calendar_prefix_sessions": 128,
+          "eligibility_count_window": 189,
+          "maximum_feature_window": 60,
+          "minimum_cross_section": 15,
+          "features": 15,
+          "delay_sessions": 1
+        },
+        "compatibility_blocker": "No admitted current feature-basis/identity/universe compatibility certificate; frozen coefficients alone are insufficient"
+      },
+      "RAMA_RANK_MARKOWITZ": {
+        "artifacts": [
+          "ridge",
+          "rank_calibration",
+          "rank_protocol"
+        ],
+        "history": {
+          "rank": {
+            "minimum_return_observations": 126,
+            "minimum_close_observations": 127,
+            "calendar_prefix_sessions": 128,
+            "eligibility_count_window": 189,
+            "maximum_feature_window": 60,
+            "minimum_cross_section": 15,
+            "features": 15,
+            "delay_sessions": 1
+          },
+          "risk": {
+            "risk_return_window": 756,
+            "minimum_per_stock_observations": 600,
+            "minimum_synchronous_rows": 126,
+            "units": "daily_decimal_return_squared"
+          }
+        },
+        "compatibility_blocker": "2023 held-out calibration has no qualified current applicability; return units cannot be inferred from raw ranking scores"
+      },
+      "HMM_MARKOWITZ": {
+        "artifacts": [
+          "ridge",
+          "rank_calibration",
+          "hmm",
+          "rank_protocol"
+        ],
+        "history": {
+          "rank": {
+            "minimum_return_observations": 126,
+            "minimum_close_observations": 127,
+            "calendar_prefix_sessions": 128,
+            "eligibility_count_window": 189,
+            "maximum_feature_window": 60,
+            "minimum_cross_section": 15,
+            "features": 15,
+            "delay_sessions": 1
+          },
+          "risk": {
+            "risk_return_window": 756,
+            "minimum_per_stock_observations": 600,
+            "minimum_synchronous_rows": 126,
+            "units": "daily_decimal_return_squared"
+          },
+          "hmm": {
+            "minimum_original_training_rows": 500,
+            "minimum_cross_section": 30,
+            "feature_window": 20,
+            "minimum_state_effective_support": 50,
+            "covariance_prior_rows": 126,
+            "requires": "same-model terminal posterior, continuous admitted calendar, current feature basis and parameter availability; no new fit"
+          }
+        },
+        "compatibility_blocker": "Archived 2023 HMM has no current same-model terminal/history and risk-basis qualification"
+      },
+      "RAMA_X_COMBINED": {
+        "artifacts": [
+          "rama_x",
+          "rama_x_hmm",
+          "x_protocol"
+        ],
+        "history": {
+          "protocol_minimum_history": 126,
+          "beta_window": 126,
+          "beta_minimum_rows": 50,
+          "beta_delay": 1,
+          "residual_scale_window": 63,
+          "residual_scale_minimum_rows": 50,
+          "momentum_skip": 5,
+          "momentum_window": 58,
+          "momentum_minimum_rows": 50,
+          "strict_momentum_minimum_rows": 58,
+          "reversal_window": 3,
+          "minimum_calibration_rows": 126,
+          "minimum_HMM_training_rows": 500,
+          "minimum_cross_section": 30,
+          "requires": "qualified residual history after warm-up, saved coefficients/scalers/reliability and error models, causal HMM continuity; saved forecast export is display-only"
+        },
+        "compatibility_blocker": "No complete qualified deployable current X4 feature/scaler/reliability/uncertainty/HMM bundle; AX2 is separate and blocked"
+      }
+    },
+    "execution": "SHADOW_ONLY_NO_EXECUTION_AUTHORITY"
+  },
+  "history_adapter": "UNAVAILABLE_NO_ADMITTED_PIT_HISTORY",
+  "decisions": [
+    {
+      "schema_version": "SHADOW_INTERFACE_V1",
+      "decision_id": "05b3c4aa2811278bf6c1bf6c883b0e311dbf5c1e1b8fa5d0188ba3b866f6ad07",
+      "request_id": "d72c2d77-f2dd-4360-9dda-84233e25c0b6",
+      "evaluated_at": "2026-10-30T18:02:26.913641+00:00",
+      "mode": "SHADOW_ONLY",
+      "source_snapshot_hash": "d844758e7f3c18a040f7cc91588b7b53b76a54d89ba81cef5840dc9565d133cc",
+      "source": {
+        "status": "NOT_CONFIGURED",
+        "configured": false,
+        "authentication_verified": false,
+        "live_connection_verified": false,
+        "market_state": "UNKNOWN",
+        "observations": 0,
+        "connection_generation": "6cce5daffe4a45e2bb6a9419c6c7903a"
+      },
+      "observations": [
+        {
+          "symbol": "ADANIPORTS",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "ASIANPAINT",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "AXISBANK",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "BHARTIARTL",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "BRITANNIA",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "CIPLA",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "COALINDIA",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "DIVISLAB",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "DRREDDY",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "EICHERMOT",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "GRASIM",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "HCLTECH",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "HDFCBANK",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "HINDALCO",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "HINDUNILVR",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "ICICIBANK",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "INDUSINDBK",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "INFY",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "ITC",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "LT",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "MARUTI",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "NESTLEIND",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "NTPC",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "ONGC",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "POWERGRID",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "RELIANCE",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "SBIN",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "TATASTEEL",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "TCS",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "TECHM",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "TITAN",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        },
+        {
+          "symbol": "WIPRO",
+          "isin": null,
+          "instrument_key": null,
+          "quote_id": null,
+          "provider": null,
+          "source_type": null,
+          "market_timestamp": null,
+          "provider_timestamp": null,
+          "receive_timestamp": null,
+          "price_paise": null,
+          "eligible": false,
+          "reasons": [
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE"
+          ]
+        }
+      ],
+      "strategies": [
+        {
+          "strategy_id": "RAMA_RANK",
+          "strategy_version": "SHADOW_INTERFACE_V1",
+          "status": "BLOCKED_SOURCE_PROVENANCE",
+          "reasons": [
+            "BLOCKED_MISSING_FEATURE_HISTORY",
+            "PIT_HISTORY_ADAPTER_NOT_ADMITTED",
+            "PUBLICATION_REVISION_ACTION_IDENTITY_UNIT_AND_CALENDAR_COVERAGE_UNQUALIFIED",
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "BLOCKED_MODEL_INCOMPATIBILITY:No admitted current feature-basis/identity/universe compatibility certificate; frozen coefficients alone are insufficient",
+            "VIRTUAL_ACCOUNT_NOT_INITIALIZED"
+          ],
+          "evaluation_timestamp": "2026-10-30T18:02:26.913641+00:00",
+          "market_session": null,
+          "candidate_local_date": "2026-10-30",
+          "data_availability_cutoff": null,
+          "feature_coverage": {
+            "required": {
+              "minimum_return_observations": 126,
+              "minimum_close_observations": 127,
+              "calendar_prefix_sessions": 128,
+              "eligibility_count_window": 189,
+              "maximum_feature_window": 60,
+              "minimum_cross_section": 15,
+              "features": 15,
+              "delay_sessions": 1
+            },
+            "qualified_completed_sessions": 0,
+            "history_source": "UNAVAILABLE",
+            "current_quote_count": 0
+          },
+          "models": [
+            {
+              "id": "ridge",
+              "path": "outputs/b4_3/v2/models/ridge_2023.json",
+              "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "rank_protocol",
+              "path": "research/rama_rank/protocol.json",
+              "sha256": "ea3a02469335f61bfe004e918ceabe19032cb419a9b43d74b5f40b552c2f19e5",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            }
+          ],
+          "forecast": null,
+          "hmm_probabilities": null,
+          "covariance": null,
+          "target_weights": null,
+          "proposed_orders": [],
+          "preflight": "BLOCKED_NO_QUALIFIED_TARGET"
+        },
+        {
+          "strategy_id": "RAMA_RANK_MARKOWITZ",
+          "strategy_version": "SHADOW_INTERFACE_V1",
+          "status": "BLOCKED_SOURCE_PROVENANCE",
+          "reasons": [
+            "BLOCKED_MISSING_FEATURE_HISTORY",
+            "PIT_HISTORY_ADAPTER_NOT_ADMITTED",
+            "PUBLICATION_REVISION_ACTION_IDENTITY_UNIT_AND_CALENDAR_COVERAGE_UNQUALIFIED",
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "BLOCKED_MODEL_INCOMPATIBILITY:2023 held-out calibration has no qualified current applicability; return units cannot be inferred from raw ranking scores",
+            "VIRTUAL_ACCOUNT_NOT_INITIALIZED"
+          ],
+          "evaluation_timestamp": "2026-10-30T18:02:26.913641+00:00",
+          "market_session": null,
+          "candidate_local_date": "2026-10-30",
+          "data_availability_cutoff": null,
+          "feature_coverage": {
+            "required": {
+              "rank": {
+                "minimum_return_observations": 126,
+                "minimum_close_observations": 127,
+                "calendar_prefix_sessions": 128,
+                "eligibility_count_window": 189,
+                "maximum_feature_window": 60,
+                "minimum_cross_section": 15,
+                "features": 15,
+                "delay_sessions": 1
+              },
+              "risk": {
+                "risk_return_window": 756,
+                "minimum_per_stock_observations": 600,
+                "minimum_synchronous_rows": 126,
+                "units": "daily_decimal_return_squared"
+              }
+            },
+            "qualified_completed_sessions": 0,
+            "history_source": "UNAVAILABLE",
+            "current_quote_count": 0
+          },
+          "models": [
+            {
+              "id": "ridge",
+              "path": "outputs/b4_3/v2/models/ridge_2023.json",
+              "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "rank_calibration",
+              "path": "outputs/b4_3/v2/calibration.json",
+              "sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "rank_protocol",
+              "path": "research/rama_rank/protocol.json",
+              "sha256": "ea3a02469335f61bfe004e918ceabe19032cb419a9b43d74b5f40b552c2f19e5",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            }
+          ],
+          "forecast": null,
+          "hmm_probabilities": null,
+          "covariance": null,
+          "target_weights": null,
+          "proposed_orders": [],
+          "preflight": "BLOCKED_NO_QUALIFIED_TARGET"
+        },
+        {
+          "strategy_id": "HMM_MARKOWITZ",
+          "strategy_version": "SHADOW_INTERFACE_V1",
+          "status": "BLOCKED_SOURCE_PROVENANCE",
+          "reasons": [
+            "BLOCKED_MISSING_FEATURE_HISTORY",
+            "PIT_HISTORY_ADAPTER_NOT_ADMITTED",
+            "PUBLICATION_REVISION_ACTION_IDENTITY_UNIT_AND_CALENDAR_COVERAGE_UNQUALIFIED",
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "BLOCKED_MODEL_INCOMPATIBILITY:Archived 2023 HMM has no current same-model terminal/history and risk-basis qualification",
+            "VIRTUAL_ACCOUNT_NOT_INITIALIZED"
+          ],
+          "evaluation_timestamp": "2026-10-30T18:02:26.913641+00:00",
+          "market_session": null,
+          "candidate_local_date": "2026-10-30",
+          "data_availability_cutoff": null,
+          "feature_coverage": {
+            "required": {
+              "rank": {
+                "minimum_return_observations": 126,
+                "minimum_close_observations": 127,
+                "calendar_prefix_sessions": 128,
+                "eligibility_count_window": 189,
+                "maximum_feature_window": 60,
+                "minimum_cross_section": 15,
+                "features": 15,
+                "delay_sessions": 1
+              },
+              "risk": {
+                "risk_return_window": 756,
+                "minimum_per_stock_observations": 600,
+                "minimum_synchronous_rows": 126,
+                "units": "daily_decimal_return_squared"
+              },
+              "hmm": {
+                "minimum_original_training_rows": 500,
+                "minimum_cross_section": 30,
+                "feature_window": 20,
+                "minimum_state_effective_support": 50,
+                "covariance_prior_rows": 126,
+                "requires": "same-model terminal posterior, continuous admitted calendar, current feature basis and parameter availability; no new fit"
+              }
+            },
+            "qualified_completed_sessions": 0,
+            "history_source": "UNAVAILABLE",
+            "current_quote_count": 0
+          },
+          "models": [
+            {
+              "id": "ridge",
+              "path": "outputs/b4_3/v2/models/ridge_2023.json",
+              "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "rank_calibration",
+              "path": "outputs/b4_3/v2/calibration.json",
+              "sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "hmm",
+              "path": "outputs/b4_3/v2/hmm_diagnostics.json",
+              "sha256": "55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "rank_protocol",
+              "path": "research/rama_rank/protocol.json",
+              "sha256": "ea3a02469335f61bfe004e918ceabe19032cb419a9b43d74b5f40b552c2f19e5",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            }
+          ],
+          "forecast": null,
+          "hmm_probabilities": null,
+          "covariance": null,
+          "target_weights": null,
+          "proposed_orders": [],
+          "preflight": "BLOCKED_NO_QUALIFIED_TARGET"
+        },
+        {
+          "strategy_id": "RAMA_X_COMBINED",
+          "strategy_version": "SHADOW_INTERFACE_V1",
+          "status": "BLOCKED_SOURCE_PROVENANCE",
+          "reasons": [
+            "BLOCKED_MISSING_FEATURE_HISTORY",
+            "PIT_HISTORY_ADAPTER_NOT_ADMITTED",
+            "PUBLICATION_REVISION_ACTION_IDENTITY_UNIT_AND_CALENDAR_COVERAGE_UNQUALIFIED",
+            "CURRENT_IDENTITY_UNAVAILABLE_OR_EXPIRED",
+            "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+            "MISSING_AUTHORIZED_QUOTE",
+            "PROVIDER_NOT_AUTHENTICATED_CONNECTED",
+            "BLOCKED_MODEL_INCOMPATIBILITY:No complete qualified deployable current X4 feature/scaler/reliability/uncertainty/HMM bundle; AX2 is separate and blocked",
+            "VIRTUAL_ACCOUNT_NOT_INITIALIZED"
+          ],
+          "evaluation_timestamp": "2026-10-30T18:02:26.913641+00:00",
+          "market_session": null,
+          "candidate_local_date": "2026-10-30",
+          "data_availability_cutoff": null,
+          "feature_coverage": {
+            "required": {
+              "protocol_minimum_history": 126,
+              "beta_window": 126,
+              "beta_minimum_rows": 50,
+              "beta_delay": 1,
+              "residual_scale_window": 63,
+              "residual_scale_minimum_rows": 50,
+              "momentum_skip": 5,
+              "momentum_window": 58,
+              "momentum_minimum_rows": 50,
+              "strict_momentum_minimum_rows": 58,
+              "reversal_window": 3,
+              "minimum_calibration_rows": 126,
+              "minimum_HMM_training_rows": 500,
+              "minimum_cross_section": 30,
+              "requires": "qualified residual history after warm-up, saved coefficients/scalers/reliability and error models, causal HMM continuity; saved forecast export is display-only"
+            },
+            "qualified_completed_sessions": 0,
+            "history_source": "UNAVAILABLE",
+            "current_quote_count": 0
+          },
+          "models": [
+            {
+              "id": "rama_x",
+              "path": "outputs/b4_2/v2/calibration_models.json",
+              "sha256": "c9f76ae66ceee6a72f31c003bf366a88306264353b4cb9339e798a539ec836ec",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "rama_x_hmm",
+              "path": "outputs/b4_2/v2/hmm_diagnostics.json",
+              "sha256": "4af9233626d47a777ed9e9437bef670f6b501bc8813957bda2f667b18ab73106",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            },
+            {
+              "id": "x_protocol",
+              "path": "research/rama_x/protocol.json",
+              "sha256": "70d30471b856b8ede1c43223f12aaac88e2d7e7ced285e11d7813554a7fe1440",
+              "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+              "version": "2023 fold / frozen existing bytes"
+            }
+          ],
+          "forecast": null,
+          "hmm_probabilities": null,
+          "covariance": null,
+          "target_weights": null,
+          "proposed_orders": [],
+          "preflight": "BLOCKED_NO_QUALIFIED_TARGET"
+        }
+      ],
+      "virtual_portfolio": {
+        "mode": "AUTHORIZED_LIVE",
+        "initialized": false,
+        "epoch": null,
+        "revision": null,
+        "cash_paise": null,
+        "available_paise": null,
+        "reserved_paise": null,
+        "holdings": {},
+        "snapshot_at": "2026-10-30T18:02:26.913641+00:00"
+      },
+      "actual_provider_observations_read": 0,
+      "virtual_orders_executed": 0,
+      "brokerage_execution_enabled": false,
+      "genuine_evidence": false
+    }
+  ],
+  "retention_limit": 50,
+  "evaluations": 1,
+  "actual_provider_observations_read": 0,
+  "execution_enabled": false,
+  "genuine_recorder": "OFF",
+  "candidate9": "INACTIVE",
+  "scientific_verdict": "Allocation changes established; independent HMM risk reduction and improved returns not established."
+}

@@ -1,0 +1,499 @@
+{
+  "schema_version": "B493_INACTIVE_CANDIDATE_V1",
+  "experiment_id": "RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1",
+  "revision": 5,
+  "registered_at": "2026-10-25T18:56:18.830873+00:00",
+  "status": "CANDIDATE_REQUIRES_NEW_REGISTRATION_AND_SEPARATE_APPROVAL",
+  "question": "Prospective monthly cross-sectional frozen Ridge ranking versus fixed20-session price momentum; not tradable alpha",
+  "population": [
+    {
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021"
+    },
+    {
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "isin": "INE742F01042",
+      "instrument_key": "NSE_EQ|INE742F01042"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "isin": "INE437A01024",
+      "instrument_key": "NSE_EQ|INE437A01024"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "instrument_key": "NSE_EQ|INE021A01026"
+    },
+    {
+      "symbol": "AXISBANK",
+      "isin": "INE238A01034",
+      "instrument_key": "NSE_EQ|INE238A01034"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "instrument_key": "NSE_EQ|INE917I01010"
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "isin": "INE918I01026",
+      "instrument_key": "NSE_EQ|INE918I01026"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "isin": "INE296A01032",
+      "instrument_key": "NSE_EQ|INE296A01032"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "isin": "INE397D01024",
+      "instrument_key": "NSE_EQ|INE397D01024"
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "instrument_key": "NSE_EQ|INE216A01030"
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "instrument_key": "NSE_EQ|INE059A01026"
+    },
+    {
+      "symbol": "COALINDIA",
+      "isin": "INE522F01014",
+      "instrument_key": "NSE_EQ|INE522F01014"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "instrument_key": "NSE_EQ|INE361B01024"
+    },
+    {
+      "symbol": "DRREDDY",
+      "isin": "INE089A01031",
+      "instrument_key": "NSE_EQ|INE089A01031"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "instrument_key": "NSE_EQ|INE066A01021"
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "instrument_key": "NSE_EQ|INE047A01021"
+    },
+    {
+      "symbol": "HCLTECH",
+      "isin": "INE860A01027",
+      "instrument_key": "NSE_EQ|INE860A01027"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034"
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "instrument_key": "NSE_EQ|INE038A01020"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "isin": "INE030A01027",
+      "instrument_key": "NSE_EQ|INE030A01027"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "instrument_key": "NSE_EQ|INE095A01012"
+    },
+    {
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "instrument_key": "NSE_EQ|INE154A01025"
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "instrument_key": "NSE_EQ|INE019A01038"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "isin": "INE237A01036",
+      "instrument_key": "NSE_EQ|INE237A01036"
+    },
+    {
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "instrument_key": "NSE_EQ|INE018A01030"
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "instrument_key": "NSE_EQ|INE585B01010"
+    },
+    {
+      "symbol": "NESTLEIND",
+      "isin": "INE239A01024",
+      "instrument_key": "NSE_EQ|INE239A01024"
+    },
+    {
+      "symbol": "NTPC",
+      "isin": "INE733E01010",
+      "instrument_key": "NSE_EQ|INE733E01010"
+    },
+    {
+      "symbol": "ONGC",
+      "isin": "INE213A01029",
+      "instrument_key": "NSE_EQ|INE213A01029"
+    },
+    {
+      "symbol": "POWERGRID",
+      "isin": "INE752E01010",
+      "instrument_key": "NSE_EQ|INE752E01010"
+    },
+    {
+      "symbol": "RELIANCE",
+      "isin": "INE002A01018",
+      "instrument_key": "NSE_EQ|INE002A01018"
+    },
+    {
+      "symbol": "SBIN",
+      "isin": "INE062A01020",
+      "instrument_key": "NSE_EQ|INE062A01020"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "isin": "INE044A01036",
+      "instrument_key": "NSE_EQ|INE044A01036"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "isin": "INE081A01020",
+      "instrument_key": "NSE_EQ|INE081A01020"
+    },
+    {
+      "symbol": "TCS",
+      "isin": "INE467B01029",
+      "instrument_key": "NSE_EQ|INE467B01029"
+    },
+    {
+      "symbol": "TECHM",
+      "isin": "INE669C01036",
+      "instrument_key": "NSE_EQ|INE669C01036"
+    },
+    {
+      "symbol": "TITAN",
+      "isin": "INE280A01028",
+      "instrument_key": "NSE_EQ|INE280A01028"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "isin": "INE481G01011",
+      "instrument_key": "NSE_EQ|INE481G01011"
+    },
+    {
+      "symbol": "WIPRO",
+      "isin": "INE075A01022",
+      "instrument_key": "NSE_EQ|INE075A01022"
+    }
+  ],
+  "robustness_cohort": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ],
+  "model": {
+    "version": "B45_RIDGE_2023_FROZEN_V1",
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_3/v2/models/ridge_2023.json",
+    "file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+    "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+    "features": [
+      "ret1",
+      "ret5",
+      "momentum20",
+      "logsum60",
+      "vol20",
+      "vol60",
+      "downside20",
+      "beta60",
+      "relative20",
+      "momentum_rank",
+      "volatility_rank",
+      "market20",
+      "market_vol20",
+      "breadth",
+      "dispersion"
+    ],
+    "original_freeze_sha256": "0ec09deebaade0467e209dab441c32aa46e2745610f3fb82cd1ed36fb5cfb7ed",
+    "training_start": "2017-07-21",
+    "training_cutoff": "2020-11-13",
+    "alpha": 100,
+    "refit": false
+  },
+  "processing": {
+    "version": "B493_SAFETY_CANDIDATE_V1",
+    "parent_processing_hash": "6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4",
+    "code_hashes": {
+      "paper_trading/__init__.py": "b70076b451455249e4da971828f77980acb5f2b91475bd06ab11b0fb6c62b20b",
+      "paper_trading/b2_browser.py": "b52ed62145a79c98e3c84145ad6d9f074432cbe1a7f86999ffeb6d2c6d9366ff",
+      "paper_trading/b3_config.py": "44e4478e6e5bf587fff1838f7ad16d315a69df66d7a370b425a94da6f55418fb",
+      "paper_trading/b3_connectivity.py": "550520b44feefe093f652a38b02c263f1c2e97490f8356e2ae4747de063d298e",
+      "paper_trading/b3_universe.py": "7200308a324443b21314ed93aaff20a20c1eb71cc1c7e917bb2b3981f2ce8a30",
+      "paper_trading/engine.py": "25d5b3cb81921bcdaf50cad80688bcd5070504f0198845fb56046db82981723b",
+      "paper_trading/research_adapter.py": "007f3333811a6a4b72938d97c63662c7d5b65174407da0c67624c7d14f5d0012",
+      "research/__init__.py": "77f6a68ec84eb59976834f0ac99e7a84e0eed2944c385f9803442e2dbfdaf70e",
+      "research/coverage_b46.py": "b0fadc7cdca8d650d0c4fd4762667cc6b74914f5937170519fe0cf4ca84009c4",
+      "research/dividend_b47/__init__.py": "70dcbc5f5f12011c95f29e96ed06a314e816ea1848e0910adbf4f4b732e6a3bb",
+      "research/dividend_b47/checkpoint.py": "99a9f247ee9eacc61b593e2f5e48e567db49f3d654bad46886a65d9a8a48c5ba",
+      "research/monthly_b491/__init__.py": "56bdde0cd5894e7fc67fc3e462aa69dd86d145d52b90eeef62f3f47e8492fcf7",
+      "research/monthly_b491/adapter.py": "20378cc875182587a5e0bb6cf5d8895666e9e551e6723792abe92bcca9bab4e0",
+      "research/monthly_b491/calendar.py": "9a686e7030f9f18404ccd5947fb70a98a6600964e2b26500362748f4a4d0d45b",
+      "research/monthly_b491/commit.py": "20cc098c79c5e30414ebdd88a8932b3c230fe1b4641523c7113c8cf936e2a22a",
+      "research/monthly_b491/evaluation.py": "f418def7ccb2d4e0f353c4a3646aaf49ed3031d865b83e30f4af428304345d2e",
+      "research/monthly_b491/evidence.py": "69ce54cf2af94eed10836be8c675a6f4da735476f7e194cd073202c7606cc070",
+      "research/monthly_b491/ingress.py": "26293f911f478400cd1b821242a3107fa4caad0a95bedd9dbd4c65c00a2ac281",
+      "research/monthly_b491/registry.py": "61a1e3d62a7d4b47d84e59d2d71424965b36a20d7a13d55429e2093529bcaed4",
+      "research/nse_alpha_stage1/__init__.py": "3c042591430ef3a03393b9b13d7cef38f4cbad890bfa1c421e1e8ac4d9768c88",
+      "research/nse_alpha_stage1/data.py": "3c18b55ff445cc1846bb122df2c0bca1b28c24ba1130487cecedc74b89b3167e",
+      "research/nse_data_recovery/__init__.py": "9931e7776aea22b883ff8d4b8f9c832d61d49a50171a570ed714c2ae96f15906",
+      "research/nse_data_recovery/audit.py": "6f009a63f4b61f5803a429880cc4c6d5e6378fc3631f7e98b6284fca99a2f46f",
+      "research/nse_data_recovery/controls.py": "278362d3505416880d8aaae53bd3e3416fac1c5582e9d6b2043cd4a9ebbd38f4",
+      "research/nse_data_recovery/discover.py": "796397cc9773595aa8b86338d5aa3923400b20da3a71bf2b8da19c139cb8abda",
+      "research/nse_direct_a35/__init__.py": "1bd1df15d2efbb89a8f08282bc137e16d611e36b0af825532bc6bdfced3df98a",
+      "research/nse_direct_a35/data.py": "96eff21043b9e52ec9eb28f204152b9cb9e7e908d7bc7897982bd0226e5852dc",
+      "research/nse_direct_a35/download.py": "fae36c566db0aa8fb10a70518a4ce2b2261822c6b22b30c7a9b0791ccf5fc0e9",
+      "research/nse_direct_a35/inspect.py": "16579e766cb1c179b930e4692f457c15a5af2f76303ef3292d682a0efb777723",
+      "research/nse_direct_a35/numerics.py": "dbc9be4cbff53831ea22d2596bdb65b46b0eeb6928ef444e5ce94e0106c21b1f",
+      "research/nse_manual_bhavcopy/__init__.py": "3a5032039b7a1a9c56bd0e71cf6847355e9be76813b85748f7e23560b9b740c8",
+      "research/nse_manual_bhavcopy/importer.py": "9ad977192287d506ae0bbeba9a17c84cd587b1c5fcedcd924a3401e6688dbc8a",
+      "research/nse_manual_bhavcopy/parser.py": "49e63276f2b6c50597dd5fa8725ee93fd954d52b2c4ef0b99d9f050093b536df",
+      "research/nse_manual_bhavcopy/workflow.py": "a45a1364ade640b536e22cc04376b201d55c0f8e6895193fc9ce2c45bfc43e1e",
+      "research/nse_price_stage25c/__init__.py": "97f24469ad4c6eac90d6e0cc074ef019c0742999762fc4ac1980f6d3d04d846d",
+      "research/nse_price_stage25c/reporting.py": "cce923ee25bc7315ba3eef60bc770c295429fc87e795e111559a5b0990d03bae",
+      "research/nse_price_stage25c/verification.py": "12830ce23ec8de67e63e9e80ad865e7ff48ffe36616abe5af0d0303188630b2b",
+      "research/nse_provenance_stage25/__init__.py": "4c8d62b75c44c843b7abccf5d5a0d08a487a1664990701b6a3de88bdd0155aac",
+      "research/nse_provenance_stage25/controls.py": "e05eec1d40f3476f541887e794d5e324e56c6ec1333c68676a3429d70c4972bf",
+      "research/nse_provenance_stage25/pipeline.py": "a93a96622aa0780961cb16433492ef222167437e1f24c6a15459b18706aff981",
+      "research/nse_recovery_stage25d/__init__.py": "9ea53361ac0ec0f58289d2b31da261b26d1d7665ca74c14e46b24409b5731aca",
+      "research/nse_recovery_stage25d/batch.py": "e098cecfe8c6ba5b3b6f5be6442c4fdbfe15a7901cd66be12f693e23b3b1c0cc",
+      "research/nse_return_bridge/__init__.py": "8746cb016c208caa3d153c57d2d607ee67c8ab2e9d46ce00339433d749f1e98e",
+      "research/nse_return_bridge/bridge.py": "f13995ad9182f12a27be41e006e1e9c1477cdc72c837bef1d252c7f12ebc29b3",
+      "research/prospective_b45/__init__.py": "6bdf20c027a9ad7ecf7a396d8643d12aa62f493d07a322db11d76c2d722d39c5",
+      "research/prospective_b45/data.py": "e155a1712d6c8dab06a19d8e103fda2f784adec33800c0d64ea5b084ea834af3",
+      "research/prospective_b45/ledger.py": "c8f518b5f60caf80807c565860a8efd3b59340bed238a9c2604ad97b5b29ac18",
+      "research/prospective_b45/operator.py": "1d07c88ab5fd51b46aef19170567650fb28d90b57c4c239a8bb3616b600a218b",
+      "research/prospective_b45/provider.py": "662d6e7d6b0bd5a07bc40ac97f4e85ef597c49add2c75476cc17728aeb73a28c",
+      "research/prospective_b45/readiness.py": "a37c82677c606127d9750bb0e6f68b573dfcc9ffcae18dfabff5a368ce7f5df2",
+      "research/prospective_b45/service.py": "1319f4ed74eaef45973c9d93f55b0aeebec0a8089b8426964658e50c43f49609",
+      "research/protocol_b49/__init__.py": "7e2df6d8fa2f5197accbf3734a9def00a8a8671666ebb6c78dda9e6911c2e7c8",
+      "research/protocol_b49/core.py": "4205c5a5046f12ef237336d098225b4894b504e0d8f168fa8efc50d4af5899fa",
+      "research/protocol_b49/registry.py": "a291ca776ec99ddee4e5fc4ccb26c1477f473859968e87a183c71e76bee954f9",
+      "research/qualification_b46/__init__.py": "15344acbbe42afe296cd745c78158f645ec1eb4b6eff101c646514565c36a218",
+      "research/qualification_b46/audit.py": "0fbdd1d9f157080657490b8824ae88891a9fb51ff705f78bc29e5c2fd34d4889",
+      "research/qualification_b46/prepare.py": "4bebc3678a46f4f5a49f45bdb3516a5a12ffde16188364a289cf15518dcd7588",
+      "research/qualification_b48/__init__.py": "406b79479554c437496c0ee934faa532567f7f5ccdf3487d22ceaa83567f03f2",
+      "research/qualification_b48/closure_v3.py": "c3a5099967f95ee7696f4e8251a30e15cf1dd17ab742b56b658a24e92b407ea8",
+      "research/qualification_b48/core.py": "37f0a6fc73ebac91df70efa641f3f2cd46f62e33c946e4330b162c7bf8c07634",
+      "research/qualification_b48/manual.py": "fc94c5e17e0ee762216c9a82a1fc95d22ee4ab99e13e289d5e185c956de5920f",
+      "research/rama_rank/__init__.py": "7f9f80c7f03a9c6401865e06c0d0749ab29092fde91d601ca16b6adef69b8c9d",
+      "research/rama_rank/core.py": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745",
+      "research/safety_b493/__init__.py": "e74acd3c3b6e90d42784fd90a5811c27649ac16afa24a77a826d572b2c1f0a20",
+      "research/safety_b493/adapter.py": "47221722285dd943970f1e537ca8ebd6ab513115272b70d7bd464e8b29c3381b",
+      "research/safety_b493/binding.py": "1457e7a22601afa1b35e1598289ee9120da9b0cb186cbe63f7702f0505fdee33",
+      "research/safety_b493/calendar.py": "01a13c10a4557b6e02f4c6958ee2f0378e22bb25d06a581aaf7b27ae060840cb",
+      "research/safety_b493/commit.py": "b9a6c52fbd444c1a252e0712fbe60c7a78ec49829cdf7f574bbe09c679e16066",
+      "research/safety_b493/evaluation.py": "a986a116c86d6cdbfb27e05a88b0691c993fcdbc69b6dafe570c8e4c61053550",
+      "research/safety_b493/lifecycle.py": "ae5c5651b9b40d168d1f67970f2a5570b96cb552a4eec58217302a5e191e3a62",
+      "research/safety_b493/semantics.py": "b9c31755e3d1a7e664a4d9d8ca71a5d4536512be8486e4ae0d603e1dc992e9f0",
+      "research_pipeline/__init__.py": "0b9a100d1d0c61d8583318cd019aade2e84d557a5fc17c0b6ea6a3f64b9e7e59",
+      "research_pipeline/loader.py": "1b2127b186be55804db409ad2f0b11ac75f70f037847eb291f3dcf00385d3a83",
+      "research_pipeline/models.py": "94992dcbb04aef79af982806109afc60a7acaf8a0323988fb3010a0bebc139df",
+      "research_pipeline/quality.py": "82120a2f1d3e12377d5a1d78e75a0e5dd6c8410caefe619c66134db09fd88a7b"
+    },
+    "library_versions": {
+      "python": "3.14.7",
+      "sqlite": "3.53.4",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1"
+    },
+    "data_hashes": {
+      "outputs/b4_9_1/v1/proposed_protocol_revision4.json": "67e644c53eb5c300ef5c63706fd5292fac8e2186f87dfe3ef66ba03caa43e3d1",
+      "outputs/b4_9_1/v1/active_registry.json": "3e1a96de89ad5110635e9b3a17942c24d51e9eabe35f3bd3075619f18ebe76af",
+      "outputs/b4_9_1/v1/exchange_calendar_revision4.json": "835910dee13eeb7d2bc18736e8ad315e5398fccf3c3d061862d6010f13725808",
+      "outputs/b4_9/v1/active_registration.json": "6f6da91dce7be498341b634c6ca7f736d36eceb89585e09dd1ad37eb08b2db4f",
+      "outputs/b4_9/v1/registered_protocol_v2.json": "c4f9b06d294d27ab01a01f5b04f51c74cbcdeaadd8acd7420331555d3e2e4059",
+      "outputs/b4_6/v2/official/CMTR71775.json": "31588fae40a19b6ee8b3edece132710c5af5c05150438f157d281b5d2fe934d5",
+      "outputs/b4_5/v1/snapshots/final-v1/frozen_experiment_manifest_v2.json": "0ec09deebaade0467e209dab441c32aa46e2745610f3fb82cd1ed36fb5cfb7ed",
+      "outputs/b4_3/v2/models/ridge_2023.json": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+      "CMTR76941.pdf": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58"
+    },
+    "compatibility": "Scientific definitions and frozen scoring unchanged;seven safety repairs only",
+    "mutable_evidence": "New hash-bound receipt snapshots and scoped correction assessments,never repin code from new data"
+  },
+  "eligibility": {
+    "rule": "ALL_ORIGINAL40_MEMBERS_PASSING_ALL_CURRENT_GATES",
+    "minimum_stocks": 15,
+    "minimum_history": 126,
+    "return_slots": 189,
+    "identity": "Supported instrument and full consumed interval",
+    "actions": "Source-supported complete scoped query plus conflict/structural review",
+    "basis": "UNADJUSTED_CONSISTENT_PRICE_RETURN",
+    "finite_features": true,
+    "completed_pair": "Two identical post-close+30min observations,separated>=2seconds",
+    "source": "Actual source/validation availability strictly before decision; hashes bound; no source rights inferred from links",
+    "less_than_minimum": "ABSTAIN_NO_CANDIDATE",
+    "fixed_count": null,
+    "missing_fill": false
+  },
+  "schedule": {
+    "rule": "FIRST_EXCHANGE_SESSION_OF_CALENDAR_MONTH",
+    "timezone": "Asia/Kolkata",
+    "cutoff": "Immediately preceding actual NSE CM session close",
+    "earliest": "Cutoff actual session end+30min,and after last source/review,registration and explicit future approval",
+    "latest": "Strictly before first monthly session normal/special opening",
+    "exceptional": "Include exchange-declared live special sessions; not weekday calendars; hours and complete month must be reviewed",
+    "missed": "Log ABSTAIN; NO next-day/month catch-up,score-driven date selection or backfill",
+    "cadence_amendment": "B43 rank IC daily;monthly first-session Top10. B49 monthly-only prospective rank IC is explicit NEW design,not asserted identical sampling to historical daily IC.",
+    "prior_preview": "October23 cutoff/October26 signal is an engineering preview and NOT a monthly or genuine observation"
+  },
+  "outcome": {
+    "sessions": 20,
+    "start": "Cutoff close anchor;first return is decision-session close / cutoff close -1",
+    "end": "20th subsequent exchange-session close AFTER anchor;decision session counts1;decision+19",
+    "formula": "product(1+r) on20 explicit consecutive exchange slots = endpoint_close/anchor_close-1 when all admitted",
+    "masks": "All known action effective sessions and next session plus original quality screens;masked interval censors stock,never bridge/adjust",
+    "clock": "After all applicable closing/post-close/trade-modification mechanisms +30min AND two identical supported final daily-source observations;not time alone",
+    "missing": "PENDING until5 scheduled exchange sessions after endpoint+30min;then CENSORED,never extend20-session horizon",
+    "permanent_disruption": "Suspension,delisting,unresolved identity/action/basis censored without zero-return/replacement assumptions",
+    "revisions": "Input revision invalidates affected candidate;outcome revision appends new lineage assessment,never overwrites;old and revised both retained",
+    "calendar_revision": "Changed committed20-session sequence becomes unscorable;no silent endpoint substitution",
+    "late": "After5-session deadline,late data only a revision sensitivity,never promote primary previously censored labels"
+  },
+  "ranking": {
+    "direction": "Descending high score is predicted high future return rank",
+    "metric_ties": "Spearman average ranks,finite matched labels/scores;undefined constant vectors unscorable",
+    "selection_ties": "Alphabetical symbol ascending",
+    "comparator": "Original frozen momentum20 feature,compound20 COMPLETE screened returns through cutoff,no tuning",
+    "comparator_hash": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745"
+  },
+  "analysis": {
+    "primary": "Paired monthly DELTA_IC = Spearman(Ridge,label)-Spearman(momentum,label)",
+    "valid_set": "Same committed eligible names with valid matured labels for BOTH scores;>=15;equal weight across decision dates,not pooled stock observations",
+    "secondary": [
+      "Absolute Ridge IC versus0(descriptive)",
+      "Fixed16 subgroup IC if>=15 valid same-date names(descriptive)",
+      "Coverage,censoring,monthly/year/quarter stability",
+      "Top10 target-weight non-executable20-session price-return diagnostic",
+      "Target-to-target turnover,not realized turnover",
+      "Sector concentration only if independently mapped;otherwise unavailable"
+    ],
+    "subgroup": "Subset of primary committed scores;do not recompute a favorable alternate-basket model;never promote to primary",
+    "statistics": {
+      "minimum_matched_months": 126,
+      "max_scheduled_months": 180,
+      "hac_lags_months": 2,
+      "bootstrap_block_months": 3,
+      "bootstrap_repetitions": 1000,
+      "seed": 49,
+      "primary_family": [
+        "ridge_vs_momentum"
+      ],
+      "alpha": 0.05,
+      "two_sided": true,
+      "gaps": "Keep scheduled missing months asNaN;no compression;bootstrap contiguous complete3-month windows",
+      "limitations": "2-month HAC/3-month blocks are newly registered monthly methods,not40 monthly lags. Residual longer dependence,changing survivor basket and censoring remain limitations.",
+      "interim": "Descriptive only;no early significance/promotion;one formal terminal analysis at first126matched months or180scheduled-month cap",
+      "conclusion": "INSUFFICIENT_EVIDENCE below126matched dates;positive mean and lower95%CI>0 and primary p<.05 only permits manual predictive review,never trading promotion"
+    },
+    "stopping": "Pause on tamper,source/basis/calendar conflicts,model changes or explicit operator request;3consecutive monthly abstentions trigger operational review not retuning;retain all missing/negative months",
+    "amendment": "New immutable protocol hash and separate experiment for any material change;old predictions/results retained;no post-outcome comparator/universe retuning"
+  },
+  "top10": {
+    "selection": "Top10 descending ridge,alphabetical ties;no optimization of10;minimum15",
+    "weights": "Original B43 equal risk-asset weights:9%each +10%cash(90%equity exposure)",
+    "cash_yield_assumption": 0,
+    "schedule": "Same monthly decisions;target-only,no orders",
+    "missing": "If any committed top10 label invalid/missing,portfolio diagnostic missing;no replacing/reweighting survivors",
+    "horizon": "Same20-session horizon,not next rebalance;overlaps/gaps do not form a tradable wealth path",
+    "turnover": "0.5*L1(target vectors incl cash),previous committed monthly target;after a gap report unavailable,not carry fabricated execution",
+    "costs": "Unavailable:fees/taxes/spread/slippage/impact/turnover execution evidence insufficient;no numeric net costs or net alpha"
+  },
+  "recorder": {
+    "state": "OFF",
+    "activation_approved": false,
+    "genuine_destination": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/runtime/prospective-b45.sqlite3",
+    "genuine_write_api": true,
+    "b49_adapter": "Explicit monthly adapter command;default OFF;two distinct exact-hash approvals;no automatic task or startup recording",
+    "authorization": "Future explicit instruction naming exact experiment/protocol/model/processing hash;generic old ON switch is not B49 approval",
+    "no_backfill": true,
+    "no_trading": true
+  },
+  "known_limitations": [
+    "Historical Ridge selected retrospectively;fixed survivor population;no fresh2024\u20132025 holdout",
+    "Composite scoped evidence is not independent daily/raw/total-return or execution certification",
+    "126monthly decisions take at least10.5years;not126days;small early samples cannot establish alpha",
+    "Original40 population may be observed prospectively without repairing old four historical ISIN exclusions"
+  ],
+  "ambiguity_resolutions": [
+    "Monthly prospective IC is new registered sampling,not historically daily IC",
+    "Top10 original90%equity/10%cash preserved,not silently100%equity",
+    "Original16 is secondary subset of primary scores,not a competing optimized universe",
+    "Monthly statistics separately versioned;old40-session HAC/block settings not silently reused as40months"
+  ],
+  "supersedes_protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+  "preapproval_safeguard_correction": "Commit anchor closes;late evidence cannot rescue primary censored labels;time-state outcome idempotency;no genuine data collected",
+  "amendment": "Pre-approval safety repair: fresh calendar reviews;source-byte rechecks;admission and timestamp inside SQLite write lock;no scientific,model or weighting change",
+  "calendar_rules": {
+    "version": "B491_NSE_2026_MECHANISM_COMPLETE_V1",
+    "circular": "NSE/CMTR/76941",
+    "original_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/CMTR76941.pdf",
+    "sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+    "superseding_notices": "Require fresh official review at actual run;any changed dated mechanisms/session set needs a new separately hashed review"
+  },
+  "review_notes": [
+    "Original source-method Top10fully invested differs from actual NSEadaptation90/10;retain actual frozen NSErule",
+    "FutureOctober30/November data PENDING_FUTURE_DECISION_DATE,not failedengineering",
+    "No new genuine record or approval created in B491;former B49revision2preserved",
+    "Primary126matched-month terminal evaluation and180scheduled-month cap now wired;revision invalidation never fabricates alternativeprimarydata",
+    "Revision3 proposal and all its receipts preserved;three failing adversaries retained;no genuine sample observed"
+  ],
+  "safety_candidate": {
+    "registered": false,
+    "approved": false,
+    "activation": false,
+    "legacy_revision4_preserved": true,
+    "findings": [
+      "B492-F01",
+      "B492-F02",
+      "B492-F03",
+      "B492-F04",
+      "B492-F05",
+      "B492-F06",
+      "B492-F07"
+    ]
+  }
+}

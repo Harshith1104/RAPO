@@ -1,0 +1,128 @@
+{
+  "status": "BOUNDED_PILOT_COMPLETE",
+  "request_budget": 10,
+  "files": [
+    {
+      "symbol": "RELIANCE",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE002A01018/days/1/2023-12-31/2017-01-01",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "retrieved_at": "2026-10-23T09:50:18.450385+00:00",
+      "status": "BOUNDED_REQUEST_FAILED",
+      "error_type": "ReadError"
+    },
+    {
+      "symbol": "RELIANCE",
+      "kind": "actions",
+      "url": "https://api.upstox.com/v2/fundamentals/INE002A01018/corporate-actions",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "retrieved_at": "2026-10-23T09:50:19.856904+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/RELIANCE_actions.json",
+      "sha256": "65f915126d15e933fd56db0c05f59afbaa5bbc90b6175d3dd65ae4b83b55065a",
+      "bytes": 445
+    },
+    {
+      "symbol": "HDFCBANK",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE040A01034/days/1/2023-12-31/2017-01-01",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "retrieved_at": "2026-10-23T09:50:21.281952+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/HDFCBANK_daily.json",
+      "sha256": "332b31ce6afd362afdba55806f71d3d10c1a42ceea349be7683d629edef3e17c",
+      "bytes": 111769,
+      "candles": 1731
+    },
+    {
+      "symbol": "HDFCBANK",
+      "kind": "actions",
+      "url": "https://api.upstox.com/v2/fundamentals/INE040A01034/corporate-actions",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "retrieved_at": "2026-10-23T09:50:22.262392+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/HDFCBANK_actions.json",
+      "sha256": "b58840040c99249817ebe75813ed5cec2c8fb5707b422d11c8a6a18f23ed4dc1",
+      "bytes": 452
+    },
+    {
+      "symbol": "ICICIBANK",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2023-12-31/2017-01-01",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "retrieved_at": "2026-10-23T09:50:23.442460+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/ICICIBANK_daily.json",
+      "sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "bytes": 115235,
+      "candles": 1731
+    },
+    {
+      "symbol": "ICICIBANK",
+      "kind": "actions",
+      "url": "https://api.upstox.com/v2/fundamentals/INE090A01021/corporate-actions",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "retrieved_at": "2026-10-23T09:50:24.084234+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/ICICIBANK_actions.json",
+      "sha256": "f9d6046db7b3a471224ad7dfe55e06a9cab9162e74a457e7a407df07f9d20f66",
+      "bytes": 444
+    },
+    {
+      "symbol": "INFY",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE009A01021/days/1/2023-12-31/2017-01-01",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "retrieved_at": "2026-10-23T09:50:24.684272+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/INFY_daily.json",
+      "sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "bytes": 117279,
+      "candles": 1731
+    },
+    {
+      "symbol": "INFY",
+      "kind": "actions",
+      "url": "https://api.upstox.com/v2/fundamentals/INE009A01021/corporate-actions",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "retrieved_at": "2026-10-23T09:50:25.309105+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/INFY_actions.json",
+      "sha256": "46b8d4730a1cf5692c429f724b2b80180441911d3a3404e9b569cf608ab58b6a",
+      "bytes": 875
+    },
+    {
+      "symbol": "TCS",
+      "kind": "daily",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE467B01029/days/1/2023-12-31/2017-01-01",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "retrieved_at": "2026-10-23T09:50:25.915446+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/TCS_daily.json",
+      "sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc",
+      "bytes": 120111,
+      "candles": 1731
+    },
+    {
+      "symbol": "TCS",
+      "kind": "actions",
+      "url": "https://api.upstox.com/v2/fundamentals/INE467B01029/corporate-actions",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "retrieved_at": "2026-10-23T09:50:26.552917+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_YET_QUALIFIED",
+      "path": "outputs/b4/v1/private_provider/TCS_actions.json",
+      "sha256": "55c90b056451f7420261b7a621e001a15250b09650a8e9d8a2a08303e16be493",
+      "bytes": 2173
+    }
+  ],
+  "permission": "Configured private read-only user scope; no redistribution; retention/adjustment basis not independently established"
+}

@@ -1,0 +1,26 @@
+{
+  "request_budget": 2,
+  "results": [
+    {
+      "symbol": "DRREDDY",
+      "identity": "archived",
+      "isin": "INE089A01023",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE089A01023/days/1/2023-01-17/2023-01-16",
+      "retrieved_at": "2026-10-23T10:35:58.289475+00:00",
+      "http_status": 400,
+      "status": "UNAVAILABLE_NOT_RELINKED"
+    },
+    {
+      "symbol": "DRREDDY",
+      "identity": "current",
+      "isin": "INE089A01031",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE089A01031/days/1/2023-01-17/2023-01-16",
+      "retrieved_at": "2026-10-23T10:35:58.969301+00:00",
+      "http_status": 200,
+      "status": "RECEIVED_NOT_CONTINUITY_PROOF",
+      "sha256": "8abbcfc0812d0266694947626b9bcec2f2a20ddc5ae538efbede22b0d1db6053",
+      "candles": 2
+    }
+  ],
+  "automatic_history_relinking": false
+}

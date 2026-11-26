@@ -1,0 +1,19 @@
+{
+  "kind": "EXPLICIT_EXTERNAL_INACTIVE_CANDIDATE9",
+  "approved": null,
+  "target": "outputs/rama_rank_external_inactive_registration/v1/registration_record.json",
+  "protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "processing_hash": "a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed",
+  "authority": null,
+  "operator_instruction_ref": null,
+  "approved_at": null,
+  "expires_at": null,
+  "scientific_approved": false,
+  "passive_authorized": false,
+  "genuine_recording_authorized": false,
+  "activated": false,
+  "scheduling_authorized": false,
+  "trading_authorized": false,
+  "draft_only": true,
+  "not_human_authority": true
+}

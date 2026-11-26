@@ -1,0 +1,96 @@
+......F...........................F.......                               [100%]
+=================================== FAILURES ===================================
+__________________ test_outcome_adversaries[outcome_revised] ___________________
+
+system = (<research.prospective_b45.service.ResearchService object at 0x7f0090b13850>, <test_prospective.Clock object at 0x7f00...5864645, 101.7959902985737, 102.09363174126962, 102.30569091145709, 102.42928011598609, 102.46601129739871, ...], ...})
+case = 'outcome_revised'
+
+    @pytest.mark.parametrize('case',['missing_final','action_unknown','calendar_changed','input_revised','outcome_revised'])
+    def test_outcome_adversaries(system,case):
+        s,t,f,dates,series=system;p=s.predict(dates[160]);outcomes(s,t,f,dates,series,missing=case=='missing_final')
+        if case=='action_unknown':
+            a=copy.deepcopy(s.data.latest('ACTIONS')['payload']);a.update(version='unknown',coverage_complete=False);s.data.register('ACTIONS',a)
+        if case=='calendar_changed':
+            c=copy.deepcopy(s.data.latest('CALENDAR')['payload']);c['sessions']=[r for r in c['sessions'] if r['session_date']!=dates[165]];s.data.register('CALENDAR',c)
+        if case=='input_revised':s.ledger.append('INVALIDATION','invalid',dict(prediction_hash=p['record_hash'],reason='INPUT_REVISED'))
+        if case=='outcome_revised':
+            original=s.score(p['record_hash']);symbol=list(f['universe'])[0];t.tick();s.ledger.append('BAR','revised-outcome',dict(instrument_key=f['universe'][symbol],session_date=dates[179],close=series[symbol][179]*1.001,completion_status='STABLE_COMPLETED'))
+>           revised=s.score(p['record_hash']);assert revised['record_hash']!=original['record_hash'];return
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/prospective_b45/tests/test_prospective.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.prospective_b45.service.ResearchService object at 0x7f0090b13850>
+prediction_hash = 'a5fa33d476452aa0f5f9d05d7168ef467ec558a63dbc83e5e619d59725884467'
+
+    def score(self,prediction_hash):
+        now=instant(self.ledger.now());events=self.ledger.events();pred=next((e for e in events if e['record_hash']==prediction_hash and e['kind']=='PREDICTION'),None)
+        if not pred:raise ValueError('unknown prediction')
+        p=pred['payload'];sessions=p['outcome_sessions'];cal=self.data.latest('CALENDAR',as_of=now)
+        if not cal or any(s not in calendar(cal['payload']) for s in sessions):raise ValueError('CALENDAR_UNSUPPORTED')
+        schedule=calendar(cal['payload'])
+        dates=list(schedule)
+        if p['anchor_session'] not in dates or dates[dates.index(p['anchor_session'])+1:dates.index(p['anchor_session'])+21]!=sessions:raise ValueError('OUTCOME_CALENDAR_CHANGED')
+        if now<=instant(schedule[sessions[-1]]['end']):raise ValueError('OUTCOME_NOT_MATURE')
+        if any(e['kind']=='INVALIDATION' and e['payload'].get('prediction_hash')==prediction_hash for e in events):raise ValueError('PREDICTION_INVALIDATED')
+        returns={};refs=[cal['record_hash']]
+        for s,anchor in p['anchor_bars'].items():
+            key=anchor['instrument_key'];reasons,identity,action=self.data.scoped(key,p['anchor_session'],sessions[-1],now)
+            if reasons:raise ValueError('OUTCOME_ACTION_IDENTITY_UNSUPPORTED')
+            refs.extend([identity['record_hash'],action['record_hash']])
+            bars=[]
+            for date in sessions:
+                e=next((e for e in reversed(events) if e['kind']=='BAR' and e['payload']['instrument_key']==key and e['payload']['session_date']==date),None)
+>               if not e or e['payload']['completion_status']!='STABLE_COMPLETED' or instant(e['created_at'])>=now:raise ValueError('OUTCOME_MISSING_OR_NOT_STABLE')
+                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: OUTCOME_MISSING_OR_NOT_STABLE
+
+research/prospective_b45/service.py:129: ValueError
+___________ test_partial_nontrading_special_session_and_safe_config ____________
+
+small = (<research.prospective_b45.data.DataChain object at 0x7f008f808bf0>, <test_prospective.Clock object at 0x7f0090c41860>)
+
+    def test_partial_nontrading_special_session_and_safe_config(small):
+>       d,t=small;t.value=instant('2030-01-01T15:00:00+05:30');ingest(d,t);t.tick(3);assert ingest(d,t)[0]['completion_status'].startswith('PENDING')
+                                                               ^^^^^^^^^^^
+
+research/prospective_b45/tests/test_prospective.py:178: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/prospective_b45/tests/test_prospective.py:154: in ingest
+    def ingest(d,t,p=None):return d.ingest(p or payload(),KEY,raw_hash=sha(p or payload()),retrieved_at=t().isoformat())
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/prospective_b45/data.py:83: in ingest
+    event=self.ledger.append('BAR',event_key,b);results.append(b|dict(event_hash=event['record_hash']))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.prospective_b45.ledger.Ledger object at 0x7f008f809430>
+kind = 'BAR'
+key = 'BAR:NSE_EQ|INE009A01021:2030-01-01:2030-01-01T09:30:00+00:00:e8995d417fd7d3716ba261f0f23858dcca3d70ba1dae7408b6e727c9c41dbcb4'
+payload = {'session_date': '2030-01-01', 'provider_candle_timestamp': '2030-01-01T00:00:00+05:30', 'open': 100, 'high': 102, ...}
+expected_head = None, reuse_existing = False
+
+    def append(self,kind,key,payload,*,expected_head=None,reuse_existing=False):
+        # No arbitrary event timestamp is accepted; tests use an isolated injected clock.
+        stamp=instant(self.now()).isoformat();canonical(payload)
+        if any(s in canonical(payload).lower() for s in ('authorization','access_token','bearer ','signed_url')):raise ValueError('credential material forbidden')
+        c=self.connect()
+        try:
+            c.execute('BEGIN IMMEDIATE');rows=self._read(c)
+            existing=next((r for r in rows if r['event_key']==key),None)
+            if existing:
+                if reuse_existing and kind=='PREDICTION' and existing['kind']==kind:
+                    c.rollback();return existing
+                if existing['kind']!=kind or canonical(existing['payload'])!=canonical(payload):raise ValueError('idempotency conflict')
+                c.rollback();return existing
+            if expected_head is not None and expected_head!=(rows[-1]['record_hash'] if rows else '0'*64):raise ValueError('INPUT_SNAPSHOT_CHANGED_RETRY')
+>           if rows and instant(stamp)<instant(rows[-1]['created_at']):raise ValueError('backdated event rejected')
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           ValueError: backdated event rejected
+
+research/prospective_b45/ledger.py:67: ValueError
+=========================== short test summary info ============================
+FAILED research/prospective_b45/tests/test_prospective.py::test_outcome_adversaries[outcome_revised]
+FAILED research/prospective_b45/tests/test_prospective.py::test_partial_nontrading_special_session_and_safe_config
+2 failed, 40 passed, 1 warning in 98.90s (0:01:38)

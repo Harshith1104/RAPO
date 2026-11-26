@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE021A01026",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic31/input/ASIANPAINT.SYNTHETIC.json",
+  "payload_sha256": "c2830079bfd68a9ecc3799959cc87f0aa748ba977ae54658dbebb000bfaf89e1",
+  "retrieved_at": "2026-10-30T17:00:06+05:30"
+}

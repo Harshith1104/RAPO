@@ -1,0 +1,15 @@
+Test project /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/hft_engine/build-release
+    Start 1: hft_tests
+1/5 Test #1: hft_tests ..........................   Passed    0.03 sec
+    Start 2: phase_a1_adversarial_regressions
+2/5 Test #2: phase_a1_adversarial_regressions ...   Passed    0.02 sec
+    Start 3: nse_a2_tests
+3/5 Test #3: nse_a2_tests .......................   Passed    0.03 sec
+    Start 4: nse_a3_1_tests
+4/5 Test #4: nse_a3_1_tests .....................   Passed    0.02 sec
+    Start 5: nse_a3_2_tests
+5/5 Test #5: nse_a3_2_tests .....................   Passed    0.07 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.18 sec

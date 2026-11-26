@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE095A01012/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:05:53.049608+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "INDUSINDBK",
+  "instrument_key": "NSE_EQ|INE095A01012",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/d19e122313f7e2d6dcf61c8384aa09b9e74faa198062e7f5b8ea853f801e1395.json",
+  "sha256": "d19e122313f7e2d6dcf61c8384aa09b9e74faa198062e7f5b8ea853f801e1395",
+  "started_at": "2026-10-24T08:05:52.934533+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

@@ -1,0 +1,415 @@
+{
+  "finished_at_utc": "2026-10-30T03:46:16.122879+00:00",
+  "decision": "EXPLORATORY_NULL_OR_NEGATIVE",
+  "primary": {
+    "status": "EXECUTED",
+    "lag_sessions": 2,
+    "action_mode": "structural",
+    "coverage": {
+      "passed": true,
+      "folds": [
+        {
+          "year": 2021,
+          "training_dates": 254,
+          "training_rows": 3935,
+          "maximum_training_label_end": "2018-12-31",
+          "training_boundary": "2019-01-01",
+          "past_eligible_predictions": 3946,
+          "evaluable_dates": 248,
+          "scheduled_dates": 248
+        },
+        {
+          "year": 2022,
+          "training_dates": 474,
+          "training_rows": 7396,
+          "maximum_training_label_end": "2019-12-31",
+          "training_boundary": "2020-01-01",
+          "past_eligible_predictions": 3945,
+          "evaluable_dates": 248,
+          "scheduled_dates": 248
+        },
+        {
+          "year": 2023,
+          "training_dates": 726,
+          "training_rows": 11341,
+          "maximum_training_label_end": "2020-12-31",
+          "training_boundary": "2021-01-01",
+          "past_eligible_predictions": 3914,
+          "evaluable_dates": 227,
+          "scheduled_dates": 246
+        }
+      ],
+      "only_content_and_coverage_computed": true
+    },
+    "B2_IC": 4.300475376873217e-05,
+    "V1_IC": -0.00037658216813696424,
+    "paired_delta_IC": -0.0004195869219056936,
+    "uncertainty": {
+      "mean": -0.0004195869219056936,
+      "CI95": [
+        -0.0029049651856418147,
+        0.002728242314937442
+      ],
+      "p_two_sided": 0.768615692153923,
+      "scheduled_dates": 742,
+      "scored_dates": 723,
+      "nonoverlap_prescheduled_dates": 37,
+      "stock_rows_are_not_independent": true,
+      "block": 63,
+      "repetitions": 2000
+    },
+    "scored_dates": 723,
+    "scheduled_dates": 742,
+    "prescheduled_nonoverlap_dates": 37,
+    "nonoverlap_delta_IC": -0.0029014308426073094,
+    "conservative_block_count_approx": 11.476190476190476,
+    "effective_sample_note": "Scored dates /63 is a rough block-equivalent count, not independent observations. Nonoverlap observations may remain serially dependent.",
+    "folds": [
+      {
+        "year": 2021,
+        "dates": 248,
+        "B2_IC": 0.010818480618053666,
+        "V1_IC": 0.00958931959880726,
+        "delta_IC": -0.0012291610192464082
+      },
+      {
+        "year": 2022,
+        "dates": 248,
+        "B2_IC": -0.0187262808349146,
+        "V1_IC": -0.018945683111954454,
+        "delta_IC": -0.00021940227703985278
+      },
+      {
+        "year": 2023,
+        "dates": 227,
+        "B2_IC": 0.008776329915226004,
+        "V1_IC": 0.009022507681486705,
+        "delta_IC": 0.0002461777662606889
+      }
+    ]
+  },
+  "scenarios": {
+    "primary": {
+      "status": "EXECUTED",
+      "lag_sessions": 2,
+      "action_mode": "structural",
+      "coverage": {
+        "passed": true,
+        "folds": [
+          {
+            "year": 2021,
+            "training_dates": 254,
+            "training_rows": 3935,
+            "maximum_training_label_end": "2018-12-31",
+            "training_boundary": "2019-01-01",
+            "past_eligible_predictions": 3946,
+            "evaluable_dates": 248,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2022,
+            "training_dates": 474,
+            "training_rows": 7396,
+            "maximum_training_label_end": "2019-12-31",
+            "training_boundary": "2020-01-01",
+            "past_eligible_predictions": 3945,
+            "evaluable_dates": 248,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2023,
+            "training_dates": 726,
+            "training_rows": 11341,
+            "maximum_training_label_end": "2020-12-31",
+            "training_boundary": "2021-01-01",
+            "past_eligible_predictions": 3914,
+            "evaluable_dates": 227,
+            "scheduled_dates": 246
+          }
+        ],
+        "only_content_and_coverage_computed": true
+      },
+      "B2_IC": 4.300475376873217e-05,
+      "V1_IC": -0.00037658216813696424,
+      "paired_delta_IC": -0.0004195869219056936,
+      "uncertainty": {
+        "mean": -0.0004195869219056936,
+        "CI95": [
+          -0.0029049651856418147,
+          0.002728242314937442
+        ],
+        "p_two_sided": 0.768615692153923,
+        "scheduled_dates": 742,
+        "scored_dates": 723,
+        "nonoverlap_prescheduled_dates": 37,
+        "stock_rows_are_not_independent": true,
+        "block": 63,
+        "repetitions": 2000
+      },
+      "scored_dates": 723,
+      "scheduled_dates": 742,
+      "prescheduled_nonoverlap_dates": 37,
+      "nonoverlap_delta_IC": -0.0029014308426073094,
+      "conservative_block_count_approx": 11.476190476190476,
+      "effective_sample_note": "Scored dates /63 is a rough block-equivalent count, not independent observations. Nonoverlap observations may remain serially dependent.",
+      "folds": [
+        {
+          "year": 2021,
+          "dates": 248,
+          "B2_IC": 0.010818480618053666,
+          "V1_IC": 0.00958931959880726,
+          "delta_IC": -0.0012291610192464082
+        },
+        {
+          "year": 2022,
+          "dates": 248,
+          "B2_IC": -0.0187262808349146,
+          "V1_IC": -0.018945683111954454,
+          "delta_IC": -0.00021940227703985278
+        },
+        {
+          "year": 2023,
+          "dates": 227,
+          "B2_IC": 0.008776329915226004,
+          "V1_IC": 0.009022507681486705,
+          "delta_IC": 0.0002461777662606889
+        }
+      ]
+    },
+    "lag1": {
+      "status": "EXECUTED",
+      "lag_sessions": 1,
+      "action_mode": "structural",
+      "coverage": {
+        "passed": true,
+        "folds": [
+          {
+            "year": 2021,
+            "training_dates": 257,
+            "training_rows": 3982,
+            "maximum_training_label_end": "2018-12-31",
+            "training_boundary": "2019-01-01",
+            "past_eligible_predictions": 3946,
+            "evaluable_dates": 248,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2022,
+            "training_dates": 478,
+            "training_rows": 7460,
+            "maximum_training_label_end": "2019-12-31",
+            "training_boundary": "2020-01-01",
+            "past_eligible_predictions": 3945,
+            "evaluable_dates": 248,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2023,
+            "training_dates": 730,
+            "training_rows": 11407,
+            "maximum_training_label_end": "2020-12-31",
+            "training_boundary": "2021-01-01",
+            "past_eligible_predictions": 3914,
+            "evaluable_dates": 227,
+            "scheduled_dates": 246
+          }
+        ],
+        "only_content_and_coverage_computed": true
+      },
+      "B2_IC": -0.004256017759801014,
+      "V1_IC": -0.003481060473982125,
+      "paired_delta_IC": 0.0007749572858188899,
+      "uncertainty": {
+        "mean": 0.0007749572858188899,
+        "CI95": [
+          -0.0024728405513148666,
+          0.0029205290606808734
+        ],
+        "p_two_sided": 0.5732133933033483,
+        "scheduled_dates": 742,
+        "scored_dates": 723,
+        "nonoverlap_prescheduled_dates": 37,
+        "stock_rows_are_not_independent": true,
+        "block": 63,
+        "repetitions": 2000
+      },
+      "scored_dates": 723,
+      "scheduled_dates": 742,
+      "prescheduled_nonoverlap_dates": 37,
+      "nonoverlap_delta_IC": -0.0068873495344083544,
+      "conservative_block_count_approx": 11.476190476190476,
+      "effective_sample_note": "Scored dates /63 is a rough block-equivalent count, not independent observations. Nonoverlap observations may remain serially dependent.",
+      "folds": [
+        {
+          "year": 2021,
+          "dates": 248,
+          "B2_IC": 0.001231702358362692,
+          "V1_IC": -0.001322343453510437,
+          "delta_IC": -0.0025540458118731356
+        },
+        {
+          "year": 2022,
+          "dates": 248,
+          "B2_IC": -0.02228415559772295,
+          "V1_IC": -0.019191345893195984,
+          "delta_IC": 0.003092809704526969
+        },
+        {
+          "year": 2023,
+          "dates": 227,
+          "B2_IC": 0.009444526709362154,
+          "V1_IC": 0.011324177247991722,
+          "delta_IC": 0.0018796505386295445
+        }
+      ]
+    },
+    "lag5": {
+      "status": "EXECUTED",
+      "lag_sessions": 5,
+      "action_mode": "structural",
+      "coverage": {
+        "passed": true,
+        "folds": [
+          {
+            "year": 2021,
+            "training_dates": 245,
+            "training_rows": 3806,
+            "maximum_training_label_end": "2018-12-31",
+            "training_boundary": "2019-01-01",
+            "past_eligible_predictions": 3946,
+            "evaluable_dates": 248,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2022,
+            "training_dates": 467,
+            "training_rows": 7293,
+            "maximum_training_label_end": "2019-12-31",
+            "training_boundary": "2020-01-01",
+            "past_eligible_predictions": 3945,
+            "evaluable_dates": 248,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2023,
+            "training_dates": 719,
+            "training_rows": 11237,
+            "maximum_training_label_end": "2020-12-31",
+            "training_boundary": "2021-01-01",
+            "past_eligible_predictions": 3914,
+            "evaluable_dates": 227,
+            "scheduled_dates": 246
+          }
+        ],
+        "only_content_and_coverage_computed": true
+      },
+      "B2_IC": 0.0010940060671571538,
+      "V1_IC": 0.0006174669037739562,
+      "paired_delta_IC": -0.0004765391633831936,
+      "uncertainty": {
+        "mean": -0.0004765391633831936,
+        "CI95": [
+          -0.002897721547955549,
+          0.0032206207954880066
+        ],
+        "p_two_sided": 0.7536231884057971,
+        "scheduled_dates": 742,
+        "scored_dates": 723,
+        "nonoverlap_prescheduled_dates": 37,
+        "stock_rows_are_not_independent": true,
+        "block": 63,
+        "repetitions": 2000
+      },
+      "scored_dates": 723,
+      "scheduled_dates": 742,
+      "prescheduled_nonoverlap_dates": 37,
+      "nonoverlap_delta_IC": 0.001459232341585279,
+      "conservative_block_count_approx": 11.476190476190476,
+      "effective_sample_note": "Scored dates /63 is a rough block-equivalent count, not independent observations. Nonoverlap observations may remain serially dependent.",
+      "folds": [
+        {
+          "year": 2021,
+          "dates": 248,
+          "B2_IC": 0.018171421794524256,
+          "V1_IC": 0.01848485361886689,
+          "delta_IC": 0.0003134318243426425
+        },
+        {
+          "year": 2022,
+          "dates": 248,
+          "B2_IC": -0.020680570615342907,
+          "V1_IC": -0.021415864732989967,
+          "delta_IC": -0.0007352941176470573
+        },
+        {
+          "year": 2023,
+          "dates": 227,
+          "B2_IC": 0.006225706141487436,
+          "V1_IC": 0.0051688076111501904,
+          "delta_IC": -0.0010568985303372432
+        }
+      ]
+    },
+    "all_actions_lag2": {
+      "status": "SENSITIVITY_COVERAGE_BLOCKED",
+      "coverage": {
+        "passed": false,
+        "folds": [
+          {
+            "year": 2021,
+            "training_dates": 112,
+            "training_rows": 1739,
+            "maximum_training_label_end": "2018-06-13",
+            "training_boundary": "2019-01-01",
+            "past_eligible_predictions": 3528,
+            "evaluable_dates": 107,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2022,
+            "training_dates": 222,
+            "training_rows": 3439,
+            "maximum_training_label_end": "2019-12-31",
+            "training_boundary": "2020-01-01",
+            "past_eligible_predictions": 3549,
+            "evaluable_dates": 113,
+            "scheduled_dates": 248
+          },
+          {
+            "year": 2023,
+            "training_dates": 268,
+            "training_rows": 4168,
+            "maximum_training_label_end": "2020-12-31",
+            "training_boundary": "2021-01-01",
+            "past_eligible_predictions": 3496,
+            "evaluable_dates": 74,
+            "scheduled_dates": 246
+          }
+        ],
+        "only_content_and_coverage_computed": true
+      }
+    }
+  },
+  "market_model_fits": 18,
+  "model_searches": 0,
+  "strict_AX2_trained": false,
+  "prospective_or_trading": false,
+  "portfolio_proxy_observations": 36,
+  "cost_proxy_means": {
+    "B2_gross_spread": 0.001849195277414516,
+    "B2_turnover": 2.5,
+    "B2_net_proxy_0bps": 0.001849195277414516,
+    "B2_net_proxy_5bps": 0.0005991952774145146,
+    "B2_net_proxy_10bps": -0.0006508047225854854,
+    "B2_net_proxy_25bps": -0.004400804722585486,
+    "B2_net_proxy_50bps": -0.010650804722585486,
+    "V1_gross_spread": -0.00032233490800075506,
+    "V1_turnover": 2.4444444444444446,
+    "V1_net_proxy_0bps": -0.00032233490800075506,
+    "V1_net_proxy_5bps": -0.0015445571302229776,
+    "V1_net_proxy_10bps": -0.0027667793524452002,
+    "V1_net_proxy_25bps": -0.006433446019111866,
+    "V1_net_proxy_50bps": -0.012544557130222978
+  },
+  "inference_scope": "Survivor-selected retrospective price-return panel; unknown original vintage; assumed availability; not deployable alpha"
+}

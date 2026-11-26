@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="6" skipped="0" tests="7" time="17.707" timestamp="2026-10-27T14:11:25.439179+05:30" hostname="hxax"><testcase classname="tests.test_adversarial_b496" name="test_F01_review_must_follow_all_consumed_observations[prediction]" file="tests/test_adversarial_b496.py" line="170" time="1.449"><properties><property name="audit_witness" value="{&quot;phase&quot;: &quot;prediction&quot;, &quot;accepted_kind&quot;: &quot;B491_PREDICTION&quot;, &quot;reviewed_at&quot;: &quot;2026-10-30T16:51:00+05:30&quot;, &quot;history_observed_at&quot;: &quot;17:10:07+05:30&quot;}" /></properties><failure message="AssertionError: Composite finality review precedes consumed history observations but scientific event accepted&#10;assert 'B491_PREDICTION' not in ['B491_PREDICTION', 'B491_OUTCOME']&#10; +  where 'B491_PREDICTION' = &lt;built-in method get of dict object at 0x7f05b4205580&gt;('kind')&#10; +    where &lt;built-in method get of dict object at 0x7f05b4205580&gt; = {'seq': 3, 'event_key': 'B491_PREDICTION:9a1381839d4cc9831575d654350ef575308f58e4f7e3364ac24333864b105647:2026-11-02', 'kind': 'B491_PREDICTION', 'created_at': '2026-11-01T04:30:00+00:00', ...}.get">lab = namespace(a=&lt;research.safety_b495.adapter.SafetyRecorder object at 0x7f060a5b6cf0&gt;, cal={'version': 'B491_NSE_2026_MEC...-F07'], 'revision5_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-20/test_F01_review_must_follow_al0'))
+request = &lt;FixtureRequest for &lt;Function test_F01_review_must_follow_all_consumed_observations[prediction]&gt;&gt;
+phase = 'prediction'
+
+    @pytest.mark.parametrize('phase',['prediction','outcome'])
+    def test_F01_review_must_follow_all_consumed_observations(lab,request,phase):
+        if phase=='prediction':
+            late=split_late_history(lab,lab.start);result=lab.a.record(lab.cal,late,'2026-11-02')
+        else:
+            pred=decision(lab);late=split_late_history(lab,endpoint(lab));result=lab.a.outcome(pred['record_hash'],lab.cal,late)
+        note(request,phase=phase,accepted_kind=result.get('kind'),reviewed_at=read(read(late)['review']['file'])['reviewed_at'],history_observed_at='17:10:07+05:30')
+&gt;       assert result.get('kind') not in ['B491_PREDICTION','B491_OUTCOME'],'Composite finality review precedes consumed history observations but scientific event accepted'
+E       AssertionError: Composite finality review precedes consumed history observations but scientific event accepted
+E       assert 'B491_PREDICTION' not in ['B491_PREDICTION', 'B491_OUTCOME']
+E        +  where 'B491_PREDICTION' = &lt;built-in method get of dict object at 0x7f05b4205580&gt;('kind')
+E        +    where &lt;built-in method get of dict object at 0x7f05b4205580&gt; = {'seq': 3, 'event_key': 'B491_PREDICTION:9a1381839d4cc9831575d654350ef575308f58e4f7e3364ac24333864b105647:2026-11-02', 'kind': 'B491_PREDICTION', 'created_at': '2026-11-01T04:30:00+00:00', ...}.get
+
+tests/test_adversarial_b496.py:178: AssertionError</failure></testcase><testcase classname="tests.test_adversarial_b496" name="test_F01_review_must_follow_all_consumed_observations[outcome]" file="tests/test_adversarial_b496.py" line="170" time="2.211"><properties><property name="audit_witness" value="{&quot;phase&quot;: &quot;outcome&quot;, &quot;accepted_kind&quot;: &quot;B491_OUTCOME&quot;, &quot;reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;, &quot;history_observed_at&quot;: &quot;17:10:07+05:30&quot;}" /></properties><failure message="AssertionError: Composite finality review precedes consumed history observations but scientific event accepted&#10;assert 'B491_OUTCOME' not in ['B491_PREDICTION', 'B491_OUTCOME']&#10; +  where 'B491_OUTCOME' = &lt;built-in method get of dict object at 0x7f05b5d99c00&gt;('kind')&#10; +    where &lt;built-in method get of dict object at 0x7f05b5d99c00&gt; = {'seq': 7, 'event_key': 'B491_OUTCOME:ef039fa3957bec21b3193a87628ea29c476280d5de2eb9152ebea8e30e620003:b8646a393b4ae3a...375a82129898df761f42aacd3a501517bffaab1eb5766', 'kind': 'B491_OUTCOME', 'created_at': '2026-11-30T13:30:00+00:00', ...}.get">lab = namespace(a=&lt;research.safety_b495.adapter.SafetyRecorder object at 0x7f05b5fba990&gt;, cal={'version': 'B491_NSE_2026_MEC...-F07'], 'revision5_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-20/test_F01_review_must_follow_al1'))
+request = &lt;FixtureRequest for &lt;Function test_F01_review_must_follow_all_consumed_observations[outcome]&gt;&gt;
+phase = 'outcome'
+
+    @pytest.mark.parametrize('phase',['prediction','outcome'])
+    def test_F01_review_must_follow_all_consumed_observations(lab,request,phase):
+        if phase=='prediction':
+            late=split_late_history(lab,lab.start);result=lab.a.record(lab.cal,late,'2026-11-02')
+        else:
+            pred=decision(lab);late=split_late_history(lab,endpoint(lab));result=lab.a.outcome(pred['record_hash'],lab.cal,late)
+        note(request,phase=phase,accepted_kind=result.get('kind'),reviewed_at=read(read(late)['review']['file'])['reviewed_at'],history_observed_at='17:10:07+05:30')
+&gt;       assert result.get('kind') not in ['B491_PREDICTION','B491_OUTCOME'],'Composite finality review precedes consumed history observations but scientific event accepted'
+E       AssertionError: Composite finality review precedes consumed history observations but scientific event accepted
+E       assert 'B491_OUTCOME' not in ['B491_PREDICTION', 'B491_OUTCOME']
+E        +  where 'B491_OUTCOME' = &lt;built-in method get of dict object at 0x7f05b5d99c00&gt;('kind')
+E        +    where &lt;built-in method get of dict object at 0x7f05b5d99c00&gt; = {'seq': 7, 'event_key': 'B491_OUTCOME:ef039fa3957bec21b3193a87628ea29c476280d5de2eb9152ebea8e30e620003:b8646a393b4ae3a...375a82129898df761f42aacd3a501517bffaab1eb5766', 'kind': 'B491_OUTCOME', 'created_at': '2026-11-30T13:30:00+00:00', ...}.get
+
+tests/test_adversarial_b496.py:178: AssertionError</failure></testcase><testcase classname="tests.test_adversarial_b496" name="test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]" file="tests/test_adversarial_b496.py" line="180" time="3.856"><properties><property name="audit_witness" value="{&quot;assessment&quot;: {&quot;state&quot;: &quot;UNKNOWN_OR_INCOMPLETE&quot;, &quot;changed&quot;: false, &quot;incomplete&quot;: true, &quot;known_corrections&quot;: {}, &quot;unknown_components&quot;: {&quot;ICICIBANK&quot;: [&quot;CONSUMED_RAW_SOURCE_MISSING&quot;]}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;65bb32436646e430341e27f6f3c78e7c22f941c00299943c7421c63fa7b2de24&quot;, &quot;current_evaluation_eligible&quot;: false, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}, &quot;invalidated&quot;: [], &quot;matched_before_clean&quot;: 0, &quot;matched_after_clean&quot;: 1, &quot;invalidated_after_clean&quot;: []}" /></properties><failure message="AssertionError: Known valid historical Dividend was suppressed by a different unsupported action and a source gap&#10;assert '2908e8c7bb5dee8bbbb82112c34324d140b41ae05c56e13dd19d18031e2bd140' in []">lab = namespace(a=&lt;research.safety_b495.adapter.SafetyRecorder object at 0x7f05b5fbb4d0&gt;, cal={'version': 'B491_NSE_2026_MEC...-F07'], 'revision5_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-20/test_F02_positive_action_not_e0'))
+request = &lt;FixtureRequest for &lt;Function test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]&gt;&gt;
+missing_index = 0
+
+    @pytest.mark.parametrize('missing_index',[0,4])
+    def test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap(lab,request,missing_index):
+        pred=decision(lab);out=endpoint(lab);lab.a.outcome(pred['record_hash'],lab.cal,out)
+        def mutate(r):
+            r['rows'][0]['actions']['events']=[dict(event_type='Dividend',ex_date='2026-09-10',amount=3),dict(event_type='UnresolvedRightsIssue',ex_date='2026-09-11')]
+        changed=revised(lab,out,'mixed_action_export',mutate);m=read(changed);m['series'][missing_index]['receipts']=[]
+        broken=put(lab.root/'MIXED_MISSING.snapshot.json',m);assessed=lab.a.review_inputs(lab.cal,broken)[pred['record_hash']]
+        state=lab.a.evaluate(lab.cal)
+        later_clean=revised(lab,out,'later_clean_after_known_fact',lambda r:r.update(reviewed_at='2026-11-30T16:52:00+05:30'))
+        lab.a.review_inputs(lab.cal,later_clean);after_clean=lab.a.evaluate(lab.cal)
+        note(request,assessment=assessed,invalidated=state['invalidated_predictions'],matched_before_clean=state['matched_months'],
+            matched_after_clean=after_clean['matched_months'],invalidated_after_clean=after_clean['invalidated_predictions'])
+&gt;       assert pred['record_hash'] in state['invalidated_predictions'],'Known valid historical Dividend was suppressed by a different unsupported action and a source gap'
+E       AssertionError: Known valid historical Dividend was suppressed by a different unsupported action and a source gap
+E       assert '2908e8c7bb5dee8bbbb82112c34324d140b41ae05c56e13dd19d18031e2bd140' in []
+
+tests/test_adversarial_b496.py:193: AssertionError</failure></testcase><testcase classname="tests.test_adversarial_b496" name="test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[4]" file="tests/test_adversarial_b496.py" line="180" time="4.325"><properties><property name="audit_witness" value="{&quot;assessment&quot;: {&quot;state&quot;: &quot;KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS&quot;, &quot;changed&quot;: true, &quot;incomplete&quot;: true, &quot;known_corrections&quot;: {&quot;ICICIBANK&quot;: [&quot;CONSUMED_ADMISSION_MASK_CORRECTION&quot;]}, &quot;unknown_components&quot;: {&quot;ASIANPAINT&quot;: [&quot;CONSUMED_RAW_SOURCE_MISSING&quot;]}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;83a7dbc7d34af30b7f93e4e8c56d680b96e28f6c7c8da9e0fcb623acd26e1c99&quot;, &quot;current_evaluation_eligible&quot;: false, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}, &quot;invalidated&quot;: [&quot;7b2f562099e2cdf492ea767fb2ed3bec02e6f930f88d62cf0b9a14673f3bfef5&quot;], &quot;matched_before_clean&quot;: 0, &quot;matched_after_clean&quot;: 0, &quot;invalidated_after_clean&quot;: [&quot;7b2f562099e2cdf492ea767fb2ed3bec02e6f930f88d62cf0b9a14673f3bfef5&quot;]}" /></properties></testcase><testcase classname="tests.test_adversarial_b496" name="test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current" file="tests/test_adversarial_b496.py" line="211" time="3.351"><properties><property name="audit_witness" value="{&quot;invalidated&quot;: [&quot;a8cd74a749b3faa74b1d7cf82785f80f9027eea75ba265796c7c3346b88904d2&quot;], &quot;batch_kinds&quot;: [&quot;B491_OUTCOME&quot;], &quot;batch_metrics&quot;: [{&quot;delta_ic&quot;: 0.9390243902439026, &quot;momentum&quot;: -0.2868667917448406, &quot;n&quot;: 40, &quot;ridge&quot;: 0.652157598499062}]}" /></properties><failure message="AssertionError: Batch response reused an old accepted outcome after durable input invalidation without a stale/sensitivity marker&#10;assert not True&#10; +  where True = any(&lt;generator object test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current.&lt;locals&gt;.&lt;genexpr&gt; at 0x7f05b5f8cf20&gt;)">lab = namespace(a=&lt;research.safety_b495.adapter.SafetyRecorder object at 0x7f05b5f93bb0&gt;, cal={'version': 'B491_NSE_2026_MEC...-F07'], 'revision5_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-20/test_F01_F02_batch_retry_does_0'))
+request = &lt;FixtureRequest for &lt;Function test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current&gt;&gt;
+
+    def test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current(lab,request):
+        pred=decision(lab);out=endpoint(lab);lab.a.mature_due(lab.cal,out)
+        edit=revised(lab,out,'known_basis_change',lambda r:r['rows'][4]['basis'].update(unit='CORRECTED_UNIT'))
+        lab.a.review_inputs(lab.cal,edit);cached=lab.a.mature_due(lab.cal,out)
+        note(request,invalidated=lab.a.evaluate(lab.cal)['invalidated_predictions'],batch_kinds=[v.get('kind') for v in cached],batch_metrics=[v.get('payload',{}).get('metrics') for v in cached])
+&gt;       assert not any(v.get('payload',{}).get('metrics') for v in cached),'Batch response reused an old accepted outcome after durable input invalidation without a stale/sensitivity marker'
+E       AssertionError: Batch response reused an old accepted outcome after durable input invalidation without a stale/sensitivity marker
+E       assert not True
+E        +  where True = any(&lt;generator object test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current.&lt;locals&gt;.&lt;genexpr&gt; at 0x7f05b5f8cf20&gt;)
+
+tests/test_adversarial_b496.py:217: AssertionError</failure></testcase><testcase classname="tests.test_adversarial_b496" name="test_F04_intent_ack_loss_must_not_claim_intent_absent" file="tests/test_adversarial_b496.py" line="241" time="0.082"><properties><property name="audit_witness" value="{&quot;reported_intent_persisted&quot;: false, &quot;actual_intent_present&quot;: true}" /></properties><failure message="AssertionError: Persisted intent falsely reported absent after commit acknowledgement loss&#10;assert (False is not False or not True)&#10; +  where False = PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError').intent_persisted&#10; +    where PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError') = &lt;ExceptionInfo PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError') tblen=4&gt;.value">lab = namespace(a=&lt;research.safety_b495.adapter.SafetyRecorder object at 0x7f05b5fe70b0&gt;, cal={'version': 'B491_NSE_2026_MEC...-F07'], 'revision5_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-20/test_F04_intent_ack_loss_must_0'))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f05b5e26450&gt;
+request = &lt;FixtureRequest for &lt;Function test_F04_intent_ack_loss_must_not_claim_intent_absent&gt;&gt;
+
+    def test_F04_intent_ack_loss_must_not_claim_intent_absent(lab,monkeypatch,request):
+        original_write=lab.a._write
+        def lost(kind,*a,**kw):
+            result=original_write(kind,*a,**kw)
+            if kind=='B495_ATTEMPT':raise OSError('B496_INTENT_ACK_LOST')
+            return result
+        monkeypatch.setattr(lab.a,'_write',lost)
+        with pytest.raises(PersistenceUnresolved) as err:decision(lab)
+        events=lab.a._own();actual=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==err.value.operation_id for e in events)
+        note(request,reported_intent_persisted=err.value.intent_persisted,actual_intent_present=actual)
+&gt;       assert err.value.intent_persisted is not False or not actual,'Persisted intent falsely reported absent after commit acknowledgement loss'
+E       AssertionError: Persisted intent falsely reported absent after commit acknowledgement loss
+E       assert (False is not False or not True)
+E        +  where False = PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError').intent_persisted
+E        +    where PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError') = &lt;ExceptionInfo PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError') tblen=4&gt;.value
+
+tests/test_adversarial_b496.py:252: AssertionError</failure></testcase><testcase classname="tests.test_adversarial_b496" name="test_F04_namespace_initialization_race_is_explicitly_unresolved" file="tests/test_adversarial_b496.py" line="311" time="1.325"><properties><property name="audit_witness" value="{&quot;writer_kind&quot;: &quot;B491_PREDICTION&quot;, &quot;reader_result&quot;: &quot;TypeError&quot;, &quot;explicit_unresolved&quot;: false, &quot;reader_message&quot;: &quot;'NoneType' object is not subscriptable&quot;, &quot;kinds&quot;: [&quot;B493_START&quot;, &quot;B495_ATTEMPT&quot;, &quot;B491_PREDICTION&quot;, &quot;B495_ATTEMPT_RESULT&quot;]}" /></properties><failure message="AssertionError: Concurrent namespace initialization leaked a bare exception before an attributed intent or explicit unresolved state&#10;assert False&#10; +  where False = isinstance(TypeError(&quot;'NoneType' object is not subscriptable&quot;), PersistenceUnresolved)">lab = namespace(a=&lt;research.safety_b495.adapter.SafetyRecorder object at 0x7f05b5fdb680&gt;, cal={'version': 'B491_NSE_2026_MEC...-F07'], 'revision5_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-20/test_F04_namespace_initializat0'))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f05b5e25e50&gt;
+request = &lt;FixtureRequest for &lt;Function test_F04_namespace_initialization_race_is_explicitly_unresolved&gt;&gt;
+
+    def test_F04_namespace_initialization_race_is_explicitly_unresolved(lab,monkeypatch,request):
+        """Force the real DDL/namespace gap seen by the duplicate-attempt probe."""
+        reader=SafetyRecorder(lab.a.path,qa=True,now=lambda:lab.clock.value)
+        passed_initial=Event();schema_ready=Event();reader_done=Event();paused=[False]
+        own=reader._own;connect=Ledger.connect
+        def initial_read():
+            value=own()
+            if not passed_initial.is_set():
+                passed_initial.set();assert schema_ready.wait(20),'SYNTHETIC_BARRIER_TIMEOUT'
+            return value
+        monkeypatch.setattr(reader,'_own',initial_read)
+        class Proxy:
+            def __init__(self,c):self.c=c
+            def __getattr__(self,n):return getattr(self.c,n)
+            def __enter__(self):self.c.__enter__();return self
+            def __exit__(self,*a):return self.c.__exit__(*a)
+            def execute(self,sql,*a,**kw):
+                if sql.startswith('INSERT OR IGNORE INTO namespace') and not paused[0]:
+                    paused[0]=True;schema_ready.set()
+                    assert reader_done.wait(20),'SYNTHETIC_BARRIER_TIMEOUT'
+                return self.c.execute(sql,*a,**kw)
+        monkeypatch.setattr(Ledger,'connect',lambda obj:Proxy(connect(obj)))
+        def read_attempt():
+            try:return reader.record(lab.cal,lab.start,'2026-11-03')
+            except Exception as ex:return ex
+            finally:reader_done.set()
+        with ThreadPoolExecutor(2) as pool:
+            pending=pool.submit(read_attempt);assert passed_initial.wait(20)
+            writer=pool.submit(decision,lab);rejected=pending.result(timeout=30);accepted=writer.result(timeout=30)
+        note(request,writer_kind=accepted.get('kind'),reader_result=type(rejected).__name__,
+            explicit_unresolved=isinstance(rejected,PersistenceUnresolved),reader_message=str(rejected),
+            kinds=[e['kind'] for e in lab.a._own()])
+&gt;       assert isinstance(rejected,PersistenceUnresolved),'Concurrent namespace initialization leaked a bare exception before an attributed intent or explicit unresolved state'
+E       AssertionError: Concurrent namespace initialization leaked a bare exception before an attributed intent or explicit unresolved state
+E       assert False
+E        +  where False = isinstance(TypeError("'NoneType' object is not subscriptable"), PersistenceUnresolved)
+
+tests/test_adversarial_b496.py:344: AssertionError</failure></testcase></testsuite></testsuites>

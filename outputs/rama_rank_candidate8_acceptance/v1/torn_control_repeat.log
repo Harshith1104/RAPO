@@ -1,0 +1,59 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.7, pytest-9.1.1, pluggy-1.7.0 -- /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python
+rootdir: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 9 items / 8 deselected / 1 selected
+
+outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_configuration_read_and_digest_must_describe_same_version FAILED [100%]
+
+=================================== FAILURES ===================================
+________ test_configuration_read_and_digest_must_describe_same_version _________
+
+lab = namespace(a=<research.safety_snapshot.adapter.SafetyRecorder object at 0x7f92927d70e0>, cal={'version': 'B491_NSE_2026...revision7_preserved': True}}, root=PosixPath('/tmp/c8_acceptance_torn_control_repeat/test_configuration_read_and_di0'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f92925ec050>
+request = <FixtureRequest for <Function test_configuration_read_and_digest_must_describe_same_version>>
+
+    def test_configuration_read_and_digest_must_describe_same_version(lab,monkeypatch,request):
+        """Race BEFORE snapshot capture: parsed config and separately read digest."""
+        import research.safety_snapshot.adapter as adapter_module
+        mature(lab);events=lab.a._events();saved=lab.a.path.read_bytes();parsed_old=json.loads(saved)
+        replacement=copy.deepcopy(parsed_old)
+        replacement['first_signal']='2026-12-01'  # conflicts with the bound existing namespace/start
+        new_bytes=json.dumps(replacement).encode();read=adapter_module.read;fired=[False]
+        def changed_after_parse(path):
+            value=read(path)
+            if Path(path)==lab.a.path and not fired[0]:
+                fired[0]=True;lab.a.path.write_bytes(new_bytes)
+            return value
+        monkeypatch.setattr(adapter_module,'read',changed_after_parse)
+        try:
+            result=lab.a.evaluate(lab.cal)
+        except (ValueError,RuntimeError):
+            # A typed rejection/retry is an acceptable fail-closed outcome.
+            note(request,rejected=True,old_hash=bytehash(saved),new_hash=bytehash(new_bytes));return
+        finally:
+            monkeypatch.setattr(adapter_module,'read',read)
+        observed_used_config=copy.deepcopy(lab.a.config)
+        assert fired[0] and observed_used_config['first_signal']==parsed_old['first_signal']
+        actual_control=json.loads(lab.a.path.read_bytes())
+        assert actual_control['first_signal']!=observed_used_config['first_signal']
+        assert lab.a._events()==events
+        valid=verify_receipt(result,events)
+        note(request,rejected=False,calculation_first_signal=observed_used_config['first_signal'],
+             hashed_file_first_signal=actual_control['first_signal'],old_control_hash=bytehash(saved),new_control_hash=bytehash(new_bytes),
+             receipt_control_hash=result['evaluation_snapshot']['configuration_hash'],view=result['view'],
+             retry_required=result['retry_required'],IC=result['mean_delta_ic'],receipt_verifier_accepted=valid,
+             reasons=result['evaluation_validation']['reasons'],ledger_head_unchanged=True)
+>       assert result['retry_required'] or result['evaluation_snapshot']['configuration_hash']==bytehash(saved), \
+            'Receipt calls the snapshot consistent but binds new config bytes while calculation used old parsed controls'
+E       AssertionError: Receipt calls the snapshot consistent but binds new config bytes while calculation used old parsed controls
+E       assert (False or '980f243c7058...b0175cc30b0bc' == '9127fa253104...13e470d74c930'
+E         
+E         - 9127fa2531049ae519b98a1e87568d52671cefadf78de52a69c13e470d74c930
+E         + 980f243c7058d570992d5dbda788fbed94b44e1701f5fa70ef8b0175cc30b0bc)
+
+outputs/rama_rank_candidate8_acceptance/v1/test_independent.py:128: AssertionError
+- generated xml file: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_candidate8_acceptance/v1/torn_control_repeat.xml -
+=========================== short test summary info ============================
+FAILED outputs/rama_rank_candidate8_acceptance/v1/test_independent.py::test_configuration_read_and_digest_must_describe_same_version
+======================= 1 failed, 8 deselected in 8.71s ========================

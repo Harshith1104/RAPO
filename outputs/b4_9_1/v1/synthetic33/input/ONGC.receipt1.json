@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE213A01029",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/input/ONGC.SYNTHETIC.json",
+  "payload_sha256": "9b6cd2f971d62444c8e1cac569c6cd12b496ccacb648b3870f3bffe1006f082d",
+  "retrieved_at": "2026-10-30T17:00:03+05:30"
+}

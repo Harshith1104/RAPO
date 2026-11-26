@@ -1,0 +1,23 @@
+{
+  "symbol": "EICHERMOT",
+  "instrument_key": "NSE_EQ|INE066A01021",
+  "kind": "daily",
+  "part": 2,
+  "snapshot": 2,
+  "start": "2025-01-16",
+  "end": "2026-01-16",
+  "started_at": "2026-10-31T07:13:34.907155+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE066A01021/days/1/2026-01-16/2025-01-16",
+  "retrieved_at": "2026-10-31T07:13:35.074417+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/77a19f6553628fcbcd3ebbbe745ac6b21f63d579b84ac600d443d67d0cdf2bd9.json",
+  "sha256": "77a19f6553628fcbcd3ebbbe745ac6b21f63d579b84ac600d443d67d0cdf2bd9",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 249,
+  "earliest": "2025-01-16",
+  "latest": "2026-01-16",
+  "bytes": 16803
+}

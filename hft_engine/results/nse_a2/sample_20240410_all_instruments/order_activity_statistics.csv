@@ -1,0 +1,2 @@
+schema,parsed_orders,parsed_trades,applied_events,filtered_events,order_adds,order_modifications,order_cancellations,executions,uncertain_events,sessions
+nse-cm-full-pre-v1.13,300000,300000,600000,0,213707,68121,18172,300000,0,1

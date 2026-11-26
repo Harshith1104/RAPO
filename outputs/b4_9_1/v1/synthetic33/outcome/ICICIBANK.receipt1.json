@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE090A01021",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/ICICIBANK.SYNTHETIC.json",
+  "payload_sha256": "06f342fcbfda29ec5a8a35f57e877959b59e9009f65c3a64d4410b7d88434c68",
+  "retrieved_at": "2026-11-30T17:00:03+05:30"
+}

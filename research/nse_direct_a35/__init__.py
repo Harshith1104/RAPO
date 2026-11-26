@@ -1,0 +1,3 @@
+"""Private, lower-trust free-source research; never independent certification."""
+CAPABILITY = "FREE_SOURCE_EXPLORATORY_RETURN"
+LABEL = "PROVISIONAL_FREE_SOURCE_EXPLORATORY_RESEARCH_NOT_CERTIFIED_PERFORMANCE"

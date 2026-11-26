@@ -1,0 +1,33 @@
+{
+  "existing_files_modified": [],
+  "added_source_files": [
+    "research/btp_strategy_demo/v1/core.py",
+    "research/btp_strategy_demo/v1/build.py",
+    "research/btp_strategy_demo/v1/test_demo.py",
+    "research/btp_strategy_demo/v1/verify_browser.py",
+    "research/btp_strategy_demo/v1/finalize.py",
+    "paper_trading/strategy_demo_api.py",
+    "paper_trading/frontend/strategies.html",
+    "paper_trading/frontend/vite.strategy-demo.config.ts",
+    "paper_trading/frontend/src/strategy-demo-main.tsx",
+    "paper_trading/frontend/src/ui/ResearchStrategies.tsx",
+    "paper_trading/frontend/src/ui/strategy-demo.css",
+    "paper_trading/frontend/tests/strategyDemo.test.mjs"
+  ],
+  "outputs_root": "outputs/btp_strategy_demo/v1",
+  "implementation_sha256": {
+    "research/btp_strategy_demo/v1/core.py": "66e4599456c20cd8a6c9f21bf79a38ecbbdd763323922df68d1210d51e6bed05",
+    "research/btp_strategy_demo/v1/build.py": "6f7b2805c84220d53779cddaa50b2e2b5a1e98f0835c3146e60a3c82141f0583",
+    "research/btp_strategy_demo/v1/test_demo.py": "117d836bde97cdd452dae4c199777ef85295fc87be5ea5a57341026273a556d4",
+    "research/btp_strategy_demo/v1/verify_browser.py": "dde882583b5a15710eaf84f930f2de91dc6be67f237092fa3b7df11a88acb0d1",
+    "research/btp_strategy_demo/v1/finalize.py": "9a2a6185053b18a17e9ea2c050bbc3c2ccb22f20c8caf75e3486e0be2bb4f6a6",
+    "paper_trading/strategy_demo_api.py": "60e0c4fa12cd4814cbc3d51ec6dc03cb2193f35d5a4dbd7ad333fb58d5acd2fb",
+    "paper_trading/frontend/strategies.html": "c0c793efd3ba1538ca950092f3c35b040beebdf067ffa45364e28889c5a80880",
+    "paper_trading/frontend/vite.strategy-demo.config.ts": "5df56fe60a042e97290a38e86eec120b92fd80b0fb8b0b15c1ba0102a063b2fe",
+    "paper_trading/frontend/src/strategy-demo-main.tsx": "8ffd45f2d45351acd1bcb8fb3924173e503a02c9843ffe89c37cb9c8a771165e",
+    "paper_trading/frontend/src/ui/ResearchStrategies.tsx": "8517f0f93d24935536f06b0efd11f3262f43655ec6873d4e7eafa65964b6c72a",
+    "paper_trading/frontend/src/ui/strategy-demo.css": "a669f53d2997ee3fb697015a0e9c9c77d86a3d919e0f0918831aeb6fe987fa01",
+    "paper_trading/frontend/tests/strategyDemo.test.mjs": "1e9581116fbd8442ac6563ab1de7a0ad0a8e8efe5f5f5c1fbcd2783c1dc895ce"
+  },
+  "old_architecture_and_dependencies_unchanged": true
+}

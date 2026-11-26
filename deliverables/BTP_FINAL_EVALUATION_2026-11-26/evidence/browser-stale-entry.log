@@ -1,0 +1,19 @@
+offline health response
+external host rejected
+offline provider check blocked
+hash-bound strategy payload
+both saved targets explicitly expired
+authorized cash and holding read from snapshot, NAV withheld
+no eligible quotes or orders authorized
+historical probability series
+Traceback (most recent call last):
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/browser_smoke.py", line 57, in <module>
+    wait_text(b,"Your market, in perspective.")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/browser_smoke.py", line 53, in wait_text
+    b.wait("document.querySelector("+json.dumps(selector)+")?.innerText.includes("+json.dumps(phrase)+")")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 34, in wait
+    raise AssertionError(expr+'\n'+self.js('document.body.innerText'))
+AssertionError: document.querySelector("body")?.innerText.includes("Your market, in perspective.")
+

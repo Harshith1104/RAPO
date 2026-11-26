@@ -1,0 +1,13 @@
+# Limits and prior exposure
+
+This is a retrospective survivor-panel comparison. The fixed 16 names survived selection; current membership/identities do not establish historical investibility. A future broader universe needs dated listing/delisting, series, liquidity/free-float, suspension and inclusion rules, plus treatment of disappeared firms and complete actions, without outcome-based inclusion.
+
+The inherited b4_3/v2 predictions.parquet already exposes 104,250 predictions/labels for 2021-2023 across momentum, reversal, volmom, Ridge and XGBoost. Earlier AX1/AX2 new market prediction files were empty/blocked, but the project period, model class and universe were already exposed. This study's own protocol was frozen before its new paired metrics; that does not erase earlier exposure. 2024-2025 are excluded and are not called pristine holdouts.
+
+Current original-source authenticity for the eight recovered archives is now strong: newly fetched NSE bytes match. The remaining historical annual history is exchange-derived and hash-bound. Neither current matching files nor the snapshot specification establishes the original historical version/revision state. No confirmed original release timestamp or independently defensible bound tied to these historical bytes was obtained. d-1/d-2/d-5 are explicitly assumed lag scenarios, not true PIT reconstruction. Later revisions could affect any retrospective result.
+
+Positive dated actions/identity facts support conservative interval exclusions; complete corporate-action absence is not certified. Retrospective event and identity screening can change which labels are measurable, even though future-effective events do not alter earlier feature calculations. Ordinary dividends are raw price-return effects, not reinvested total returns. All-actions sensitivity lacks sufficient 2021 training dates. No unknown rights/merger/split interval is repaired with an inferred factor.
+
+Market-average inputs use the same fixed 16 panel, not an independently historical market index. Rank-IC and portfolios are conditional on matched computable outcomes; rejected outcomes stay missing. Overlapping horizons reduce effective sample size substantially. The bootstrap is an approximate moving-block procedure. Cost and spread calculations are censored price-mark arithmetic, not fill, borrow or trading evidence.
+
+The negative/null finding supports neither deployment nor a search for a favorable lag on the same exposed panel. Any new feature family, estimator or universe requires a new frozen study and multiplicity disclosure. Strict AX2 remains blocked, independent of whether this separate exploratory result were positive or negative.

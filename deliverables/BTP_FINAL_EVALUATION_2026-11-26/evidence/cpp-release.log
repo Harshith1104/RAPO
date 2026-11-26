@@ -1,0 +1,72 @@
+-- The CXX compiler identification is GNU 16.2.1
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/libz.so (found version "1.3.2")
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "3.6.4") found components: Crypto
+-- Configuring done (3.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /tmp/quantlab-cpp.S3d7Me
+[  2%] Building CXX object CMakeFiles/hft_engine.dir/src/risk/risk_manager.cpp.o
+[  5%] Building CXX object CMakeFiles/hft_engine.dir/src/orderbook/order_book.cpp.o
+[  8%] Building CXX object CMakeFiles/hft_engine.dir/src/exchange/exchange.cpp.o
+[ 11%] Building CXX object CMakeFiles/hft_engine.dir/src/accounting/account.cpp.o
+[ 14%] Building CXX object CMakeFiles/hft_engine.dir/src/market_data/nse_parser.cpp.o
+[ 17%] Building CXX object CMakeFiles/hft_engine.dir/src/market_data/file_integrity.cpp.o
+[ 20%] Building CXX object CMakeFiles/hft_engine.dir/src/historical/historical_book.cpp.o
+[ 22%] Building CXX object CMakeFiles/hft_engine.dir/src/historical/replay.cpp.o
+[ 25%] Building CXX object CMakeFiles/hft_engine.dir/src/dataset/catalogue.cpp.o
+[ 28%] Building CXX object CMakeFiles/hft_engine.dir/src/execution/historical_execution.cpp.o
+[ 31%] Building CXX object CMakeFiles/hft_engine.dir/src/microstructure/analytics.cpp.o
+[ 34%] Building CXX object CMakeFiles/hft_engine.dir/src/research/microstructure_signals.cpp.o
+[ 37%] Building CXX object CMakeFiles/hft_engine.dir/src/strategies/market_maker.cpp.o
+[ 40%] Building CXX object CMakeFiles/hft_engine.dir/src/strategies/historical_market_maker.cpp.o
+[ 42%] Linking CXX static library libhft_engine.a
+[ 42%] Built target hft_engine
+[ 45%] Building CXX object CMakeFiles/nse_dataset_catalogue.dir/apps/nse_dataset_catalogue.cpp.o
+[ 48%] Building CXX object CMakeFiles/nse_a3_execution_replay.dir/apps/nse_a3_execution_replay.cpp.o
+[ 51%] Building CXX object CMakeFiles/nse_historical_replay.dir/apps/nse_historical_replay.cpp.o
+[ 54%] Building CXX object CMakeFiles/demo_exchange.dir/apps/demo_exchange.cpp.o
+[ 57%] Linking CXX executable demo_exchange
+[ 57%] Built target demo_exchange
+[ 60%] Building CXX object CMakeFiles/hft_tests.dir/tests/test_main.cpp.o
+[ 62%] Linking CXX executable nse_dataset_catalogue
+[ 62%] Built target nse_dataset_catalogue
+[ 65%] Building CXX object CMakeFiles/phase_a1_adversarial_regressions.dir/tests/phase_a1_adversarial_regressions.cpp.o
+[ 68%] Linking CXX executable nse_historical_replay
+[ 68%] Built target nse_historical_replay
+[ 71%] Building CXX object CMakeFiles/nse_a2_tests.dir/tests/test_nse_a2.cpp.o
+[ 74%] Linking CXX executable nse_a3_execution_replay
+[ 74%] Built target nse_a3_execution_replay
+[ 77%] Building CXX object CMakeFiles/nse_a3_1_tests.dir/tests/test_nse_a3_1.cpp.o
+[ 80%] Linking CXX executable phase_a1_adversarial_regressions
+[ 80%] Built target phase_a1_adversarial_regressions
+[ 82%] Building CXX object CMakeFiles/nse_a3_2_tests.dir/tests/test_nse_a3_2.cpp.o
+[ 85%] Linking CXX executable hft_tests
+[ 85%] Built target hft_tests
+[ 88%] Building CXX object CMakeFiles/orderbook_benchmark.dir/benchmarks/orderbook_benchmark.cpp.o
+[ 91%] Linking CXX executable nse_a3_1_tests
+[ 91%] Built target nse_a3_1_tests
+[ 94%] Linking CXX executable nse_a3_2_tests
+[ 94%] Built target nse_a3_2_tests
+[ 97%] Linking CXX executable orderbook_benchmark
+[100%] Linking CXX executable nse_a2_tests
+[100%] Built target orderbook_benchmark
+[100%] Built target nse_a2_tests
+Test project /tmp/quantlab-cpp.S3d7Me
+    Start 1: hft_tests
+1/5 Test #1: hft_tests ..........................   Passed    0.02 sec
+    Start 2: phase_a1_adversarial_regressions
+2/5 Test #2: phase_a1_adversarial_regressions ...   Passed    0.01 sec
+    Start 3: nse_a2_tests
+3/5 Test #3: nse_a2_tests .......................   Passed    0.02 sec
+    Start 4: nse_a3_1_tests
+4/5 Test #4: nse_a3_1_tests .....................   Passed    0.01 sec
+    Start 5: nse_a3_2_tests
+5/5 Test #5: nse_a3_2_tests .....................   Passed    0.04 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.10 sec

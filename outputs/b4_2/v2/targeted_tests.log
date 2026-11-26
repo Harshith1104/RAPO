@@ -1,0 +1,42 @@
+..F.....F....                                                            [100%]
+=================================== FAILURES ===================================
+_________________ test_missing_action_intervals_are_not_filled _________________
+
+    def test_missing_action_intervals_are_not_filled():
+        r=fixture();r.iloc[300:305]=np.nan;s,y,_,_,_=residual_experts(r)
+>       assert np.isnan(s[302]).all() and y.iloc[300].isna().all()
+E       AssertionError: assert (np.False_)
+E        +  where np.False_ = <built-in method all of numpy.ndarray object at 0x7fb42cfb7510>()
+E        +    where <built-in method all of numpy.ndarray object at 0x7fb42cfb7510> = array([[False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n   ...e],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True]]).all
+E        +      where array([[False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n   ...e],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True],\n       [False,  True]]) = <ufunc 'isnan'>(array([[-0.075,    nan],\n       [-0.125,    nan],\n       [-0.375,    nan],\n       [-0.425,    nan],\n       [ 0.35 ,   ... [-0.025,    nan],\n       [-0.35 ,    nan],\n       [ 0.45 ,    nan],\n       [ 0.225,    nan],\n       [ 0.4  ,    nan]]))
+E        +        where <ufunc 'isnan'> = np.isnan
+
+research/rama_x/tests/test_rama.py:33: AssertionError
+_______________ test_training_only_reliability_and_expert_models _______________
+
+    def test_training_only_reliability_and_expert_models():
+        r=fixture();s,y,_,c,_=residual_experts(r);n=len(r)
+        p=np.column_stack([np.linspace(.1,.9,n),np.linspace(.9,.1,n)])
+        h,e=regime_statistics(p,np.array([[.9,.1],[.2,.8]]));train=np.zeros(n,bool);train[200:500]=True
+        mu,rel,d=forecast_variants(s,y.to_numpy(),c.to_numpy(),p,h,e,train,10)
+        mutated=y.to_numpy().copy();mutated[500:]=5
+        mm,rr,dd=forecast_variants(s,mutated,c.to_numpy(),p,h,e,train,10)
+>       assert d==dd
+E       AssertionError: assert {'expert_coef...7791543], ...} == {'expert_coef...7791543], ...}
+E         
+E         Omitting 5 identical items, use -vv to show
+E         Differing items:
+E         {'coefficients': [-8.930544873589877, -0.01284098809246817, 0.018093511481809824, -0.013530957410848738, 0.007661402693757338, 0.014312394697157404, ...]} != {'coefficients': [-8.930544873589877, -0.012840988092467937, 0.018093511481809668, -0.013530957410848397, 0.007661402693756994, 0.014312394697157404, ...]}
+E         Use -v to get more diff
+
+research/rama_x/tests/test_rama.py:60: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED research/rama_x/tests/test_rama.py::test_missing_action_intervals_are_not_filled
+FAILED research/rama_x/tests/test_rama.py::test_training_only_reliability_and_expert_models
+2 failed, 11 passed, 1 warning in 1.73s

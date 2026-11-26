@@ -1,0 +1,47 @@
+[
+  {
+    "id": "FRENCH_DAILY_MOMENTUM",
+    "url": "https://mba.tuck.dartmouth.edu/pages/Faculty/ken.french/Data_Library/det_mom_factor_daily.html",
+    "observation": "The primary academic data library defines daily momentum using prior2-12 returns and skips the latest month. Its US universe and construction are a research rationale, not proof of an Indian-market signal or a directly copied factor.",
+    "scope": "Primary methodology reference; no return dataset downloaded.",
+    "inspected_at_utc": "2026-10-30T04:26:34.365787+00:00",
+    "method": "web tool primary-source text inspection",
+    "original_source_bytes_saved": false
+  },
+  {
+    "id": "NSE_CURRENT_SECURITY_MASTER",
+    "url": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+    "observation": "NSE provides equity securities and symbol/company-name change downloads. The current page is not a dated complete historical listing/delisting/suspension universe.",
+    "scope": "Acquisition route verified; historical complete export/version evidence still unavailable.",
+    "inspected_at_utc": "2026-10-30T04:26:34.365787+00:00",
+    "method": "web tool primary-source text inspection",
+    "original_source_bytes_saved": false
+  },
+  {
+    "id": "NSE_CORPORATE_ACTIONS",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+    "observation": "NSE corporate-action interface exposes symbols, series, purposes, face values, ex-dates and record dates. Complete historical correction/announcement coverage is not established by viewing the current table.",
+    "scope": "Acquisition route only; no new complete historical action export obtained.",
+    "inspected_at_utc": "2026-10-30T04:26:34.365787+00:00",
+    "method": "web tool primary-source text inspection",
+    "original_source_bytes_saved": false
+  },
+  {
+    "id": "NSE_ANNOUNCEMENTS",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+    "observation": "NSE filing search offers custom date queries and downloads. Exact original filing bytes, dissemination records and revision bounds must be retained where available.",
+    "scope": "No historical filing corpus or certified clock acquired.",
+    "inspected_at_utc": "2026-10-30T04:26:34.365787+00:00",
+    "method": "web tool primary-source text inspection",
+    "original_source_bytes_saved": false
+  },
+  {
+    "id": "NSE_RESEARCH_DATA_LIST",
+    "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+    "observation": "NSE research-data list identifies historical daily OHLC/turnover and security-report routes. It distinguishes freely available or cost-associated voluminous research data; a historical complete versioned master is not thereby promised free.",
+    "scope": "Policy/reference inspection; no purchase, contact, subscription or large download. Later targeted page-find timed out; initial text inspection retained.",
+    "inspected_at_utc": "2026-10-30T04:26:34.365787+00:00",
+    "method": "web tool primary-source text inspection",
+    "original_source_bytes_saved": false
+  }
+]

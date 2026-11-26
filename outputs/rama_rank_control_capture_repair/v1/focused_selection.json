@@ -1,0 +1,24 @@
+{
+  "selected": [
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_exact_C8_adversary_unchanged",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_prior_C7_evaluation_race",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_correction_during_source_check",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_control_change_during_calculation",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_terminal_sample_unchanged",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_prior_receipt_integrity",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_capture_reads_each_configuration_once_and_binds_effective_controls",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_atomic_replacement_after_capture_requires_retry[operator]",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_atomic_replacement_after_capture_requires_retry[protocol]",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_equal_timestamp_same_length_control_update_is_detected",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_unavailable_live_control_validation_returns_retry",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_repeated_reads_restart_and_changed_control_retry_are_not_cached",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_inconsistent_receipt_controls_reject_even_if_outer_hashes_recomputed[effective_controls]",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_inconsistent_receipt_controls_reject_even_if_outer_hashes_recomputed[captured_bytes]",
+    "outputs/rama_rank_control_capture_repair/v1/test_control_capture.py::test_inconsistent_receipt_controls_reject_even_if_outer_hashes_recomputed[configuration_hash]"
+  ],
+  "deselected": [],
+  "baseline_temp": "/tmp/c9_control_capture_final",
+  "old_tests_modified": false,
+  "legacy_expected_failures_unchanged": true,
+  "isolation": "Real protected state write-fused;all fixture mutations must be under scratch /tmp"
+}

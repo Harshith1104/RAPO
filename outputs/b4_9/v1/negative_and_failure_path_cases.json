@@ -1,0 +1,25 @@
+{
+  "source": "tests/test_protocol_b49.py",
+  "cases": 50,
+  "synthetic_only": true,
+  "real_reference": "Old engineering preview reconstruction only",
+  "groups": [
+    "33/31/36/40 dynamic stock counts",
+    "0/1/14 ABSTAIN",
+    "Wrong protocol/model/features/processing",
+    "Monthly first-session vs daily/catch-up rejection",
+    "Unresolved special-session hours",
+    "Source/returns/review binding and availability",
+    "190 close slots and126 valid returns",
+    "Recent event-mask/nonfinite feature exclusion",
+    "Committed anchor revisions",
+    "Duplicate/concurrent commitment,restart and transaction rollback",
+    "Append-only triggers and chain integrity",
+    "20 exchange-session maturity and calendar changes",
+    "Pending and5-session-deadline censoring",
+    "Late evidence and no favorable label rescue",
+    "Same-name paired IC and no top10 survivor replacement",
+    "Monthly HAC/bootstrap underpowered gate",
+    "Genuine namespace rejected,recorder OFF,no trading/account writes"
+  ]
+}

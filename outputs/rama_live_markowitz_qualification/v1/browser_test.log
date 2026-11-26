@@ -1,0 +1,79 @@
+Traceback (most recent call last):
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_markowitz_qualification/v1/verify_browser.py", line 46, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_markowitz_qualification/v1/verify_browser.py", line 32, in main
+    b.click("document.querySelector('.mq-sidebar-links a[href=\"/live-strategies\"]')");b.text('Qualified Rank, blocked Markowitz');b.text('ADMITTED_SAVED_CURRENT_RANK')
+                                                                                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 35, in text
+    def text(self,text):self.wait('!!document.body && document.body.innerText.includes('+json.dumps(text)+')')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 34, in wait
+    raise AssertionError(expr+'\n'+self.js('document.body.innerText'))
+AssertionError: !!document.body && document.body.innerText.includes("Qualified Rank, blocked Markowitz")
+Skip to content
+QuantLab
+NSE research terminal
+
+Workspace
+
+Overview
+Markets
+Watchlist
+Portfolio
+Orders
+Quant Lab
+Research
+Strategy Lab
+Live Strategies
+Settings
+Private workspace
+Paper trading. No real money.
+Collapse navigation
+/
+Connected
+Synthetic stream
+Virtual equity
+Unavailable
+Q
+SYNTHETIC STREAM — NOT NSE MARKET DATA
+Simulated session
+Market data environment
+Your own virtual capital
+Make room to explore.
+
+Initialize a separate INR paper account. No deposit. No real money.
+
+Initial virtual INR
+Initialize virtual account
+Know your environment.
+
+Private by design. Clear sources. No credentials in the browser.
+
+Synthetic demo
+Market data mode
+Source and account environment
+
+Provider: NOT_CONFIGURED · no real broker endpoint.
+
+Private localhost display and virtual ledger only; no public redistribution; optional bounded audit recording off by default
+
+Asia/Kolkata. Authenticated provider market/CAS status, not weekday guesses. Closed, pre-open, auction, disconnected and stale references are blocked.
+
+Appearance & accessibility
+
+Preference is saved locally. System preferences are used before your first theme choice. Motion honors your operating system's reduced-motion setting.
+
+Switch to dark theme
+Prefer opaque surfaces
+Demo account controls
+
+Fee rate: — basis points, rounded upward to paise. Long-only. Thirty-second quote lifetime. Old audit epochs are retained.
+
+Reset synthetic demo account
+Research limitations
+
+Historical executable-price and independent-return certification gates remain unchanged. No paid subscription, public redistribution, model refit, unattended strategy or live brokerage execution is enabled.
+
+QuantLab / An independent research workspace
+Local only · Virtual execution · Asia/Kolkata

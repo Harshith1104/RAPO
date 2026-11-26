@@ -1,0 +1,25 @@
+{
+  "selected": [
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_original_late_history[prediction]",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_original_late_history[outcome]",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_original_action_gap[0]",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_original_action_gap[4]",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_original_batch_invalidation",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_original_intent_ack",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_original_namespace_window",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_routing_and_source_assertion_identity",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_three_first_access_appenders",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_correction_committed_during_evaluation_is_not_unmarked_current",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_lost_durable_rejection_ack_recovers_exact_receipt",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_batch_read_interleaving_has_explicit_snapshot_boundary",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_terminal_snapshot_then_correction_and_censoring_do_not_reopen",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_independent_occupied_exclusive_create_preserves_os_error_without_allowing_write",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_corrected_harness_original_ax1_assertions",
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py::test_pending_to_censored_deadline_regression"
+  ],
+  "deselected": [],
+  "baseline_temp": "/tmp/rama_rank_acceptance_counterexample_repeat",
+  "old_tests_modified": false,
+  "legacy_expected_failures_unchanged": true,
+  "isolation": "Real protected state write-fused;all fixture mutations must be under scratch /tmp"
+}

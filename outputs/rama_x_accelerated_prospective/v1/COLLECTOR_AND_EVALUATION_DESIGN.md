@@ -1,0 +1,13 @@
+# Reuse and inactive implementation
+
+Exact sealed prior collector, validator, helper and Rank-review sources are privately loaded. Only new scratch output roots are rebound; source bytes and old stores remain unchanged. `reused_implementation_manifest.json` binds this reuse. It is a new QA harness, not inherited production acceptance. There is no unrelated second source-archive system.
+
+The collector atomically persists immutable content-addressed raw BLOBs and request intents, then hash-linked manifest events plus acknowledgements. Retry preserves the original event/time; changed bytes conflict. Explicit bounded recovery resumes prepared intents. SQL triggers and hashes detect ordinary tampering, not an administrator rewriting all evidence or physical storage failure. Only synthetic/exposed classes are accepted; forward classes, operational paths, symlinks, caller clocks, network and prediction APIs remain disabled.
+
+The added snapshot layer verifies source hashes, required master/bar/action/status/exit/calendar kinds, consistent shards, complete synthetic scope reviews and strict cutoff availability. It rejects ambiguous roots/amendment branches, missing scopes, stale/partial exports and quarantined source records. Shards stay below the old 2MB file cap. Synthetic scope assertions are fixtures, not proof of real completeness.
+
+The added evaluator implements fixed rank features and model hashes, monthly universe receipts, daily status gates, immutable forecast schema, delayed outcomes, cash/share entitlements, pending/censor assessments, first-terminal primary selection, paired IC, block uncertainty and fixed sample gates. It refuses genuine classes and fits no models. Daily or future liquidity cannot replace the monthly cohort. Simple sleeve-turnover/cost arithmetic is not broker simulation or net PnL.
+
+Synthetic receipts use the same inactive archive as explicitly typed QA status documents. Synthetic dates, security paths and metrics exercise code only. Actual QA ingest times remain intact; one test-only simulated future clock checks late-amendment exclusion without creating real-observation classes. Final model identity covers new core, reused source hashes and library versions. Initial development fixtures remain separate from `final_synthetic_*`.
+
+Exposed retrospective development, newly permissioned forward source observations, and pre-cutoff predictions/later outcomes remain three distinct data uses. No historical fixture or source observation becomes a prediction automatically. Real transport, source entitlement, independent full qualification and production prediction recording remain unimplemented and blocked. No live job, daemon or worker was configured.

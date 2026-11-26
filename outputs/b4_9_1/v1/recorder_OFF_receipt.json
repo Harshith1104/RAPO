@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-10-24T13:30:25.969537+00:00",
+  "status": {
+    "mode": "OFF",
+    "gate": "RECORDER_OFF_AWAITING_SEPARATE_APPROVAL",
+    "namespace": "REAL_OBSERVATION",
+    "genuine_predictions": 0,
+    "genuine_outcomes": 0,
+    "dry_predictions": 0,
+    "ledger_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "trading": false,
+    "automatic_job_installed": false
+  },
+  "evaluation": {
+    "namespace": "REAL_OBSERVATION",
+    "genuine_predictions": 0,
+    "mean_ridge_ic": null,
+    "mean_momentum_ic": null,
+    "mean_delta_ic": null,
+    "formal_inference": null,
+    "primary_decision": "INSUFFICIENT_EVIDENCE",
+    "trading": false,
+    "pnl": null,
+    "status": "NO_GENUINE_PREDICTIONS",
+    "dates": [],
+    "matched_months": 0
+  },
+  "protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+  "processing_hash": "6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4",
+  "config_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/recorder_OFF_revision4.json",
+  "config_sha256": "3943afb28c1198db468cd90c526e2dc92211da0edf95d5057bd8b943ca0ae809",
+  "genuine_ledger": {
+    "before_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "after_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "before_events": 47,
+    "after_events": 47,
+    "unchanged": true
+  },
+  "design_approved": false,
+  "activation_approved": false,
+  "automatic_job_installed": false,
+  "no_trading": true
+}

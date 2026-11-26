@@ -1,0 +1,9 @@
+# B4.9.4 — Preservation and mandatory final state
+
+Independently recomputed **5397/5397pre-existing files unchanged**, **130/130runtime files unchanged**,same runtime file set. Prior B4911496/1496,B49211/11and B49341/41seals match. `.env`metadata unchanged;contents not read or hashed. Existing .gitignore secret protection,all source/downloads/research artifacts,old tests and all registrations/receipts/seals remain unchanged. No usable Git metadata;no clean working-tree claim.
+
+Actual genuine research ledger: **47events**,canonical hash chain and monotonic timestamps valid;head`4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b`unchanged. Latest mode OFF;zero PREDICTION/SCORE/B491_PREDICTION or outcome events. Opened only read-only/immutable with query_only and no sidecars. No schema constructor/reset/chmod/write was run on the genuine or account database. Mutable test ledgers were isolated in pytest temporary directories,not application runtime. No existing service was stopped or modified.
+
+Revision4remains UNAPPROVED;candidate5remains INACTIVE/UNREGISTERED/UNAPPROVED. Real configs are OFFand paused;design/passive references and first_signal remain null. No approvals,registrations,live recorder/maturation,backfill,trading,broker call,source acquisition,model fit or genuine observation was created. November2operation remains BLOCKED. Tests use explicitly fake approval/first-date values only inside SYNTHETIC_QAtemporary configurations;these are not user approvals.
+
+`audit_before.json`,`preservation_and_OFF_receipt.json`and exact original-baseline reconciliation retain the evidence. The new local seal hashes closed audit artifacts and new test source,not itself or open stdout. It is tamper evidence,not external timestamp certification or proof against privileged alteration.

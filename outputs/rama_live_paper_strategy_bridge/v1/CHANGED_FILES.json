@@ -1,0 +1,28 @@
+{
+  "added_source_files": [
+    "research/rama_live_paper_strategy_bridge/v1/preserve.py",
+    "research/rama_live_paper_strategy_bridge/v1/bind.py",
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py",
+    "research/rama_live_paper_strategy_bridge/v1/serve_validation.py",
+    "research/rama_live_paper_strategy_bridge/v1/browser.py",
+    "research/rama_live_paper_strategy_bridge/v1/finalize.py",
+    "paper_trading/paper_strategy_bridge.py",
+    "paper_trading/paper_strategy_bridge_api.py",
+    "paper_trading/frontend/src/paper-strategy-bridge.js",
+    "paper_trading/frontend/tests/paper-strategy-bridge.test.mjs"
+  ],
+  "existing_files_modified": [],
+  "sha256": {
+    "research/rama_live_paper_strategy_bridge/v1/preserve.py": "8693c50f7713c3746fb5fba9a3a5bd55fa26edd55038dc726bf69b026b8577e9",
+    "research/rama_live_paper_strategy_bridge/v1/bind.py": "da0e7fb3f322125ad8cca67442b3e08e5b4dcfcc1bc4900f7df706e063a1c7eb",
+    "research/rama_live_paper_strategy_bridge/v1/test_bridge.py": "ebdc69592b1cf48b8c6ab582cb4228089fe145dc8878d50405ac77311c6f4953",
+    "research/rama_live_paper_strategy_bridge/v1/serve_validation.py": "08d6d20f2a4aee937f5538dbdd4a34da82b6bbc8fe03431e4c601a502270f99d",
+    "research/rama_live_paper_strategy_bridge/v1/browser.py": "6a88ce40c78ab9168ddb6c043af57e0b543165f21b01e658b8742c44534756e0",
+    "research/rama_live_paper_strategy_bridge/v1/finalize.py": "0253a6921f9cb2d3c7b15b22ad274d8d9fc2c2f8fc74b1504a7bbcb5164ef92b",
+    "paper_trading/paper_strategy_bridge.py": "075a1046294e9b6b7cae961b22955e1b8de3aa36ca1849d37eaa4578d60f7ec8",
+    "paper_trading/paper_strategy_bridge_api.py": "15493a002a028a56a729e7d961a1b601c368d34977bd29b1a12aa27f4dc06fba",
+    "paper_trading/frontend/src/paper-strategy-bridge.js": "6fb91849ce12f66b3b8758bf719b0f93ef5edd31aa2580f9f502df07ce442a2d",
+    "paper_trading/frontend/tests/paper-strategy-bridge.test.mjs": "6337a7ebc71d5cc38b268d8b7da696ed83506ea88be01c9036ea109a9c34a7f6"
+  },
+  "prior_dashboard_bundles_unchanged": true
+}

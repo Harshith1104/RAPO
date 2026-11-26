@@ -1,0 +1,889 @@
+{
+  "schema_version": "B45_STATUS_V1",
+  "mode": "OFF",
+  "namespace": "REAL_OBSERVATION",
+  "genuine_predictions": 0,
+  "dry_run_predictions": 0,
+  "pending": 0,
+  "scored": 0,
+  "invalidated": 0,
+  "latest_completed_session": "2026-10-22",
+  "source": "Upstox daily history, not LTPC",
+  "bar_events": 28,
+  "revisions": 0,
+  "latest_event": "2026-10-23T16:32:07.258176+00:00",
+  "model": {
+    "version": "B45_RIDGE_2023_FROZEN_V1",
+    "training_cutoff": "2020-11-13",
+    "freeze_at": "2026-10-23T16:32:07.173761+00:00",
+    "hash": "c6a1ea4e3a41e79ff1b2e78daf2b645d2ee85d47c83ad00745c1c65d0437f2eb",
+    "horizon": 20
+  },
+  "historical_ridge_ic": 0.0495663359691228,
+  "prospective_ic": null,
+  "engineering": "IMPLEMENTED",
+  "model_input_eligibility": "BLOCKED_UNTIL_READY",
+  "trading": "NOT AUTHORIZED IN B4.5",
+  "pnl": null,
+  "warnings": [
+    "Observation only. No automated trading. No brokerage order placement.",
+    "Observed availability is not original historical publication time.",
+    "No live quote or synthetic replacement for missing completed bars."
+  ],
+  "readiness": {
+    "schema_version": "B45_READINESS_V1",
+    "signal_session": "2026-10-26",
+    "feature_cutoff": "2026-10-23",
+    "eligible_stocks": 0,
+    "eligible_cross_section": false,
+    "minimum_stocks": 15,
+    "minimum_history": 126,
+    "instruments": [
+      {
+        "symbol": "ADANIPORTS",
+        "instrument_key": "NSE_EQ|INE742F01042",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "instrument_key": "NSE_EQ|INE437A01024",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "ASIANPAINT",
+        "instrument_key": "NSE_EQ|INE021A01026",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "AXISBANK",
+        "instrument_key": "NSE_EQ|INE238A01034",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "instrument_key": "NSE_EQ|INE917I01010",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "BAJAJFINSV",
+        "instrument_key": "NSE_EQ|INE918I01026",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "instrument_key": "NSE_EQ|INE397D01024",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "BRITANNIA",
+        "instrument_key": "NSE_EQ|INE216A01030",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "CIPLA",
+        "instrument_key": "NSE_EQ|INE059A01026",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "COALINDIA",
+        "instrument_key": "NSE_EQ|INE522F01014",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "DIVISLAB",
+        "instrument_key": "NSE_EQ|INE361B01024",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "EICHERMOT",
+        "instrument_key": "NSE_EQ|INE066A01021",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "GRASIM",
+        "instrument_key": "NSE_EQ|INE047A01021",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "HCLTECH",
+        "instrument_key": "NSE_EQ|INE860A01027",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "HDFCBANK",
+        "instrument_key": "NSE_EQ|INE040A01034",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "HINDALCO",
+        "instrument_key": "NSE_EQ|INE038A01020",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "instrument_key": "NSE_EQ|INE030A01027",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "ICICIBANK",
+        "instrument_key": "NSE_EQ|INE090A01021",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 7,
+        "current_identity": true,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "instrument_key": "NSE_EQ|INE095A01012",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "INFY",
+        "instrument_key": "NSE_EQ|INE009A01021",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 7,
+        "current_identity": true,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "ITC",
+        "instrument_key": "NSE_EQ|INE154A01025",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "instrument_key": "NSE_EQ|INE019A01038",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "LT",
+        "instrument_key": "NSE_EQ|INE018A01030",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "MARUTI",
+        "instrument_key": "NSE_EQ|INE585B01010",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "NTPC",
+        "instrument_key": "NSE_EQ|INE733E01010",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "ONGC",
+        "instrument_key": "NSE_EQ|INE213A01029",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "POWERGRID",
+        "instrument_key": "NSE_EQ|INE752E01010",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "RELIANCE",
+        "instrument_key": "NSE_EQ|INE002A01018",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "SBIN",
+        "instrument_key": "NSE_EQ|INE062A01020",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "instrument_key": "NSE_EQ|INE044A01036",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "TATASTEEL",
+        "instrument_key": "NSE_EQ|INE081A01020",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "TCS",
+        "instrument_key": "NSE_EQ|INE467B01029",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "TECHM",
+        "instrument_key": "NSE_EQ|INE669C01036",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "TITAN",
+        "instrument_key": "NSE_EQ|INE280A01028",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "instrument_key": "NSE_EQ|INE481G01011",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "WIPRO",
+        "instrument_key": "NSE_EQ|INE075A01022",
+        "window_start": "2026-10-01",
+        "window_end": "2026-10-23",
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "IDENTITY_CHAIN_UNSUPPORTED",
+          "ACTION_OR_UNIT_COVERAGE_UNSUPPORTED",
+          "INSUFFICIENT_QUALIFIED_LOOKBACK",
+          "INSUFFICIENT_CALENDAR_LOOKBACK"
+        ],
+        "training_features": "NOT REQUALIFIED: frozen historical vendor model only",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "PENDING_20_QUALIFIED_SESSIONS",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "instrument_key": null,
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "EXCLUDED_UNRESOLVED_ARCHIVED_CURRENT_ISIN"
+        ],
+        "training_features": "EXCLUDED",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "BLOCKED",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "DRREDDY",
+        "instrument_key": null,
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "EXCLUDED_UNRESOLVED_ARCHIVED_CURRENT_ISIN"
+        ],
+        "training_features": "EXCLUDED",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "BLOCKED",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "instrument_key": null,
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "EXCLUDED_UNRESOLVED_ARCHIVED_CURRENT_ISIN"
+        ],
+        "training_features": "EXCLUDED",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "BLOCKED",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      },
+      {
+        "symbol": "NESTLEIND",
+        "instrument_key": null,
+        "completed_bars": 0,
+        "current_identity": false,
+        "identity_history_supported": false,
+        "actions_supported": false,
+        "reasons": [
+          "EXCLUDED_UNRESOLVED_ARCHIVED_CURRENT_ISIN"
+        ],
+        "training_features": "EXCLUDED",
+        "current_forecast_features": "BLOCKED",
+        "future_ranking_labels": "BLOCKED",
+        "historical_executed_returns": "BLOCKED",
+        "prospective_observation": "BLOCKED"
+      }
+    ],
+    "source_events": 7,
+    "source_failures": 0,
+    "policy": "Readiness table is conservative diagnostics, never an execution capability",
+    "feature_check": "INSUFFICIENT_CALENDAR_LOOKBACK"
+  },
+  "evaluation": {
+    "schema_version": "B45_EVALUATION_V1",
+    "namespace": "REAL_OBSERVATION",
+    "scored_dates": 0,
+    "stale_score_predictions": [],
+    "minimum_dates": 126,
+    "metrics": {
+      "ridge": {
+        "mean": null,
+        "median": null
+      },
+      "momentum": {
+        "mean": null,
+        "median": null
+      }
+    },
+    "nonoverlap_dates": 0,
+    "formal_inference": null,
+    "decision": "INSUFFICIENT_PROSPECTIVE_EVIDENCE",
+    "trading": "NOT AUTHORIZED IN B4.5"
+  }
+}

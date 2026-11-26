@@ -1,0 +1,14 @@
+*** You are running in headless mode.
+WebDriver BiDi listening on ws://127.0.0.1:9232
+1792736430853	RemoteAgent	INFO	Perform WebSocket upgrade for incoming connection from 127.0.0.1:49152
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+[GFX1-]: RenderCompositorSWGL failed mapping default framebuffer, no dt
+[WARN  rkv::backend::impl_safe::environment] `load_ratio()` is irrelevant for this storage backend.
+[WARN  glean_core::upload] Attempted to enqueue a duplicate ping 0f6ada8e-9c5c-4c69-88d0-8f725518e394 at /submit/firefox-crashreporter/deletion-request/1/0f6ada8e-9c5c-4c69-88d0-8f725518e394.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.

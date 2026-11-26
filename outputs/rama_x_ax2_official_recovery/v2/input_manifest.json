@@ -1,0 +1,47 @@
+[
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_ax2/v1/experiment_specification.json",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/experiment_specification.json",
+    "sha256": "6ae0a1266ca06d0355424934bdc2cc6d9f4647323ff0bef8417a6fcbc89b449c"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x_ax2/core.py",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research/rama_x_ax2/core.py",
+    "sha256": "98eb9e1b97de2113310ba703ce2bbae4d56d53a9335b48105289a3d80f6ec640"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/raw_exchange_derived_EQ40.parquet",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research_data/free_sources/v1/normalized/raw_exchange_derived_EQ40.parquet",
+    "sha256": "2d93bef37cc30b2e18e5d206be324cf123f7a23b9fc3f6c0e3f0ef1132348659"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/rama_x_ax2_evidence/v1/recovered_gap_content_18.csv",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research_data/rama_x_ax2_evidence/v1/recovered_gap_content_18.csv",
+    "sha256": "45024fc4a0b22b8c2e887617fad8bd89ba42ff6a0085fa593b32dc2e0f009046"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_ax2/v1/freeze_receipt.json",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/freeze_receipt.json",
+    "sha256": "6f4b171f2bd152de6317a148920da23ea7d1080b4d02c45071732aef3e99921d"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_ax2/v1/experiment_registry.json",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/experiment_registry.json",
+    "sha256": "2dff0150b1870a631ea35202c484202c9425b6f00e8c69acf6126af683da8b10"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_ax2/v1/pilot_gap_manifest.csv",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/pilot_gap_manifest.csv",
+    "sha256": "9442aaaae0a4ab7dbc600d61217bf0ccb163792c4fbf68dd2964c4d1429ceca8"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_x_ax2_evidence/v1/per_stock_per_date_qualification.csv",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2_evidence/v1/per_stock_per_date_qualification.csv",
+    "sha256": "6deeb1f0d19f63656019217704851b860d602509235d2950dc6a25e4bf47f286"
+  },
+  {
+    "original": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/actions/nse_2017_2023.parquet",
+    "snapshot": "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research_data/free_sources/v1/actions/nse_2017_2023.parquet",
+    "sha256": "5aa08008be0baf64cfcafe22afc941e4742da19bc00fb6446c2ad489b914298e"
+  }
+]

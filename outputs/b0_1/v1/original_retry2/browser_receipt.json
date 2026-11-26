@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "mode": "original",
+  "browser": {
+    "acceptInsecureCerts": false,
+    "browserName": "firefox",
+    "browserVersion": "156.0.1",
+    "platformName": "linux",
+    "setWindowRect": true,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+    "moz:buildID": "20260923055157",
+    "moz:headless": true,
+    "moz:platformVersion": "7.2.6-arch2-1",
+    "moz:processID": 67233,
+    "moz:profile": "/tmp/btp-b01-browser-v9bggnni",
+    "moz:shutdownTimeout": 60000
+  },
+  "checks": [
+    {
+      "check": "before_quote_disabled",
+      "totals": "Notional\n\u20b90.00\nFee \u00b7 10 bps (rounded up)\n\u20b90.00\nCash required\n\u20b90.00",
+      "missing_acknowledgment": true
+    },
+    {
+      "check": "browser_buy_filled",
+      "quote": "\u20b91,081.32\n0s old \u00b7 expires at 30s\nB0 deterministic demo generator v1 (not NSE prices)\n2026-10-22T10:07:55.706309+00:00\nQuote 30b3d7f8-93f6-4ee9-b799-2c9ae2605a76",
+      "totals": "Notional\n\u20b93,243.96\nFee \u00b7 10 bps (rounded up)\n\u20b93.25\nCash required\n\u20b93,247.21",
+      "order": {
+        "id": "f8a21f81-6aca-4507-84eb-5642bef1dcad",
+        "epoch": 1,
+        "idempotency_key": "43ab2a1f-a51c-4692-8453-a704084d75a6",
+        "symbol": "WIPRO",
+        "side": "BUY",
+        "quantity": 3,
+        "quote_id": "30b3d7f8-93f6-4ee9-b799-2c9ae2605a76",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 108132,
+        "fee_paise": 325,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-22T10:07:57.226284+00:00",
+        "filled_at": "2026-10-22T10:07:57.226284+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      "cash_paise": 99675279
+    },
+    {
+      "check": "browser_partial_sell_and_ledger",
+      "order": {
+        "id": "224184e1-195b-4530-a2c7-43643427f8a4",
+        "epoch": 1,
+        "idempotency_key": "18c9e9df-317d-40c8-97ce-0546ea20d93f",
+        "symbol": "WIPRO",
+        "side": "SELL",
+        "quantity": 1,
+        "quote_id": "eba50fda-514a-44d3-a6db-545595826fd5",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 108137,
+        "fee_paise": 109,
+        "gross_realized_paise": 5,
+        "created_at": "2026-10-22T10:07:59.704182+00:00",
+        "filled_at": "2026-10-22T10:07:59.704182+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      "cash_paise": 99783307,
+      "remaining": 2
+    }
+  ],
+  "api_responses": [
+    {
+      "url": "http://127.0.0.1:5173/api/v1/instruments",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/account",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/ledger",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/history/RELIANCE",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/research/covariance",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/research/forecasts?symbol=RELIANCE",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/allocations/preview?method=minimum_variance",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/history/WIPRO",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/research/forecasts?symbol=WIPRO",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/quotes/WIPRO",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/orders",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/ledger",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/account",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/quotes/WIPRO",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/orders",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/account",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/ledger",
+      "status": 200
+    }
+  ],
+  "console_errors": [],
+  "network_failures": [],
+  "orders_initiated_by": "Firefox trusted pointer/key actions on React forms",
+  "api_test_mutations": false,
+  "default_account_mutated": false
+}

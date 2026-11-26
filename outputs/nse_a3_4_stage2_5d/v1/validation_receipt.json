@@ -1,0 +1,50 @@
+{
+  "tests": [
+    {
+      "name": "python_tests",
+      "exit_code": 0,
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "summary": [
+        "286 passed, 30 warnings in 102.99s (0:01:42)"
+      ]
+    },
+    {
+      "name": "cpp_build",
+      "exit_code": 0,
+      "command": [
+        "cmake",
+        "--build",
+        "hft_engine/build-release",
+        "-j2"
+      ],
+      "summary": []
+    },
+    {
+      "name": "cpp_tests",
+      "exit_code": 0,
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "summary": [
+        "100% tests passed out of 5"
+      ]
+    }
+  ],
+  "protected_files_unchanged": 758,
+  "code_sha256": {
+    "research/nse_recovery_stage25d/__init__.py": "9ea53361ac0ec0f58289d2b31da261b26d1d7665ca74c14e46b24409b5731aca",
+    "research/nse_recovery_stage25d/reporting.py": "03d73efa7002c99761d7c586f29aaeef3757279e9a7e29d7c30611117eb68704",
+    "research/nse_recovery_stage25d/batch.py": "e098cecfe8c6ba5b3b6f5be6442c4fdbfe15a7901cd66be12f693e23b3b1c0cc",
+    "research/nse_recovery_stage25d/workflow.py": "4de3a05e6621ec530baf916a2bdf1e36084b0bce57ba406d4cecc154693fdd84",
+    "research/nse_recovery_stage25d/tests/test_batch.py": "a06c55572b7f3574a8732c9699dc1dd4a4cfe3e0ef84297dc2351dc5d3e87d7f"
+  },
+  "runner_sha256": "c60e240e9ee304b084eb09ca819a52c5e57020a790e1084149da46d037dae597"
+}

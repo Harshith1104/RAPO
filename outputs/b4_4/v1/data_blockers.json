@@ -1,0 +1,114 @@
+[
+  {
+    "instrument": "ICICIBANK",
+    "interval": "2023-01-02..2023-03-31",
+    "recorded_bars": 62,
+    "identities": [
+      "INE090A01021"
+    ],
+    "failed_validation": "No complete independently supported dividend/entitlement and historical publication/price-unit semantics for candidate window; structural consistency insufficient",
+    "source": "price_reference_panel.parquet plus provider/official exact-date references",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "exploratory execution candidate rejected pending action/unit coverage evidence",
+    "exploratory": true
+  },
+  {
+    "instrument": "INFY",
+    "interval": "2023-01-02..2023-03-31",
+    "recorded_bars": 62,
+    "identities": [
+      "INE009A01021"
+    ],
+    "failed_validation": "No complete independently supported dividend/entitlement and historical publication/price-unit semantics for candidate window; structural consistency insufficient",
+    "source": "price_reference_panel.parquet plus provider/official exact-date references",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "exploratory execution candidate rejected pending action/unit coverage evidence",
+    "exploratory": true
+  },
+  {
+    "instrument": "TCS",
+    "interval": "2023-01-02..2023-03-31",
+    "recorded_bars": 62,
+    "identities": [
+      "INE467B01029"
+    ],
+    "failed_validation": "No complete independently supported dividend/entitlement and historical publication/price-unit semantics for candidate window; structural consistency insufficient",
+    "source": "price_reference_panel.parquet plus provider/official exact-date references",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "exploratory execution candidate rejected pending action/unit coverage evidence",
+    "exploratory": true
+  },
+  {
+    "instrument": "BAJFINANCE",
+    "failed_validation": "historical/current ISIN chain unresolved",
+    "source": "observed_identity_mapping.json / identity_mapping.json",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "features/labels/execution excluded in B4.3",
+    "exploratory": true
+  },
+  {
+    "instrument": "DRREDDY",
+    "failed_validation": "historical/current ISIN chain unresolved",
+    "source": "observed_identity_mapping.json / identity_mapping.json",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "features/labels/execution excluded in B4.3",
+    "exploratory": true
+  },
+  {
+    "instrument": "KOTAKBANK",
+    "failed_validation": "historical/current ISIN chain unresolved",
+    "source": "observed_identity_mapping.json / identity_mapping.json",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "features/labels/execution excluded in B4.3",
+    "exploratory": true
+  },
+  {
+    "instrument": "NESTLEIND",
+    "failed_validation": "historical/current ISIN chain unresolved",
+    "source": "observed_identity_mapping.json / identity_mapping.json",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "features/labels/execution excluded in B4.3",
+    "exploratory": true
+  },
+  {
+    "instrument": "HDFCBANK",
+    "failed_validation": "2023 provider/NSE price ratio approximately0.5",
+    "source": "price_unit_samples.json and2019/2025 action documents",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "execution; return intervals separately screened"
+  },
+  {
+    "instrument": "RELIANCE",
+    "failed_validation": "bonus2017-09-07; rights2020-05-13; demerger2023-07-20; entitlement chain incomplete",
+    "source": "corporate_action_review.json",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "action-crossing labels and execution"
+  },
+  {
+    "instrument": "provider histories",
+    "failed_validation": "2017-10-19 /2018-11-07 special sessions absent",
+    "source": "data_coverage.json",
+    "deterministic_correction": false,
+    "external_evidence_required": true,
+    "recovered_execution_observations": 0,
+    "scope": "calendar continuity"
+  }
+]

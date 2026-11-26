@@ -1,0 +1,27 @@
+{
+  "schema_version": "direct-downloads-v1",
+  "revision": "759c40cd31d2d78d77082581f94b260b898adbcc",
+  "files": [
+    {
+      "filename": "nse/year=2023/nse_2023.parquet",
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2023/nse_2023.parquet",
+      "status": "DOWNLOADED",
+      "source_url": "https://huggingface.co/datasets/tejhq/indian-markets/resolve/759c40cd31d2d78d77082581f94b260b898adbcc/nse/year=2023/nse_2023.parquet",
+      "revision": "759c40cd31d2d78d77082581f94b260b898adbcc",
+      "started_utc": "2026-10-22T08:25:58.203060+00:00",
+      "finished_utc": "2026-10-22T08:26:08.062454+00:00",
+      "sha256": "b83d4a68ea1a8a8e5a277fccb5802c2535371c903a7dbc88bf6f0054c2f5e887",
+      "expected_lfs_sha256": "b83d4a68ea1a8a8e5a277fccb5802c2535371c903a7dbc88bf6f0054c2f5e887",
+      "bytes": 13504094,
+      "attempts": [
+        {
+          "url": "https://huggingface.co/datasets/tejhq/indian-markets/resolve/759c40cd31d2d78d77082581f94b260b898adbcc/nse/year=2023/nse_2023.parquet",
+          "status": "SUCCESS_HUB_CLIENT"
+        }
+      ],
+      "provider": "TejHQ; publisher claims exchange-derived",
+      "independent_certification": false
+    }
+  ],
+  "total_bytes": 13504094
+}

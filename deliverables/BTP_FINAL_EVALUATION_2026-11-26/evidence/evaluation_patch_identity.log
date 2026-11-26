@@ -1,0 +1,2 @@
+patching file src/QuantTerminal.tsx
+Applying the evaluation patch to the verified original reproduces the frontend source used in the 25-check Firefox run byte for byte.

@@ -1,0 +1,6 @@
+{
+  "existing_hash_bound_exact_reference": "PASS",
+  "unproven_new_exact_row_rejected": "PASS",
+  "loader": "existing RecoveryStore unchanged",
+  "new_certification": false
+}

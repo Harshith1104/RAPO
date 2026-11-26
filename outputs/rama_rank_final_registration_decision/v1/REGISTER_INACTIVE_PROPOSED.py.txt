@@ -1,0 +1,76 @@
+"""PROPOSED ONLY. Never invoked by this mission. Requires a later human decision.
+
+An operator authority file is an attestation to be independently verified by the
+operator; this script cannot authenticate a human signature or grant authority.
+No genuine recorder/store, network client, approval writer or scheduler is used.
+"""
+import argparse,hashlib,importlib.util,json,os,tempfile,sys
+from datetime import datetime,timezone
+from pathlib import Path
+
+ROOT=Path('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW')
+PACKAGE=ROOT/'outputs/rama_rank_final_registration_decision/v1'
+TARGET=ROOT/'outputs/rama_rank_external_inactive_registration/v1/registration_record.json'
+PROTOCOL='02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4'
+PROCESSING='a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed'
+def read(p):return json.loads(Path(p).read_bytes())
+def digest(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def instant(s):
+ d=datetime.fromisoformat(s)
+ if d.tzinfo is None:raise ValueError('AUTHORITY_TIMEZONE_REQUIRED')
+ return d.astimezone(timezone.utc)
+def no_symlinks(p):
+ if any(q.is_symlink() for q in [p,*p.parents]):raise PermissionError('SYMLINK_FORBIDDEN')
+def check_protected():
+ for f,h in read(PACKAGE/'preservation_baseline.json')['sha256'].items():
+  if not (ROOT/f).is_file() or digest(ROOT/f)!=h:raise ValueError('PROTECTED_DRIFT:'+f)
+ for f,h in read(PACKAGE/'completion_receipt.json')['sha256'].items():
+  if not (ROOT/f).is_file() or digest(ROOT/f)!=h:raise ValueError('PACKAGE_DRIFT:'+f)
+def main():
+ ap=argparse.ArgumentParser(description=__doc__)
+ ap.add_argument('--execute-inactive-registration',action='store_true',required=True)
+ ap.add_argument('--authorization',type=Path,required=True);args=ap.parse_args()
+ if Path.cwd().resolve()!=ROOT:raise PermissionError('EXACT_WORKSPACE_REQUIRED')
+ no_symlinks(TARGET);no_symlinks(args.authorization)
+ if TARGET.exists():raise FileExistsError('NO_OVERWRITE_OR_DUPLICATE_REGISTRATION')
+ auth=read(args.authorization);moment=datetime.now(timezone.utc)
+ required=dict(kind='EXPLICIT_EXTERNAL_INACTIVE_CANDIDATE9',approved=True,target=str(TARGET.relative_to(ROOT)),protocol_hash=PROTOCOL,processing_hash=PROCESSING)
+ if any(auth.get(k)!=v for k,v in required.items()):raise PermissionError('EXACT_EXTERNAL_INACTIVE_AUTHORITY_REQUIRED')
+ if not auth.get('operator_instruction_ref') or not auth.get('authority'):raise PermissionError('ACTUAL_HUMAN_REFERENCE_AND_AUTHORITY_REQUIRED')
+ if not instant(auth['approved_at'])<=moment<instant(auth['expires_at']):raise PermissionError('AUTHORITY_NOT_CURRENT')
+ grants=['scientific_approved','passive_authorized','genuine_recording_authorized','activated','scheduling_authorized','trading_authorized']
+ if any(auth.get(k) is not False for k in grants):raise PermissionError('NO_LATER_AUTHORITY_ALLOWED')
+ check_protected();sys.path.insert(0,str(ROOT))
+ from research.safety_control_capture import binding
+ from research.prospective_b45.ledger import sha
+ p=read(binding.OUT/'candidate_protocol_revision9.json');binding.validate(p,PROTOCOL)
+ if sha(p['processing'])!=PROCESSING:raise ValueError('PROCESSING_CHANGED')
+ c=read(binding.OUT/'candidate_recorder_OFF.json')
+ if c['mode']!='OFF' or not c['paused'] or any(c.get(k) is not None for k in ['design_approval','passive_approval','first_signal','review_ack']):raise PermissionError('MUST_REMAIN_OFF_AND_UNAPPROVED')
+ spec=importlib.util.spec_from_file_location('registration_readonly_state',ROOT/'research/ax2_official_recovery/integrate.py')
+ m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);before=m.preservation()
+ baseline=read(PACKAGE/'preservation_baseline.json')['state']
+ if {k:v for k,v in before.items() if k!='recorded_at'}!={k:v for k,v in baseline.items() if k!='recorded_at'}:raise ValueError('STATE_PRECONDITION_CHANGED')
+ proposal=read(PACKAGE/'registration_record_PROPOSED.json')
+ record={k:v for k,v in proposal.items() if k not in ['do_not_execute','registration_authorized','future_event_values']}
+ record.update(schema='EXTERNAL_INACTIVE_CANDIDATE9_ADMINISTRATIVE_RECORD_V1',status='INACTIVE',registration_performed=True,
+  administrative_registration_recorded=True,runtime_registration_changed=False,registration_authority=auth['authority'],
+  operator_instruction_ref=auth['operator_instruction_ref'],authorization_sha256=digest(args.authorization),
+  registered_at=datetime.now(timezone.utc).isoformat(),proposal_sha256=digest(PACKAGE/'registration_record_PROPOSED.json'))
+ no_symlinks(TARGET);TARGET.parent.mkdir(parents=True,exist_ok=True);no_symlinks(TARGET)
+ raw=(json.dumps(record,sort_keys=True,indent=2,allow_nan=False)+'\n').encode()
+ fd,tmp=tempfile.mkstemp(prefix='.prepared_inactive_',dir=TARGET.parent)
+ try:
+  with os.fdopen(fd,'wb') as f:f.write(raw);f.flush();os.fsync(f.fileno())
+  # Last prepublication check; immutable record becomes visible only by link.
+  check_protected();binding.validate(p,PROTOCOL)
+  os.link(tmp,TARGET)
+  directory=os.open(TARGET.parent,os.O_RDONLY)
+  try:os.fsync(directory)
+  finally:os.close(directory)
+ finally:Path(tmp).unlink(missing_ok=True)
+ check_protected();after=m.preservation()
+ if {k:v for k,v in after.items() if k!='recorded_at'}!={k:v for k,v in before.items() if k!='recorded_at'}:raise RuntimeError('POSTCHECK_FAILED_RECORD_RETAINED_REQUIRES_REVIEW')
+ print(json.dumps(dict(status='EXTERNAL_INACTIVE_ADMINISTRATIVE_RECORD_CREATED',file=str(TARGET),sha256=digest(TARGET),
+  registered_at=record['registered_at'],runtime_registered=False,recorder='OFF',genuine_recording_authorized=False)))
+if __name__=='__main__':main()

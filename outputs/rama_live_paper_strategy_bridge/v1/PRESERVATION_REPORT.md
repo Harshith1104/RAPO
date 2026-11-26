@@ -1,0 +1,9 @@
+# Preservation verified
+
+**7,249 inherited protected files** and **130 runtime files** match their task-entry hashes. The HMM completion seal and all earlier S1/S2 models, inference results, source panels, covariance/calibration files, scientific reports and preserved UI bundles are unchanged. Ten additive source files and their hashes are listed in `CHANGED_FILES.json`. New outputs are isolated here; validation databases/builds have their own namespace.
+
+Genuine ledger remains **47 events**, head `4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b`, **zero genuine predictions and outcomes**. Recorder OFF/paused; candidate 9 inactive; registration and approvals unchanged. The secure `.env` metadata and all preserved credential bytes remain unchanged; no credential values were loaded by validation or logged. Normal later application startup retains its existing backend-only configuration loader.
+
+Default authorized account inspection was immutable/read-only, with its prior one order preserved. No account creation/reset, cash/holding adjustment or order was performed on it. Scratch accounts were used for software/browser checks only. New virtual orders **0**, brokerage orders **0**, genuine writes **0**, model fits **0**, new S1/S2/S3 inference/solves **0**, new provider requests **0**. No unattended collection, scheduler, execution activation or source-permission change occurred. The owned validation server and browser are stopped.
+
+`preservation_receipt.json` and `completion_receipt.json` bind exact evidence. Browser/test scratch databases and Python caches are excluded from this new mission seal; original runtime files remain covered by the preservation baseline. Reverify with `PYTHONPATH=. .venv/bin/python -B -m research.rama_live_paper_strategy_bridge.v1.finalize --verify`.

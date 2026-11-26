@@ -1,0 +1,21 @@
+{
+  "ridge_dates": 544,
+  "ridge_mean": 0.049566335969122806,
+  "historical_block_interval": {
+    "n": 544,
+    "mean": 0.0495663359691228,
+    "low": -0.007429967566449349,
+    "high": 0.1076147274464828,
+    "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+  },
+  "covariance_assets": 15,
+  "covariance_rows": 537,
+  "s2_risk": 0.0070831958405738644,
+  "s1_risk": 0.008032100588128858,
+  "s2_daily_active_bp": 0.022748451277903398,
+  "shadow_target_date": "2026-11-02",
+  "strict_ax2_fits": 0,
+  "strict_ax2_qualified_stocks": 0,
+  "new_fits": 0,
+  "new_predictions": 0
+}

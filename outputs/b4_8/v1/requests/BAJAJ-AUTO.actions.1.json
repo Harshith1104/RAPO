@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE917I01010/corporate-actions",
+  "retrieved_at": "2026-10-24T08:04:58.781067+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "BAJAJ-AUTO",
+  "instrument_key": "NSE_EQ|INE917I01010",
+  "kind": "actions",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/29237181536570a5fdb72a309854c91514dd064d8750e03076cd8bb43a0e5358.json",
+  "sha256": "29237181536570a5fdb72a309854c91514dd064d8750e03076cd8bb43a0e5358",
+  "started_at": "2026-10-24T08:04:58.633972+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

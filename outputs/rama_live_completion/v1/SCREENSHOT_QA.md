@@ -1,0 +1,7 @@
+# Actual browser visual inspection
+
+49 PNGs cover every primary tab at 1920×1080, 1366×768 and 390×844, plus policy/inventory/mode/explicit-check views. The primary tab top/workspace/bottom captures were opened and inspected. Corrections include grid-constrained header tracks, horizontal caption/select layout, opaque sticky header, compact readiness lists and a precise MSE table. No header-control intersection, horizontal body overflow or JS runtime error remains. Wide financial tables retain their own intentional horizontal scrolling.
+
+The first browser harness expected the old non-expandable guard panel text; it was adapted to the structured readiness list. Filter and keyboard legend behaviors remain verified. `1366_explicit_check_disabled_fixture.png` is an isolated settings-unavailable fixture, with no private credentials or provider request; it is not an actual provider failure. Primary screenshots retain the dated real mission receipt separately from current connection status. Native OS select popups may not be included in the viewport capture; keyboard selection and account isolation are independently exercised.
+
+Inspect `1920_1_Portfolio_overview.png`, `1366_1_workspace.png`, `1366_3_workspace.png`, `1366_5_workspace.png`, `1366_legacy_policy_review.png`, `1366_hmm_stock_inventory.png`, and the corresponding `390_*` views in `browser/`. No source/model qualification claim is based on screenshots or synthetic fixtures.

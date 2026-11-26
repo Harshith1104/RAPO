@@ -1,0 +1,12 @@
+{
+  "common_complete_dates": 52,
+  "means": {
+    "momentum": 0.006752290459810061,
+    "reversal": 0.007401486904027496,
+    "ridge": -0.00042170589996981555,
+    "volmom": -0.002119141127104641,
+    "xgb": -0.002061152772022272
+  },
+  "label": "unexecuted20-session top-minus-bottom10 analytical price-label diagnostic; no compounded returns",
+  "selection": "require every selected top/bottom label for every model; outcome-availability selection remains; not a strategy performance estimator"
+}

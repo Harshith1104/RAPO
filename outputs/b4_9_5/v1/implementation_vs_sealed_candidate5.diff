@@ -1,0 +1,842 @@
+--- research/safety_b493/adapter.py
++++ research/safety_b495/adapter.py
+@@ -1,26 +1,27 @@
+-"""Inactive candidate safety layer. All executions in this phase are isolated QA.
+-
+-The sealed old adapter remains intact. Frozen scoring and label arithmetic are
+-reused, not refitted or redefined. Real writes additionally refuse this still
+-unregistered candidate, irrespective of fabricated config/approval values.
+-"""
++"""Targeted residual fixes,additive and unregistered;genuine writes forbidden."""
+ import copy
++import sqlite3
+ from pathlib import Path
+-from research.monthly_b491.adapter import MonthlyRecorder as Parent
+-from research.monthly_b491.ingress import load_snapshot,load_ref
++from research.safety_b493.adapter import SafetyRecorder as Previous
++from research.monthly_b491.adapter import MonthlyRecorder
++from research.monthly_b491.ingress import load_snapshot
+ from research.monthly_b491.calendar import ready_after,stable_final_pair
++from research.safety_b493.calendar import window,for_candidate
++from research.safety_b493.semantics import supported
++from research.safety_b493.lifecycle import accounting,slot_number,scoped,terminal_event
++from research.protocol_b49.core import mature
+ from research.prospective_b45.ledger import Ledger,instant,sha
+-from research.protocol_b49.core import mature
+ from research.nse_data_recovery.controls import digest
+ from .binding import ROOT,read,validate,VERSION
+-from .calendar import window,for_candidate
+-from .semantics import dependencies,compare_dependencies,supported
+-from .lifecycle import scoped,slot_number,accounting,terminal_payload,terminal_event
++from .finality import proof as finality_proof
++from .dependencies import assess
++from .lifecycle import terminal_payload,accounting as durable_accounting
+ from .commit import transact
+ from .evaluation import evaluate
+-
+-
+-class SafetyRecorder(Parent):
++from . import operations as ops
++
++
++class SafetyRecorder(Previous):
+     def _settings(self):
+         c=read(self.path);self.config_hash=digest(self.path)
+         if c['schema_version']!='B491_OPERATOR_CONFIG_V1' or c['namespace']!=('SYNTHETIC_QA' if self.qa else 'REAL_OBSERVATION'):raise PermissionError('CONFIG_NAMESPACE_OR_VERSION')
+@@ -28,190 +29,242 @@
+         if f.name.startswith('.env') or digest(f)!=c['protocol_sha256']:raise ValueError('PROTOCOL_FILE_CHANGED')
+         p=read(f);validate(p,c['protocol_hash'])
+         if sha(p['processing'])!=c['processing_hash']:raise ValueError('PROCESSING_HASH_MISMATCH')
+-        target=Path(c['ledger']).resolve();runtime=(ROOT/'paper_trading/runtime').resolve()
+-        if self.qa and target.is_relative_to(runtime):raise PermissionError('QA_CANNOT_TARGET_EXISTING_RUNTIME')
++        target=Path(c['ledger']).resolve()
++        if self.qa and target.is_relative_to((ROOT/'paper_trading/runtime').resolve()):raise PermissionError('QA_CANNOT_TARGET_EXISTING_RUNTIME')
+         if not self.qa and target!=Path(p['recorder']['genuine_destination']).resolve():raise PermissionError('WRONG_GENUINE_DESTINATION')
+         self.config,self.protocol=c,p;return c,p
+ 
+-    def _approved(self,signal=None):
+-        proof=super()._approved(signal)
+-        activation=load_ref(self.config['passive_approval'],{})
+-        if activation.get('first_signal')!=self.config.get('first_signal'):raise PermissionError('EXPERIMENT_START_MUST_MATCH_ACTIVATION_SCOPE')
+-        if not self.qa:raise PermissionError('UNREGISTERED_B493_CANDIDATE_REAL_WRITES_FORBIDDEN')
+-        return proof
+-
+-    def _own(self):return scoped(self._events(),self.config['protocol_hash'])
+-
+     def _write(self,kind,key,data,*,calendar=None,source_hashes=None):
+-        proof=self._approved(data.get('signal_session'));c,p=self.config,self.protocol
+-        data=copy.deepcopy(data);data.update(protocol_hash=c['protocol_hash'],namespace=c['namespace'],genuine=not self.qa,
++        proof=self._approved(data.get('signal_session'));c,p=self.config,self.protocol;operation=ops.ACTIVE.get()
++        q=copy.deepcopy(data);q.update(protocol_hash=c['protocol_hash'],namespace=c['namespace'],genuine=not self.qa,
+             model_hash=p['model']['artifact_hash'],processing_hash=c['processing_hash'],approval_source_hashes=proof)
+-        first=c['first_signal']
+-        if not first:raise PermissionError('EXPERIMENT_START_NOT_AUTHORIZED')
++        facts=kind in ['B493_INVALIDATION','B495_DEPENDENCY_REVIEW']
++        if operation and not facts:q['operation_id']=operation['operation_id']
+         def guard(events):
+             if self._approved(data.get('signal_session'))!=proof:raise PermissionError('APPROVAL_CHANGED_DURING_BUILD')
+             own=scoped(events,c['protocol_hash'])
+-            if any(e['kind']=='B493_START' and e['payload']['first_signal']!=first for e in own):raise ValueError('EXPERIMENT_START_CHANGED')
++            if any(e['kind']=='B493_START' and e['payload']['first_signal']!=c['first_signal'] for e in own):raise ValueError('EXPERIMENT_START_CHANGED')
+             if any(digest(f)!=h for f,h in (source_hashes or {}).items()):raise ValueError('SOURCE_CHANGED_BEFORE_APPEND')
++            if kind in ['B491_PREDICTION','B491_OUTCOME']:
++                final=q.get('finality');plain={k:v for k,v in (final or {}).items() if k!='fingerprint'}
++                if not final or sha(plain)!=final['fingerprint']:raise ValueError('FINALITY_FINGERPRINT_INVALID')
++                if final['source_hashes']!=(source_hashes or {}) or final['calendar_hash']!=sha(calendar):raise ValueError('FINALITY_DEPENDENCY_CHANGED')
++                if instant(final['reviewed_at'])>=instant(self.now()):raise ValueError('FINALITY_CLOCK_REGRESSED')
++                if operation and operation.get('bundle',{}).get('sha256')!=q.get('evidence_snapshot',{}).get('sha256',q.get('snapshot_sha256')):
++                    raise ValueError('SOURCE_CHANGED_SINCE_OPERATION_INTENT')
+             if kind=='B491_PREDICTION':
+-                if not 1<=slot_number(first,data['signal_session'])<=180:raise ValueError('180_SLOT_ADMISSION_CAP')
+-                decision=next(r for r in calendar['sessions'] if r['date']==data['signal_session'])
++                if not 1<=slot_number(c['first_signal'],q['signal_session'])<=180:raise ValueError('180_SLOT_ADMISSION_CAP')
++                decision=next(r for r in calendar['sessions'] if r['date']==q['signal_session'])
+                 if instant(self.now())>=instant(decision['start']):raise ValueError('MARKET_OPENED_BEFORE_COMMIT')
+                 if self._review_required(own,calendar):raise PermissionError('THREE_MONTH_ABSTENTION_REVIEW_REQUIRED')
+-        guard(self._events())
++            if kind=='B491_OUTCOME':
++                h=q['prediction_hash']
++                if any(e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==h for e in own):raise ValueError('INPUT_INVALIDATED_BEFORE_APPEND')
++                latest=next((e for e in reversed(own) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==h),None)
++                if not latest or not latest['payload']['assessment']['current_evaluation_eligible'] or latest['payload']['assessment']['new_fingerprint']!=q['dependency_assessment']['new_fingerprint']:
++                    raise ValueError('DEPENDENCY_REVIEW_CHANGED_BEFORE_APPEND')
++                previous=next((e for e in reversed(own) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==h),None)
++                if previous and previous['payload'].get('finality'):
++                    old=previous['payload'];a=q['finality'];b=old['finality']
++                    if instant(a['reviewed_at'])<instant(b['reviewed_at']) or a['source_observed_at'] and b['source_observed_at'] and instant(a['source_observed_at'])<instant(b['source_observed_at']):
++                        raise ValueError('FINALITY_VERSION_REGRESSED')
++                    same_clock=a['reviewed_at']==b['reviewed_at'] and a['source_observed_at']==b['source_observed_at']
++                    if same_clock and any(q.get(k)!=old.get(k) for k in ['returns','pending','censored']):raise ValueError('CONFLICTING_FINALITY_AT_SAME_AVAILABILITY')
++        events=self._events();guard(events)
++        existing=next((e for e in events if e['event_key']==key),None)
++        if facts and existing:
++            if any(existing['payload'].get(k)!=v for k,v in data.items()):raise ValueError('CONFLICTING_SCOPED_FACT')
++            return existing
+         ledger=Ledger(c['ledger'],test=self.qa,now=self.now)
+-        return transact(ledger,kind,key,data,guard=guard,
+-            start_payload=dict(protocol_hash=c['protocol_hash'],first_signal=first,namespace=c['namespace'],genuine=not self.qa,
++        return transact(ledger,kind,key,q,guard=guard,
++            start_payload=dict(protocol_hash=c['protocol_hash'],first_signal=c['first_signal'],namespace=c['namespace'],genuine=not self.qa,
+                 activation_evidence=proof,no_backfilled_prediction=True),
+-            terminal_factory=lambda events:terminal_payload(events,first,now=self.now(),calendar=calendar))
+-
+-    def _review_required(self,events,calendar):
+-        count=accounting(events,self.config['first_signal'],now=self.now(),calendar=calendar)
+-        if not count.get('review_required'):return False
+-        ref=self.config.get('review_ack')
+-        if not ref:return True
+-        receipt=load_ref(ref,{})
+-        last=max(e['payload']['signal_session'][:7] for e in events if e['kind']=='B493_ABSTENTION')
+-        last_receipt=max(instant(e['created_at']) for e in events if e['kind']=='B493_ABSTENTION')
+-        return not (receipt.get('kind')=='B493_OPERATIONAL_REVIEW_NO_RETUNING' and receipt.get('protocol_hash')==self.config['protocol_hash']
+-            and receipt.get('processing_hash')==self.config['processing_hash']
+-            and receipt.get('namespace')==self.config['namespace'] and receipt.get('through_month','')>=last
+-            and receipt.get('no_retuning') is True and receipt.get('operator_instruction_ref')
+-            and last_receipt<instant(receipt['reviewed_at'])<instant(self.now()))
++            terminal_factory=lambda e:terminal_payload(e,c['first_signal'],now=self.now(),calendar=calendar),operation=operation)
++
++    def _completed(self,events,operation):
++        return next((e for e in events if e['kind']=='B495_ATTEMPT_RESULT' and e['payload'].get('operation_id')==operation['operation_id']),None)
++
++    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
++        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
++        try:events=self._own()
++        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
++            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
++        done=self._completed(events,operation)
++        # Completed receipts are immutable history,not cached current approval.
++        # New source bytes or known/unknown current dependency changes create
++        # a distinct auditable attempt and must undergo fresh admission.
++        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
++            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
++            if subject:
++                q=subject['payload'];changed={}
++                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
++                    current=ops.observed(f)['sha256']
++                    if current!=h:changed[f]=current
++                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
++                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
++                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
++                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
++                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
++                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
++                if changed or invalid or unknown or superseded:
++                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
++                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
++                    done=self._completed(events,operation)
++        if done:return ops.recovered(events,done)
++        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
++        except (OSError,sqlite3.Error) as ex:raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=False) from ex
++        token=ops.ACTIVE.set(operation)
++        try:
++            try:
++                if operation.get('bundle') and operation['bundle']['sha256']=='FORBIDDEN_SOURCE_PATH':raise ValueError('SOURCE_PATH_FORBIDDEN')
++                result=body();events=self._own();done=self._completed(events,operation)
++                if not done:
++                    data=dict(operation_id=operation['operation_id'],disposition='SUCCESS',response=result)
++                    self._write('B495_ATTEMPT_RESULT','B495_ATTEMPT_RESULT:'+operation['operation_id'],data,calendar=calendar)
++                return result
++            except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as ex:
++                # ACK loss after an atomic commit is read recovery,not a false
++                # failure and never a duplicate scientific observation.
++                try:
++                    events=self._own();done=self._completed(events,operation)
++                    if done:return ops.recovered(events,done)
++                    reason=str(ex) if isinstance(ex,(ValueError,PermissionError)) else type(ex).__name__
++                    data=dict(signal_session=signal,raised_reason=reason,reason=reason,phase=phase,target=target,
++                        dependency_fingerprint=operation['operation_id'],recorded=False,prediction=False,outcome=False)
++                    kind='B493_ABSTENTION' if phase=='PREDICTION' else 'B493_ASSESSMENT_REJECTED'
++                    event=self._write(kind,'B495_REJECTION:'+operation['operation_id'],data,calendar=calendar)
++                except ops.AuditRejection:raise
++                except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as persistence:
++                    raise ops.PersistenceUnresolved(type(persistence).__name__,operation_id=operation['operation_id'],intent_persisted=True) from ex
++                raise ops.AuditRejection(reason,operation_id=operation['operation_id'],receipt_hash=event['record_hash']) from ex
++        finally:ops.ACTIVE.reset(token)
+ 
+     def preflight(self,calendar,bundle,signal):
+         self._settings()
+         try:
+-            _,_,_,deadline=window(calendar,signal,now=self.now())
+-            result=super().preflight(calendar,bundle,signal)
+-            if result['status']=='ABSTAIN':return result
+-            q=result['candidate'];snap=result['snapshot']
+-            q.update(processing_version=VERSION,consumed_dependencies=dependencies(snap,q),censoring_deadline=deadline['date'])
+-            if any(not r['historical_support_ok'] for r in q['consumed_dependencies'].values()):
+-                raise ValueError('CONTRADICTORY_OR_INCOMPLETE_CONSUMED_SCOPE_SUPPORT')
+-            q['consumed_dependency_hash']=sha(q['consumed_dependencies'])
++            cut,_,_,_=window(calendar,signal,now=self.now())
++            early=load_snapshot(bundle,self.protocol,calendar,now=self.now(),namespace=self.config['namespace'])
++            finality_proof(early,calendar,cut['date'],[r['symbol'] for r in self.protocol['population']],now=self.now())
++        except (ValueError,OSError,KeyError,TypeError,AttributeError) as ex:
++            return dict(status='ABSTAIN',reason=str(ex) if isinstance(ex,ValueError) else 'SOURCE_UNAVAILABLE_OR_MALFORMED',candidate=None)
++        result=super().preflight(calendar,bundle,signal)
++        if result['status']=='ABSTAIN':return result
++        try:
++            q=result['candidate'];q['processing_version']=VERSION
++            q['finality']=finality_proof(result['snapshot'],calendar,q['cutoff'],q['eligible'],now=self.now())
+             return result
+-        except (ValueError,OSError,KeyError,TypeError) as ex:
+-            return dict(status='ABSTAIN',reason=str(ex) if isinstance(ex,ValueError) else 'CALENDAR_OR_SOURCE_MALFORMED',candidate=None)
+-
+-    def _abstain(self,signal,reason,calendar,bundle):
+-        # Operational receipt only, never a fake PREDICTION/OUTCOME. Invalid
+-        # dependency bytes are observed, not falsely asserted to be qualified.
+-        f=Path(bundle);observed=digest(f) if f.is_file() and not f.name.startswith('.env') else 'UNAVAILABLE'
+-        fingerprint=sha(dict(calendar=sha(calendar),bundle=observed,processing=self.config['processing_hash']))
+-        earlier=[r['date'] for r in calendar['sessions'] if r['date']<signal]
+-        q=dict(signal_session=signal,cutoff=earlier[-1] if earlier else None,decision_slot=signal[:7],
+-            reason=reason,dependency_fingerprint=fingerprint,source_snapshot_observed_hash=observed,
+-            recorded=False,prediction=False,outcome=False)
+-        q['requires_operational_review']=accounting(self._own()+[dict(kind='B493_ABSTENTION',payload=q)],
+-            self.config['first_signal'],now=self.now(),calendar=calendar).get('review_required',False)
+-        event=self._write('B493_ABSTENTION','B493_ABSTENTION:'+self.config['protocol_hash']+':'+signal[:7]+':'+sha(q),q,calendar=calendar)
+-        return dict(status='ABSTAIN',reason=reason,recorded=False,operational_receipt_hash=event['record_hash'])
++        except ValueError as ex:return dict(status='ABSTAIN',reason=str(ex),candidate=None)
++
++    def record(self,calendar,bundle,signal):
++        def body():
++            events=self._own();c=self.config;key='B491_PREDICTION:'+c['protocol_hash']+':'+signal
++            old=next((e for e in events if e['event_key']==key),None)
++            if old:
++                if old['payload']['evidence_snapshot']['sha256']!=digest(bundle):raise ValueError('DECISION_ALREADY_COMMITTED_DIFFERENT_INPUTS')
++                if any(digest(f)!=h for f,h in old['payload']['source_hashes'].items()):raise ValueError('HISTORICAL_RECEIPT_SOURCE_CHANGED')
++                if any(e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==old['record_hash'] for e in events):raise ValueError('HISTORICAL_RECEIPT_INPUT_INVALIDATED')
++                return old
++            if terminal_event(events) or terminal_payload(events,c['first_signal'],now=self.now(),calendar=calendar):
++                return dict(status='ABSTAIN',reason='TERMINAL_PRIMARY_FROZEN',recorded=False)
++            if not 1<=slot_number(c['first_signal'],signal)<=180:return self._abstain(signal,'180_SLOT_ADMISSION_CAP',calendar,bundle)
++            if self._review_required(events,calendar):return self._abstain(signal,'THREE_MONTH_ABSTENTION_REVIEW_REQUIRED',calendar,bundle)
++            result=self.preflight(calendar,bundle,signal)
++            if result['status']=='ABSTAIN':return self._abstain(signal,result['reason'],calendar,bundle)
++            q=result['candidate'];q['approved_first_signal']=c['first_signal'];q['append_requested_at']=instant(self.now()).isoformat()
++            return self._write('B491_PREDICTION',key,q,calendar=calendar,source_hashes=q['source_hashes'])
++        return self._run('PREDICTION',signal,calendar,bundle,body,signal=signal)
++
++    def _dependency_assessment(self,pred,snap,calendar):
++        assessment=assess(snap,pred['payload'],now=self.now())
++        if assessment['known_corrections']:
++            data=dict(prediction_hash=pred['record_hash'],signal_session=pred['payload']['signal_session'],assessment=assessment,
++                review_at=snap['review']['reviewed_at'],source_versions=snap['source_hashes'],
++                reason='KNOWN_SCOPED_INPUT_CORRECTION',input_revision_invalidated=True)
++            self._write('B493_INVALIDATION','B495_INVALIDATION:'+pred['record_hash']+':'+sha(data),data,calendar=calendar,source_hashes=snap['source_hashes'])
++        data=dict(prediction_hash=pred['record_hash'],assessment=assessment,source_versions=snap['source_hashes'])
++        event=self._write('B495_DEPENDENCY_REVIEW','B495_DEPENDENCY_REVIEW:'+pred['record_hash']+':'+sha(data),data,calendar=calendar,source_hashes=snap['source_hashes'])
++        return assessment
++
++    def review_inputs(self,calendar,bundle):
++        self._approved();target=sha([e['record_hash'] for e in self._own() if e['kind']=='B491_PREDICTION'])
++        return self._run('INPUT_REVIEW',target,calendar,bundle,lambda:super(SafetyRecorder,self).review_inputs(calendar,bundle))
++
++    def outcome(self,prediction_hash,calendar,bundle):
++        def body():
++            events=self._own();now=self.now();p=self.protocol;c=self.config
++            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==prediction_hash),None)
++            if pred is None:raise ValueError('UNKNOWN_MONTHLY_PREDICTION')
++            q=pred['payload'];for_candidate(calendar,q,now=now);endpoint=q['outcome_sessions'][-1]
++            if instant(now)<=ready_after(calendar,endpoint):raise ValueError('OUTCOME_NOT_MATURE')
++            if instant(calendar['reviewed_at'])<ready_after(calendar,endpoint):raise ValueError('STALE_CALENDAR_REVIEW_FOR_MATURITY')
++            try:snap=load_snapshot(bundle,p,calendar,now=now,namespace=c['namespace'])
++            except (ValueError,OSError,KeyError,TypeError) as ex:
++                return self._assessment_rejected(pred,'SOURCE_INTAKE_REJECTED',calendar,bundle,error=type(ex).__name__)
++            if snap['manifest']['cutoff']!=endpoint:raise ValueError('OUTCOME_REVIEW_CUTOFF_MUST_EQUAL_ENDPOINT')
++            assessment=self._dependency_assessment(pred,snap,calendar)
++            if assessment['changed'] or assessment['incomplete']:
++                return self._assessment_rejected(pred,'INPUT_DEPENDENCY_INVALIDATED_OR_UNRESOLVED',calendar,bundle,assessment=assessment)
++            try:final=finality_proof(snap,calendar,endpoint,q['eligible'],now=now)
++            except ValueError as ex:return self._assessment_rejected(pred,str(ex),calendar,bundle)
++            if terminal_event(self._own()):return dict(status='POST_TERMINAL_SENSITIVITY_REQUIRES_REVISIONED_ANALYSIS',metrics=None,recorded=False)
++            observations={};reasons={}
++            for s in q['eligible']:
++                r=next(r for r in snap['evidence']['rows'] if r['symbol']==s);pair=snap['pairs'][s];a,b=pair if pair else ({},{})
++                rejected=list(r['blockers'])
++                for k in ['identity','basis','actions']:
++                    if not supported(r[k],q['cutoff'],endpoint):rejected.append(k.upper()+'_INTERVAL_UNSUPPORTED')
++                if rejected:reasons[s]=sorted(set(rejected))
++                bars=[]
++                for date in [q['cutoff']]+q['outcome_sessions']:
++                    if date not in b:continue
++                    bars.append(dict(date=date,close=b[date]['bar']['close'],observed_at=b[date]['observed_at'],
++                        stable=stable_final_pair(calendar,date,a.get(date),b.get(date),security_class=r.get('closing_class','UNKNOWN'),final_review=r.get('final_daily_close_supported') is True,now=now),
++                        admitted=snap['mask'][s].get(date,False)))
++                observations[s]=dict(instrument_key=r['instrument_key'],identity_supported=not rejected,action_coverage_supported=not rejected,basis_supported=not rejected,
++                    coverage_start=max(r[k]['start'] for k in ['identity','basis','actions']),coverage_end=min(r[k]['end'] for k in ['identity','basis','actions']),
++                    bars=bars,reviewed_at=snap['review']['reviewed_at'],source_hashes=snap['source_hashes'],input_revision=False)
++            result=mature(q,calendar,observations,now=now)
++            if set(result['returns'])&set(reasons):raise ValueError('REJECTED_EVIDENCE_LEAKED_INTO_OUTCOME')
++            result.update(prediction_hash=prediction_hash,signal_session=q['signal_session'],rejection_reasons=reasons,source_versions=snap['source_hashes'],
++                input_revision_invalidated=False,dependency_assessment=assessment,assessed_at=instant(now).isoformat(),
++                censoring_deadline=q['censoring_deadline'],finality=final,snapshot_sha256=digest(bundle))
++            previous=[e for e in events if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==prediction_hash]
++            frozen={s:v for e in previous for s,v in e['payload']['censored'].items()}
++            if set(frozen)&set(result['returns']):result.update(status='REVISION_SENSITIVITY_ONLY',metrics=None,top10_return_NON_EXECUTABLE=None,primary_censoring_preserved=frozen)
++            key='B491_OUTCOME:'+prediction_hash+':'+sha({k:v for k,v in result.items() if k!='assessed_at'})
++            return self._write('B491_OUTCOME',key,result,calendar=calendar,source_hashes=snap['source_hashes'])
++        return self._run('OUTCOME',prediction_hash,calendar,bundle,body)
+ 
+     def checkpoint(self,calendar=None):
+-        self._approved();q=dict(reason='EXPLICIT_LIFECYCLE_CHECKPOINT',at=instant(self.now()).isoformat())
+-        return self._write('B493_CHECKPOINT','B493_CHECKPOINT:'+self.config['protocol_hash']+':'+sha(q),q,calendar=calendar)
+-
+-    def record(self,calendar,bundle,signal):
+-        self._approved(signal);c=self.config;own=self._own();key='B491_PREDICTION:'+c['protocol_hash']+':'+signal
+-        old=next((e for e in own if e['event_key']==key),None)
+-        if old:
+-            if old['payload']['evidence_snapshot']['sha256']!=digest(bundle):raise ValueError('DECISION_ALREADY_COMMITTED_DIFFERENT_INPUTS')
+-            return old
+-        if terminal_event(own) or terminal_payload(own,c['first_signal'],now=self.now(),calendar=calendar):
+-            self.checkpoint(calendar);return dict(status='ABSTAIN',reason='TERMINAL_PRIMARY_FROZEN',recorded=False)
+-        if not 1<=slot_number(c['first_signal'],signal)<=180:return self._abstain(signal,'180_SLOT_ADMISSION_CAP',calendar,bundle)
+-        if self._review_required(own,calendar):return self._abstain(signal,'THREE_MONTH_ABSTENTION_REVIEW_REQUIRED',calendar,bundle)
+-        result=self.preflight(calendar,bundle,signal)
+-        if result['status']=='ABSTAIN':return self._abstain(signal,result['reason'],calendar,bundle)
+-        q=result['candidate'];q['approved_first_signal']=c['first_signal'];q['append_requested_at']=instant(self.now()).isoformat()
+-        return self._write('B491_PREDICTION',key,q,calendar=calendar,source_hashes=q['source_hashes'])
+-
+-    def _dependency_assessment(self,pred,snap,calendar):
+-        q=pred['payload'];new=dependencies(snap,q);assessment=compare_dependencies(q['consumed_dependencies'],new)
+-        incomplete=any(h is None for r in new.values() for h in r['raw_bars'].values())
+-        assessment['incomplete']=incomplete
+-        if assessment['changed'] and not incomplete:
+-            data=dict(prediction_hash=pred['record_hash'],signal_session=q['signal_session'],assessment=assessment,
+-                review_at=snap['review']['reviewed_at'],source_versions=snap['source_hashes'],
+-                reason='SAFETY_RELEVANT_CONSUMED_DEPENDENCY_CORRECTION',input_revision_invalidated=True)
+-            self._write('B493_INVALIDATION','B493_INVALIDATION:'+pred['record_hash']+':'+sha(data),data,
+-                calendar=calendar,source_hashes=snap['source_hashes'])
+-        return assessment
+-
+-    def review_inputs(self,calendar,bundle):
+-        self._approved();snap=load_snapshot(bundle,self.protocol,calendar,now=self.now(),namespace=self.config['namespace'])
+-        from research.monthly_b491.calendar import validate_calendar
+-        validate_calendar(calendar,now=self.now())
+-        return {e['record_hash']:self._dependency_assessment(e,snap,calendar) for e in self._own() if e['kind']=='B491_PREDICTION'}
+-
+-    def _assessment_rejected(self,pred,reason,calendar,bundle,**details):
+-        data=dict(prediction_hash=pred['record_hash'],signal_session=pred['payload']['signal_session'],
+-            reason=reason,metrics=None,accepted_outcome=False,details=details,
+-            attempted_source_hash=digest(bundle) if Path(bundle).is_file() else 'UNAVAILABLE',calendar_hash=sha(calendar))
+-        event=self._write('B493_ASSESSMENT_REJECTED','B493_ASSESSMENT_REJECTED:'+pred['record_hash']+':'+sha(data),data,calendar=calendar)
+-        return dict(status='ASSESSMENT_REJECTED',reason=reason,metrics=None,recorded=False,audit_receipt_hash=event['record_hash'])
+-
+-    def outcome(self,prediction_hash,calendar,bundle):
+-        self._approved();events=self._own();now=self.now();p=self.protocol;c=self.config
+-        pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==prediction_hash),None)
+-        if pred is None:raise ValueError('UNKNOWN_MONTHLY_PREDICTION')
+-        q=pred['payload'];for_candidate(calendar,q,now=now);endpoint=q['outcome_sessions'][-1]
+-        if instant(now)<=ready_after(calendar,endpoint):raise ValueError('OUTCOME_NOT_MATURE')
+-        if instant(calendar['reviewed_at'])<ready_after(calendar,endpoint):raise ValueError('STALE_CALENDAR_REVIEW_FOR_MATURITY')
+-        try:snap=load_snapshot(bundle,p,calendar,now=now,namespace=c['namespace'])
+-        except (ValueError,OSError,KeyError,TypeError) as ex:
+-            return self._assessment_rejected(pred,'SOURCE_INTAKE_REJECTED',calendar,bundle,
+-                rejection=str(ex) if isinstance(ex,ValueError) else 'UNAVAILABLE_OR_MALFORMED')
+-        if snap['manifest']['cutoff']!=endpoint:raise ValueError('OUTCOME_REVIEW_CUTOFF_MUST_EQUAL_ENDPOINT')
+-        assessment=self._dependency_assessment(pred,snap,calendar)
+-        if assessment['changed'] or assessment['incomplete']:
+-            return self._assessment_rejected(pred,'INPUT_DEPENDENCY_UNAVAILABLE' if assessment['incomplete'] else 'INPUT_DEPENDENCY_INVALIDATED',
+-                calendar,bundle,assessment=assessment,
+-                rejection_reasons={r['symbol']:r['blockers'] for r in snap['evidence']['rows'] if r['blockers']})
+-        if terminal_event(self._own()):return dict(status='POST_TERMINAL_SENSITIVITY_REQUIRES_REVISIONED_ANALYSIS',metrics=None,recorded=False)
+-        observations={};reasons={}
+-        for s in q['eligible']:
+-            r=next(r for r in snap['evidence']['rows'] if r['symbol']==s);pair=snap['pairs'][s];a,b=pair if pair else ({},{})
+-            rejected=list(r['blockers'])
+-            for k in ['identity','basis','actions']:
+-                if not supported(r[k],q['cutoff'],endpoint):rejected.append(k.upper()+'_INTERVAL_UNSUPPORTED')
+-            if rejected:reasons[s]=sorted(set(rejected))
+-            bars=[]
+-            for date in [q['cutoff']]+q['outcome_sessions']:
+-                if date not in b:continue
+-                bars.append(dict(date=date,close=b[date]['bar']['close'],observed_at=b[date]['observed_at'],
+-                    stable=stable_final_pair(calendar,date,a.get(date),b.get(date),security_class=r.get('closing_class','UNKNOWN'),final_review=r.get('final_daily_close_supported') is True,now=now),
+-                    admitted=snap['mask'][s].get(date,False)))
+-            observations[s]=dict(instrument_key=r['instrument_key'],identity_supported=not rejected,
+-                action_coverage_supported=not rejected,basis_supported=not rejected,
+-                coverage_start=max(r[k]['start'] for k in ['identity','basis','actions']),
+-                coverage_end=min(r[k]['end'] for k in ['identity','basis','actions']),bars=bars,
+-                reviewed_at=snap['review']['reviewed_at'],source_hashes=snap['source_hashes'],input_revision=False)
+-        result=mature(q,calendar,observations,now=now)
+-        if set(result['returns'])&set(reasons):raise ValueError('REJECTED_EVIDENCE_LEAKED_INTO_OUTCOME')
+-        result.update(prediction_hash=prediction_hash,signal_session=q['signal_session'],rejection_reasons=reasons,
+-            source_versions=snap['source_hashes'],input_revision_invalidated=False,dependency_assessment=assessment,
+-            assessed_at=instant(now).isoformat(),censoring_deadline=q['censoring_deadline'])
+-        previous=[e for e in events if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==prediction_hash]
+-        frozen={s:v for e in previous for s,v in e['payload']['censored'].items()}
+-        if set(frozen)&set(result['returns']):
+-            result.update(status='REVISION_SENSITIVITY_ONLY',metrics=None,top10_return_NON_EXECUTABLE=None,primary_censoring_preserved=frozen)
+-        semantic={k:v for k,v in result.items() if k!='assessed_at'};key='B491_OUTCOME:'+prediction_hash+':'+sha(semantic)
+-        old=next((e for e in self._own() if e['event_key']==key),None)
+-        if old:return old
+-        return self._write('B491_OUTCOME',key,result,calendar=calendar,source_hashes=snap['source_hashes'])
++        def body():
++            return self._write('B493_CHECKPOINT','B495_CHECKPOINT:'+ops.ACTIVE.get()['operation_id'],dict(reason='EXPLICIT_LIFECYCLE_CHECKPOINT'),calendar=calendar)
++        # A checkpoint at a different instant can close newly elapsed slots;
++        # successful old checkpoints are not a cached promise of no future cap.
++        return self._run('CHECKPOINT',instant(self.now()).isoformat(),calendar,None,body)
++
++    def resolve_failed_attempt(self,operation_id,reason):
++        self._approved();events=self._own()
++        intent=next((e for e in events if e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation_id),None)
++        if not intent:raise ValueError('UNKNOWN_OPERATION_INTENT')
++        done=self._completed(events,dict(operation_id=operation_id))
++        if done:return done
++        return self._write('B495_ATTEMPT_RESULT','B495_ATTEMPT_RESULT:'+operation_id,
++            dict(operation_id=operation_id,disposition='RECOVERED_ABANDONED_NO_BUSINESS_EVENT',response=dict(status='ABANDONED',reason=reason,recorded=False)))
+ 
+     def evaluate(self,calendar=None):
+-        self._settings()
+-        return evaluate(self._events(),self.protocol,self.config['protocol_hash'],now=self.now(),
++        self._settings();return evaluate(self._events(),self.protocol,self.config['protocol_hash'],now=self.now(),
+             namespace=self.config['namespace'],first_signal=self.config.get('first_signal'),calendar=calendar)
+ 
+     def mature_due(self,calendar,bundle):
+-        self._approved();results=[]
+-        for e in self._own():
+-            if e['kind']!='B491_PREDICTION':continue
+-            for_candidate(calendar,e['payload'],now=self.now())
+-            if instant(self.now())<=ready_after(calendar,e['payload']['outcome_sessions'][-1]):results.append(dict(status='PREDICTIONS_PENDING_MATURITY'))
+-            else:results.append(self.outcome(e['record_hash'],calendar,bundle))
+-        return results
++        self._approved();preds=[e for e in self._own() if e['kind']=='B491_PREDICTION'];states=[]
++        for e in preds:
++            try:states.append((e['record_hash'],instant(self.now())>ready_after(calendar,e['payload']['outcome_sessions'][-1])))
++            except (ValueError,KeyError):states.append((e['record_hash'],'CALENDAR_UNSUPPORTED'))
++        def body():
++            results=[]
++            for pred in preds:
++                for_candidate(calendar,pred['payload'],now=self.now())
++                if instant(self.now())<=ready_after(calendar,pred['payload']['outcome_sessions'][-1]):results.append(dict(status='PREDICTIONS_PENDING_MATURITY'))
++                else:results.append(self.outcome(pred['record_hash'],calendar,bundle))
++            return results
++        return self._run('MATURATION_BATCH',sha(states),calendar,bundle,body)
+--- research/safety_b493/binding.py
++++ research/safety_b495/binding.py
+@@ -1,91 +1,61 @@
+-"""Separate candidate binding; never rewrite or activate registered revision4."""
++"""Immutable candidate6 proposal; existing registrations are never rewritten."""
+ import ast
+ import copy
+ import importlib.util
+-import importlib.metadata
+ import json
+-import platform
+-import sqlite3
+ from functools import lru_cache
+ from pathlib import Path
+-from research.monthly_b491.evidence import ROOT
++from research.safety_b493.binding import ROOT,DATA as PRIOR_DATA,SCIENCE,versions
++from research.prospective_b45.ledger import sha,clock
+ from research.nse_data_recovery.controls import digest,json_new
+-from research.prospective_b45.ledger import sha,clock
+ 
+-OUT=ROOT/'outputs/b4_9_3/v1'
+-PARENT=ROOT/'outputs/b4_9_1/v1/proposed_protocol_revision4.json'
+-VERSION='B493_SAFETY_CANDIDATE_V1'
+-SCIENCE=('question','population','robustness_cohort','model','eligibility','schedule','outcome','ranking','analysis','top10')
+-DATA=['outputs/b4_9_1/v1/proposed_protocol_revision4.json','outputs/b4_9_1/v1/active_registry.json',
+-    'outputs/b4_9_1/v1/exchange_calendar_revision4.json','outputs/b4_9/v1/active_registration.json',
+-    'outputs/b4_9/v1/registered_protocol_v2.json','outputs/b4_6/v2/official/CMTR71775.json',
+-    'outputs/b4_5/v1/snapshots/final-v1/frozen_experiment_manifest_v2.json',
+-    'outputs/b4_3/v2/models/ridge_2023.json','CMTR76941.pdf']
++OUT=ROOT/'outputs/b4_9_5/v1'
++PARENT=ROOT/'outputs/b4_9_3/v1/candidate_protocol_revision5.json'
++VERSION='B495_RESIDUAL_SAFETY_CANDIDATE_V1'
++DATA=tuple(PRIOR_DATA)+('outputs/b4_9_3/v1/candidate_protocol_revision5.json',)
+ 
+ 
+-def read(path):return json.loads(Path(path).read_text())
++def read(p):return json.loads(Path(p).read_text())
+ 
+ 
+ @lru_cache(maxsize=1)
+ def closure():
+-    """Local import-graph closure, including package initialization.
+-
+-    Imported modules can change globals at import time, so their source is a
+-    material dependency even when only one constant/helper is used. No UI,
+-    tests, caches, runtime evidence, secrets or output seal is included.
+-    """
+-    pending=['research.safety_b493.'+m for m in ['binding','adapter','semantics','calendar','lifecycle','evaluation','commit']]
++    todo=['research.safety_b495.'+x for x in ['binding','adapter','finality','dependencies','lifecycle','commit','operations','evaluation']]
+     seen=set();files=set()
+-    while pending:
+-        name=pending.pop()
++    while todo:
++        name=todo.pop()
+         if name in seen:continue
+         seen.add(name);base=ROOT.joinpath(*name.split('.'))
+-        f=base.with_suffix('.py') if base.with_suffix('.py').is_file() else base/'__init__.py'
++        f=base/'__init__.py' if (base/'__init__.py').is_file() else base.with_suffix('.py')
+         if not f.is_file():continue
+-        files.add(f)
+-        parts=name.split('.')
+-        for i in range(1,len(parts)):
+-            init=ROOT.joinpath(*parts[:i])/'__init__.py'
+-            if init.is_file():pending.append('.'.join(parts[:i]))
+-        package=name if f.name=='__init__.py' else name.rsplit('.',1)[0]
++        files.add(str(f.relative_to(ROOT)));package=name if f.name=='__init__.py' else name.rsplit('.',1)[0]
++        for i in range(1,len(name.split('.'))):todo.append('.'.join(name.split('.')[:i]))
+         for node in ast.walk(ast.parse(f.read_text())):
+-            if isinstance(node,ast.Import):names=[v.name for v in node.names]
++            if isinstance(node,ast.Import):todo.extend(x.name for x in node.names)
+             elif isinstance(node,ast.ImportFrom):
+-                module=importlib.util.resolve_name('.'*node.level+(node.module or ''),package) if node.level else node.module
+-                names=[module]+[module+'.'+v.name for v in node.names if v.name!='*']
+-            else:continue
+-            pending.extend(n for n in names if n and n.split('.')[0] in ('research','research_pipeline','paper_trading'))
+-    # Cached structure only. EVERY pinned byte is still rehashed on EVERY
+-    # validation; adding an import changes a pinned file and therefore rejects.
+-    return tuple(sorted(str(f.relative_to(ROOT)) for f in files))
+-
+-
+-def versions():
+-    return dict(python=platform.python_version(),sqlite=sqlite3.sqlite_version,
+-        **{n:importlib.metadata.version(n) for n in ['numpy','pandas','scipy']})
++                full=importlib.util.resolve_name('.'*node.level+(node.module or ''),package) if node.level else node.module
++                if full:todo.extend([full]+[full+'.'+x.name for x in node.names if x.name!='*'])
++    return tuple(sorted(files))
+ 
+ 
+ def candidate():
+     parent=read(PARENT);p=copy.deepcopy(parent)
+-    p.update(schema_version='B493_INACTIVE_CANDIDATE_V1',revision=5,registered_at=clock().isoformat(),
+-        status='CANDIDATE_REQUIRES_NEW_REGISTRATION_AND_SEPARATE_APPROVAL',supersedes_protocol_hash=sha(parent))
++    p.update(schema_version='B495_INACTIVE_CANDIDATE_V1',revision=6,registered_at=clock().isoformat(),
++        status='INACTIVE_UNREGISTERED_CANDIDATE_REQUIRES_NEW_BINDING_AND_APPROVAL',supersedes_protocol_hash=sha(parent))
+     p['processing']=dict(version=VERSION,parent_processing_hash=sha(parent['processing']),
+-        code_hashes={f:digest(ROOT/f) for f in closure()},library_versions=versions(),
+-        data_hashes={f:digest(ROOT/f) for f in DATA},
+-        compatibility='Scientific definitions and frozen scoring unchanged;seven safety repairs only',
+-        mutable_evidence='New hash-bound receipt snapshots and scoped correction assessments,never repin code from new data')
+-    p['safety_candidate']=dict(registered=False,approved=False,activation=False,
+-        legacy_revision4_preserved=True,findings=['B492-F0'+str(i) for i in range(1,8)])
++        code_hashes={f:digest(ROOT/f) for f in closure()},data_hashes={f:digest(ROOT/f) for f in DATA},library_versions=versions(),
++        fixes=['F01_CAUSAL_SOURCE_FINALITY','F02_KNOWN_UNKNOWN_SEPARATION','F04_DURABLE_ATTEMPTS','F06_INVALIDATED_EXCLUSIONS'],
++        scientific_definitions_changed=False)
++    p['safety_candidate'].update(registered=False,approved=False,activation=False,revision5_preserved=True)
+     return p
+ 
+ 
+ def validate(p,expected):
+     if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+     parent=read(PARENT)
+-    if p['revision']!=5 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+-    if any(p[k]!=parent[k] for k in SCIENCE):raise ValueError('FROZEN_SCIENTIFIC_DEFINITION_CHANGED')
+-    if p['recorder']!=parent['recorder'] or p['safety_candidate']['registered'] or p['safety_candidate']['approved'] or p['safety_candidate']['activation']:
+-        raise PermissionError('CANDIDATE_CANNOT_APPROVE_OR_ACTIVATE')
++    if p['revision']!=6 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
++    if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
++    if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+     pins=p['processing']['code_hashes']
+     if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+     if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+@@ -95,14 +65,13 @@
+ 
+ 
+ def freeze():
+-    p=candidate();f=OUT/'candidate_protocol_revision5.json';json_new(f,p)
++    p=candidate();f=OUT/'candidate_protocol_revision6.json';json_new(f,p)
+     json_new(OUT/'candidate_recorder_OFF.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',mode='OFF',paused=True,
+-        namespace='REAL_OBSERVATION',protocol_file=str(f),protocol_sha256=digest(f),protocol_hash=sha(p),
+-        processing_hash=sha(p['processing']),ledger=p['recorder']['genuine_destination'],
+-        design_approval=None,passive_approval=None,first_signal=None,review_ack=None))
++        namespace='REAL_OBSERVATION',protocol_file=str(f),protocol_sha256=digest(f),protocol_hash=sha(p),processing_hash=sha(p['processing']),
++        ledger=p['recorder']['genuine_destination'],design_approval=None,passive_approval=None,first_signal=None,review_ack=None))
+     json_new(OUT/'candidate_binding_receipt.json',dict(protocol_hash=sha(p),processing_hash=sha(p['processing']),
+-        model_hash=p['model']['artifact_hash'],parent_protocol_hash=sha(read(PARENT)),registered=False,
+-        approval='NOT_GRANTED',recorder='OFF',new_registration='REQUIRED',independent_safety_acceptance='PENDING_RE_AUDIT'))
++        model_hash=p['model']['artifact_hash'],parent_hash=sha(read(PARENT)),registered=False,approved=False,recorder='OFF',
++        safety_acceptance='PENDING_INDEPENDENT_RE_AUDIT',new_registration='REQUIRED_NOT_PERFORMED'))
+ 
+ 
+ if __name__=='__main__':freeze()
+--- research/safety_b493/commit.py
++++ research/safety_b495/commit.py
+@@ -1,10 +1,10 @@
+-"""Atomic operational receipts + accepted event + terminal latch, same ledger format."""
++"""Same append-only format; business+result+terminal marker commit atomically."""
+ from research.prospective_b45.ledger import canonical,instant,sha
+ 
+ 
+-def transact(ledger,kind,key,payload,*,guard,start_payload,terminal_factory):
++def transact(ledger,kind,key,payload,*,guard,start_payload,terminal_factory,operation=None):
+     encoded=canonical(payload)
+-    if any(x in encoded.lower() for x in ('authorization','access_token','bearer ','signed_url')):raise ValueError('CREDENTIAL_MATERIAL_FORBIDDEN')
++    if any(s in encoded.lower() for s in ('authorization','access_token','bearer ','signed_url')):raise ValueError('CREDENTIAL_MATERIAL_FORBIDDEN')
+     c=ledger.connect()
+     try:
+         c.execute('BEGIN IMMEDIATE');events=ledger._read(c);guard(events)
+@@ -15,24 +15,32 @@
+         def insert(k,ident,data):
+             stamp=instant(ledger.now()).isoformat()
+             if events and instant(stamp)<instant(events[-1]['created_at']):raise ValueError('BACKDATED_EVENT')
+-            event=dict(seq=events[-1]['seq']+1 if events else 1,event_key=ident,kind=k,created_at=stamp,
+-                payload=data,previous_hash=events[-1]['record_hash'] if events else '0'*64)
+-            event['record_hash']=sha(event)
+-            c.execute('INSERT INTO events VALUES(?,?,?,?,?,?,?)',(event['seq'],ident,k,stamp,canonical(data),event['previous_hash'],event['record_hash']))
+-            events.append(event);return event
+-        ph=payload['protocol_hash']
+-        own=lambda:[e for e in events if e['payload'].get('protocol_hash')==ph]
++            e=dict(seq=events[-1]['seq']+1 if events else 1,event_key=ident,kind=k,created_at=stamp,payload=data,
++                previous_hash=events[-1]['record_hash'] if events else '0'*64)
++            e['record_hash']=sha(e)
++            c.execute('INSERT INTO events VALUES(?,?,?,?,?,?,?)',(e['seq'],ident,k,stamp,canonical(data),e['previous_hash'],e['record_hash']))
++            events.append(e);return e
++        ph=payload['protocol_hash'];own=lambda:[e for e in events if e['payload'].get('protocol_hash')==ph]
+         if not any(e['kind']=='B493_START' for e in own()):insert('B493_START','B493_START:'+ph,start_payload)
+-        frozen=next((e for e in own() if e['kind']=='B493_TERMINAL'),None)
+-        pending=terminal_factory(own()) if not frozen else None
+-        if pending:
+-            pending['snapshot_hash']=sha(pending);frozen=insert('B493_TERMINAL','B493_TERMINAL:'+ph,pending)
++        def latch():
++            frozen=next((e for e in own() if e['kind']=='B493_TERMINAL'),None)
++            pending=terminal_factory(own()) if frozen is None else None
++            if pending:
++                pending['snapshot_hash']=sha(pending);frozen=insert('B493_TERMINAL','B493_TERMINAL:'+ph,pending)
++            return frozen
++        frozen=latch()
+         if frozen and kind in ['B491_PREDICTION','B491_OUTCOME']:
+-            c.commit();return dict(status='ABSTAIN',reason='TERMINAL_PRIMARY_FROZEN',terminal_hash=frozen['record_hash'],recorded=False)
+-        result=insert(kind,key,payload)
+-        pending=terminal_factory(own()) if not frozen else None
+-        if pending:
+-            pending['snapshot_hash']=sha(pending);insert('B493_TERMINAL','B493_TERMINAL:'+ph,pending)
++            c.commit();return dict(status='ABSTAIN',reason='TERMINAL_PRIMARY_FROZEN',recorded=False,terminal_hash=frozen['record_hash'])
++        result=insert(kind,key,payload);latch()
++        final_kind=kind in ['B491_PREDICTION','B491_OUTCOME','B493_ABSTENTION','B493_ASSESSMENT_REJECTED','B493_CHECKPOINT']
++        if operation and final_kind:
++            disposition='REJECTED_EXCEPTION' if payload.get('raised_reason') else 'ABSTAIN' if kind=='B493_ABSTENTION' else 'ASSESSMENT_REJECTED' if kind=='B493_ASSESSMENT_REJECTED' else 'SUCCESS'
++            data=dict(protocol_hash=ph,operation_id=operation['operation_id'],disposition=disposition,
++                receipt_hash=result['record_hash'],reason=payload.get('raised_reason',payload.get('reason')),namespace=payload['namespace'],genuine=payload['genuine'])
++            ident='B495_ATTEMPT_RESULT:'+operation['operation_id']
++            prior=next((e for e in own() if e['event_key']==ident),None)
++            if prior is None:insert('B495_ATTEMPT_RESULT',ident,data)
++            elif prior['payload']!=data:raise ValueError('CONFLICTING_OPERATION_RESULT')
+         c.commit();return result
+     except Exception:
+         c.rollback();raise
+--- research/safety_b493/evaluation.py
++++ research/safety_b495/evaluation.py
+@@ -1,41 +1,33 @@
+-"""Keep immutable primary separate from current invalidation diagnostics."""
++"""Keep known invalidations monotonic and unknown current reviews explicit."""
+ import copy
+-from research.monthly_b491.evaluation import evaluate as legacy,sources_intact
+-from research.prospective_b45.ledger import sha
+-from .lifecycle import accounting,scoped,terminal_event,terminal_payload
++from research.safety_b493.evaluation import evaluate as parent
++from research.safety_b493.lifecycle import scoped
++from .lifecycle import accounting
+ 
+ 
+ def evaluate(events,p,protocol_hash,*,now,namespace,first_signal=None,calendar=None):
+-    own=scoped(events,protocol_hash);context=[e['payload']['first_signal'] for e in own if e['kind']=='B493_START']
+-    if len(set(context))>1 or context and first_signal and context[0]!=first_signal:raise ValueError('EXPERIMENT_START_CHANGED')
+-    first=context[0] if context else first_signal
+-    counts=accounting(own,first,now=now,calendar=calendar)
+-    invalid={e['payload']['prediction_hash'] for e in own if e['kind']=='B493_INVALIDATION'}
+-    adjusted=copy.deepcopy(own)
++    own=scoped(events,protocol_hash);latest={}
++    for e in own:
++        if e['kind']=='B495_DEPENDENCY_REVIEW':latest[e['payload']['prediction_hash']]=e['payload']
++    unresolved={h:q['assessment']['state'] for h,q in latest.items() if not q['assessment']['current_evaluation_eligible']}
++    adjusted=copy.deepcopy(events)
+     for e in adjusted:
+-        if e['kind']!='B491_OUTCOME':continue
+-        q=e['payload']
+-        rejected=set(q.get('rejection_reasons',{}))&set(q.get('returns',{}))
+-        if q['prediction_hash'] in invalid or rejected:q['input_revision_invalidated']=True
+-    current=legacy(adjusted,p,protocol_hash,now=now,namespace=namespace)
+-    result=current|dict(slot_accounting=counts,scheduled_month_slots=counts['scheduled_slots'],
+-        invalidated_predictions=sorted(invalid),independent_acceptance='PENDING_RE_AUDIT',
+-        collection_stopped=counts.get('collection_cap_closed',False),frozen_primary=None)
+-    frozen=terminal_event(own)
+-    if not frozen and terminal_payload(own,first,now=now,calendar=calendar):
+-        result.update(status='TERMINAL_LATCH_REQUIRED',collection_stopped=True,formal_inference=None,
+-            primary_decision='DURABLE_TERMINAL_CHECKPOINT_REQUIRED')
+-    if frozen:
+-        data=frozen['payload'];plain={k:v for k,v in data.items() if k!='snapshot_hash'}
+-        if sha(plain)!=data['snapshot_hash']:raise ValueError('TERMINAL_SNAPSHOT_HASH_MISMATCH')
+-        relevant={v['prediction_hash'] for v in data['membership']};byhash={e['record_hash']:e for e in own}
+-        changed=bool(relevant&invalid)
+-        for v in data['membership']:
+-            for h,field in [(v['prediction_hash'],'source_hashes'),(v['outcome_hash'],'source_versions')]:
+-                if h not in byhash or not sources_intact(byhash[h]['payload'].get(field,{})):changed=True
+-        result.update(status='TERMINAL_FROZEN_REQUIRES_REVISIONED_REVIEW' if changed else 'TERMINAL_PRIMARY_FROZEN',
+-            collection_stopped=True,frozen_primary=copy.deepcopy(data),terminal_event_hash=frozen['record_hash'],
+-            primary_snapshot_validity='INVALIDATED_REQUIRES_REVISIONED_ANALYSIS' if changed else 'UNCHANGED_BOUND_EVIDENCE',
+-            formal_inference=None if changed else data['statistics'].get('formal_inference'),
+-            primary_decision='REQUIRES_REVISIONED_REVIEW_NO_REOPENING' if changed else data['statistics']['decision'])
++        if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash'] in unresolved:e['payload']['input_revision_invalidated']=True
++    # Parent reader honors the same immutable terminal format. The new writer
++    # latches with the repaired exclusion rules; no parent terminal is mutated.
++    result=parent(adjusted,p,protocol_hash,now=now,namespace=namespace,first_signal=first_signal,calendar=calendar)
++    start=next((e['payload']['first_signal'] for e in own if e['kind']=='B493_START'),first_signal)
++    result['slot_accounting']=accounting(own,start,now=now,calendar=calendar)
++    result['scheduled_month_slots']=result['slot_accounting']['scheduled_slots']
++    intents={e['payload']['operation_id']:e for e in own if e['kind']=='B495_ATTEMPT'}
++    resolved={e['payload']['operation_id'] for e in own if e['kind']=='B495_ATTEMPT_RESULT'}
++    result['pending_operational_attempts']=sorted(set(intents)-resolved)
++    result['unresolved_current_dependency_reviews']=unresolved
++    result['independent_acceptance']='PENDING_INDEPENDENT_RE_AUDIT'
++    if result.get('frozen_primary') and any(v['prediction_hash'] in unresolved for v in result['frozen_primary']['membership']):
++        result.update(status='TERMINAL_FROZEN_REQUIRES_REVISIONED_REVIEW',formal_inference=None,
++            primary_snapshot_validity='UNRESOLVED_CURRENT_DEPENDENCIES_REQUIRES_REVIEW',
++            primary_decision='REQUIRES_REVISIONED_REVIEW_NO_REOPENING')
++    if unresolved and not result.get('frozen_primary'):
++        result['current_evidence_status']='UNKNOWN_OR_INVALIDATED_NO_PROMOTION'
+     return result
+--- research/safety_b493/lifecycle.py
++++ research/safety_b495/lifecycle.py
+@@ -1,74 +1,56 @@
+-"""Month slots exist independently of successful predictions; immutable stop."""
++"""Preserve thresholds; definitive invalidations resolve as exclusions,not labels."""
+ import copy
+ import math
+ import pandas as pd
+-from zoneinfo import ZoneInfo
+-from research.prospective_b45.ledger import instant,sha
++from research.safety_b493.lifecycle import accounting as previous_accounting,slot_number,scoped,terminal_event
+ from research.protocol_b49.core import monthly_statistics
+-
+-
+-def scoped(events,protocol_hash):return [e for e in events if e['payload'].get('protocol_hash')==protocol_hash]
+-
+-
+-def slot_number(first,signal):return pd.Period(signal,freq='M').ordinal-pd.Period(first,freq='M').ordinal+1
++from research.monthly_b491.calendar import validate_calendar
+ 
+ 
+ def accounting(events,first,*,now,calendar=None):
+-    if first is None:return dict(status='START_NOT_AUTHORIZED',scheduled_slots=0,attempted_slots=0,abstained_slots=0,missed_slots=0,eligible_decisions=0,elapsed_closed_slots=0)
+-    current=str(instant(now).astimezone(ZoneInfo('Asia/Kolkata')).date())
+-    number=slot_number(first,current)
+-    preds={e['payload']['signal_session'][:7] for e in events if e['kind']=='B491_PREDICTION'}
+-    attempts={e['payload']['signal_session'][:7] for e in events if e['kind'] in ['B491_PREDICTION','B493_ABSTENTION']}
+-    abstained={e['payload']['signal_session'][:7] for e in events if e['kind']=='B493_ABSTENTION'}-preds
+-    # A legitimate prior-close/pre-open attempt can precede the first civil
+-    # day of its decision month (Oct31 -> Nov2). It is still an attempted
+-    # scheduled slot, NOT an elapsed/closed opportunity.
+-    attempted_last=max([slot_number(first,m+'-01') for m in attempts]+[0])
+-    months=[str(x) for x in pd.period_range(first[:7],periods=max(0,min(max(number,attempted_last),180)),freq='M')]
+-    closed={m for m in months if m<current[:7]}
+-    if calendar and current[:7] in months:
+-        r=next((r for r in calendar['sessions'] if r['date'].startswith(current[:7])),None)
+-        if r and instant(now)>=instant(r['start']):closed.add(current[:7])
+-    consecutive=0
+-    review_months=closed|abstained
+-    for m in sorted(review_months,reverse=True):
+-        if m not in abstained:break
+-        consecutive+=1
+-    return dict(status='START_BOUND_TO_AUTHORIZED_FIRST_SLOT',scheduled_slots=len(months),current_slot_number=number,
+-        attempted_slots=len(set(months)&attempts),abstained_slots=len(set(months)&abstained),
+-        missed_slots=len(closed-attempts),eligible_decisions=len(set(months)&preds),elapsed_closed_slots=len(closed),
+-        collection_cap_closed=number>180 or len(closed)>=180,
+-        consecutive_monthly_abstentions=consecutive,review_required=consecutive>=3)
+-
+-
+-def terminal_event(events):return next((e for e in events if e['kind']=='B493_TERMINAL'),None)
++    result=previous_accounting(events,first,now=now,calendar=calendar)
++    if first is None:return result
++    intents={e['payload']['target'][:7] for e in events if e['kind']=='B495_ATTEMPT' and e['payload'].get('phase')=='PREDICTION'}
++    intents={m for m in intents if 1<=slot_number(first,m+'-01')<=180}
++    if not intents:return result
++    old_attempts={e['payload']['signal_session'][:7] for e in events if e['kind'] in ['B491_PREDICTION','B493_ABSTENTION']}
++    old_attempts={m for m in old_attempts if 1<=slot_number(first,m+'-01')<=180}
++    closed={str(m) for m in pd.period_range(first[:7],periods=result['elapsed_closed_slots'],freq='M')}
++    result['scheduled_slots']=max(result['scheduled_slots'],max(slot_number(first,m+'-01') for m in intents))
++    result['attempted_slots']=len(intents|old_attempts)
++    result['missed_slots']-=len((closed&intents)-old_attempts)
++    return result
+ 
+ 
+ def terminal_payload(events,first,*,now,calendar=None):
+-    """First historical stopping prefix latches, even after a crash or correction.
+-
+-    Uses accepted immutable assessment versions, not today's mutable file state.
+-    Later invalidations are separately reported and never reopen collection.
+-    """
+     if first is None or not events:return None
+-    pred={};out={};invalid=set();trigger=None;valid=[]
++    pred={};out={};invalid={};valid=[];trigger=None
+     for e in events:
+         q=e['payload']
+         if e['kind']=='B491_PREDICTION' and 1<=slot_number(first,q['signal_session'])<=180:pred[e['record_hash']]=e
+         if e['kind']=='B491_OUTCOME':out[q['prediction_hash']]=e
+-        if e['kind']=='B493_INVALIDATION':invalid.add(q['prediction_hash'])
+-        valid=[(h,out[h]) for h in pred if h in out and h not in invalid and out[h]['payload'].get('metrics') and out[h]['payload']['metrics'].get('n',0)>=15 and all(math.isfinite(out[h]['payload']['metrics'].get(k,float('nan'))) for k in ['ridge','momentum','delta_ic']) and not out[h]['payload'].get('pending') and not out[h]['payload'].get('input_revision_invalidated') and out[h]['payload']['status']!='REVISION_SENSITIVITY_ONLY']
+-        if len(valid)>=126:
+-            trigger=e['record_hash'];break
+-    counts=accounting(events,first,now=now,calendar=calendar)
+-    if trigger is None and not (counts.get('collection_cap_closed') and all(h in out and not out[h]['payload'].get('pending') for h in pred)):return None
+-    valid=sorted(valid,key=lambda v:pred[v[0]]['payload']['signal_session'])[:126]
+-    last_month=pred[valid[-1][0]]['payload']['signal_session'][:7] if len(valid)>=126 else str(pd.Period(first,freq='M')+179)
+-    grid={str(m):float('nan') for m in pd.period_range(first[:7],last_month,freq='M')}
+-    for h,o in valid:grid[pred[h]['payload']['signal_session'][:7]]=o['payload']['metrics']['delta_ic']
+-    statistics=monthly_statistics(grid) if len(valid)>=126 else dict(decision='INSUFFICIENT_EVIDENCE_AT180_MONTH_CAP',formal_inference=None,matched_months=len(valid))
+-    return dict(schema_version='B493_FROZEN_PRIMARY_V1',protocol_hash=events[-1]['payload']['protocol_hash'],
++        if e['kind']=='B493_INVALIDATION':invalid[q['prediction_hash']]=e
++        valid=[(h,out[h]) for h in pred if h in out and h not in invalid and out[h]['payload'].get('metrics')
++            and out[h]['payload']['metrics'].get('n',0)>=15 and all(math.isfinite(out[h]['payload']['metrics'].get(k,float('nan'))) for k in ['ridge','momentum','delta_ic'])
++            and not out[h]['payload'].get('pending') and not out[h]['payload'].get('input_revision_invalidated') and out[h]['payload']['status']!='REVISION_SENSITIVITY_ONLY']
++        if len(valid)>=126:trigger=e['record_hash'];break
++    # Operational receipts may describe a rejected calendar. They must not use
++    # that untrusted opening to close the180th opportunity prematurely.
++    safe_calendar=calendar
++    if calendar is not None:
++        try:validate_calendar(calendar,now=now)
++        except (ValueError,KeyError,TypeError):safe_calendar=None
++    counts=accounting(events,first,now=now,calendar=safe_calendar)
++    resolved=all(h in invalid or h in out and not out[h]['payload'].get('pending') for h in pred)
++    if trigger is None and not (counts.get('collection_cap_closed') and resolved):return None
++    valid=sorted(valid,key=lambda x:pred[x[0]]['payload']['signal_session'])[:126]
++    last=pred[valid[-1][0]]['payload']['signal_session'][:7] if len(valid)>=126 else str(pd.Period(first,freq='M')+179)
++    grid={str(m):float('nan') for m in pd.period_range(first[:7],last,freq='M')}
++    for h,e in valid:grid[pred[h]['payload']['signal_session'][:7]]=e['payload']['metrics']['delta_ic']
++    stats=monthly_statistics(grid) if len(valid)>=126 else dict(decision='INSUFFICIENT_EVIDENCE_AT180_MONTH_CAP',formal_inference=None,matched_months=len(valid))
++    return dict(schema_version='B495_FROZEN_PRIMARY_V1',protocol_hash=events[-1]['payload']['protocol_hash'],
+         trigger_event_hash=trigger or events[-1]['record_hash'],stopping_reason='FIRST126_MATCHED' if len(valid)>=126 else '180_SCHEDULED_SLOTS_CLOSED_AND_LABELS_RESOLVED',
+-        first_signal=first,collection_stopped=True,statistics=statistics,
+-        membership=[dict(prediction_hash=h,outcome_hash=o['record_hash'],signal_session=pred[h]['payload']['signal_session'],metrics=copy.deepcopy(o['payload']['metrics'])) for h,o in valid],
++        first_signal=first,collection_stopped=True,statistics=stats,
++        membership=[dict(prediction_hash=h,outcome_hash=e['record_hash'],signal_session=pred[h]['payload']['signal_session'],metrics=copy.deepcopy(e['payload']['metrics'])) for h,e in valid],
++        exclusions=[dict(prediction_hash=h,invalidation_hash=e['record_hash'],reason='DEFINITIVE_INPUT_INVALIDATION_NOT_AN_OUTCOME') for h,e in invalid.items() if h in pred],
+         correction_policy='RETAIN_FROZEN_PRIMARY;REQUIRES_REVISIONED_ANALYSIS;NEVER_REOPEN_COLLECTION')

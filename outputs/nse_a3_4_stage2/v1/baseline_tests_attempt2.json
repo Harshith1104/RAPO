@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+    "-m",
+    "pytest",
+    "research/nse_risk_stage2/tests/test_baselines.py",
+    "-q"
+  ],
+  "exit_code": 0,
+  "executed_at_utc": "2026-10-20T19:31:50.213287+00:00"
+}

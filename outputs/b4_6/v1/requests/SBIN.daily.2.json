@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE062A01020/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:37.030075+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "SBIN",
+  "instrument_key": "NSE_EQ|INE062A01020",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:01:36.905704+00:00",
+  "sha256": "8980a30410762498d1fdd3e3bcfb6b4d5ac8b9e184e68fc6fde8df5dad6f2325",
+  "file": "private/8980a30410762498d1fdd3e3bcfb6b4d5ac8b9e184e68fc6fde8df5dad6f2325.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

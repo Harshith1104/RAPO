@@ -1,0 +1,164 @@
+{
+  "schema_version": "free-source-ingress-v2",
+  "sha256": {
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/ADANIPORTS.parquet": "549e4a3285144f078e78653a3534256705c197077e4142b650b6b4f65f7e622a",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/APOLLOHOSP.parquet": "e23e6db93f326c08cbfc5749feaa6ff64ec31c54945079dd521d692345c2efbb",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/ASIANPAINT.parquet": "552d16cad4ddf0d283aa6e6eeafa588f9db7ccd9bcefe98a570e5bf12f4f77ca",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/AXISBANK.parquet": "ce463acd397a213843810c021ec6fd5b6c9fc4d2f85e566aa19e17cd90e97d8f",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/BAJAJ-AUTO.parquet": "8ed577673c097ada8798a85fbe621a13e9f1d3118000999b20c265186dd1c03e",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/BAJAJFINSV.parquet": "bc18f43fc31ea6b7f7cfc31ac7a8a2fee6f8e564593f3583a90c29a7b42dbe84",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/BAJFINANCE.parquet": "dd8986a8c514e8c7a7f2db0bed95dfda1e0dcadd54588714ff800e1ef6c93a7f",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/BHARTIARTL.parquet": "0fdbd58e97afe727fac8dcaf30b705e62aca2bbd5bb464c8f2924fcb8dcd83cb",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/BRITANNIA.parquet": "5b807c6d97ff67fe35b2d5482ef79facd7a776b97a6a51def61507977ded8b37",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/CIPLA.parquet": "16409c34f526449e218c231eb161e37bfd7a0c9492e26f1886d2a258138ad490",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/COALINDIA.parquet": "18869325a318a3a09445c92ab602e23576db392340ff6fc328fe17eed95f3609",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/DIVISLAB.parquet": "4ca89e0f3ba5031249047c8a8414fbd49a8ee78293d655103d95bdb49d1a41d2",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/DRREDDY.parquet": "6603ecc4bd4a053c57a8871966c02d1587813c9cdb3457751616aac366444fa9",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/EICHERMOT.parquet": "15ffe3c6b10540c8479ea9a271bed1fdbfe42446dc07249fe9c90f78ead6c27a",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/GRASIM.parquet": "4f0125845cda82fa58bee8ea72e2733b03f06a92a220ac150fbfb1ef2c058c72",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/HCLTECH.parquet": "72c0f343545a88aa64bbc3072dab93c7f3b6b53f90a2b91c0b9caae7c5952c73",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/HDFCBANK.parquet": "ecff123b3a46871580334889a00a179435a590bf02d386b48c63439440f014d6",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/HINDALCO.parquet": "e586a2384a7ab45150737a7b1cd6ad0891f2008f3659ecc9a9ef5022a402fcde",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/HINDUNILVR.parquet": "3c9cc7c9ab9ff5a30ef342853f67bc5bff1c383cbfa3904a219a5bfe30f1e4c8",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/ICICIBANK.parquet": "1a20b687682ae8a1a3e8dc479ff0fc6deb648360784e96ecfd47c0985f2a7116",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/INDUSINDBK.parquet": "ecd2f37109a9855b4c1af9ebf67857b1d1002e44ff3b19dad77bbf53ffdbb2ab",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/INFY.parquet": "6c75e6715f22711e8cdd4f268128be0ea49eb71353a201f00d12815c7163c04b",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/ITC.parquet": "bd4f7a94c976ff262407a55121c195da4a2f3bb08291a3c957c705152f9d0f59",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/JSWSTEEL.parquet": "9d4abe5bd98b58f2c80edb574a73f7df84d99742c04faf648b6bab8875392ef7",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/KOTAKBANK.parquet": "572469c570bed0cf22c4a52362a1f038b65428b54797b8c4b690fb5c47a2c3b7",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/LT.parquet": "f99aa555fe5d66fcb7864c771ca47010565447a6d1af8f0154fa39be6c5d8023",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/MARUTI.parquet": "2f06b248fba1f54b52088c33a1e025bb4ebad6f6aa181f0b3eeaabe3b90a8704",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/NESTLEIND.parquet": "097998306f3532622b858dce71c73887c1cb6e731db1747fb1ce791fadf46659",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/NTPC.parquet": "6ee729927a86b530c2f75d0da34b87c4aa88997552a6d5f043f117b7e6edfc0f",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/ONGC.parquet": "bc0b2cba94af79d408ccd8a49bef5dcaa85e6c3e55779b18f4ceaf681d348e0a",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/POWERGRID.parquet": "a883e8d992fa081641a46df30571da33d511ff0dca35ad27dec6aada12531d8f",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/RELIANCE.parquet": "4269a2b2ffb3f359ee7d400f91d2e1a197923a7ff4b47cfe0b24bb8c5b5bdd61",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/SBIN.parquet": "5136d1779109e722a9189e43afc6cdd77f4713af9f829c10361ba81471fdb075",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/SUNPHARMA.parquet": "17c0fc18aaa2a85d44ea9d9aec72cb1881e173ef0f6feb36cf42559183ecffe9",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/TATASTEEL.parquet": "13b8dab69d588dc256c1c79b33653b8c7714af9e7ee941659eef672b581ec5dc",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/TCS.parquet": "4161012e102a0ea34c9a089a0111382514dfd627e6a94a02502e996fa6981698",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/TECHM.parquet": "73a8d5fed975accd8f23b7cb1da7da8b1f5cf81d5ca4d1017142eb8f315ca26e",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/TITAN.parquet": "d9ac491e5e24b0dddf81d2f17400fc33a6de8e420e14d5bce324dba32aef6922",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/ULTRACEMCO.parquet": "50a7dab9f4dc637ac12c80d3cb0edcb5399bb9ee1bf6b3f398c877d8217f4ade",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/EQ40/WIPRO.parquet": "191ebe9c3420720fba17e17cfbd9ad3259d9b2da029c212acda7a86ca2a19902",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/normalized/adjusted_EQ40_REFERENCE_ONLY.parquet": "37f88f839eb186afc26d1781b5f4fba66eff98272757399b24dc8f43e3aaa5af",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/actions/nse_2017_2023.parquet": "5aa08008be0baf64cfcafe22afc941e4742da19bc00fb6446c2ad489b914298e",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v2/normalized/exploratory_price_returns.parquet": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v2/normalized/return_quality_flags.parquet": "16053401308ed774dba2ea572bd3ad2e533c8548c1c60a03daa0b922b04873dc",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2/free_source_manifest.json": "e2faaed091741e190c3c2c24bd30fb1fc286fdadbce461b44e6a6e86bbc5d1c4",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2/permission_review.json": "08006c37115a86ca7957f37c94f0a330b42079568069ac0c4f41931f1276d1cd",
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2/data_audit_gate.json": "ffcf3ad06646ed2c4c3a530f57aaa77a13333472483babb43a7e5068f92dbf7e"
+  },
+  "sources": [
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2023/nse_2023.parquet",
+      "sha256": "b83d4a68ea1a8a8e5a277fccb5802c2535371c903a7dbc88bf6f0054c2f5e887",
+      "filename": "nse/year=2023/nse_2023.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2017/nse_2017.parquet",
+      "sha256": "2f8f620f4087ca92085e2bf2e07761654e009b5f34c985dfdef6367bad7b0c59",
+      "filename": "nse/year=2017/nse_2017.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2018/nse_2018.parquet",
+      "sha256": "5107b627a08681514aa2597a7798e756f27daf849960cb5ae4bae44c257c5f66",
+      "filename": "nse/year=2018/nse_2018.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2019/nse_2019.parquet",
+      "sha256": "0f650f62021d4e95e1728b665c42940d3de58cae7f9d9c9cff85141ed96fcf29",
+      "filename": "nse/year=2019/nse_2019.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2020/nse_2020.parquet",
+      "sha256": "082b50730767c7c316fccb3d849d0d2b29a1864fe0769307be7baaa3bd30397d",
+      "filename": "nse/year=2020/nse_2020.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2021/nse_2021.parquet",
+      "sha256": "3f5be5d8f684cd531786ebf95aa078642842572e17d83240073b45d79372b18d",
+      "filename": "nse/year=2021/nse_2021.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/nse/year=2022/nse_2022.parquet",
+      "sha256": "23c40086ca1936f86957708c092b4a3ca777735522030060f20770925b6f143e",
+      "filename": "nse/year=2022/nse_2022.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2017.parquet",
+      "sha256": "c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0",
+      "filename": "actions/nse_2017.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2018.parquet",
+      "sha256": "9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161",
+      "filename": "actions/nse_2018.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2019.parquet",
+      "sha256": "c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545",
+      "filename": "actions/nse_2019.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2020.parquet",
+      "sha256": "941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668",
+      "filename": "actions/nse_2020.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2021.parquet",
+      "sha256": "6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7",
+      "filename": "actions/nse_2021.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2022.parquet",
+      "sha256": "a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678",
+      "filename": "actions/nse_2022.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/actions/nse_2023.parquet",
+      "sha256": "e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9",
+      "filename": "actions/nse_2023.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2017.parquet",
+      "sha256": "7d039bb18925ce827b09ad98b7fbc5732303399ec90c6a7fdd8e211288da8486",
+      "filename": "prices_adjusted/nse_2017.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2018.parquet",
+      "sha256": "b2cb72f84d11a930c548780e5ec42bbc079c826b42b43560cbabe963ba08c3e1",
+      "filename": "prices_adjusted/nse_2018.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2019.parquet",
+      "sha256": "f2ab1e487b30eaa05e385995e92a79e12361726ebfd8e0c057c2dd36d7ef72d7",
+      "filename": "prices_adjusted/nse_2019.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2020.parquet",
+      "sha256": "37e924e9b20d0b0c62ab55665a311c3fddde8e95df74e14360ae593d90f4374a",
+      "filename": "prices_adjusted/nse_2020.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2021.parquet",
+      "sha256": "8628ac9a457eb334cb4601d70fe58df186be3f44d52d502bc5d65b2d032c7f4d",
+      "filename": "prices_adjusted/nse_2021.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2022.parquet",
+      "sha256": "a8adb99b716faea2392f4ed2ceac021650ac1b8f659a2236090fc8572b72657e",
+      "filename": "prices_adjusted/nse_2022.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/prices_adjusted/nse_2023.parquet",
+      "sha256": "85cde409cb1016e4250e00c86b8ccd2d1af9fa42f839eee11b7223be7635e405",
+      "filename": "prices_adjusted/nse_2023.parquet"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v1/raw/tejhq/symbol_history/nse.parquet",
+      "sha256": "04045614d4936751cffb1f2f4d6bbf7ac8abf1dbfcf6440ccb18894b8637f6cd",
+      "filename": "symbol_history/nse.parquet"
+    }
+  ]
+}

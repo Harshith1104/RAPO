@@ -1,0 +1,28 @@
+{
+  "schema_version": "RAMA_BOUNDED_REVIEW_ADDITIVE_SEAL_V1",
+  "recorded_at": "2026-10-28T08:58:34.320952+00:00",
+  "sha256": {
+    "research_data/rama_x_ax2_evidence/v1/actions.json": "5b0d62190abf725f1335c2f952a1f41a31401df9d5e4d76c5fc09d16aec25e65",
+    "research_data/rama_x_ax2_evidence/v1/all_gap_source_observations.csv": "dcb9aa1ec8960b58c682dbc19e2ebd6452d2d8a6b8051e65e8ecc7992f37cd4b",
+    "research_data/rama_x_ax2_evidence/v1/announcements.json": "8a38ee2fdde61cf3dc89303ae9862372e4a05263fc16e281ef55975ebcbc45b7",
+    "research_data/rama_x_ax2_evidence/v1/budget2020.json": "83878f14ba33c619ac53d295f7de13fcb4a46bd0f1faecc35534f654a431f95d",
+    "research_data/rama_x_ax2_evidence/v1/cal2017.json": "f069290afa3627a5e227261cd6eeac52cd2b56161662df6fd101d13161ad2e0a",
+    "research_data/rama_x_ax2_evidence/v1/cal2018.json": "28c2ff35fde8351ebf0310c4aa15306e6d5d505f753d5e8aac7591a9dc91b557",
+    "research_data/rama_x_ax2_evidence/v1/cal2019.json": "9b22d47767c353e05494d9d05475ec1df01d72b7463f08cbde838bafa6544e4a",
+    "research_data/rama_x_ax2_evidence/v1/cal2020.json": "c9f2689d120d8a002861e80f9b52d882238f7cf0654c969520a2dae8e6b4e0fe",
+    "research_data/rama_x_ax2_evidence/v1/cal2021.json": "564b55b1c704f44a28aaae9ce8fd5cf8cc1d12eeb78a9850f64fd1c30e6537ca",
+    "research_data/rama_x_ax2_evidence/v1/cal2022.json": "5387dcc12111164e21037c86386fc95f8eadf2fe03aa9128e4112610227a9fb6",
+    "research_data/rama_x_ax2_evidence/v1/cal2023.json": "aa59430686b99343815e8553b0715e223937a24f79175585813899a890b804e0",
+    "research_data/rama_x_ax2_evidence/v1/data_dictionary.json": "e61ff9bfdcb57a5bcaee294e595534124f805376a21e227cb4fa048b57aa7392",
+    "research_data/rama_x_ax2_evidence/v1/local_source_inventory.json": "ea80d391ad0c657a2c70d57fb3f77f68b1217c01ce5bed4e6ea720363ef73508",
+    "research_data/rama_x_ax2_evidence/v1/network_probe.json": "9694a7bcd1da3915704e7758f9e19e48e164fe76f82f90c38114cb90176fbdab",
+    "research_data/rama_x_ax2_evidence/v1/provider.json": "5785c9dd28cc34d839384a9d2efe82b39df477163fe55fc356f30089da76b32b",
+    "research_data/rama_x_ax2_evidence/v1/recovered_gap_content_18.csv": "45024fc4a0b22b8c2e887617fad8bd89ba42ff6a0085fa593b32dc2e0f009046",
+    "research_data/rama_x_ax2_evidence/v1/reports.json": "983a5faefca923041b4dbd5f692b27bb7bd65fce08cc7b6e33c54dee02cd19e0",
+    "research_data/rama_x_ax2_evidence/v1/security_masters.json": "82802c268e7107ccafdabc9bd158620a0f774f7667cd6d206e92934d527bec44",
+    "research_data/rama_x_ax2_evidence/v1/subscription.json": "a99843869736c94551dd2b935df7697e26c5a1e7faa27115d4e832a0fbe2dff6"
+  },
+  "manifest_hash": "6f5331a92040b34cebb71cab5aa8b56a65afda172b572a1e51dd34169c1183bb",
+  "integrity_seal_not_operational_approval": true,
+  "prior_seals_untouched": true
+}

@@ -1,0 +1,29 @@
+{
+  "passed": 18,
+  "failed": 0,
+  "checks": [
+    "existing QuantLab shell",
+    "five existing strategy panels",
+    "15 genuine observed quote rows",
+    "historical snapshot and closed connection explicit",
+    "HMM Regime facts",
+    "Paired Comparison facts",
+    "Strategy Monitoring facts",
+    "execution remains disabled",
+    "existing bridge reused in targets panel",
+    "explicit preview blocked on isolated account",
+    "responsive targets 390",
+    "responsive targets 1500",
+    "responsive actual evidence 390",
+    "responsive actual evidence 1500",
+    "existing navigation",
+    "reattach after React navigation",
+    "only explicit preview POST",
+    "no JS runtime errors"
+  ],
+  "actual_quotes_displayed_from_saved_verification": 15,
+  "current_quotes_eligible": 0,
+  "orders": 0,
+  "provider_connections_by_browser": 0,
+  "validation_credentials_loaded": false
+}

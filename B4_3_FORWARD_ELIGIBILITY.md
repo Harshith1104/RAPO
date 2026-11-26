@@ -1,0 +1,9 @@
+# B4.3 — prospective decision: INACTIVE
+
+Highest defensible RAMA-Rank improvement evidence: **Level0**. Numerical functionality and negative research findings are real; they do not establish financial alpha. XGBoost fails the stronger Ridge comparison; HMM fails both corrected matched gates. No candidate is promoted, prospective model frozen, shadow account created, retrospective signal relabeled forward, or automatic virtual/broker trading enabled. Prospective observations=0.
+
+[Versioned state](outputs/b4_3/v2/forward_status.json) and [trial ledger](outputs/b4_3/v2/experiment_registry.json) bind the decision. Research protocol/model files are frozen for audit/reproduction, which is **not** a trading-candidate activation freeze. The API exposes stored evidence by GET only and rejects unsupported financial/activation fields even if its public JSON is rehashed. Changing stored JSON does not grant account permissions.
+
+A later eligible candidate must freeze architecture/features/seed and parameters, training cutoff, universe/action/identity and completed-bar availability rules,20-session target, allocation/risk/cost constraints, rebalance timing, code/config/source hashes, selection record and activation timestamp **before genuinely new outcomes**. Collection defaults to passive signal logging in a separate research account; no retrospective bootstrap of a forward curve. 2024–2025 remain exposed and pre-freeze2026 retrospective. Authorized current quotes alone do not supply qualified completed historical features or action chains.
+
+Next controlled experiment, not performed here: after bounded authentic price/action/publication repair, predeclare one comparison of the existing simple Ridge versus percentile regression using newly available, genuinely later observations and fixed features. Do not add more HMM variants because the three-state descriptive loss looks smaller. No B5 or automatic trading starts in this phase.

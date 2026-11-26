@@ -1,0 +1,46 @@
+{
+  "schema_version": "B2_5_PRESERVATION_V1",
+  "original_protected": {
+    "total": 1260,
+    "unchanged": 1259,
+    "changed": [
+      ".gitignore"
+    ]
+  },
+  "b3_seal": {
+    "total": 76,
+    "unchanged": 74,
+    "changed": [
+      "paper_trading/frontend/src/QuantTerminal.tsx",
+      "paper_trading/frontend/src/TradingChart.tsx"
+    ]
+  },
+  "pre_redesign": {
+    "total": 104,
+    "unchanged": 99,
+    "changed": [
+      "paper_trading/frontend/index.html",
+      "paper_trading/frontend/package-lock.json",
+      "paper_trading/frontend/package.json",
+      "paper_trading/frontend/src/QuantTerminal.tsx",
+      "paper_trading/frontend/src/TradingChart.tsx"
+    ]
+  },
+  "authorized_frontend_changes": [
+    "paper_trading/frontend/index.html",
+    "paper_trading/frontend/package-lock.json",
+    "paper_trading/frontend/package.json",
+    "paper_trading/frontend/src/QuantTerminal.tsx",
+    "paper_trading/frontend/src/TradingChart.tsx"
+  ],
+  "unexpected_changes": [],
+  "all_pre_redesign_backend_files_unchanged": true,
+  "previous_b3_reports_and_outputs_unchanged": true,
+  "env_metadata_exact_comparison": false,
+  "env_metadata_consistent_at_microsecond_resolution": true,
+  "env_mtime_baseline_rounding_delta_ns": -113,
+  "env_mode": "0o600",
+  "env_contents_never_opened_by_this_audit": true,
+  "env_ignore_rule_retained": true,
+  "existing_python_and_frontend_tests_unchanged": true
+}

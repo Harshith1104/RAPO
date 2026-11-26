@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-10-30T06:04:46.396751+00:00",
+  "rank_inactive_registration_design_review": "GO",
+  "rank_genuine_deployment_activation": "NO_GO",
+  "prospective_package_review": "GO",
+  "forward_collection_fit_prediction_scheduling": "NO_GO",
+  "candidate9_modified": false,
+  "collector": "INACTIVE_LOCAL_ONLY",
+  "tests_passed": 46,
+  "forward_qualified_rows": 0,
+  "model_fits": 0,
+  "alpha_claim": false,
+  "next_rank_decision": "Whether to authorize external inactive registration/design review; keep genuine-entrypoint blocker separate",
+  "next_X_decision": "Review prospective protocol/data entitlement and multi-year runway before any real capture authorization"
+}

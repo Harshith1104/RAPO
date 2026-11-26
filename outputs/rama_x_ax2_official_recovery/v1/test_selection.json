@@ -1,0 +1,31 @@
+{
+  "selected": [
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2017-10-19]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2018-11-07]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2019-10-27]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2020-02-01]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2020-11-14]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2021-11-04]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2022-10-24]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_actual_archives_all_crc_dates_members_exact16_and_provenance[2023-11-12]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_malformed_source_is_rejected_without_repairing_values[duplicate-EXACT16_EQ_UNIQUE]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_malformed_source_is_rejected_without_repairing_values[date-TRADING_DATE]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_malformed_source_is_rejected_without_repairing_values[header-CSV_HEADER]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_malformed_source_is_rejected_without_repairing_values[volume-INTEGER_VOLUME_TRADES]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_malformed_source_is_rejected_without_repairing_values[ohlc-OHLC_RANGE]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_malformed_source_is_rejected_without_repairing_values[isin-ISIN_CHECKSUM]",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_corrupted_zip_rejected_in_scratch",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_panel_all_original_values_unchanged_and_gaps_exactly_filled",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_provider_conflicts_exact_positions_and_no_provider_values_spliced",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_documented_ex_dates_split_units_even_before_raw_isin_switch",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_current_observation_cannot_qualify_historical_decisions",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_frozen_gate_blocks_before_any_estimator",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_sealed_37_case_receipt_and_frozen_implementation_bindings",
+    "outputs/rama_x_ax2_official_recovery/v1/test_recovery.py::test_all_gap_neighbors_and_action_identity_mismatches_remain_explicit"
+  ],
+  "deselected": [],
+  "baseline_temp": "/tmp/rama_ax2_official_recovery_v1",
+  "old_tests_modified": false,
+  "legacy_expected_failures_unchanged": true,
+  "isolation": "Real protected state write-fused;all fixture mutations must be under scratch /tmp"
+}

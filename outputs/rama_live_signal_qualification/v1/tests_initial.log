@@ -1,0 +1,51 @@
+...........................F.                                            [100%]
+=================================== FAILURES ===================================
+_______ test_real_current_attempt_stays_blocked_and_never_runs_inference _______
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f3e8bdd4e90>
+
+    def test_real_current_attempt_stays_blocked_and_never_runs_inference(monkeypatch):
+        from research.rama_live_signal_qualification.v1.audit import build_context
+        def prohibited(*a,**k):raise AssertionError('UNQUALIFIED_REAL_INFERENCE')
+        monkeypatch.setattr('research.qualification_b48.core.frozen_preview',prohibited)
+>       ctx,h,s=build_context();result=QualifiedRankHistory(s).attempt(ctx,h)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/rama_live_signal_qualification/v1/test_admission.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+paper_trading/qualified_rank_history.py:218: in attempt
+    result=self.admit(ctx,histories)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+paper_trading/qualified_rank_history.py:142: in admit
+    window=self._context(ctx);rows=[];by_symbol={h.symbol:h for h in histories}
+           ^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <paper_trading.qualified_rank_history.QualifiedRankHistory object at 0x7f3e639a9950>
+ctx = AdmissionContext(evaluated_at=datetime.datetime(2026, 10, 31, 6, 1, 8, 913646, tzinfo=datetime.timezone.utc), cutoff='...eef9745', observed_at='2026-10-23T16:32:07.173761+00:00')), processing_version='RAMA_RANK_QUALIFIED_SHADOW_HISTORY_V1')
+
+    def _context(self,ctx):
+        from research.rama_rank.core import FEATURES
+        from research.prospective_b45.ledger import sha
+        s=ctx.spec
+        if s.get('feature_names')!=FEATURES or s.get('minimum_history')!=126 or s.get('minimum_stocks')!=15 or s.get('horizon')!=20:
+            raise ValueError('FROZEN_SCHEMA_OR_REQUIREMENTS_CHANGED')
+        if sha(s['artifact'])!=s.get('artifact_hash') or ctx.model_ref.sha256!=s.get('original_artifact_sha256'):
+            raise ValueError('FROZEN_MODEL_BINDING_CHANGED')
+        self.store.verify(ctx.model_ref,ctx.evaluated_at)
+        original=json.loads((self.store.root/ctx.model_ref.path).read_text())
+        if any(original[k]!=s['artifact'].get(k) for k in original) or s['artifact'].get('indicator_indices')!=[]:
+            raise ValueError('ARTIFACT_DIFFERS_FROM_PINNED_MODEL_FILE')
+        self.store.verify(ctx.freeze_ref,ctx.evaluated_at)
+        frozen=json.loads((self.store.root/ctx.freeze_ref.path).read_text())
+        if frozen['payload']!=s:raise ValueError('FROZEN_SPECIFICATION_CHANGED')
+        self.store.verify(ctx.calendar_ref,ctx.evaluated_at)
+        actual_codes={str((self.store.root/ref.path).resolve()):ref.sha256 for ref in ctx.code_refs}
+>       if not ctx.code_refs or actual_codes!=s['code_hashes']:raise ValueError('FROZEN_PROCESSING_PINS_REQUIRED')
+                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: FROZEN_PROCESSING_PINS_REQUIRED
+
+paper_trading/qualified_rank_history.py:127: ValueError
+=========================== short test summary info ============================
+FAILED research/rama_live_signal_qualification/v1/test_admission.py::test_real_current_attempt_stays_blocked_and_never_runs_inference
+1 failed, 28 passed in 3.61s

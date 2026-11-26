@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE237A01036/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:08.613915+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "KOTAKBANK",
+  "instrument_key": "NSE_EQ|INE237A01036",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:08.114719+00:00",
+  "sha256": "9908dd7091445d4077aa5f55b9203d2f431b33775e697c7366dff41d46c57a0a",
+  "file": "private/9908dd7091445d4077aa5f55b9203d2f431b33775e697c7366dff41d46c57a0a.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

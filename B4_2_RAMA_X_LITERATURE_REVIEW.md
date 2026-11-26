@@ -1,0 +1,19 @@
+# RAMA-X — focused prior-art review
+
+23 October 2026. Review informed the hypothesis choice before new evaluation; this report assembles that record. It is not an exhaustive novelty search.
+
+| Primary reference | Methodological lesson | Difference from RAMA-X / access limit |
+|---|---|---|
+| [Christensen, Turner & Godsill (2020)](https://arxiv.org/html/2006.08307v1) | Intraday latent momentum, side information and input-output HMM transitions already exist | We use daily residual expert reliability with fixed transitions. We do not reproduce their intraday data or claim an input-dependent transition model. Abstract and selected full-text method sections reviewed. |
+| [DeMiguel, Garlappi & Uppal, hhm075](https://doi.org/10.1093/rfs/hhm075) | Estimation error motivates the 1/N comparison and skepticism toward optimized portfolios | Original DOI/full-text routes were inaccessible here; bibliographic identity verified, no new paper-specific numerical result attributed. The present equal-weight control is implemented, not evidence that 1/N always wins. |
+| [Ledoit & Wolf, original paper](https://bse.eu/sites/default/files/working_paper_pdfs/92.pdf), [author abstract](https://www.ledoit.net/honey_abstract.htm) | Shrinkage controls extreme noisy covariance estimates that perturb MVO | Existing sklearn Ledoit-Wolf is reused. Its scaled-identity target is not falsely described as an exact replication of the paper's constant-correlation estimator. |
+| [Bailey & López de Prado (2014), author manuscript](https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf) | Selection and non-normality undermine selected Sharpe claims | No financial-return chain exists here, so no deflated Sharpe is computed. Prespecified paired error tests use Holm correction instead. |
+| [Majumder et al., multivariate HMM portfolio selection](https://arxiv.org/abs/2406.02297) | HMM-based cross-security portfolio construction is established prior art | A joint latent stock model is not the same as our market-state residual-expert reliability model. Abstract reviewed; no replication claimed. |
+| [MacLean, Yu & Zhao (2022)](https://www.mdpi.com/1911-8074/15/8/337) | HMM and entropy-based portfolio selection are established | Publisher-indexed abstract available; direct full page later rate-limited. Their return-risk Rényi entropy is not our normalized posterior Shannon entropy. |
+| [Devulapally & Tripurana, Indian momentum study](https://arxiv.org/abs/2302.13245) | Indian momentum/reversal research already exists across sampling horizons | Abstract reviewed; reported profits are not adopted as verified facts for our universe/costs. Our target is one-session residual return under delayed information. |
+| [DeMiguel et al., norm-constrained allocation](https://doi.org/10.1287/mnsc.1080.0986) | Constraints/weight regularization can address estimation error | Robust allocation and transaction-distance penalties are not novel HMM inventions. Publisher abstract reviewed. |
+
+Known methods: Gaussian HMM filtering, persistence, posterior entropy, beta residualization, shrinkage, ridge conditional experts, constrained MVO and multiplicity adjustment. **Project-specific new test:** remove conventional-risk explanation from persistence/entropy, estimate their relationship to residual-expert error on a separate calibration year, and test the marginal reliability shrinkage before claiming allocation value.
+
+A fixed-transition hazard contains no new information beyond state probabilities; the affine identity is exact. Consequently we claim neither global mathematical originality nor an independent transition predictor. The empirical NSE falsification and implementation are new to this project. The literature supports testing the idea, not its profitability. Access limitations above are retained rather than pretending every cited full paper was read.
+

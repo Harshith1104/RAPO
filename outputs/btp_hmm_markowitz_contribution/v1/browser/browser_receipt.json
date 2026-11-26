@@ -1,0 +1,69 @@
+{
+  "passed": 15,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "existing comparison and new contribution render",
+      "status": "PASS"
+    },
+    {
+      "check": "source scope and qualification caveat visible",
+      "status": "PASS"
+    },
+    {
+      "check": "full contribution table has all33 rows",
+      "status": "PASS"
+    },
+    {
+      "check": "sealed standalone charts render",
+      "status": "PASS"
+    },
+    {
+      "check": "HMM view preserves probabilities plus contribution",
+      "status": "PASS"
+    },
+    {
+      "check": "sealed RAMA-Rank view remains functional",
+      "status": "PASS"
+    },
+    {
+      "check": "sealed RAMA-X view remains functional",
+      "status": "PASS"
+    },
+    {
+      "check": "sealed Markowitz view remains functional",
+      "status": "PASS"
+    },
+    {
+      "check": "date selection preserves global33-date section",
+      "status": "PASS"
+    },
+    {
+      "check": "strict qualification hides exploratory contribution",
+      "status": "PASS"
+    },
+    {
+      "check": "no horizontal overflow 390",
+      "status": "PASS"
+    },
+    {
+      "check": "no horizontal overflow 1500",
+      "status": "PASS"
+    },
+    {
+      "check": "only read requests",
+      "status": "PASS"
+    },
+    {
+      "check": "no account broker or order requests",
+      "status": "PASS"
+    },
+    {
+      "check": "no JavaScript runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "javascript_errors": [],
+  "source": "Real headless Firefox;existing BiDi helper;GET-only read server",
+  "original_five_views_preserved": true
+}

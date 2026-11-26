@@ -1,0 +1,44 @@
+{
+  "schema_version": "RAMA_RANK_CANDIDATE7_INDEPENDENT_ACCEPTANCE_V1",
+  "decision": "FAIL",
+  "candidate": 7,
+  "material_finding_ids": [
+    "C7-ACCEPT-01"
+  ],
+  "scope": "Version-bound evaluation/read safety, five repair areas and retained closed invariants; isolated QA only",
+  "original_six": {
+    "passed": 6,
+    "failed": 0
+  },
+  "independent_tests": {
+    "passed": 14,
+    "failed": 2,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "repeat": {
+    "passed": 0,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "ack_contract": {
+    "passed": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "harness_classification": "B_RESOLVED_AUDIT_HARNESS",
+  "no_candidate_implementation_edits": true,
+  "protocol_hash": "66a60b805e6cb636f66d03337acef133653fd66c732f3421c38f00c9a2d87089",
+  "processing_hash": "71aa2d16434e1bcdb952e73ab1561373353460e33804f9132f684c1c73f715f2",
+  "registration": "NOT_PERFORMED_NOT_READY",
+  "approval": "NOT_GRANTED",
+  "recorder": "OFF_PAUSED",
+  "reason": "Late durable correction can leave direct evaluation metrics unmarked as an older ledger snapshot",
+  "smallest_corrective_action": "Bind every direct evaluate response to the ledger head actually read and document snapshot semantics. If promising current-head semantics, recheck the head and suppress/retry on change before returning. Add the exact interleaving regression. No implementation changed here.",
+  "no_new_numbered_audit_or_rewrite_launched": true
+}

@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-10-31T08:06:45.398926+00:00",
+  "normal_browser": true,
+  "primary_url": "https://www.nseindia.com/report-detail/eq_security",
+  "selected_symbol": "HDFCBANK",
+  "series": "EQ",
+  "start": "2024-05-02",
+  "end": "2026-10-30",
+  "new_official_exports": 2,
+  "export_rows_each": 621,
+  "repeated_export_gap_seconds": 65.304357,
+  "original_source_publication_times": null,
+  "first_complete_observation": "2026-10-31T07:55:46.389651+00:00",
+  "second_complete_observation": "2026-10-31T07:56:51.694008+00:00",
+  "CSV_sha256": "5dbb9473c0846061141032bdbfee4630e0ace0543d15f6042cc00dbb649cd906",
+  "source_price_conversion": false,
+  "wide_market_scraping": false,
+  "new_Upstox_requests": 0,
+  "credentials_read": false,
+  "automated_bulk_data_rights_inferred": false,
+  "normal_browser_closed": true,
+  "documentation_checks": [
+    {
+      "url": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+      "observed_date": "2026-10-31",
+      "finding": "No complete cash-history adjustment/rounding contract found in reviewed page"
+    },
+    {
+      "url": "https://upstox.com/help-center/can-i-access-historical-data-from-the-upstox-web-platform-and-mobile-app-229955/",
+      "observed_date": "2026-10-31",
+      "finding": "Chart history availability, not provider adjustment provenance"
+    },
+    {
+      "url": "https://upstox.com/help-center/why-does-my-traded-price-not-reflect-among-the-high-and-low-values-on-the-chart-249886/",
+      "observed_date": "2026-10-31",
+      "finding": "Discusses chart sampling/TbT; cannot certify V3 daily cash-close adjustment"
+    }
+  ]
+}

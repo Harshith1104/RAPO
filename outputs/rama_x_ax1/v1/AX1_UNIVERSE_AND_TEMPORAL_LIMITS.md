@@ -1,0 +1,7 @@
+# AX1 — Universe and evaluation limitations
+
+Potential universe is the exact earlier 40-stock survivor-selected cohort. Do not present it as an unbiased historical listing/constituent universe. The prior 36-stock RAMA-Rank experiment excludes BAJFINANCE, DRREDDY, KOTAKBANK, NESTLEIND for unresolved historical/current identity chains. AX1 declares the same explicit exclusions; the raw 40-stock inventory still reports all names and does not suppress failures. Historical price-row ISINs are preserved without relinking using today's master.
+
+The pinned exploratory panel covers 2017–2023. AX1 v 1 intentionally limits itself to that existing panel. 2024–2025 remain exposed; their exclusion here is a bounded-scope choice, not a claim they could become a pristine holdout. Pre-freeze 2026 history/current previews are also not automatically fresh validation. Source-vintage, action/publication and sector-history limitations prevent a defensible AX1PITsample; no model-training/evaluation dates are qualified. Existing earlier retrospective analyses are preserved, not retroactively invalidated or upgraded.
+
+B49's registered monthly 126-matched-month/180-slot experiment is separate and unchanged. AX1 would use daily research diagnostics with dependence controls, not replace that protocol or relabel stock-day counts as independent months. Future qualified AX1 evidence would still be exploratory and would require separately frozen fresh observations for confirmation.

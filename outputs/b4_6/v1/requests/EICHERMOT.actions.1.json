@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE066A01021/corporate-actions",
+  "retrieved_at": "2026-10-23T17:00:42.032060+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "EICHERMOT",
+  "instrument_key": "NSE_EQ|INE066A01021",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:00:41.486896+00:00",
+  "sha256": "5701207b54307e6fcddd785bf6fda04d98b29ed7977f3b7fda57728a9b91fbdc",
+  "file": "private/5701207b54307e6fcddd785bf6fda04d98b29ed7977f3b7fda57728a9b91fbdc.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

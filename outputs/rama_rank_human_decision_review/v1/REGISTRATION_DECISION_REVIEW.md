@@ -1,0 +1,13 @@
+# READY_TO_REQUEST_EXPLICIT_INACTIVE_REGISTRATION_AUTHORIZATION
+
+An external administrative INACTIVE record for the unchanged, independently accepted candidate 9 is appropriate for a separate human authorization decision. No registration has been executed. The proposed action is deliberately limited to one exclusive-create record outside every runtime registry, configuration and genuine store. It provides an inventory/audit record, not a working registered genuine entrypoint.
+
+The read-only review revalidates the existing payload through `research/rama_readiness_program/v1/rank_entrypoint.py::review`, exact candidate closure, parent/science/recorder equality, independent acceptance identity and OFF controls. `candidate_binding_review.json` retains all 95 code and 13 data pins. The existing external preview remains an unsigned, unsubmitted proposal with no authority or actual registration date.
+
+The active registry is an immutable data dependency of candidate 9. Replacing it would invalidate the accepted closure. An external record avoids that mutation; it does not make candidate 9 eligible for genuine writes. Its inherited `research/safety_b493/adapter.py::SafetyRecorder._approved` still raises `UNREGISTERED_B493_CANDIDATE_REAL_WRITES_FORBIDDEN` after base approval checks for non-QA use. There is no review command that registers or activates it. Search of current runtime source found no consumer of the external preview; this is a bounded static observation, not acceptance of an unspecified future integration.
+
+The proposed record introduces no scientific, feature, model, universe, outcome, censor, calendar or processing change. A future genuine registered-entrypoint closure would require its own explicit authorization, immutable identity and independent acceptance if any pinned dependency changes. No new candidate or guard bypass is proposed here.
+
+Decision materials: `GATE_BY_GATE_APPROVAL_MATRIX.md`, `EXACT_AUTHORIZATION_REQUIRED.md`, `REGISTRATION_RISK_AND_ROLLBACK.md`. Evidence: prior acceptance `outputs/rama_rank_candidate9_acceptance/v1/candidate9_acceptance_verdict.json`, prior operator/guard/entrypoint decisions, and `evidence_manifest.json`. Exact reviewed preview SHA256: `16bf7f5be1ca1f867c76fff3868297c97163b60ed080f859cba67f28ee43bdc2`.
+
+Verification: 21 focused review assertions pass across both tracks; five synthetic guard probes never construct a recorder or ledger. The QA-flag branch check exercises actual inherited approval parsing with fictional proofs, not real authorization. Old 15 acceptance cases and 82 retained regressions are preserved evidence, not rerun or relabeled as this review's tests. See `focused_review_checks.json` and `PRESERVATION_RECEIPT.md`.

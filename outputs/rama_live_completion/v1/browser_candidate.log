@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 194, in _run_module_as_main
+  File "<frozen runpy>", line 164, in _get_module_details
+  File "<frozen importlib._bootstrap_external>", line 893, in get_code
+  File "<frozen importlib._bootstrap_external>", line 823, in source_to_code
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_completion/v1/browser.py", line 94
+    posts=[e['params']['request'] for e in b.events if e.get('method')=='network.responseCompleted' and e['params']['request'].get('method')=='POST']
+IndentationError: unexpected indent

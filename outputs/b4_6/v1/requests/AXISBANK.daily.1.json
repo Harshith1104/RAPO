@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE238A01034/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:00:06.304898+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "AXISBANK",
+  "instrument_key": "NSE_EQ|INE238A01034",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:00:05.721579+00:00",
+  "sha256": "bbcb6eeee4aa839599f64dfada4fc941b3d761c37d97c02e35f318a87c0a920c",
+  "file": "private/bbcb6eeee4aa839599f64dfada4fc941b3d761c37d97c02e35f318a87c0a920c.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

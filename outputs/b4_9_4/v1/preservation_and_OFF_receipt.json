@@ -1,0 +1,58 @@
+{
+  "existing": {
+    "total": 5397,
+    "matched": 5397,
+    "mismatches": []
+  },
+  "runtime": {
+    "total": 130,
+    "matched": 130,
+    "mismatches": []
+  },
+  "runtime_file_set_unchanged": true,
+  "env_metadata_unchanged": true,
+  "env_contents_not_read_or_hashed": true,
+  "genuine_ledger": {
+    "count": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "chain_valid": true,
+    "latest_mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    },
+    "genuine_prediction_events": 0,
+    "genuine_outcome_events": 0
+  },
+  "prior_seals": {
+    "B491": {
+      "total": 1496,
+      "matched": 1496,
+      "mismatches": []
+    },
+    "B492": {
+      "total": 11,
+      "matched": 11,
+      "mismatches": []
+    },
+    "B493": {
+      "total": 41,
+      "matched": 41,
+      "mismatches": []
+    }
+  },
+  "implementation_unchanged": true,
+  "old_tests_and_reports_unchanged": true,
+  "approval_granted": false,
+  "recorder": "OFF",
+  "paused": true
+}

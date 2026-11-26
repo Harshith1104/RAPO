@@ -1,0 +1,17 @@
+{
+  "schema_version": "stage25-authoritative-evidence-v1",
+  "review_date": "2026-10-21",
+  "sources": [
+    {"id":"NSE_COPYRIGHT", "url":"https://www.nseindia.com/static/nse-copyright", "review_method":"web open", "finding":"Permits accurate personal, non-commercial or educational downloads with NSE acknowledgement; no blanket redistribution/commercial permission."},
+    {"id":"NSE_POLICY", "url":"https://www.nseindia.com/static/market-data/nse-data-policy", "review_method":"web open", "finding":"Data usage/sharing policy and relevant subscription agreements govern intended use; public links do not confer unrestricted rights."},
+    {"id":"NSE_ARCHIVES", "url":"https://www.nseindia.com/static/resources/historical-reports-capital-market-daily-monthly-archives", "review_method":"web search", "finding":"Official directory links historical daily reports and India VIX; no individual historical price verified by this directory."},
+    {"id":"NSE_CA", "url":"https://www.nseindia.com/companies-listing/corporate-filings-actions", "review_method":"web open", "finding":"Official corporate-action interface is accessible; extracted page did not expose pilot historical action rows."},
+    {"id":"NSE_VIX", "url":"https://www.nseindia.com/static/products-services/indices-indiavix-index", "review_method":"web open", "finding":"VIX is annualized percent implied by NIFTY option bid/ask prices over the next 30 calendar days. No historical daily file publication clock verified."},
+    {"id":"NSE_HDFC_SPLIT", "url":"https://archives.nseindia.com/content/circulars/FAOP42168.pdf", "review_method":"web open PDF", "document_date":"2019-09-18", "symbol":"HDFCBANK", "effective_date":"2019-09-19", "record_date":"2019-09-20", "finding":"NSE F&O adjustment circular independently confirms underlying equity split 2:1. Share multiplier 2, theoretical price divisor 2. Derivatives strikes are NOT cash OHLC evidence."},
+    {"id":"NSE_HDFC_ISSUER_REPORT", "url":"https://nsearchives.nseindia.com/corporate/HDFCBANK_19072023144457_SEintimation_Reg34.pdf", "review_method":"web search extracted issuer annual report", "finding":"Issuer states earlier price highlights were divided by two for the 2019 split. This proves the convention of that table, NOT vendor row values or the vendor full adjustment chain."},
+    {"id":"INFY_ISSUER_FILING", "url":"https://www.sec.gov/Archives/edgar/data/1067491/000156459018016985/infy-20f_20180331.htm", "review_method":"web search", "finding":"Issuer filing confirms July 2018 recommendation of 1:1 bonus; does not independently certify pilot ex-date or cash OHLC."},
+    {"id":"ICICI_ISSUER", "url":"https://www.icici.bank.in/about-us/disclosures-to-stock-exchanges/2017", "review_method":"web search", "finding":"Issuer directory lists bonus disclosures; individual terms/ex-date not independently parsed."}
+  ],
+  "authoritatively_resolved_actions": [{"id":"HDFCBANK_SPLIT_20190919", "symbol":"HDFCBANK", "kind":"split", "effective_date":"2019-09-19", "share_multiplier":2.0, "evidence_id":"NSE_HDFC_SPLIT", "cash_price_reconstruction_authorized":false}],
+  "limits":"No precise historical publication/ingestion timestamp or complete adjustment chain is attested. Document date is not an intraday publication timestamp. Discovery snippets are explicitly weaker than downloaded file evidence."
+}

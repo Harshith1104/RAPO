@@ -1,0 +1,198 @@
+{
+  "schema_version": "LIVE_MODEL_CATALOG_V1",
+  "artifacts": [
+    {
+      "id": "ridge",
+      "path": "outputs/b4_3/v2/models/ridge_2023.json",
+      "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+      "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+      "version": "2023 fold / frozen existing bytes"
+    },
+    {
+      "id": "rank_calibration",
+      "path": "outputs/b4_3/v2/calibration.json",
+      "sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+      "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+      "version": "2023 fold / frozen existing bytes"
+    },
+    {
+      "id": "hmm",
+      "path": "outputs/b4_3/v2/hmm_diagnostics.json",
+      "sha256": "55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430",
+      "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+      "version": "2023 fold / frozen existing bytes"
+    },
+    {
+      "id": "rama_x",
+      "path": "outputs/b4_2/v2/calibration_models.json",
+      "sha256": "c9f76ae66ceee6a72f31c003bf366a88306264353b4cb9339e798a539ec836ec",
+      "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+      "version": "2023 fold / frozen existing bytes"
+    },
+    {
+      "id": "rama_x_hmm",
+      "path": "outputs/b4_2/v2/hmm_diagnostics.json",
+      "sha256": "4af9233626d47a777ed9e9437bef670f6b501bc8813957bda2f667b18ab73106",
+      "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+      "version": "2023 fold / frozen existing bytes"
+    },
+    {
+      "id": "rank_protocol",
+      "path": "research/rama_rank/protocol.json",
+      "sha256": "ea3a02469335f61bfe004e918ceabe19032cb419a9b43d74b5f40b552c2f19e5",
+      "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+      "version": "2023 fold / frozen existing bytes"
+    },
+    {
+      "id": "x_protocol",
+      "path": "research/rama_x/protocol.json",
+      "sha256": "70d30471b856b8ede1c43223f12aaac88e2d7e7ced285e11d7813554a7fe1440",
+      "scope": "ARCHIVED_RESEARCH_NOT_CURRENT_SIGNAL",
+      "version": "2023 fold / frozen existing bytes"
+    }
+  ],
+  "trained_rank_universe": [
+    "ADANIPORTS",
+    "APOLLOHOSP",
+    "ASIANPAINT",
+    "AXISBANK",
+    "BAJAJ-AUTO",
+    "BAJAJFINSV",
+    "BHARTIARTL",
+    "BRITANNIA",
+    "CIPLA",
+    "COALINDIA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HCLTECH",
+    "HDFCBANK",
+    "HINDALCO",
+    "HINDUNILVR",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "INFY",
+    "ITC",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "NTPC",
+    "ONGC",
+    "POWERGRID",
+    "RELIANCE",
+    "SBIN",
+    "SUNPHARMA",
+    "TATASTEEL",
+    "TCS",
+    "TECHM",
+    "TITAN",
+    "ULTRACEMCO",
+    "WIPRO"
+  ],
+  "strategies": {
+    "RAMA_RANK": {
+      "artifacts": [
+        "ridge",
+        "rank_protocol"
+      ],
+      "history": {
+        "minimum_return_observations": 126,
+        "minimum_close_observations": 127,
+        "calendar_prefix_sessions": 128,
+        "eligibility_count_window": 189,
+        "maximum_feature_window": 60,
+        "minimum_cross_section": 15,
+        "features": 15,
+        "delay_sessions": 1
+      },
+      "compatibility_blocker": "No admitted current feature-basis/identity/universe compatibility certificate; frozen coefficients alone are insufficient"
+    },
+    "RAMA_RANK_MARKOWITZ": {
+      "artifacts": [
+        "ridge",
+        "rank_calibration",
+        "rank_protocol"
+      ],
+      "history": {
+        "rank": {
+          "minimum_return_observations": 126,
+          "minimum_close_observations": 127,
+          "calendar_prefix_sessions": 128,
+          "eligibility_count_window": 189,
+          "maximum_feature_window": 60,
+          "minimum_cross_section": 15,
+          "features": 15,
+          "delay_sessions": 1
+        },
+        "risk": {
+          "risk_return_window": 756,
+          "minimum_per_stock_observations": 600,
+          "minimum_synchronous_rows": 126,
+          "units": "daily_decimal_return_squared"
+        }
+      },
+      "compatibility_blocker": "2023 held-out calibration has no qualified current applicability; return units cannot be inferred from raw ranking scores"
+    },
+    "HMM_MARKOWITZ": {
+      "artifacts": [
+        "ridge",
+        "rank_calibration",
+        "hmm",
+        "rank_protocol"
+      ],
+      "history": {
+        "rank": {
+          "minimum_return_observations": 126,
+          "minimum_close_observations": 127,
+          "calendar_prefix_sessions": 128,
+          "eligibility_count_window": 189,
+          "maximum_feature_window": 60,
+          "minimum_cross_section": 15,
+          "features": 15,
+          "delay_sessions": 1
+        },
+        "risk": {
+          "risk_return_window": 756,
+          "minimum_per_stock_observations": 600,
+          "minimum_synchronous_rows": 126,
+          "units": "daily_decimal_return_squared"
+        },
+        "hmm": {
+          "minimum_original_training_rows": 500,
+          "minimum_cross_section": 30,
+          "feature_window": 20,
+          "minimum_state_effective_support": 50,
+          "covariance_prior_rows": 126,
+          "requires": "same-model terminal posterior, continuous admitted calendar, current feature basis and parameter availability; no new fit"
+        }
+      },
+      "compatibility_blocker": "Archived 2023 HMM has no current same-model terminal/history and risk-basis qualification"
+    },
+    "RAMA_X_COMBINED": {
+      "artifacts": [
+        "rama_x",
+        "rama_x_hmm",
+        "x_protocol"
+      ],
+      "history": {
+        "protocol_minimum_history": 126,
+        "beta_window": 126,
+        "beta_minimum_rows": 50,
+        "beta_delay": 1,
+        "residual_scale_window": 63,
+        "residual_scale_minimum_rows": 50,
+        "momentum_skip": 5,
+        "momentum_window": 58,
+        "momentum_minimum_rows": 50,
+        "strict_momentum_minimum_rows": 58,
+        "reversal_window": 3,
+        "minimum_calibration_rows": 126,
+        "minimum_HMM_training_rows": 500,
+        "minimum_cross_section": 30,
+        "requires": "qualified residual history after warm-up, saved coefficients/scalers/reliability and error models, causal HMM continuity; saved forecast export is display-only"
+      },
+      "compatibility_blocker": "No complete qualified deployable current X4 feature/scaler/reliability/uncertainty/HMM bundle; AX2 is separate and blocked"
+    }
+  },
+  "execution": "SHADOW_ONLY_NO_EXECUTION_AUTHORITY"
+}

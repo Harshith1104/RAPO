@@ -1,0 +1,69 @@
+F
+=================================== FAILURES ===================================
+__________________ test_independent_40_stock_positive_control __________________
+
+lab = namespace(a=<research.safety_b493.adapter.SafetyRecorder object at 0x7f6aadde5fd0>, p={'schema_version': 'B493_INACTIV...posi0/initial/snapshot.json'), root=PosixPath('/tmp/quantlab-tests-18fjb95t/fixtures/test_independent_40_stock_posi0'))
+request = <FixtureRequest for <Function test_independent_40_stock_positive_control>>
+
+    def test_independent_40_stock_positive_control(lab,request):
+>       pred=decision(lab);out=endpoint(lab);result=lab.a.outcome(pred['record_hash'],lab.cal,out)
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b494.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/safety_b493/adapter.py:156: in outcome
+    self._approved();events=self._own();now=self.now();p=self.protocol;c=self.config
+                            ^^^^^^^^^^^
+research/safety_b493/adapter.py:43: in _own
+    def _own(self):return scoped(self._events(),self.config['protocol_hash'])
+                                 ^^^^^^^^^^^^^^
+research/monthly_b491/adapter.py:96: in _events
+    l=self._reader();return l.events() if l else []
+      ^^^^^^^^^^^^^^
+research/monthly_b491/adapter.py:76: in _reader
+    ledger=Ledger.readonly(path)
+           ^^^^^^^^^^^^^^^^^^^^^
+research/prospective_b45/ledger.py:41: in readonly
+    with obj.connect() as c:
+         ^^^^^^^^^^^^^
+tests/test_adversarial_b494.py:42: in guarded
+    return original(ledger)
+           ^^^^^^^^^^^^^^^^
+research/prospective_b45/ledger.py:36: in connect
+    c=sqlite3.connect(target,timeout=20,uri=getattr(self,'read_only',False));c.row_factory=sqlite3.Row;c.execute('PRAGMA foreign_keys=ON');c.execute('PRAGMA busy_timeout=20000');return c
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+event = 'sqlite3.connect'
+args = ('file:///tmp/quantlab-tests-18fjb95t/fixtures/test_independent_40_stock_posi0/AUDIT_DRY_RUN_ONLY.sqlite3?mode=ro',)
+
+    def hook(event, args):
+        if event == "open":
+            path, _, flags = args
+            p = project_path(path)
+            if p is not None and p.name.startswith(".env"):
+                raise PermissionError("Evaluation suite cannot access project secrets")
+            if flags & (os.O_WRONLY | os.O_RDWR | os.O_CREAT | os.O_TRUNC | os.O_APPEND) and protected(path):
+                if flags & os.O_EXCL and flags & os.O_CREAT and os.path.lexists(path):
+                    raise FileExistsError(errno.EEXIST, "Protected existing file", path)
+                raise PermissionError(f"Evaluation suite blocked protected write: {path}")
+        elif event in {"os.remove", "os.rmdir", "os.truncate", "os.chmod", "os.utime", "os.mkdir"}:
+            if protected(args[0]):
+                raise PermissionError(f"Evaluation suite blocked protected mutation: {args[0]}")
+        elif event in {"os.rename", "os.link", "os.symlink"} and any(protected(p) for p in args[:2]):
+            raise PermissionError("Evaluation suite blocked protected replacement")
+        elif event == "sqlite3.connect" and protected(args[0]):
+>           raise PermissionError("Evaluation suite requires isolated SQLite fixtures")
+E           PermissionError: Evaluation suite requires isolated SQLite fixtures
+
+deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/run_python_checks.py:38: PermissionError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_adversarial_b494.py::test_independent_40_stock_positive_control
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 1 warning in 21.73s

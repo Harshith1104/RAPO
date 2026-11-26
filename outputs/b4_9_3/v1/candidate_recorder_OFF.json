@@ -1,0 +1,15 @@
+{
+  "schema_version": "B491_OPERATOR_CONFIG_V1",
+  "mode": "OFF",
+  "paused": true,
+  "namespace": "REAL_OBSERVATION",
+  "protocol_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_3/v1/candidate_protocol_revision5.json",
+  "protocol_sha256": "d7e01ebc8f30afe1f7b151c5e1aedb18c170c4f0474dc29a2dbbb5a57dd1633f",
+  "protocol_hash": "f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e",
+  "processing_hash": "8e8b72995c7712c5728e699a814a6c5acf6731f107aca87eefe214f18466a394",
+  "ledger": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/runtime/prospective-b45.sqlite3",
+  "design_approval": null,
+  "passive_approval": null,
+  "first_signal": null,
+  "review_ack": null
+}

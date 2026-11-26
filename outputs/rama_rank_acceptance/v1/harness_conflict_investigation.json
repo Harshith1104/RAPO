@@ -1,0 +1,23 @@
+{
+  "classification": "B_DEFECTIVE_OR_INCOMPATIBLE_NEW_AUDIT_HARNESS",
+  "candidate7_defect": false,
+  "reproductions": {
+    "original": {
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "xfail": 0
+    },
+    "corrected_original_assertions": "PASSED in independent.xml",
+    "corrected_write_guard": "PASSED in independent.xml"
+  },
+  "trigger": "AX1 write_json opens occupied protected research_protocol.json in exclusive 'x' mode; original audit hook raises PermissionError before OS raises FileExistsError",
+  "minimal_correction": "A new additive runner raises the matching occupied-exclusive-create FileExistsError itself; protected writes remain prohibited. w, a and r+ explicitly remain PermissionError.",
+  "original_runner_unchanged": true,
+  "production_and_original_tests_unchanged": true,
+  "original_trace": "harness_original.log",
+  "diff": "harness_correction.diff",
+  "no_hypothetical_environment_excuse": true,
+  "unresolved": false
+}

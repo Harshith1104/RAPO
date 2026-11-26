@@ -1,0 +1,55 @@
+..........................F.EE..                                         [100%]
+==================================== ERRORS ====================================
+________ ERROR at setup of test_missing_or_changed_source_fails_closed _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/btp_strategy_demo/v1/scratch/pytest')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/btp_strategy_demo/v1/scratch/pytest'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+______ ERROR at setup of test_tampered_or_unavailable_api_payload_is_503 _______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/btp_strategy_demo/v1/scratch/pytest')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/btp_strategy_demo/v1/scratch/pytest'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+=================================== FAILURES ===================================
+___________________ test_api_mutation_methods_denied[delete] ___________________
+
+client = <starlette.testclient.TestClient object at 0x7f279d7ef4d0>
+method = 'delete'
+
+    @pytest.mark.parametrize('method',['post','put','patch','delete'])
+    def test_api_mutation_methods_denied(client,method):
+     for path in ['/api/v1/research/strategies','/api/v1/orders','/api/v2/account','/api/v1/health']:
+>     assert getattr(client,method)(path,json={}).status_code==405
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E     TypeError: Client.delete() got an unexpected keyword argument 'json'
+
+research/btp_strategy_demo/v1/test_demo.py:136: TypeError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED research/btp_strategy_demo/v1/test_demo.py::test_api_mutation_methods_denied[delete]
+ERROR research/btp_strategy_demo/v1/test_demo.py::test_missing_or_changed_source_fails_closed
+ERROR research/btp_strategy_demo/v1/test_demo.py::test_tampered_or_unavailable_api_payload_is_503
+1 failed, 29 passed, 1 warning, 2 errors in 3.72s

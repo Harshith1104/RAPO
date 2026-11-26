@@ -1,0 +1,11 @@
+{
+  "name": "frontend_build",
+  "command": [
+    "npm",
+    "run",
+    "build"
+  ],
+  "exit_code": 0,
+  "started": "2026-10-22T09:53:01.765073+00:00",
+  "finished": "2026-10-22T09:53:04.039862+00:00"
+}

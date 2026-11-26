@@ -1,0 +1,141 @@
+npm notice run btp-paper-terminal@0.1.0 test
+npm notice run node --test tests/*.test.mjs
+✔ offline proxy empty response gives connection guidance, not a JSON stack error (488.827393ms)
+✔ malformed success never becomes a successful instruction or silent retry (33.110235ms)
+✔ structured rejection preserves exact re-quote semantics (17.405499ms)
+✔ valid object and array responses are unchanged (18.240968ms)
+✔ authorized acknowledged fresh paper reference enables exact fee preview (13.645962ms)
+✔ authorized contract remains explicit and cannot grant synthetic eligibility (2.216904ms)
+✔ invalid provider reference blocks {"eligible_for_paper":false,"market_state":"MARKET_CLOSED"} (1.514524ms)
+✔ invalid provider reference blocks {"source_type":"DEMO_SYNTHETIC"} (1.303947ms)
+✔ invalid provider reference blocks {"source_type":"HISTORICAL_EXPLORATORY"} (1.523743ms)
+✔ invalid provider reference blocks {"receive_timestamp":"bad"} (1.112692ms)
+✔ invalid provider reference blocks {"market_timestamp":"2026-10-23T05:59:29.000Z"} (9.286291ms)
+✔ invalid provider reference blocks {"market_timestamp":"2026-10-23T06:00:01.000Z"} (2.295396ms)
+✔ missing provider source gives no-fallback explanation (6.346907ms)
+✔ authorized valuations require a segregated account label and valid source (7.424234ms)
+✔ authorized funds and holdings remain enforced (2.339426ms)
+✔ late synthetic frames cannot contaminate provider quote store (10.104243ms)
+✔ B4.6 uses only stored GET evidence (11.846708ms)
+✔ qualification filter and empty/error states are accessible (2.818276ms)
+✔ raw history is not advertised as alpha or approved recording (1.968098ms)
+✔ current qualification reads saved admitted Rank with separate blocked portfolios (14.57362ms)
+✔ calibration and covariance cannot be hidden behind a current ranking (2.230107ms)
+✔ actual workspace composition and all five panels preserved (4.26452ms)
+✔ B47 read-only evidence uses real versioned endpoint, no order/record commands (14.85241ms)
+✔ B47 distinguishes raw coverage, semantic qualification and abstention (2.131989ms)
+✔ B47 keyboard-visible filter, sort and empty/error states (2.004145ms)
+✔ contribution section reads sealed analysis without fitting or trades (11.092792ms)
+✔ source labels and unsupported benefits remain explicit (2.477155ms)
+✔ composition is compact and preserves five sealed views (4.268589ms)
+✔ global CONNECTED is never a per-instrument price or eligibility claim (14.857725ms)
+✔ explicit unavailable state INSTRUMENT_UNAVAILABLE (2.019582ms)
+✔ explicit unavailable state WAITING_FIRST_SNAPSHOT (1.411097ms)
+✔ explicit unavailable state FEED_ERROR (1.520273ms)
+✔ explicit unavailable state MAPPING_VERIFIED (1.555325ms)
+✔ freshness requires actual quote, matching eligible state and valid times (4.689941ms)
+✔ closed market, disconnect and connecting override retained green state (3.583738ms)
+✔ historical mode is read-only and synthetic is explicitly not NSE data (1.874577ms)
+✔ new upstream generation cannot retain or revive old-session quotes (49.222387ms)
+✔ synthetic incremental snapshots preserve their separate demonstration semantics (9.055588ms)
+✔ shadow view preserves source and execution boundaries (35.236899ms)
+✔ only explicit evaluation posts, retries retain request id (2.700721ms)
+✔ all five required panels and unavailable quantities are explicit (12.220662ms)
+✔ entry composes actual terminal with existing navigation (3.44856ms)
+✔ stream reducer accepts correct source and chronological order (17.452423ms)
+✔ synthetic/authorized/historical quote maps are never interchangeable (9.271347ms)
+✔ malformed quote ignored {"symbol":"TCS"} (2.250526ms)
+✔ malformed quote ignored {"price_paise":null} (1.688484ms)
+✔ malformed quote ignored {"price_paise":0} (5.506765ms)
+✔ malformed quote ignored {"price_paise":12.5} (1.586868ms)
+✔ malformed quote ignored {"market_timestamp":"bad"} (2.432315ms)
+✔ malformed quote ignored {"market_timestamp":"2026-11-24T16:09:40.558Z"} (1.435872ms)
+✔ late stream frames cannot roll back cash after settlement (7.757027ms)
+✔ marks expire without losing cash or fabricating portfolio accuracy (6.979861ms)
+✔ mode changes cannot briefly display synthetic balances as authorized (2.635826ms)
+✔ no quote is unavailable, not a misleading zero-price trade (27.930871ms)
+✔ valid quote gives exact integer amounts and enables acknowledged buy (1.906916ms)
+✔ acknowledgment remains required even after quote arrives (2.684628ms)
+✔ uninitialized account explains required setup (10.898725ms)
+✔ quantity 0 is rejected with guidance (21.54446ms)
+✔ quantity -1 is rejected with guidance (14.194544ms)
+✔ quantity 1.5 is rejected with guidance (1.740505ms)
+✔ quantity NaN is rejected with guidance (1.27452ms)
+✔ quantity Infinity is rejected with guidance (4.412086ms)
+✔ quantity 1000001 is rejected with guidance (4.892847ms)
+✔ wrong symbol or ISIN never creates a valid preview (9.967329ms)
+✔ ineligible quote {"price_paise":0} (5.600849ms)
+✔ ineligible quote {"price_paise":1.5} (6.613776ms)
+✔ ineligible quote {"source_type":"HISTORICAL_EXPLORATORY"} (0.968055ms)
+✔ ineligible quote {"source_type":"MANUAL_TEST_QUOTE"} (3.222064ms)
+✔ ineligible quote {"eligible_for_demo":false} (7.681276ms)
+✔ freshness includes market and receive timestamps, including invalid/future values (3.04743ms)
+✔ cash checks include fees, zero-fee quotes remain supported (3.335797ms)
+✔ sell net proceeds and naked-short prohibition (3.652395ms)
+✔ busy and invalid side do not submit (1.301838ms)
+✔ uncertain retries preserve original instruction even after quote expires (3.946833ms)
+✔ display preserves missing values and paise units (10.604974ms)
+✔ evidence text is escaped (2.888542ms)
+✔ addon has only explicit preview POST and no order/activation/timer loop (20.684663ms)
+WebSocket server error: Port 24678 is already in use
+9:39:38 PM [vite] (client) [optimizer] scanning dependencies...
+9:39:42 PM [vite] (client) [optimizer] bundling dependencies...
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 5 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 5 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+✔ actual ticket renders integer-paise fees and explicit synthetic provenance (262.320214ms)
+✔ acknowledgment enables review, never a direct execution control (26.502576ms)
+✔ missing price is unavailable instead of a zero-price offer (23.051654ms)
+✔ historical research ticket cannot grant execution permission (21.381086ms)
+✔ sell ticket shows net proceeds and insufficient holdings explanation (23.034291ms)
+✔ LivePrice displays exactly the received value without tweening (7.898885ms)
+✔ pending confirmation retains native modal semantics and locks cancellation (229.175275ms)
+✔ HMM renderer preserves exact historical probabilities and negative gate (59.269184ms)
+✔ allocation preview remains theoretical and has no execution button (47.450977ms)
+✔ saved forecasts and covariance keep daily units and source timestamps (38.896737ms)
+✔ stock navigation is a real link and unmatched search instruments stay absent (40.947493ms)
+✔ prospective view only reads stored evidence (10.748869ms)
+✔ genuine evidence and historical research remain distinct (2.50279ms)
+✔ scoped exclusion and recovery states stay accessible (2.03421ms)
+✔ B48 is read-only evidence, not prediction activation or order submission (9.635236ms)
+✔ B48 separates current cutoff, numeric availability and independent qualification (1.963143ms)
+✔ B48 labelled filter, disclosures, error and empty-state recovery (1.949956ms)
+✔ RAMA-X is a read-only evidence consumer, not an order converter (13.936689ms)
+✔ research UI distinguishes unsupported financial metrics and historical regimes (1.986395ms)
+✔ comparison data remains sortable and uncertainty is explicitly exposed (1.846995ms)
+✔ RAMA-Rank is GET-only stored evidence without synthetic fallback (10.788453ms)
+✔ research labels separate score uncertainty and executable returns (2.98887ms)
+✔ historical selection and accessible sorting remain explicit (2.096788ms)
+9:39:39 PM [vite] (client) [optimizer] scanning dependencies...
+✔ readiness transitions visibly distinguish verified and pending evidence (113.660725ms)
+✔ MSE precision exposes genuine recorded differences and identical variants (26.603135ms)
+✔ new UI actions only request read-only readiness, never order submission (4.798141ms)
+9:39:43 PM [vite] (client) [optimizer] bundling dependencies...
+✔ strategy research is GET-only with explicit source and unavailable labels (11.969262ms)
+✔ five research views expose dated controls and structured evidence (9.159514ms)
+✔ portfolio estimates cannot masquerade as executed alpha (2.029807ms)
+WebSocket server error: Port 24678 is already in use
+9:39:39 PM [vite] (client) [optimizer] scanning dependencies...
+9:39:42 PM [vite] (client) [optimizer] bundling dependencies...
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+React expects the `children` prop of <title> tags to be a string, number, bigint, or object with a novel `toString` method but found an Array with length 3 instead. Browsers treat all child Nodes of <title> tags as Text content and React expects to be able to convert `children` of <title> tags to a single string value which is why Arrays of length greater than 1 are not supported. When using JSX it can be common to combine text nodes and value nodes. For example: <title>hello {nameOfUser}</title>. While not immediately apparent, `children` in this case is an Array with length 2. If your `children` prop is using this form try rewriting it using a template string: <title>{`hello ${nameOfUser}`}</title>.
+✔ actual allocation SVG matches 100% artifact and retains cash (192.808782ms)
+✔ missing metrics remain unavailable (2.938548ms)
+✔ guard panel explains outside holding without suggesting liquidation (28.165975ms)
+✔ qualified NAV and marks are removed after quote expiry (4.145666ms)
+ℹ tests 110
+ℹ suites 0
+ℹ pass 110
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9942.791651

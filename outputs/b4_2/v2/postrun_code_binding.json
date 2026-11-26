@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "research/rama_x/__init__.py": "a0989333cc18f088020ccb0917bab0e963ba55be81f8a4da14c928637701965b",
+    "research/rama_x/run.py": "8a27fb118f7c50ce3d2bb6d9fddc12368172053b20721b9c54f2936677b6fb05",
+    "research/rama_x/data.py": "7a849e08b0ec2a55b29ad80f2607d4234aafff810fd95aa22a9131a422161830",
+    "research/rama_x/falsification.py": "7708d5391dd17f10633e8b515df188efafcccd2a389f59d21801cb8af426f015",
+    "research/rama_x/publish.py": "f5db1737561526b69ed97f136475b78ab6ff4c27ac25af30348a3a80cb8eeee3",
+    "research/rama_x/model.py": "2ec3734b4b3e7f69b37e703399d33ea75bb199628d197fbe5d815fc65c9c3797"
+  },
+  "reason": "Publish/falsification added after frozen predictive run; model/run files unchanged from v2 preregistration"
+}

@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-10-24T10:54:30.749945+00:00",
+  "normal_browser_pages": 3,
+  "browser_page_wait_seconds": 18,
+  "direct_archive_probe_maximum": 2,
+  "one_attempt_per_url": true,
+  "direct_timeout_seconds": 10,
+  "no_retry_after_two_access_failures": true,
+  "maximum_new_exports": 1,
+  "export_scope": "Only1856-row-scale official action evidence, not a new daily history panel",
+  "no_access_control_bypass": true,
+  "no_credential_reads": true,
+  "no_provider_history_or_live_calls": true,
+  "no_account_or_ledger_writes": true,
+  "source_identity_price_action_gates_unchanged": true,
+  "output_version": "B48_PROVENANCE_CLOSURE_V3"
+}

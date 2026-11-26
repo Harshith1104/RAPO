@@ -1,0 +1,176 @@
+[
+  {
+    "fold": 2021,
+    "target": "variance_1",
+    "common_n": 247,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2021-12-31 00:00:00"
+  },
+  {
+    "fold": 2022,
+    "target": "variance_1",
+    "common_n": 247,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2022-12-30 00:00:00"
+  },
+  {
+    "fold": 2023,
+    "target": "variance_1",
+    "common_n": 244,
+    "native_n_by_model": {
+      "historical": 245,
+      "rolling21": 245,
+      "ewma94": 245,
+      "vix_calibrated": 245,
+      "H1": 245,
+      "H2": 245
+    },
+    "last_label_end": "2023-12-29 00:00:00"
+  },
+  {
+    "fold": 2021,
+    "target": "variance_5",
+    "common_n": 243,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2021-12-31 00:00:00"
+  },
+  {
+    "fold": 2022,
+    "target": "variance_5",
+    "common_n": 243,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2022-12-30 00:00:00"
+  },
+  {
+    "fold": 2023,
+    "target": "variance_5",
+    "common_n": 240,
+    "native_n_by_model": {
+      "historical": 245,
+      "rolling21": 245,
+      "ewma94": 245,
+      "vix_calibrated": 245,
+      "H1": 245,
+      "H2": 245
+    },
+    "last_label_end": "2023-12-29 00:00:00"
+  },
+  {
+    "fold": 2021,
+    "target": "event_1",
+    "common_n": 247,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "event_logistic": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2021-12-31 00:00:00"
+  },
+  {
+    "fold": 2022,
+    "target": "event_1",
+    "common_n": 247,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "event_logistic": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2022-12-30 00:00:00"
+  },
+  {
+    "fold": 2023,
+    "target": "event_1",
+    "common_n": 244,
+    "native_n_by_model": {
+      "historical": 245,
+      "rolling21": 245,
+      "ewma94": 245,
+      "vix_calibrated": 245,
+      "event_logistic": 245,
+      "H1": 245,
+      "H2": 245
+    },
+    "last_label_end": "2023-12-29 00:00:00"
+  },
+  {
+    "fold": 2021,
+    "target": "event_5",
+    "common_n": 243,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "event_logistic": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2021-12-31 00:00:00"
+  },
+  {
+    "fold": 2022,
+    "target": "event_5",
+    "common_n": 243,
+    "native_n_by_model": {
+      "historical": 248,
+      "rolling21": 248,
+      "ewma94": 248,
+      "vix_calibrated": 248,
+      "event_logistic": 248,
+      "H1": 248,
+      "H2": 248
+    },
+    "last_label_end": "2022-12-30 00:00:00"
+  },
+  {
+    "fold": 2023,
+    "target": "event_5",
+    "common_n": 240,
+    "native_n_by_model": {
+      "historical": 245,
+      "rolling21": 245,
+      "ewma94": 245,
+      "vix_calibrated": 245,
+      "event_logistic": 245,
+      "H1": 245,
+      "H2": 245
+    },
+    "last_label_end": "2023-12-29 00:00:00"
+  }
+]

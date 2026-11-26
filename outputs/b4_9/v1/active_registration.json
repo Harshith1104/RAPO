@@ -1,0 +1,11 @@
+{
+  "file": "registered_protocol_v2.json",
+  "protocol_hash": "689b7c92e3c2b3d4cd29626cf6fa7bb8bb8d7608f944e22dada67e9eb6ba1045",
+  "processing_hash": "80db51e2eff5b980b0d616f5e06b4877daec615bfc8fe52f6a9e1fc0c012f4e1",
+  "file_sha256": "c4f9b06d294d27ab01a01f5b04f51c74cbcdeaadd8acd7420331555d3e2e4059",
+  "previous_protocol_hash": "aca56f0dd3d67115941f50db1fd7b5646b30553bc4b0d138cee754f755ac73a3",
+  "operator_design_approval": false,
+  "activation_approval": false,
+  "reason": "Commit anchor closes;late evidence cannot rescue primary censored labels;time-state outcome idempotency;no genuine data collected",
+  "old_design_and_initial_QA_preserved": true
+}

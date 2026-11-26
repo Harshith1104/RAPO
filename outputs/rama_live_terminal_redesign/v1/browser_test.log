@@ -1,0 +1,182 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_terminal_redesign/v1/browser.py", line 71, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_live_terminal_redesign/v1/browser.py", line 19, in main
+    b.text('Strategy portfolio');b.text('APOLLOHOSP');b.text('613,889.27')
+                                                      ~~~~~~^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 35, in text
+    def text(self,text):self.wait('!!document.body && document.body.innerText.includes('+json.dumps(text)+')')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 34, in wait
+    raise AssertionError(expr+'\n'+self.js('document.body.innerText'))
+AssertionError: !!document.body && document.body.innerText.includes("613,889.27")
+Skip to content
+QuantLab
+NSE research terminal
+
+Workspace
+
+Overview
+Markets
+Watchlist
+Portfolio
+Orders
+Quant Lab
+Research
+Strategy Lab
+Live Strategies
+Settings
+Private workspace
+Paper trading. No real money.
+Collapse navigation
+/
+Preview only
+Authorized account
+Authorized NAV
+Unavailable
+Q
+Strategy evidence · AUTHORIZED_LIVE
+Frozen targets · execution disabled
+Market display mode for other pages
+Authorized-live paper account
+Preview only
+Strategy portfolio
+
+Frozen decisions. Your actual holdings. Every guard in view.
+
+Refresh evidence
+Review rebalance
+S1
+RAMA-Rank
+Top-10 equal allocation
+Inspect
+S2
+Ridge + Markowitz
+Frozen covariance allocation
+Selected
+S3
+HMM conditioned
+Research blocked
+S4
+RAMA-X
+Research blocked
+Saved target
+Qualified
+Provider
+Disconnected
+Eligible quotes
+0 / 15
+Account NAV
+Unavailable
+Execution
+Disabled
+Available virtual cash
+₹6,13,889.27
+Isolated authorized account
+Current stock equity
+Unavailable
+Missing eligible holding marks
+Positions held
+1
+Outside-target holding present
+S2 daily estimated risk
+0.7083%
+Same conventional covariance
+Target cash reserve
+10%
+90% equity · long-only
+Intended decision session
+02 Nov 2026
+Data cutoff 30 Oct 2026
+Portfolio overview
+Strategy allocations
+Rebalance preview
+HMM research
+RAMA-X research
+Session not eligible for review · S2 computed 31 Oct 2026, 13:32 IST. Quote, account and execution gates remain separate.
+S2 target allocation
+Saved target
+Target equity90%10% cash reserve
+BRITANNIA
+10.00%
+CIPLA
+10.00%
+HDFCBANK
+10.00%
+ICICIBANK
+10.00%
+INFY
+10.00%
+CASH
+10.00%
+DIVISLAB
+10.00%
+ASIANPAINT
+9.75%
+MARUTI
+9.58%
+GRASIM
+4.80%
+HINDALCO
+3.26%
+BAJAJ-AUTO
+2.61%
+Stock cap 10%
+Stock HHI 0.0827
+Your authorized portfolio
+Account portfolio
+Cash balance
+₹6,13,889.27
+Total NAV
+Unavailable
+Epoch 1 · Revision 5
+Security / identity	Shares / avg cost	Eligible mark / value	P&L / current weight	S2 target	Difference / action
+APOLLOHOSP
+INE437A01024
+Outside target universe	50
+₹7,714.50
+	Unavailable
+Unavailable
+	Unavailable
+Unavailable
+	Outside universe	Unavailable
+Review holding policy
+Current allocation awaits qualified marks
+
+Cash is known. Equity, NAV and current weights stay unavailable until every holding has an eligible Upstox reference.
+
+Not valued
+APOLLOHOSP stays in your account. No automatic liquidation, reset or inferred current valuation.
+Decision & review readiness
+Blocked
+Target session not open
+Use an explicitly initiated check in the intended session.
+Blocked
+Market closed or unverified
+No trade reference is admitted outside a verified session.
+Blocked
+Holding outside target universe
+Review APOLLOHOSP account handling; no automatic sale or reset.
+Blocked
+Inspect all review gates
+Provider evidence
+Historical verification
+15
+Actual observations received
+29.0h
+Age at this page read
+Closed
+Verification connection
+
+Last verified 31 Oct 2026, 14:40 IST. These references do not supply current marks.
+
+Inspect saved source observations
+Frozen source & model evidence
+No orders placed · supervised execution disabled
+Authorized order history
+Strategy account stays AUTHORIZED_LIVE when market display mode changes.
+QuantLab / An independent research workspace
+Local only · Virtual execution · Asia/Kolkata

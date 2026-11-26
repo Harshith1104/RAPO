@@ -1,0 +1,78 @@
+{
+  "method": "Independent standard-library SHA checks,not a fresh full-suite run",
+  "pre_B0": {
+    "total": 1260,
+    "matched": 1259,
+    "mismatches": [
+      ".gitignore"
+    ]
+  },
+  "pre_B0_expected_gitignore": "3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411",
+  "current_gitignore": "60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355",
+  "four_runtime_assertions": [
+    {
+      "baseline": "outputs/b4_8/manual_intake_v2/before.json",
+      "research": {
+        "total": 1597,
+        "matched": 1597,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          "paper_trading/runtime/b0.sqlite3"
+        ]
+      }
+    },
+    {
+      "baseline": "outputs/b4_8/provenance_closure_v3/before.json",
+      "research": {
+        "total": 1643,
+        "matched": 1643,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          "paper_trading/runtime/b0.sqlite3"
+        ]
+      }
+    },
+    {
+      "baseline": "outputs/b4_9/v1/before.json",
+      "research": {
+        "total": 1733,
+        "matched": 1733,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          "paper_trading/runtime/b0.sqlite3"
+        ]
+      }
+    },
+    {
+      "baseline": "outputs/b4_9_1/v1/before.json",
+      "research": {
+        "total": 1801,
+        "matched": 1801,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          "paper_trading/runtime/b0.sqlite3"
+        ]
+      }
+    }
+  ],
+  "user_confirmation": "Yes i ran the app",
+  "current_account_hash": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae",
+  "acknowledged_account_hash": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae",
+  "restored_or_baselines_rebased": false
+}

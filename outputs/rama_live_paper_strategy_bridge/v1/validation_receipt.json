@@ -1,0 +1,27 @@
+{
+  "new_python": {
+    "tests": 50,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "retained_python": {
+    "tests": 64,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python_passed": 114,
+  "frontend_passed": 103,
+  "addon_recheck_passed": 3,
+  "addon_recheck_not_pooled": true,
+  "typescript": "PASS",
+  "vite_build": "PASS",
+  "browser_passed": 16,
+  "browser_failed": 0,
+  "js_syntax": "PASS",
+  "validation_server_closed": true,
+  "synthetic_positive_fixtures": true,
+  "actual_provider_quotes_consumed": 0,
+  "new_virtual_orders": 0
+}

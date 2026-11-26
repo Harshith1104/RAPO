@@ -1,0 +1,36 @@
+{
+  "passed": 46,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "xfail": 0,
+  "xml": "outputs/rama_x_prospective_program/v1/program_tests_complete.xml",
+  "sha256": "65628a1aed108a3504a0bea8e1cc57cf2bf6edeea67a2f5a1600e37b7ab4ee84",
+  "initial_run": {
+    "xml": "program_tests.xml",
+    "passed": 11,
+    "setup_errors": 28,
+    "cause": "pytest basetemp parent directory absent; created only the new scratch parent; receipt retained"
+  },
+  "earlier_development_runs": [
+    {
+      "xml": "program_tests_final.xml",
+      "passed": 39
+    },
+    {
+      "xml": "program_tests_validation_final.xml",
+      "passed": 41
+    },
+    {
+      "xml": "program_tests_package_final.xml",
+      "passed": 43
+    },
+    {
+      "xml": "program_tests_registry_final.xml",
+      "passed": 44
+    }
+  ],
+  "unique_tests_not_sum_of_runs": true,
+  "external_independent_acceptance": false,
+  "command": "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider research/rama_readiness_program/v1/test_program.py --basetemp=outputs/rama_x_prospective_program/v1/scratch/tests_complete --junitxml=outputs/rama_x_prospective_program/v1/program_tests_complete.xml"
+}

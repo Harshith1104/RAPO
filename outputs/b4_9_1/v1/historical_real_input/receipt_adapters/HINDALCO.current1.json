@@ -1,0 +1,14 @@
+{
+  "namespace": "REAL_OBSERVATION",
+  "source_url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE038A01020/days/1/2026-10-23/2026-10-13",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE038A01020",
+  "retrieved_at": "2026-10-24T08:05:35.489349+00:00",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/v1/private/e16eb53fa6df2648cc701b8981759e59b342fd286a117da3011e95aac864a8fc.json",
+  "payload_sha256": "e16eb53fa6df2648cc701b8981759e59b342fd286a117da3011e95aac864a8fc",
+  "original_receipt": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_8/v1/requests/HINDALCO.daily.1.json",
+    "sha256": "742db3e03df26b1335a36fe89cf0155f671e1ce7ee0ef31418ebb7b0dc361b30"
+  },
+  "adaptation": "Schema wrapper only;original source bytes/timestamps unchanged"
+}

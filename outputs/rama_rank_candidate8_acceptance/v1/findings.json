@@ -1,0 +1,61 @@
+{
+  "material_findings": [
+    {
+      "id": "C8-ACCEPT-01",
+      "severity": "MEDIUM",
+      "decision": "MATERIAL_SNAPSHOT_BINDING_DEFECT",
+      "title": "Parsed controls and configuration hash can identify different file versions",
+      "code_references": [
+        "research/safety_snapshot/adapter.py:13",
+        "research/safety_snapshot/evaluation.py:66",
+        "research/safety_snapshot/evaluation.py:79",
+        "research/safety_snapshot/evaluation.py:91",
+        "research/safety_snapshot/evaluation.py:120"
+      ],
+      "trigger": "Control file is replaced after read() parsed it but before digest() separately reads it. Both later observations see the replacement bytes, while calculation and namespace verification use the old parsed controls.",
+      "observed": "Old first_signal 2026-11-02 used for calculation and ledger binding; new conflicting first_signal 2026-12-01 hash recorded. Receipt reports CONSISTENT_IDENTIFIED_SNAPSHOT/no retry, with accepted IC and a verifier-accepted prefix. Fresh reader of those same replacement controls correctly rejects binding.",
+      "reproductions": 2,
+      "witnesses": [
+        {
+          "rejected": false,
+          "calculation_first_signal": "2026-11-02",
+          "hashed_file_first_signal": "2026-12-01",
+          "old_control_hash": "f413adb16da42c8c4622f0b980fac9647e19bd8f89d8e5463c461a10a7ad5c35",
+          "new_control_hash": "7eb3731678f58324b6e7af2a955004f94c01de6e4498d1bffb4669f15097834b",
+          "receipt_control_hash": "7eb3731678f58324b6e7af2a955004f94c01de6e4498d1bffb4669f15097834b",
+          "view": "HISTORICAL_AS_OF_LEDGER_HEAD",
+          "retry_required": false,
+          "IC": 0.9390243902439026,
+          "receipt_verifier_accepted": true,
+          "reasons": [],
+          "ledger_head_unchanged": true
+        },
+        {
+          "rejected": false,
+          "calculation_first_signal": "2026-11-02",
+          "hashed_file_first_signal": "2026-12-01",
+          "old_control_hash": "9127fa2531049ae519b98a1e87568d52671cefadf78de52a69c13e470d74c930",
+          "new_control_hash": "980f243c7058d570992d5dbda788fbed94b44e1701f5fa70ef8b0175cc30b0bc",
+          "receipt_control_hash": "980f243c7058d570992d5dbda788fbed94b44e1701f5fa70ef8b0175cc30b0bc",
+          "view": "HISTORICAL_AS_OF_LEDGER_HEAD",
+          "retry_required": false,
+          "IC": 0.9390243902439026,
+          "receipt_verifier_accepted": true,
+          "reasons": [],
+          "ledger_head_unchanged": true
+        }
+      ],
+      "fresh_reader_diagnostic": {
+        "scope": "Read-only diagnostic of the already-mutated QA fixture; no production config or store involved",
+        "configuration": "/tmp/c8_acceptance_independent_v1/test_configuration_read_and_di0/QA_ONLY_CONFIG.json",
+        "fresh_reader_rejected": true,
+        "reason": "EVALUATION_SNAPSHOT_UNAVAILABLE_RETRY:ValueError:INITIAL_PROCESSING_BINDING_CONFLICT",
+        "retry_required": true
+      },
+      "scope": "Control/evidence version attribution. Original metric values remain valid for the OLD control/ledger snapshot; no incorrect label, genuine event, terminal mutation or authorized live operation demonstrated.",
+      "minimum_correction": "Read configuration once as bytes; parse and hash the same buffer. Bind effective controls and namespace/start scope to that captured version. Compare post-calculation control bytes against that same hash and reject/retry on mismatch. Apply the same single-buffer rule to other parsed-and-hashed documents used as snapshot dependencies. Preserve the frozen model/protocol and exact interleaving regression.",
+      "implementation_modified": false
+    }
+  ],
+  "original_candidate7_race_closed": true
+}

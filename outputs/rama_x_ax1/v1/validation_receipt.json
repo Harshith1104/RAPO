@@ -1,0 +1,747 @@
+{
+  "final": {
+    "counts": {
+      "passed": 181,
+      "failed": 0,
+      "skipped": 0,
+      "xfail": 0
+    },
+    "cases": [
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[source_hashes_verified]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[price_basis_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[identity_scope_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[actions_complete]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[action_publication_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[bar_availability_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[calendar_completion_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[historical_sector_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[volume_units_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_evidence_cannot_be_overridden_by_structural_prices[volume_availability_supported]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_exact_publication_and_completed_session_cutoff[2023-06-15T16:50:00+05:30-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-True]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_exact_publication_and_completed_session_cutoff[2023-06-15T11:20:00Z-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-True]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_exact_publication_and_completed_session_cutoff[2023-06-16T09:15:00+05:30-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-False]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_exact_publication_and_completed_session_cutoff[2023-06-15T16:40:00+05:30-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-False]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_exact_publication_and_completed_session_cutoff[None-2023-06-15T16:45:00+05:30-2023-06-16T09:15:00+05:30-False]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_naive_timestamp_is_not_a_publication_evidence_convention",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_sector_assignment_effective_and_publication_dates",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_conflicting_sector_versions_and_unbound_current_labels_reject",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_sector_features_use_own_group_and_only_prior_completed_data",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_missing_sector_or_insufficient_peers_never_filled_with_market",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_volume_baseline_excludes_current_and_future_values",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_volume_missing_or_bad_units_invalidate_complete_window[0]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_volume_missing_or_bad_units_invalidate_complete_window[-1]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_volume_missing_or_bad_units_invalidate_complete_window[100.5]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_volume_missing_or_bad_units_invalidate_complete_window[nan]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_dividend_or_split_unit_transition_resets_volume_normalization",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_string_or_integer_compatibility_flags_cannot_authorize_volume[False]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_string_or_integer_compatibility_flags_cannot_authorize_volume[UNKNOWN]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_string_or_integer_compatibility_flags_cannot_authorize_volume[1]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_string_or_integer_compatibility_flags_cannot_authorize_volume[0]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_corporate_action_correction_changes_source_binding_not_old_knowledge",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_all_real_data_gates_block_before_any_fit",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_training_label_purge_and_future_preprocessing_invariance",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_stock_rows_do_not_substitute_for126distinct_training_dates",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_eligible_features_do_not_depend_on_future_label_presence",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_AX1_declared190close_warmup_is_not_silently_replaced_by126rows",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_feature_ablations_change_only_declared_information_blocks",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_frozen_reference_no_refit_and_exact_repeatability",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_nonlinear_model_is_not_trained_when_effective_sample_is_small",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_chronological_OOF_errors_have_purged_training_proofs",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_reliability_uses_proven_OOF_errors_and_unpenalized_intercept",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_reliability_parameter_fit_does_not_use_future_errors",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_causal_hmm_filter_ignores_future_and_marginalizes_missing_emissions",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_invalid_regime_probabilities_rejected[probabilities0]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_invalid_regime_probabilities_rejected[probabilities1]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_invalid_regime_probabilities_rejected[probabilities2]",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_smoothed_states_forbidden_and_stock_specific_interactions_present",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_common_positive_gate_cannot_manufacture_ranking_improvement",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_matched_benchmark_predictions_and_missing_outcomes",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_block_uncertainty_retains_calendar_gaps_and_repeats_exactly",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_holm_corrects_the_whole_registered_family",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_transaction_cost_arithmetic_counts_actual_traded_notional_once",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_registry_input_hashes_and_namespace_isolation",
+        "state": "passed"
+      },
+      {
+        "id": "tests.test_rama_x_ax1::test_all_protected_research_models_accounts_and_ledger_preserved",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_exact_twenty_session_product_and_endpoint",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_tied_percentiles_and_missing_crosssection",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_missing_action_or_identity_interval_cannot_be_bridged[0]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_missing_action_or_identity_interval_cannot_be_bridged[5]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_missing_action_or_identity_interval_cannot_be_bridged[19]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_feature_prefix_invariant_to_all_future_returns",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_decision_bar_not_available_and_history_minimum",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_label_membership_does_not_change_prediction_universe",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_overlap_purge_uses_label_endpoint",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_exposed_period_loader_rejected",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_no_execution_capability_escalation[VERIFIED_ANALYTICAL_RETURN]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_no_execution_capability_escalation[EXECUTABLE_PRICE]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_no_execution_capability_escalation[FREE_SOURCE_EXPLORATORY_RETURN]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_rank_scores_cannot_enter_daily_mu_without_calibration",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_training_only_imputation_and_deterministic_xgb",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_mixture_includes_between_state_mean_dispersion",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_invalid_probabilities_rejected[p0]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_invalid_probabilities_rejected[p1]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_invalid_probabilities_rejected[p2]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_conditional_covariance_support_and_psd",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_qlike_rejects_invalid_realization_and_covariance",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_target_cash_cap_and_turnover_not_trade_accounting",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_infeasible_and_unit_mismatch",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_fail_closed_api_missing_or_unsupported_evidence",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_api_rejects_hash_tampering_path_injection_and_activation",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_rank.tests.test_rank::test_protocol_budget_and_immutable_previous_archives",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_beta_and_features_never_use_future_prices",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_beta_at_current_session_does_not_see_current_return",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_missing_action_intervals_are_not_filled",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_hazard_entropy_limits_and_state_permutation",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_invalid_posteriors_rejected[p0]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_invalid_posteriors_rejected[p1]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_invalid_posteriors_rejected[p2]",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_ridge_rejects_tiny_samples",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_training_only_reliability_and_expert_models",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_forward_records_are_inactive_and_exclusive",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_ui_evidence_tampering_rejected",
+        "state": "passed"
+      },
+      {
+        "id": "research.rama_x.tests.test_rama::test_historical_execution_gate_not_bypassed",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_actual_download_and_pilot",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_original_hashes_and_budget",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_capability_separation[VERIFIED_ANALYTICAL_RETURN]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_capability_separation[execution]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_capability_separation[realistic_fills]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_capability_separation[certified_performance]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_capability_separation[official_reference_price]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_working_existing_bar_loader_and_exposed_period_block",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_ingress_tamper_detection_without_touching_real_files",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_action_dates_and_next_excluded_not_total_return",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_future_action_cannot_change_old_return_screen",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_gap_no_ffill_and_identity_transition",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_invalid_observations_quarantined[volume--1]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_invalid_observations_quarantined[high-1]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_invalid_observations_quarantined[close-nan]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_invalid_observations_quarantined[isin-BAD]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_split_not_mistaken_for_ordinary_return",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_forecast_future_information_invariance_and_timing",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_covariance_numerical_contract[diagonal]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_covariance_numerical_contract[sample]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_covariance_numerical_contract[ledoit_wolf]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_covariance_numerical_contract[ewma]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_covariance_small_nonfinite_singular_units",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_theoretical_weights_cash_concentration_and_solver[equal_weight]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_theoretical_weights_cash_concentration_and_solver[minimum_variance]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_theoretical_weights_cash_concentration_and_solver[regularized_mvo]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_invalid_optimizer_inputs",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_real_tick_sample_classification_no_fake_order_ids",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_old_independent_gate_remains_zero",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_constant_forecast_ic_is_undefined_not_zero_or_inferred_skill",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_real_research_artifacts_are_predictions_and_targets_not_pnl",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_calendar_revision_rejects_gap_chains_and_superseded_ingress",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_direct_a35.tests.test_direct::test_corrected_forecasts_use_latest_ingress_not_exposed_years",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_all_constructors_cash_caps_finite_and_labels[equal_weight]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_all_constructors_cash_caps_finite_and_labels[inverse_volatility]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_all_constructors_cash_caps_finite_and_labels[minimum_variance]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_all_constructors_cash_caps_finite_and_labels[regularized_mvo]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_all_constructors_cash_caps_finite_and_labels[shrinkage_mvo]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_all_constructors_cash_caps_finite_and_labels[uncertainty_mvo]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_unit_horizon_mismatch[kw0]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_unit_horizon_mismatch[kw1]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_unit_horizon_mismatch[kw2]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_bad_values_fail[mu]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_bad_values_fail[se]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_bad_values_fail[cov]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_bad_values_fail[prior]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_bad_values_fail[mask]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_asymmetry_and_indefinite_covariance_reject",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_singular_covariance_regularization_is_visible",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_missing_stock_excluded_without_forecast_imputation",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_cash_permitted_under_unreliable_expected_returns",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_zero_exposure_and_no_eligible_cash",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_infeasible_constraints_and_no_silent_liquidation",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_hard_turnover_constraint_exact_cash_inclusion",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_convex_concentration_limit",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_solver_determinism_and_fixed_perturbation",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_solver_failure_produces_no_target",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_invalid_configurations",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_research_capability_isolation[VERIFIED_ANALYTICAL_RETURN]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_research_capability_isolation[execution]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_research_capability_isolation[simulated_fill]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_research_capability_isolation[certified_performance]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_reconciliation_counts_and_restored_exclusion_reasons",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_uncertainty_turnover_solution_against_closed_form",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_actual_emitted_weights_and_conservative_gate",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_gate_rejects_cash_only_stability_credit",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_mvo_stability.tests.test_optimizer::test_old_research_and_source_hashes_preserved",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_structural_ohlc_pass_does_not_grant_transition_return",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_all_event_types_rejected_and_no_future_event_backmask",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_missing_close_never_zero_return",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_constant_vendor_rescaling_is_not_exchange_certification",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_vectorization_matches_unchanged_stageA[historical_mean]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_vectorization_matches_unchanged_stageA[pooled_shrinkage]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_vectorization_matches_unchanged_stageA[signal_reversal3]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_vectorization_matches_unchanged_stageA[signal_lowvol63]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_vectorization_matches_unchanged_stageA[signal_volmom126]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_vectorization_matches_unchanged_stageA[signal_residual_reversal3_NEGATIVE_CONTROL]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_vectorization_matches_unchanged_stageA[robust_combination]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_future_mutation_no_prediction_prefix_change",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_capability_never_promotes_other_permissions[VERIFIED_ANALYTICAL_RETURN]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_capability_never_promotes_other_permissions[execution_price]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_capability_never_promotes_other_permissions[simulated_fill]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_capability_never_promotes_other_permissions[certified_performance]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_capability_never_promotes_other_permissions[portfolio_allocation]",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_strict_independent_gate_unchanged",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_short_sample_not_relaxed",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_no_variant_or_minimum_tuning",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_pairwise_matching_does_not_let_sparse_variant_erase_other_comparisons",
+        "state": "passed"
+      },
+      {
+        "id": "research.nse_exploratory_a352.tests.test_exploratory::test_pairwise_baseline_uses_identical_assets",
+        "state": "passed"
+      }
+    ]
+  },
+  "new_AX1_cases": 54,
+  "existing_research_cases": 127,
+  "intentionally_deselected": 1,
+  "deselected_case": "research/rama_x/tests/test_rama.py::test_research_api_is_readonly_and_account_isolated",
+  "reason": "AX1research/numerical scope;no application/account initialization or order route exercised",
+  "full_python": "NOT_RUN:application/account/order tests outside explicit no-order AX1scope;prior16failure B496status remains preserved,not declared green",
+  "cpp": "NOT_RERUN:no engine code changes;order-matching tests not part of AX1research scope",
+  "frontend_browser": "NOT_RUN:no UI/API changes",
+  "warnings": "One existing Starlette/httpx TestClient import deprecation;not suppressed",
+  "synthetic_fits_only": true,
+  "historical_fits": 0
+}

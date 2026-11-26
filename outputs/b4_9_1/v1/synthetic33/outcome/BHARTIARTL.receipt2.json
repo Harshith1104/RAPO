@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE397D01024",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/BHARTIARTL.SYNTHETIC.json",
+  "payload_sha256": "2ba5413b8abe60fc9fe129de1a6a7464444f973122ee2299d9d9523c867e50c9",
+  "retrieved_at": "2026-11-30T17:00:06+05:30"
+}

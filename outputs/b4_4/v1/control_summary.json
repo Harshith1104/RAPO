@@ -1,0 +1,42 @@
+[
+  {
+    "strength": 0,
+    "replicates": 12,
+    "mean_ic": 0.011184782608695654,
+    "detections": 1,
+    "monte_carlo_resolution": 0.08333333333333333,
+    "note": "12 replicates only; not a precise Type-I error estimate; finite-sample results conditional on synthetic DGP"
+  },
+  {
+    "strength": 0.03,
+    "replicates": 12,
+    "mean_ic": 0.03866576086956521,
+    "detections": 6,
+    "monte_carlo_resolution": 0.08333333333333333,
+    "note": "12 replicates only; not a precise Type-I error estimate; finite-sample results conditional on synthetic DGP"
+  },
+  {
+    "strength": 0.1,
+    "replicates": 12,
+    "mean_ic": 0.10222952898550725,
+    "detections": 12,
+    "monte_carlo_resolution": 0.08333333333333333,
+    "note": "12 replicates only; not a precise Type-I error estimate; finite-sample results conditional on synthetic DGP"
+  },
+  {
+    "strength": 0.3,
+    "replicates": 12,
+    "mean_ic": 0.2718733695652174,
+    "detections": 12,
+    "monte_carlo_resolution": 0.08333333333333333,
+    "note": "12 replicates only; not a precise Type-I error estimate; finite-sample results conditional on synthetic DGP"
+  },
+  {
+    "strength": 1,
+    "replicates": 12,
+    "mean_ic": 0.6689903985507247,
+    "detections": 12,
+    "monte_carlo_resolution": 0.08333333333333333,
+    "note": "12 replicates only; not a precise Type-I error estimate; finite-sample results conditional on synthetic DGP"
+  }
+]

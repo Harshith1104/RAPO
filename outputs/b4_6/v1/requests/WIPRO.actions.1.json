@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE075A01022/corporate-actions",
+  "retrieved_at": "2026-10-23T17:02:00.390529+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "WIPRO",
+  "instrument_key": "NSE_EQ|INE075A01022",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:59.891302+00:00",
+  "sha256": "c578008fafdbb8d65348ef77670963c3a2294d431fb8d3e8148da604d2a16492",
+  "file": "private/c578008fafdbb8d65348ef77670963c3a2294d431fb8d3e8148da604d2a16492.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

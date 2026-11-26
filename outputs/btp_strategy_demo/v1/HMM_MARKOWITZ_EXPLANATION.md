@@ -1,0 +1,13 @@
+# HMM and Markowitz:what each contributes
+
+The existing Gaussian HMM in `research/b4/pilot.py::fit_regime` uses standardized cross-sectional mean daily price return,log rolling20 market volatility and cross-sectional dispersion.It fits only prior-year training data,orders states by training log-volatility,and uses the existing forward filter rather than smoothed states.No HMM is fitted in this demo.
+
+Only evaluation-period probabilities through the selected information session are displayed.The nominal year-end parameter cutoff can fall on a nontrading day;the adapter also checks the actual final training observation≤information-through<decision,next-session alignment,nonnegative normalized probabilities and stored transition consistency.Parameter availability remains an assumption of retrospective research,not proof of historical publication/capture time.
+
+Training-only state-weighted realized market return/volatility describe training observations.They are not predicted asset/portfolio returns and do not inform an earlier decision.The state-mixture covariance includes within-state covariance and between-state means.S3 changes that risk matrix while retaining S2's Ridge means and constraints.The common plain-risk column evaluates both portfolios on the same matrix to avoid crediting a model solely for predicting lower risk.Prior HMM corrected tests did not establish improvement.
+
+Markowitz reuses the existing constrained solver:maximize daily calibrated mean utility less risk,regularization and the explicit target-distance penalty.Long-only stock weights sum to.9,cash=.1,and each stock≤.1.Ridge scores enter only through the existing held-out calibration and first-order20-session-to-daily conversion;negative calibration slopes are retained,not forced positive.Covariance uses stored Ledoit-Wolf/conditioned inputs and the existing small numerical eigenvalue floor.Infeasibility/nonconvergence yields no target,not equalweight fallback.
+
+S4's existing X4 HMM overlay instead shrinks residual expert forecasts using calibrated reliability and increases the uncertainty charge with entropy.It is not the same risk adapter as S3 and is labeled separately.No bull/bear switching policy,new daily expected returns or current regime is invented.
+
+Target turnover is halfL1 including cash;cost arithmetic charges only gross stock notional,not a second cash trade.At fixed stock/cash budgets,stockL1 can equal2×target distance;initial deployment from cash differs.That distinction is retained.Real spreads,fees,impact,fills and economic outcomes are unavailable.Lower ex-ante variance or a feasible numerical optimum does not establish superior realized performance.

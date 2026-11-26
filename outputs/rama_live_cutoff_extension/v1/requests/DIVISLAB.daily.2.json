@@ -1,0 +1,18 @@
+{
+  "symbol": "DIVISLAB",
+  "instrument_key": "NSE_EQ|INE361B01024",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-31T06:13:48.920235+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE361B01024/days/1/2026-10-30/2026-01-16",
+  "retrieved_at": "2026-10-31T06:13:49.154302+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/b62f2a484ab82baaadf38d15e7a0241ab06b5567774e485ef3591abefe1746ab.json",
+  "sha256": "b62f2a484ab82baaadf38d15e7a0241ab06b5567774e485ef3591abefe1746ab",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "rows": 195,
+  "latest_session": "2026-10-30"
+}

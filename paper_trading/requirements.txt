@@ -1,0 +1,7 @@
+fastapi==0.159.1
+uvicorn==0.54.0
+pydantic==2.14.1
+httpx==0.28.1
+protobuf==7.36.2
+websockets==17.3
+python-dotenv==1.2.4

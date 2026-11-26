@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-10-30T03:45:54.277405+00:00",
+  "passed": 37,
+  "failed": 0,
+  "failures": [],
+  "validation_sha256": "a5de0fb42a380c7eb8e4fa36cb9d9f7f503a3179828cf983d85ca11dab3e8bff",
+  "copied_recovery_tests_rerun": 15,
+  "new_study_cases": 22,
+  "engineering_fits": "Four model fits on generated synthetic return/quantity fixtures only. No historical rows used in fit tests.",
+  "prior_54_tests_retained": true,
+  "read_only_recovery_test_adapter": "Only copied test module DATA variable adapted to intact v1/raw in this repo",
+  "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider research/rama_x_exploratory_b2_v1/v1/test_study.py --basetemp=/tmp/rama_x_exploratory_b2_v1_v1 --junitxml=outputs/rama_x_exploratory_b2_v1/v1/validation.xml"
+}

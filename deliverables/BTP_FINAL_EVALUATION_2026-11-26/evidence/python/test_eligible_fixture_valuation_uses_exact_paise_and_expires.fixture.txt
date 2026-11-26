@@ -1,0 +1,13 @@
+def test_eligible_fixture_valuation_uses_exact_paise_and_expires(app,monkeypatch):
+    at=app.state.engine.clock();q=Observation(symbol='APOLLOHOSP',isin='INE437A01024',price_paise=800000,
+        instrument_key="NSE_EQ|INE437A01024",quote_id="DRISHTIQ_FIXTURE_ONLY",
+        eligible=True,provider='Upstox',source_type='LIVE_OR_DELAYED_AUTHORIZED',
+        market_timestamp=at.isoformat(),provider_timestamp=at.isoformat(),receive_timestamp=at.isoformat())
+    original=app.state.shadow.snapshot
+    def port():
+        n,p,_,a=original();p.update(authentication_verified=True,live_connection_verified=True,market_state='MARKET_OPEN');return n,p,[q],a
+    monkeypatch.setattr(app.state.shadow,'snapshot',port)
+    d=snapshot(app);a=d['account']
+    assert a['equity_paise']==40000000 and a['valuation_paise']==101388927
+    assert datetime.fromisoformat(a['valuation_valid_until'])==at+timedelta(seconds=30)
+    assert a['positions'][0]['unrealized_paise']==1427500

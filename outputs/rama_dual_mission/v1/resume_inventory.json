@@ -1,0 +1,709 @@
+{
+  "recorded_at": "2026-10-28T08:18:34.262482+00:00",
+  "files": {
+    "outputs/rama_dual_mission/v1/__pycache__/checkpoint.cpython-314.pyc": {
+      "sha256": "8413bc81f92efadd94c38857974c3203fe4f25e927180cb3471966645322775a",
+      "size": 13694
+    },
+    "outputs/rama_dual_mission/v1/archival_failure_reconciliation.json": {
+      "sha256": "18bac56b367ecccd69a7680ee55b910b78a725f5585ac2243dd2f3afb6884be5",
+      "size": 1902
+    },
+    "outputs/rama_dual_mission/v1/before.json": {
+      "sha256": "c7d27f58b58b5178f3e872602a0b587c9763a36314c83ea1dff17ee565b19fe3",
+      "size": 738513
+    },
+    "outputs/rama_dual_mission/v1/checkpoint.py": {
+      "sha256": "fad190200bd2f13928476f2b5fc74a690453be979e644cfae4656c52989ebb2c",
+      "size": 5287
+    },
+    "outputs/rama_dual_mission/v1/cpp_executable_hashes.json": {
+      "sha256": "a6f2a24407c57c7c71a14982b76906d3e9a0087a675545ef79bb59a1fd10ecac",
+      "size": 1168
+    },
+    "outputs/rama_dual_mission/v1/cpp_isolation_receipt.json": {
+      "sha256": "bbb4d5d78580221fc6aa98c8b3d8e628158e315a74e7a25db685c295adfbbc73",
+      "size": 311
+    },
+    "outputs/rama_dual_mission/v1/cpp_release.log": {
+      "sha256": "b462c52c7b2261c115447d5d244301351f70041cac3704822e5a4f0bc0cf8164",
+      "size": 619
+    },
+    "outputs/rama_dual_mission/v1/safe_baseline.log": {
+      "sha256": "3ff0724f8a31d114a7dd51ba7c6d5423c9959652d207791cf7253608dedc2daa",
+      "size": 31130
+    },
+    "outputs/rama_dual_mission/v1/safe_baseline.xml": {
+      "sha256": "fa58dc2f891b8b20d0ba73639cb363b393d9afdbc01d88e406d276d5be8989ff",
+      "size": 272353
+    },
+    "outputs/rama_dual_mission/v1/safe_baseline_selection.json": {
+      "sha256": "bd4cf25bad339bc9073ec17e5a8739a0b3c0043825969ea1f669eead262db83a",
+      "size": 147198
+    },
+    "outputs/rama_dual_mission/v1/safe_collection_initial.json": {
+      "sha256": "bd4cf25bad339bc9073ec17e5a8739a0b3c0043825969ea1f669eead262db83a",
+      "size": 147198
+    },
+    "outputs/rama_dual_mission/v1/safe_collection_initial.log": {
+      "sha256": "ff35b92602c6498d501b0a9d651ad9176c9ec16c2fdaf3300e11629d4491de4e",
+      "size": 101760
+    },
+    "outputs/rama_dual_mission/v1/safe_full.xml": {
+      "sha256": "89607518ae11a8fa72e20bad61ed698e66d50209d8423f7b440d01bb49042a0a",
+      "size": 230
+    },
+    "outputs/rama_dual_mission/v1/safe_suite.py": {
+      "sha256": "1cfd90829e6a705df525654772a07cba4fb5a666a84a0023d28bb75b8995627b",
+      "size": 4616
+    },
+    "outputs/b4_9_stabilization/v1/candidate6_before.log": {
+      "sha256": "eb772ad24352b9a49c1b0fc30432438ee7c31d305f4f85e5c2d852373b76ca77",
+      "size": 13063
+    },
+    "outputs/b4_9_stabilization/v1/candidate6_before.xml": {
+      "sha256": "23d66bb96294d739f309c631ce443569b2607e7aebedd25fabe089197cdddb65",
+      "size": 19651
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt1.log": {
+      "sha256": "0b281d6fb33d9d41feb350f12317c3b542378ff6160577fe0980dde73469ad55",
+      "size": 87668
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt1.xml": {
+      "sha256": "23ab4e42ca2c0a49ed5eb6664e8d4c7ae5720409d5b7e87ddabb48d4b2e9adca",
+      "size": 176341
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt2.log": {
+      "sha256": "32b5a6bd4e7906c0ce7408711a37e26f0074f5276ea672f328d27fa02f9d4d05",
+      "size": 16293
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt2.xml": {
+      "sha256": "2e0c4ec82d22a67ecc43ef55377f0c65b858fa3fbe43c030fdfa54679d561939",
+      "size": 105906
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt3.log": {
+      "sha256": "24b114671846930b04263b73a3bbde49f1ff2f7f685f494898804f9c17f18bd1",
+      "size": 30937
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt3.xml": {
+      "sha256": "68b88896916aa45ebd7934aea99c0e659e2f26d7f783e7c0eddc08d9a5459ce8",
+      "size": 122387
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt4.log": {
+      "sha256": "6df548f728dfd1af8fa6f82dc68432a03b70b95511e8d19dc8c37a43ca728347",
+      "size": 2576
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt4.xml": {
+      "sha256": "01c1f4cf7070f90913b1ef9bb69d55a77a9ff8a2952f6a558ae1011bf3b531d2",
+      "size": 94103
+    },
+    "research/safety_stabilization/__init__.py": {
+      "sha256": "545cf2c73073196117f4fd398ff8c7cef850bc8b2c0b4472684c043ea5b953fe",
+      "size": 79
+    },
+    "research/safety_stabilization/__pycache__/__init__.cpython-314.pyc": {
+      "sha256": "303196453a1b824edc83bae45db08e76f7eaaab677e57bfc1ee4433e07231901",
+      "size": 279
+    },
+    "research/safety_stabilization/__pycache__/adapter.cpython-314.pyc": {
+      "sha256": "e19b46f9e14aa5fd4f02aee83aa78616036c48da983246b3246ee68f866ca512",
+      "size": 51311
+    },
+    "research/safety_stabilization/__pycache__/binding.cpython-314.pyc": {
+      "sha256": "520242cb1582ca0abfad4b35e0b43fbc0ec3e5bfb9c7516a58a5de4f38cc9034",
+      "size": 10571
+    },
+    "research/safety_stabilization/__pycache__/dependencies.cpython-314.pyc": {
+      "sha256": "f3cd50fa4220b891699e265de95049fc06c7b90fa0813f496fdaf4e67cefa790",
+      "size": 7723
+    },
+    "research/safety_stabilization/__pycache__/finality.cpython-314.pyc": {
+      "sha256": "3e78b60fc4c3c7f54d6f4fdc26b68b01cd76559ce06deb1138e25757aa1797a1",
+      "size": 2771
+    },
+    "research/safety_stabilization/__pycache__/storage.cpython-314.pyc": {
+      "sha256": "271f5e8c848f27734cacef2c9e44e8fad322ca7ed4a485e610d76ea5bef8cba0",
+      "size": 5121
+    },
+    "research/safety_stabilization/adapter.py": {
+      "sha256": "1e41b5b9f4b92edc5b1fe67756b53c6973fd0b0547cd014930ae8a6edf6a8b47",
+      "size": 28379
+    },
+    "research/safety_stabilization/binding.py": {
+      "sha256": "8ce2092d23d0f2603c806dd6cb315717a81ca24d274c636f45df762bbd525c98",
+      "size": 4693
+    },
+    "research/safety_stabilization/dependencies.py": {
+      "sha256": "aabe0acdc89c9acbceb94f9e1f87be4282b356737e4df4eaf4efefb63752a5ac",
+      "size": 4201
+    },
+    "research/safety_stabilization/finality.py": {
+      "sha256": "bdcc9ca2b2b395473c2560a04b87d75d5a7e59701ffef8aec707cf47b29bc40f",
+      "size": 1685
+    },
+    "research/safety_stabilization/report.py": {
+      "sha256": "2a41a13393bab48130e3ffb1282b4a56784e8cf221d345ed04b15f8f6afb8fae",
+      "size": 18002
+    },
+    "research/safety_stabilization/storage.py": {
+      "sha256": "6f8e3158ec47347d4091fb54650c2e26d6e0129be9f30161777f5019baf8bf37",
+      "size": 3455
+    },
+    "outputs/rama_x_ax2/v1/AX2_AVAILABILITY_UNITS_AND_ACQUISITION.md": {
+      "sha256": "be0092716ad68bdd60ce3fad4f38bf0c97cd48c15214004a287cb72ba73fd456",
+      "size": 2561
+    },
+    "outputs/rama_x_ax2/v1/AX2_B2_V1_FROZEN_EXPERIMENT.md": {
+      "sha256": "464e431019a36c37599926b63abea26cc7e1b45d6c178d0ca5025b0cc881a700",
+      "size": 2197
+    },
+    "outputs/rama_x_ax2/v1/AX2_DATA_QUALIFICATION_AND_GAP_DIAGNOSIS.md": {
+      "sha256": "2ec677fe997f192bf7dfa19abd5f94b08066456402124ea1397966135bece1a9",
+      "size": 3091
+    },
+    "outputs/rama_x_ax2/v1/AX2_FINAL_SCIENTIFIC_VERDICT.md": {
+      "sha256": "5401954d7084136665aa0a718f04489ee445165324de64ddf3cb5464772b5b25",
+      "size": 2630
+    },
+    "outputs/rama_x_ax2/v1/AX2_RESULTS_UNCERTAINTY_AND_COSTS.md": {
+      "sha256": "7457e219092c01d8e16f5dfdd990101469c9977f07349a969efb5bfe451842f9",
+      "size": 1495
+    },
+    "outputs/rama_x_ax2/v1/AX2_TEST_AND_ISOLATION_REPORT.md": {
+      "sha256": "e082754ff9226e456fb81353dd3f22a84f7bd909cc79272bd8cd8617f115d841",
+      "size": 2006
+    },
+    "outputs/rama_x_ax2/v1/NEW_MARKET_predictions.parquet": {
+      "sha256": "4a66ed985a0271207232a8999febf37f94f483ff6a47dadb4611b8eb4574fd84",
+      "size": 2269
+    },
+    "outputs/rama_x_ax2/v1/REPRODUCE.md": {
+      "sha256": "abb9e7d7f525c02adf2522ba709239b6fa372da6c8e7da73f63417ccee796498",
+      "size": 758
+    },
+    "outputs/rama_x_ax2/v1/annual_gap_search.csv": {
+      "sha256": "5c1734b2ca5fc795aae33869b6f64309db85b774f4bce64b595bce273caaad2e",
+      "size": 1379
+    },
+    "outputs/rama_x_ax2/v1/data_qualification.json": {
+      "sha256": "789016b7c205e0401f6d308311822b34e41ebd51774a1c2234b80bf3e7bddddc",
+      "size": 6921
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/AX2_AVAILABILITY_UNITS_AND_ACQUISITION.md": {
+      "sha256": "be0092716ad68bdd60ce3fad4f38bf0c97cd48c15214004a287cb72ba73fd456",
+      "size": 2561
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/AX2_B2_V1_FROZEN_EXPERIMENT.md": {
+      "sha256": "464e431019a36c37599926b63abea26cc7e1b45d6c178d0ca5025b0cc881a700",
+      "size": 2197
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/AX2_DATA_QUALIFICATION_AND_GAP_DIAGNOSIS.md": {
+      "sha256": "2ec677fe997f192bf7dfa19abd5f94b08066456402124ea1397966135bece1a9",
+      "size": 3091
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/AX2_FINAL_SCIENTIFIC_VERDICT.md": {
+      "sha256": "ad93aa72f906521e91b653c756a52dfa359617680778e975d79266a9dedb2374",
+      "size": 2753
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/AX2_RESULTS_UNCERTAINTY_AND_COSTS.md": {
+      "sha256": "7457e219092c01d8e16f5dfdd990101469c9977f07349a969efb5bfe451842f9",
+      "size": 1495
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/AX2_TEST_AND_ISOLATION_REPORT.md": {
+      "sha256": "27a8d5e7ddcaf00d32a24aa2096abef75e37d5f5febe491d29d5ac93c6e2615e",
+      "size": 1811
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/NOT_FINAL.json": {
+      "sha256": "e2c67948eb147d0fc89a8dbdf9e0f0fadaf83064cca36a487f39bb8bddeca6da",
+      "size": 1457
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/REPRODUCE.md": {
+      "sha256": "abb9e7d7f525c02adf2522ba709239b6fa372da6c8e7da73f63417ccee796498",
+      "size": 758
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/final_scientific_verdict.json": {
+      "sha256": "fd793e7d46977beacc6d2b90a9d71da3107f85e7de32d6fec161c42e51d3527a",
+      "size": 1787
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/implementation_manifest.json": {
+      "sha256": "b61a63fdda3e79d93b6c3d8d4ed86b0cba22629d37f7966fc0d887c0394f68f8",
+      "size": 859
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/minimal_acquisition_manifest.json": {
+      "sha256": "b6ca33fc5370a691a15eccd693b14948a29ec17b6da09a2e2dfadb70da9a27e7",
+      "size": 19114
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/preservation_receipt.json": {
+      "sha256": "46e1ebeca92f3a1e1474ecfeda854524be4080a3a1f371063462ec78c1a1847d",
+      "size": 356
+    },
+    "outputs/rama_x_ax2/v1/drafts/pre_peer_review/validation_receipt.json": {
+      "sha256": "5903e850d9e1b9593214d3ab8b289406d5fd9f06f8a81636c7b6f378cb138d69",
+      "size": 5373
+    },
+    "outputs/rama_x_ax2/v1/execution_receipt.json": {
+      "sha256": "dea1f249f8c730077a828498c9559295cd11da309d335d426d0e6b68b3f24e55",
+      "size": 718
+    },
+    "outputs/rama_x_ax2/v1/experiment_registry.json": {
+      "sha256": "2dff0150b1870a631ea35202c484202c9425b6f00e8c69acf6126af683da8b10",
+      "size": 592
+    },
+    "outputs/rama_x_ax2/v1/experiment_specification.json": {
+      "sha256": "6ae0a1266ca06d0355424934bdc2cc6d9f4647323ff0bef8417a6fcbc89b449c",
+      "size": 2939
+    },
+    "outputs/rama_x_ax2/v1/final_scientific_verdict.json": {
+      "sha256": "78d11626072ebdeb6b7a6792123e462ba65ca3174f844b26c6a806a80ea7cab0",
+      "size": 1787
+    },
+    "outputs/rama_x_ax2/v1/freeze_receipt.json": {
+      "sha256": "6f4b171f2bd152de6317a148920da23ea7d1080b4d02c45071732aef3e99921d",
+      "size": 324
+    },
+    "outputs/rama_x_ax2/v1/gap_diagnosis.csv": {
+      "sha256": "205db29776e9787bb3ae67fcff2583255b7314783693b457130eadbd02e8092c",
+      "size": 3992
+    },
+    "outputs/rama_x_ax2/v1/implementation_manifest.json": {
+      "sha256": "196533972589f81016b6b039547c5c968c106c493f58080f145253575bfe04ff",
+      "size": 859
+    },
+    "outputs/rama_x_ax2/v1/minimal_acquisition_manifest.json": {
+      "sha256": "b6ca33fc5370a691a15eccd693b14948a29ec17b6da09a2e2dfadb70da9a27e7",
+      "size": 19114
+    },
+    "outputs/rama_x_ax2/v1/observed_identity_transitions.csv": {
+      "sha256": "3eb55bc759e6ef51b14f581470fb973849153fa23f35b3c717cb1c38a6dc6b23",
+      "size": 591
+    },
+    "outputs/rama_x_ax2/v1/official_documentation_review.json": {
+      "sha256": "ea5407f93dcc8ac4b8937758fd73e8b652a5b47baa8cde127994aa04383ee192",
+      "size": 762
+    },
+    "outputs/rama_x_ax2/v1/pilot_gap_manifest.csv": {
+      "sha256": "9442aaaae0a4ab7dbc600d61217bf0ccb163792c4fbf68dd2964c4d1429ceca8",
+      "size": 87976
+    },
+    "outputs/rama_x_ax2/v1/pilot_qualification.csv": {
+      "sha256": "f842c6a6cc7e95349d92ab71a1ff06ac75292cfacff9e654785f20490510dc5b",
+      "size": 4572
+    },
+    "outputs/rama_x_ax2/v1/preparation.log": {
+      "sha256": "923449d706473680eb19a44d4eff0da5157632ad4570f71722a7070bf4f96b06",
+      "size": 111
+    },
+    "outputs/rama_x_ax2/v1/preservation_receipt.json": {
+      "sha256": "46e1ebeca92f3a1e1474ecfeda854524be4080a3a1f371063462ec78c1a1847d",
+      "size": 356
+    },
+    "outputs/rama_x_ax2/v1/publisher_calendar_reproduction.json": {
+      "sha256": "6a2763985d8045971384a3958e1d289ff809a4dfc1f8630c97e4012c38fd6bc0",
+      "size": 1256
+    },
+    "outputs/rama_x_ax2/v1/recovered_content_ONLY.parquet": {
+      "sha256": "9f030d86d705368bde25af64b861c771d4ff47ddac65018c20bfc760ac0ff6f6",
+      "size": 11279
+    },
+    "outputs/rama_x_ax2/v1/report_peer_verified.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "outputs/rama_x_ax2/v1/report_publication.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "outputs/rama_x_ax2/v1/targeted_attempt1.log": {
+      "sha256": "c489a22d6d0243a4a4d5900c2e36ca1566fb9b15a8f584a12814b77d069a4172",
+      "size": 99
+    },
+    "outputs/rama_x_ax2/v1/targeted_attempt1.xml": {
+      "sha256": "029d08c76b130baa7ada6c0da05edf5bd08bf94e941faea1d5286478741ea29b",
+      "size": 5705
+    },
+    "outputs/rama_x_ax2/v1/targeted_peer_verified.log": {
+      "sha256": "1ded1e76caa54668ff82f75dfef3aa5648b56c0a1cea928319232d5b6ec8b875",
+      "size": 99
+    },
+    "outputs/rama_x_ax2/v1/targeted_peer_verified.xml": {
+      "sha256": "215f1c068ddefa2c2824529e596beeca20ecf5d84adee355de4b37a15edae7af",
+      "size": 7009
+    },
+    "outputs/rama_x_ax2/v1/targeted_verified.log": {
+      "sha256": "02ca4d7065878c27c8f3f1401e71078738a7087933a19eb7a9f9495961f39e55",
+      "size": 99
+    },
+    "outputs/rama_x_ax2/v1/targeted_verified.xml": {
+      "sha256": "f94b3ec5fb76102beeb5fa5eec939a647fc6fa679a78876cf8154b30e53b8889",
+      "size": 5882
+    },
+    "outputs/rama_x_ax2/v1/validation_receipt.json": {
+      "sha256": "46a31994171cdb4b2e113a5104c60635bb7fb8d0c88b3a9a1bb71aaf992b7b89",
+      "size": 6519
+    },
+    "research/rama_x_ax2/__init__.py": {
+      "sha256": "03b399bc2d14b810188bea570f5db2afec1945fac81171375d55edbf70d32f0d",
+      "size": 76
+    },
+    "research/rama_x_ax2/__pycache__/__init__.cpython-314.pyc": {
+      "sha256": "59873003018200165965d0964b1f6571432f10048cfce5a415e57b3a05df5e2c",
+      "size": 266
+    },
+    "research/rama_x_ax2/__pycache__/core.cpython-314.pyc": {
+      "sha256": "09f62d44eb8379c56b66118063c3f71a104815f90284a7a9d36a224a8fb4ef7a",
+      "size": 18661
+    },
+    "research/rama_x_ax2/__pycache__/prepare.cpython-314.pyc": {
+      "sha256": "6cff0c1639eeaca25da9ba3d7a906716919a09a73dd7aac7fbdaa02de0276eda",
+      "size": 25995
+    },
+    "research/rama_x_ax2/__pycache__/report.cpython-314.pyc": {
+      "sha256": "8935a77aff8f7be93f9feef8931ba7090354bb381b36555bc1065452f6874db2",
+      "size": 27968
+    },
+    "research/rama_x_ax2/core.py": {
+      "sha256": "98eb9e1b97de2113310ba703ce2bbae4d56d53a9335b48105289a3d80f6ec640",
+      "size": 9535
+    },
+    "research/rama_x_ax2/prepare.py": {
+      "sha256": "a05916c94af89adc52173e782950e71f1493fa95b57b88da9e45c68adea81f8f",
+      "size": 14722
+    },
+    "research/rama_x_ax2/report.py": {
+      "sha256": "9474551e760feaaf59055298ed7a7da2fdb93f2f016574de8bdda63f6a998d80",
+      "size": 21902
+    }
+  },
+  "xml_results": {
+    "outputs/rama_dual_mission/v1/safe_baseline.xml": {
+      "counts": {
+        "passed": 1053,
+        "failed": 16,
+        "xfail": 7
+      },
+      "nonpassing": [
+        [
+          "tests.test_adversarial_b494::test_F01_final_source_review_cannot_predate_the_source_session",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b494::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b494::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b494::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[prediction]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[outcome]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F04_intent_ack_loss_must_not_claim_intent_absent",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F04_namespace_initialization_race_is_explicitly_unresolved",
+          "failed"
+        ],
+        [
+          "tests.test_manual_evidence_b48::test_real_intake_no_silent_inference_or_protected_rewrite",
+          "failed"
+        ],
+        [
+          "tests.test_monthly_b491::test_real_source_dry_run_and_global_preservation",
+          "failed"
+        ],
+        [
+          "tests.test_protocol_b49::test_preservation_and_genuine_recorder_off",
+          "failed"
+        ],
+        [
+          "tests.test_provenance_closure_b48_v3::test_no_source_review_or_preview_mutated_prior_seals_or_accounts",
+          "failed"
+        ],
+        [
+          "tests.test_rama_x_ax1::test_registry_input_hashes_and_namespace_isolation",
+          "failed"
+        ],
+        [
+          "tests.test_safety_b493_legacy::test_F01_legacy_rejected_outcome_must_not_score",
+          "xfail"
+        ],
+        [
+          "tests.test_safety_b493_legacy::test_F02_legacy_historical_action_correction_must_invalidate",
+          "xfail"
+        ],
+        [
+          "tests.test_safety_b493_legacy::test_F03_legacy_requires_deadline",
+          "xfail"
+        ],
+        [
+          "tests.test_safety_b493_legacy::test_F04_legacy_abstention_must_be_durable",
+          "xfail"
+        ],
+        [
+          "tests.test_safety_b493_legacy::test_F05_legacy_empty_cap_count",
+          "xfail"
+        ],
+        [
+          "tests.test_safety_b493_legacy::test_F06_legacy_terminal_must_survive_source_loss",
+          "xfail"
+        ],
+        [
+          "tests.test_safety_b493_legacy::test_F07_legacy_dependency_closure",
+          "xfail"
+        ]
+      ],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/rama_dual_mission/v1/safe_full.xml": {
+      "counts": {},
+      "nonpassing": [],
+      "zero_cases_is_incomplete": true
+    },
+    "outputs/b4_9_stabilization/v1/candidate6_before.xml": {
+      "counts": {
+        "failed": 6,
+        "passed": 1
+      },
+      "nonpassing": [
+        [
+          "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[prediction]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[outcome]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F04_intent_ack_loss_must_not_claim_intent_absent",
+          "failed"
+        ],
+        [
+          "tests.test_adversarial_b496::test_F04_namespace_initialization_race_is_explicitly_unresolved",
+          "failed"
+        ]
+      ],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt1.xml": {
+      "counts": {
+        "passed": 36,
+        "failed": 21
+      },
+      "nonpassing": [
+        [
+          "tests.test_safety_stabilization::test_F07_tampering[research/safety_b495/finality.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_F07_tampering[research/safety_b495/commit.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_F07_tampering[research/safety_b495/operations.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_F07_tampering[research/prospective_b45/data.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_routing_candidate7_and_exact_scientific_preservation",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A1_exact_endorsement_bound_and_valid_late_review[False-False]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A1_exact_endorsement_bound_and_valid_late_review[True-True]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A1_lookback_ignores_unconsumed_ancient_receipts",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A3_cache_interleaving_invalidation_and_restart_cannot_return_old_metrics",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A3_cached_batch_detects_unavailable_nested_source",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A4_unreadable_ack_recovery_is_unknown_not_false_or_success",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A4_before_intent_permission_failure_reports_verified_absence",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A5_atomic_namespace_crash_rolls_back_all_schema",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A5_conflicting_initial_bindings_cannot_share_namespace",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A5_partial_store_does_not_get_silently_migrated",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A5_independent_process_initialization_and_duplicate_decision",
+          "failed"
+        ]
+      ],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt2.xml": {
+      "counts": {
+        "passed": 48,
+        "failed": 9
+      },
+      "nonpassing": [
+        [
+          "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/finality.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/adapter.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/storage.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/prospective_b45/data.py]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]",
+          "failed"
+        ]
+      ],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt3.xml": {
+      "counts": {
+        "passed": 60,
+        "failed": 1
+      },
+      "nonpassing": [
+        [
+          "tests.test_safety_stabilization::test_A3_pending_batch_cache_expires_at_frozen_censor_deadline",
+          "failed"
+        ]
+      ],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/b4_9_stabilization/v1/focused_attempt4.xml": {
+      "counts": {
+        "passed": 61,
+        "failed": 2
+      },
+      "nonpassing": [
+        [
+          "tests.test_safety_stabilization::test_F01_same_clock_price_changes_still_reject[True]",
+          "failed"
+        ],
+        [
+          "tests.test_safety_stabilization::test_F01_same_clock_price_changes_still_reject[False]",
+          "failed"
+        ]
+      ],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/rama_x_ax2/v1/targeted_attempt1.xml": {
+      "counts": {
+        "passed": 30
+      },
+      "nonpassing": [],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/rama_x_ax2/v1/targeted_peer_verified.xml": {
+      "counts": {
+        "passed": 37
+      },
+      "nonpassing": [],
+      "zero_cases_is_incomplete": false
+    },
+    "outputs/rama_x_ax2/v1/targeted_verified.xml": {
+      "counts": {
+        "passed": 31
+      },
+      "nonpassing": [],
+      "zero_cases_is_incomplete": false
+    }
+  },
+  "baseline_not_rebased": true
+}

@@ -1,0 +1,10 @@
+{
+  "B1_vs_prior_Ridge": "NOT_IDENTICAL:single frozen2023artifact versus year-specific2021/2022/2023fits;archive ICnot a new B1score",
+  "B1_vs_AX1": "BLOCKED:exact original feature/weight interface implemented,but no AX1PIT-qualified input dates",
+  "B2_vs_C1_C2": "BLOCKED:must share dates,universe,label,training algorithm,and sample;feature blocks only differences",
+  "prior_RAMA_X_vs_RAMA_Rank": "NOT_COMPARABLE:one-session beta-residual versus20-session price-return labels;40versus36stock scope;different splits",
+  "AX1_R_models": "New matched20-session ranking experiments,not retroactive reinterpretations of old one-session results;not executed",
+  "existing_2026_preview": "Stored,current-window research preview;not2017\u20132023PIT certification or fresh AX1validation",
+  "publication": "Retrospective source receipt2026cannot be reassigned to2017\u20132023decision timestamps",
+  "old_results_and_protocols_unchanged": true
+}

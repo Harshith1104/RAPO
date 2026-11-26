@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE075A01022/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:08:24.807563+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "WIPRO",
+  "instrument_key": "NSE_EQ|INE075A01022",
+  "kind": "daily",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/ab7c686a3d50976d9e2dce13e806409dafa6abda8ce291afce74a49c3543a2f0.json",
+  "sha256": "ab7c686a3d50976d9e2dce13e806409dafa6abda8ce291afce74a49c3543a2f0",
+  "started_at": "2026-10-24T08:08:24.678027+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

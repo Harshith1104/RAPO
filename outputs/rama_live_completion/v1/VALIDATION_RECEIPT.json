@@ -1,0 +1,20 @@
+{
+  "python_passed": 183,
+  "python_failed": 0,
+  "intentionally_deselected_legacy_fixture": 1,
+  "frontend_passed": 110,
+  "typescript": "PASS",
+  "production_build": "PASS",
+  "browser_passed": 59,
+  "browser_failed": 0,
+  "screenshots": 49,
+  "visual_inspection": true,
+  "orders": 0,
+  "genuine_source_checks": {
+    "status_GET": 1,
+    "public_master_GET": 1,
+    "historical_GET": 1,
+    "raw_historical_candles": 82,
+    "live_quotes": 0
+  }
+}

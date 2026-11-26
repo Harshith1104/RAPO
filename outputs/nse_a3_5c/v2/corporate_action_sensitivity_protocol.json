@@ -1,0 +1,7 @@
+{
+  "diagnostic": "extend action blackout by one more session (event+2), fixed before computing this diagnostic",
+  "purpose": "requested action-specific assumption sensitivity; complements generic1pct-screen insufficiency checks",
+  "new_constructors": 0,
+  "gate_D_core_changed": false,
+  "minimum_synchronous_rows": 126
+}

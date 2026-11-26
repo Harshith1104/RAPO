@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x/export_predictions.py", line 43, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x/export_predictions.py", line 30, in main
+    for f in forecasts.values():valid&=np.isfinite(f[j])
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: output array is read-only

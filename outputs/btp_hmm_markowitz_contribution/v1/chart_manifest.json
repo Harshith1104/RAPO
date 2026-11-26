@@ -1,0 +1,67 @@
+{
+  "source": "analysis_payload.json",
+  "source_sha256": "d71c8acde783121a72644385ca91d1fd8a5bfcf9a30ebcce7cde9a988f0e52c8",
+  "figures": [
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/allocation_distance.png",
+      "sha256": "5ba0c1eb9c9f3b65061c6bd8f4f1fd9c70d61e05739634d62082e9fff4f272e5",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "One-half stock L1 distance; cash difference is zero. Not executed turnover."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/allocation_distance.svg",
+      "sha256": "009d19749ef7c7d108b56a4ac9b25ec9b4440982fe3e245b5da3d352014600a4",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "One-half stock L1 distance; cash difference is zero. Not executed turnover."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/common_risk_difference.png",
+      "sha256": "4ffd3f02d21b12c85b57feee6df46bfa84d88a70ff7fb80d2549c73ae1f93a62",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "Each series uses ONE common covariance for both portfolios; not own-model risk subtraction."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/common_risk_difference.svg",
+      "sha256": "71f5d9664e100622654038cebec4bc4c1677922b990907d47055aee9598ecfb0",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "Each series uses ONE common covariance for both portfolios; not own-model risk subtraction."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/state_probability_vs_distance.png",
+      "sha256": "0a974a2ca398bc703454fdb1c29850821abe82b2a6041cacb94101b01b77579a",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "Descriptive association only; filtered probabilities are not realized classification accuracy."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/state_probability_vs_distance.svg",
+      "sha256": "8697039796a14fb9a15e3b2568cde8813e6e40fa99fd1f351de3b291c7a86c0a",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "Descriptive association only; filtered probabilities are not realized classification accuracy."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/one_date_weights.png",
+      "sha256": "6f04980a6207880d800a0a4e4bc4efe2e4da2043872a2818c1891de13316b8d7",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "Selected transparently as the largest L1 change among all33 dates. Both cash weights are10%."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/one_date_weights.svg",
+      "sha256": "46b5030d1514a63d66debe4f347b27897d6c48f0cb699973794592f5af60132b",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "Selected transparently as the largest L1 change among all33 dates. Both cash weights are10%."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/concentration_comparison.png",
+      "sha256": "ac422da350c871aedb4846751882402d5d0a3e15cc132b9bf70bda545bdb038a",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "HHI normalizes the90% stock sleeve; cash is reported separately,not counted as a stock."
+    },
+    {
+      "file": "outputs/btp_hmm_markowitz_contribution/v1/charts/concentration_comparison.svg",
+      "sha256": "252281088f9bfb395627257b41118f967d07201507bac130dd7b2391be2cca45",
+      "caption": "33/33 archived computational pairs | 2021-01-01 to 2023-11-01\nHistorical exploratory; dates potentially dependent. No independently verified risk reduction or alpha.",
+      "additional_caption": "HHI normalizes the90% stock sleeve; cash is reported separately,not counted as a stock."
+    }
+  ],
+  "plotting": "matplotlib;no market data acquisition"
+}

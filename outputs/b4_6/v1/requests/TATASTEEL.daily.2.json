@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE081A01020/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:43.648495+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "TATASTEEL",
+  "instrument_key": "NSE_EQ|INE081A01020",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:01:43.467908+00:00",
+  "sha256": "d03e63295a37fdcc93b09e55c1b8d53f35cb84810aa2bfcbc94c3d9d8b0a701d",
+  "file": "private/d03e63295a37fdcc93b09e55c1b8d53f35cb84810aa2bfcbc94c3d9d8b0a701d.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

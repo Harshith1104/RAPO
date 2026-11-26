@@ -1,0 +1,28 @@
+{
+  "selected": [
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_exact_independent_race",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_first_access_appenders",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_batch_read_interleaving",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_terminal_correction_regression",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_harness_occupied_file",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_harness_original_assertions",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_actual_ack_recovery_contract",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_receipt_repeat_restart_and_no_evaluation_writes",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_threaded_correction_during_calculation_requires_retry",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_source_byte_change_during_calculation_suppresses_metrics",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_missing_source_then_restoration_is_explicit_retry_without_cached_metrics",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_read_or_calculation_failure_then_retry_has_no_false_success[capture]",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_read_or_calculation_failure_then_retry_has_no_false_success[validation]",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_read_or_calculation_failure_then_retry_has_no_false_success[calculation]",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_terminal_race_preserves_frozen_sample_and_suppresses_current_inference",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_receipt_and_ledger_prefix_tampering_are_detectable",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_new_candidate_code_pins_detect_copy_tampering[research/safety_snapshot/adapter.py]",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_new_candidate_code_pins_detect_copy_tampering[research/safety_snapshot/evaluation.py]",
+    "outputs/rama_rank_snapshot_repair/v1/test_snapshot_repair.py::test_new_candidate_code_pins_detect_copy_tampering[research/safety_snapshot/binding.py]"
+  ],
+  "deselected": [],
+  "baseline_temp": "/tmp/rama_c8_snapshot_smoke",
+  "old_tests_modified": false,
+  "legacy_expected_failures_unchanged": true,
+  "isolation": "Real protected state write-fused;all fixture mutations must be under scratch /tmp"
+}

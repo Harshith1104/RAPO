@@ -1,0 +1,9 @@
+# One isolated authorized account, separate from market display mode
+
+`GET /api/v2/strategy-terminal` reads `app.state.authorized_engine` under the existing provider lock. It never reads the synthetic account for strategy values. The actual account was copied byte-for-byte into a scratch validation directory for browser tests, preserving 50 APOLLOHOSP shares and ₹613,889.27 available cash. Tests and validation never created, reset or traded the original account.
+
+The holding shows shares, stored average cost ₹7,714.50, saved ISIN scope, unavailable eligible mark/value/P&L/current weight, and an outside-target warning. Its target is explicitly outside the frozen universe, not an implied automatic SELL. Account Portfolio and Orders links switch the existing navigation to AUTHORIZED_LIVE only on the explicit user action. Changing global market display mode on Live Strategies does not select the synthetic strategy account; the header identifies the authorized context and labels that selector “Other pages only”.
+
+Current values require an eligible Upstox observation, authenticated connected continuous-session status, compatible source/identity and independent 0–30-second checks on trade/provider/receive clocks. All held positions need admissible marks for total NAV. Any missing mark withholds equity/NAV/weights and current allocation; cost basis is never used as a mark. Cash stays visible separately. Server-generated valuation expiry also removes marks and NAV on the frontend after quote expiry, without data polling. Tests cover stale/future and synthetic-source rejection, exact integer-paise fixture valuation and expiry. Positive valuations are synthetic fixtures only; no new genuine quote was acquired.
+
+The saved target remains visible when current valuation is absent. Target-to-target S1/S2 differences are distinct from actual account weights and turnover; those remain unavailable until valuation qualifies.

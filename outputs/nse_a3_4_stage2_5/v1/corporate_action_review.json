@@ -1,0 +1,961 @@
+[
+  {
+    "symbol": "TCS",
+    "date": "2023-11-24",
+    "kind": "BUYBACK",
+    "purpose": "Buy Back",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2023-10-25",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 18 Per Share",
+    "numeric_field": "18.00",
+    "purpose_rupee_amounts": [
+      18.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-10-19",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 9 Per Share",
+    "numeric_field": "9.00",
+    "purpose_rupee_amounts": [
+      9.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2023-08-21",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 9 Per Share",
+    "numeric_field": "9.00",
+    "purpose_rupee_amounts": [
+      9.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2023-08-09",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 8 Per Share",
+    "numeric_field": "8.00",
+    "purpose_rupee_amounts": [
+      8.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2023-07-20",
+    "kind": "DEMERGER",
+    "purpose": "Demerger",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-07-20",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 9 Per Share",
+    "numeric_field": "9.00",
+    "purpose_rupee_amounts": [
+      9.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-06-15",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 24 Per Share",
+    "numeric_field": "24.00",
+    "purpose_rupee_amounts": [
+      24.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2023-06-02",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend - Rs 17.50 Per Share",
+    "numeric_field": "17.50",
+    "purpose_rupee_amounts": [
+      17.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2023-05-16",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 19 Per Share",
+    "numeric_field": "19.00",
+    "purpose_rupee_amounts": [
+      19.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-01-16",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 8 Per Share Special Dividend - Rs 67 Per Share",
+    "numeric_field": "8.00",
+    "purpose_rupee_amounts": [
+      8.0,
+      67.0
+    ],
+    "multiple_cash_amounts_require_review": true,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2022-10-27",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 16.50 Per Share",
+    "numeric_field": "16.50",
+    "purpose_rupee_amounts": [
+      16.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2022-10-17",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 8 Per Share",
+    "numeric_field": "8.00",
+    "purpose_rupee_amounts": [
+      8.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2022-08-18",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 8 Per Share",
+    "numeric_field": "8.00",
+    "purpose_rupee_amounts": [
+      8.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2022-08-08",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 5 Per Share",
+    "numeric_field": "5.00",
+    "purpose_rupee_amounts": [
+      5.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2022-07-14",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend- Rs 8 Per Share",
+    "numeric_field": "8.00",
+    "purpose_rupee_amounts": [
+      8.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2022-05-31",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend - Rs 16 Per Share",
+    "numeric_field": "16.00",
+    "purpose_rupee_amounts": [
+      16.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2022-05-25",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 22 Per Share",
+    "numeric_field": "22.00",
+    "purpose_rupee_amounts": [
+      22.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2022-05-12",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 15.50 Per Share",
+    "numeric_field": "15.50",
+    "purpose_rupee_amounts": [
+      15.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2022-02-22",
+    "kind": "BUYBACK",
+    "purpose": "Buyback",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2022-01-19",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 7 Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2021-10-26",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 15 Per Sh",
+    "numeric_field": "15.00",
+    "purpose_rupee_amounts": [
+      15.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2021-10-14",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 7 Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2021-07-29",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 2 Per Share",
+    "numeric_field": "2.00",
+    "purpose_rupee_amounts": [
+      2.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2021-07-15",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 7 Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2021-06-29",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 6.50 Per Share",
+    "numeric_field": "6.50",
+    "purpose_rupee_amounts": [
+      6.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2021-06-11",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 7 Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2021-05-31",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend - Rs 15 Per Share",
+    "numeric_field": "15.00",
+    "purpose_rupee_amounts": [
+      15.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2021-05-25",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 15 Per Share",
+    "numeric_field": "15.00",
+    "purpose_rupee_amounts": [
+      15.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2021-01-14",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 6 Per Share",
+    "numeric_field": "6.00",
+    "purpose_rupee_amounts": [
+      6.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2020-11-26",
+    "kind": "BUYBACK",
+    "purpose": "Buyback",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2020-10-23",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 12 Per Share",
+    "numeric_field": "12.00",
+    "purpose_rupee_amounts": [
+      12.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2020-10-14",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 12 Per Share",
+    "numeric_field": "12.00",
+    "purpose_rupee_amounts": [
+      12.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2020-07-16",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs    5 Per Share",
+    "numeric_field": "5.00",
+    "purpose_rupee_amounts": [
+      5.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2020-07-02",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 6.50  Per Share",
+    "numeric_field": "6.50",
+    "purpose_rupee_amounts": [
+      6.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2020-06-03",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 6 Per Share",
+    "numeric_field": "6.00",
+    "purpose_rupee_amounts": [
+      6.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2020-05-29",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 9.50 Per Share",
+    "numeric_field": "9.50",
+    "purpose_rupee_amounts": [
+      9.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2020-05-13",
+    "kind": "RIGHTS",
+    "purpose": "Rights 1:15 @ Premium Rs 1247",
+    "numeric_field": "1:15",
+    "purpose_rupee_amounts": [
+      1247.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2020-03-19",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 12 Per Share",
+    "numeric_field": "12.00",
+    "purpose_rupee_amounts": [
+      12.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2020-01-23",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 5 Per Share",
+    "numeric_field": "5.00",
+    "purpose_rupee_amounts": [
+      5.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2019-10-23",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 8 Per Share",
+    "numeric_field": "8.00",
+    "purpose_rupee_amounts": [
+      8.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2019-10-17",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 5 Per Share And Special Dividend - Rs 40 Per Share",
+    "numeric_field": "5.00",
+    "purpose_rupee_amounts": [
+      5.0,
+      40.0
+    ],
+    "multiple_cash_amounts_require_review": true,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2019-09-19",
+    "kind": "SPLIT",
+    "purpose": "Face Value Split (Sub-Division) - From Rs 2 Per Share To Rs 1 Per Share",
+    "numeric_field": "2:1",
+    "purpose_rupee_amounts": [
+      2.0,
+      1.0
+    ],
+    "multiple_cash_amounts_require_review": true,
+    "independently_verified_terms": true,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2019-08-02",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend - Rs 6.50 Per Share",
+    "numeric_field": "6.50",
+    "purpose_rupee_amounts": [
+      6.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2019-08-01",
+    "kind": "DIVIDEND",
+    "purpose": "Special Dividend - Rs 5 Per Share",
+    "numeric_field": "5.00",
+    "purpose_rupee_amounts": [
+      5.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2019-07-22",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend - Re 1 Per Share",
+    "numeric_field": "1.00",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2019-07-16",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 5 Per Share",
+    "numeric_field": "5.00",
+    "purpose_rupee_amounts": [
+      5.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2019-06-20",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend Rs 15 Per Sh",
+    "numeric_field": "15.00",
+    "purpose_rupee_amounts": [
+      15.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2019-06-13",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend- Rs 10.50 Per Share",
+    "numeric_field": "10.50",
+    "purpose_rupee_amounts": [
+      10.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2019-06-04",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 18 Per Share",
+    "numeric_field": "18.00",
+    "purpose_rupee_amounts": [
+      18.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2019-01-24",
+    "kind": "DIVIDEND",
+    "purpose": "Special Dividend - Rs 4 Per Share",
+    "numeric_field": "4.00",
+    "purpose_rupee_amounts": [
+      4.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2019-01-17",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 4 Per Share",
+    "numeric_field": "4.00",
+    "purpose_rupee_amounts": [
+      4.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2018-10-25",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 7 Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2018-10-23",
+    "kind": "OTHER",
+    "purpose": "Int Div Rs 4 Per Sh",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [
+      4.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2018-09-04",
+    "kind": "BONUS",
+    "purpose": "Bonus 1:1",
+    "numeric_field": "1:1",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2018-08-24",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend- Rs 1.50 Per Share (Date Revised)",
+    "numeric_field": "1.50",
+    "purpose_rupee_amounts": [
+      1.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2018-08-14",
+    "kind": "BUYBACK",
+    "purpose": "Buyback",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2018-07-17",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend- Rs 4 Per Share (Purpose Revised)",
+    "numeric_field": "4.00",
+    "purpose_rupee_amounts": [
+      4.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2018-06-27",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend- Rs 6 Per Share",
+    "numeric_field": "6.00",
+    "purpose_rupee_amounts": [
+      6.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2018-06-14",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/ Final Dividend Rs 20.50 Per Shar/ Special Dividend - Rs 10 Per Share",
+    "numeric_field": "20.50",
+    "purpose_rupee_amounts": [
+      20.5,
+      10.0
+    ],
+    "multiple_cash_amounts_require_review": true,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2018-05-31",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend- Rs 13 Per Share",
+    "numeric_field": "13.00",
+    "purpose_rupee_amounts": [
+      13.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2018-05-31",
+    "kind": "BONUS",
+    "purpose": "Bonus 1:1 /Dividend- Rs 29 Per Share",
+    "numeric_field": "1:1",
+    "purpose_rupee_amounts": [
+      29.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2018-01-22",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 7 Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2017-10-31",
+    "kind": "BUYBACK",
+    "purpose": "Buyback",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2017-10-31",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 13/- Per Share (Purpose Revised)",
+    "numeric_field": "13.00",
+    "purpose_rupee_amounts": [
+      13.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2017-10-25",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend Rs 7/- Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2017-09-07",
+    "kind": "BONUS",
+    "purpose": "Bonus 1:1",
+    "numeric_field": "1:1",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2017-07-24",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend - Rs 7/- Per Share",
+    "numeric_field": "7.00",
+    "purpose_rupee_amounts": [
+      7.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "RELIANCE",
+    "date": "2017-07-13",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend -  Rs 11/- Per Share",
+    "numeric_field": "11.00",
+    "purpose_rupee_amounts": [
+      11.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2017-06-29",
+    "kind": "DIVIDEND",
+    "purpose": "Dividend - Rs 11/- Per Share",
+    "numeric_field": "11.00",
+    "purpose_rupee_amounts": [
+      11.0
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2017-06-20",
+    "kind": "BONUS",
+    "purpose": "Annual General Meeting/Dividend - Rs 2.50 Per Share/Bonus 1:10 (Revised)",
+    "numeric_field": "1:10",
+    "purpose_rupee_amounts": [
+      2.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2017-06-13",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend - Rs 27.50/- Per Share",
+    "numeric_field": "27.50",
+    "purpose_rupee_amounts": [
+      27.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "INFY",
+    "date": "2017-06-01",
+    "kind": "DIVIDEND",
+    "purpose": "Annual General Meeting/Dividend - Rs 14.75 Per Share",
+    "numeric_field": "14.75",
+    "purpose_rupee_amounts": [
+      14.75
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2017-05-05",
+    "kind": "BUYBACK",
+    "purpose": "Buyback",
+    "numeric_field": "",
+    "purpose_rupee_amounts": [],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  },
+  {
+    "symbol": "TCS",
+    "date": "2017-01-23",
+    "kind": "DIVIDEND",
+    "purpose": "Interim Dividend Rs 6.50 Per Share",
+    "numeric_field": "6.50",
+    "purpose_rupee_amounts": [
+      6.5
+    ],
+    "multiple_cash_amounts_require_review": false,
+    "independently_verified_terms": false,
+    "source": "vendor corporate-action master; terms not certified except independently cited HDFC split"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "records": 8655,
+  "status_counts": {
+    "PARTIALLY_VERIFIED": 8627,
+    "UNVERIFIED": 18,
+    "REJECTED": 10
+  },
+  "official_cash_rows_verified": 0,
+  "independent_analytical_returns_verified": 0,
+  "all_five_stock_periods_execution_ready": false,
+  "expand_remaining_universe": false,
+  "reason": "isolated official quotes cannot certify complete action/volume/availability coverage; all-period pilot gate fails",
+  "sample_rows": 46,
+  "requested_distinct_sessions": 12,
+  "network_attempts": 3
+}

@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-10-27",
+  "new_market_downloads": 0,
+  "entries": [
+    {
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR33746.pdf",
+      "status": "OFFICIAL_PDF_TEXT_VIEWED",
+      "fact": "NSECMholidaycircular2016-12-05explicitlystatesMuhuratTradingwilloccur2017-10-19;ordinaryholidayentrydoesnotmeannolivesession",
+      "bytes_saved": false
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR39216.pdf",
+      "status": "INACCESSIBLE_SINGLE_ATTEMPT_NO_RETRY",
+      "fact": "Nohistoryqualificationfromthisfailedopen",
+      "bytes_saved": false
+    }
+  ],
+  "existing_calendar_refs": "outputs/nse_a3_5_direct/v2/calendar_evidence_availability.json retained;no access rights inferredfromlinks"
+}

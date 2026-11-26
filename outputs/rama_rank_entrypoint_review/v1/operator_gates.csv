@@ -1,0 +1,8 @@
+gate,status,authority,required_evidence,decision
+Exact accepted processing and evidence,PASS,Mechanical,95 code/13 data pins; accepted canonical protocol and processing hashes; prior acceptance/scientific sections retained,GO for inactive subject review
+Inactive external registration package,READY_FOR_REVIEW,Human registration authority,"Review proposed payload/record, evidence, old registry precondition and inactive status; no active registry edit",Human may authorize only a separately approved registration mechanism
+Scientific design approval,NOT_GRANTED,Human scientific reviewer,"Frozen Rank question/cohort/power/outcomes, source/calendar/action readiness and nontrading scope",Separate approval; engineering PASS cannot supply it
+Actual registered genuine entrypoint,BLOCKED,Separately authorized engineering scope then independent acceptance,Existing adapter refuses genuine writes; active registry is an immutable data pin,No activation request is technically ready; document without repairing
+Operator passive authorization,NOT_GRANTED,Human operator,Separate ordered design/passive records bound to exact reviewed identity/model/namespace/destination; expiry/future first signal,No QA approval reuse or inherited authority
+Live evidence and stop/restart readiness,UNKNOWN,Mechanical preflight plus human operational review,"Qualified real versions, clock/calendar/action scope, monitoring, review acknowledgement and safe disable",Non-recording preflight only under an authorized future workflow
+Final recorder activation,NOT_GRANTED_OFF,Human activation instruction,All prior gates plus revalidation at append/commit; no automatic restart,NO_GO; accepted controls stayOFF

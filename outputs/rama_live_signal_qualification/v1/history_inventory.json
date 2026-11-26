@@ -1,0 +1,30 @@
+{
+  "archived_normalized_upstox_rows": 7956,
+  "prior_qualified_symbols_for_old_scope": 33,
+  "prior_preview_reused_as_current": false,
+  "prior_qualification_discarded": false,
+  "current_mapped_frozen_symbols": 36,
+  "current_stable_cutoff_symbols": 1,
+  "identities_with_current_interval": 0,
+  "basis_reviews_with_current_interval": 0,
+  "action_reviews_with_current_interval": 0,
+  "current_data_qualified": 0,
+  "new_provider_observations": {
+    "public_master": "VALIDATED_PUBLIC_MASTER",
+    "secure_loader_used": true,
+    "new_daily_candles_received": 390,
+    "new_action_records_received": 1,
+    "logical_authenticated_requests": 3,
+    "new_LTPC_observations": 0,
+    "current_identity_resolved": true,
+    "stop_reason": null
+  },
+  "current_signal_computed": false,
+  "model_inference_calls": 0,
+  "feature_clock_window": [
+    "2026-01-23",
+    "2026-10-30"
+  ],
+  "evaluation_at": "2026-10-31T05:59:22.033927+00:00",
+  "official_scope_extension_unavailable": true
+}

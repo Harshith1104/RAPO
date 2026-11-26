@@ -1,0 +1,9 @@
+{
+  "purpose": "Detect drift before any shadow result; never authorize genuine recording",
+  "sha256": {
+    "outputs/rama_rank_control_capture_repair/v1/candidate_recorder_OFF.json": "d18ab6cd166b25585cfc50883304348a71780800424e759f693b0a2e07f44acd",
+    "outputs/rama_rank_control_capture_repair/v1/candidate_protocol_revision9.json": "430ccc664e383f1ba3f932c6716b4556b493e28bf3be0067081c7abe190c3781",
+    "outputs/b4_9_1/v1/active_registry.json": "3e1a96de89ad5110635e9b3a17942c24d51e9eabe35f3bd3075619f18ebe76af",
+    "paper_trading/runtime/prospective-b45.sqlite3": "47c88a8dd96f75af11cd7c32af0c64c2df1a08ccf0be36d66a536623c529bbb2"
+  }
+}

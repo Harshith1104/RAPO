@@ -1,0 +1,15 @@
+{
+  "schema_version": "direct-permission-v1",
+  "reviewed_at_utc": "2026-10-22T08:25:58.106733+00:00",
+  "publisher_url": "https://huggingface.co/datasets/tejhq/indian-markets",
+  "revision": "759c40cd31d2d78d77082581f94b260b898adbcc",
+  "card_sha256": "5aa6aeb4a59ee203ce1140d58261b04acbcab5c32b9bb6751705936816c7bf4d",
+  "access": "public ungated files",
+  "local_use": "PROCEED_PRIVATE_EDUCATIONAL_EXPLORATORY_USE_BASED_ON_PUBLISHER_DATA_GRANT_AND_USER_SCOPE",
+  "basis": "dataset card separately asserts exchange-derived data redistribution permission; not merely pipeline MIT",
+  "limitations": "underlying exchange authority not independently established; no public redistribution/commercial licence or independent price/return certification inferred",
+  "research_scope": "2017-2023; 40 fixed survivor equities; no execution/PnL or HMM promotion",
+  "source_budget_bytes": 2000000000,
+  "aggregate_budget_bytes": 3000000000,
+  "actual_free_bytes_before": 325579657216
+}

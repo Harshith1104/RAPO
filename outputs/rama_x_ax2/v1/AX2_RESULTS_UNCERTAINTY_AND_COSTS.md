@@ -1,0 +1,7 @@
+# AX2 — Actual experiment status and financial limits
+
+**B2 trained:NO. V1 trained:NO. Historical model fits:0. Market configurations executed:0. Chronological OOSdecisions:0.** B2IC, V1IC, pairedincrementalIC, confidence interval, significance andnet-cost evidence are **null**, not zeros. There is no selected best candidate. `NEW_MARKET_predictions.parquet`is a deliberately empty schema-bearing table. No market-trained model artifact is supplied. Recovered 12 raw content records do not meet the historical availability/unit scope needed to trigger this experiment.
+
+The exact B2/V1 feature and model-fitting path did execute on deterministic **synthetic unit fixtures** across two chronological folds. These tests prove code behavior, matching, purge and repeatability only; they are not historical financial evidence or independent statistical validation. No archived Ridge/XGBoost ICwas relabeled as an AX2 result. No HMMfit, newMarkowitzoptimization, profitability comparison, trading simulation or account order was run.
+
+The comparison/evaluation components remain ready for a new evidence-qualified input version. Predicted ranks are not monetary expected returns. Gross/net realized performance, CAGR, Sharpe, drawdown, slippage andcapacity are unavailable. Pure cost-scenario arithmetic is separately tested/reused, not an actual NSEtariff or fill assumption. Original 9%-per-stock/10%cash belongs to its frozen methodology and was not changed or applied to a fictional account.

@@ -1,0 +1,772 @@
+{
+  "status": "BLOCKED",
+  "evaluated_at": "2026-10-31T05:59:22.033927+00:00",
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "eligible_symbols": [],
+  "eligible_count": 0,
+  "minimum_stocks": 15,
+  "rows": [
+    {
+      "symbol": "ADANIPORTS",
+      "isin": "INE742F01042",
+      "instrument_key": "NSE_EQ|INE742F01042",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "isin": "INE437A01024",
+      "instrument_key": "NSE_EQ|INE437A01024",
+      "data_qualified": false,
+      "valid_returns": 180,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "instrument_key": "NSE_EQ|INE021A01026",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "AXISBANK",
+      "isin": "INE238A01034",
+      "instrument_key": "NSE_EQ|INE238A01034",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "instrument_key": "NSE_EQ|INE917I01010",
+      "data_qualified": false,
+      "valid_returns": 180,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "isin": "INE918I01026",
+      "instrument_key": "NSE_EQ|INE918I01026",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "isin": "INE397D01024",
+      "instrument_key": "NSE_EQ|INE397D01024",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "instrument_key": "NSE_EQ|INE216A01030",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "instrument_key": "NSE_EQ|INE059A01026",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "isin": "INE522F01014",
+      "instrument_key": "NSE_EQ|INE522F01014",
+      "data_qualified": false,
+      "valid_returns": 178,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "instrument_key": "NSE_EQ|INE361B01024",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "instrument_key": "NSE_EQ|INE066A01021",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "instrument_key": "NSE_EQ|INE047A01021",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "isin": "INE860A01027",
+      "instrument_key": "NSE_EQ|INE860A01027",
+      "data_qualified": false,
+      "valid_returns": 178,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "instrument_key": "NSE_EQ|INE038A01020",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "isin": "INE030A01027",
+      "instrument_key": "NSE_EQ|INE030A01027",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "data_qualified": false,
+      "valid_returns": 187,
+      "observed_closes": 190,
+      "latest_observed_session": "2026-10-30",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "instrument_key": "NSE_EQ|INE095A01012",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "isin": "INE154A01025",
+      "instrument_key": "NSE_EQ|INE154A01025",
+      "data_qualified": false,
+      "valid_returns": 180,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "instrument_key": "NSE_EQ|INE019A01038",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "instrument_key": "NSE_EQ|INE018A01030",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "instrument_key": "NSE_EQ|INE585B01010",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "NTPC",
+      "isin": "INE733E01010",
+      "instrument_key": "NSE_EQ|INE733E01010",
+      "data_qualified": false,
+      "valid_returns": 180,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "isin": "INE213A01029",
+      "instrument_key": "NSE_EQ|INE213A01029",
+      "data_qualified": false,
+      "valid_returns": 180,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "isin": "INE752E01010",
+      "instrument_key": "NSE_EQ|INE752E01010",
+      "data_qualified": false,
+      "valid_returns": 180,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "isin": "INE002A01018",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "isin": "INE062A01020",
+      "instrument_key": "NSE_EQ|INE062A01020",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "isin": "INE044A01036",
+      "instrument_key": "NSE_EQ|INE044A01036",
+      "data_qualified": false,
+      "valid_returns": 180,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "isin": "INE081A01020",
+      "instrument_key": "NSE_EQ|INE081A01020",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "isin": "INE467B01029",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "data_qualified": false,
+      "valid_returns": 178,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "isin": "INE669C01036",
+      "instrument_key": "NSE_EQ|INE669C01036",
+      "data_qualified": false,
+      "valid_returns": 181,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "isin": "INE280A01028",
+      "instrument_key": "NSE_EQ|INE280A01028",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "isin": "INE481G01011",
+      "instrument_key": "NSE_EQ|INE481G01011",
+      "data_qualified": false,
+      "valid_returns": 182,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    },
+    {
+      "symbol": "WIPRO",
+      "isin": "INE075A01022",
+      "instrument_key": "NSE_EQ|INE075A01022",
+      "data_qualified": false,
+      "valid_returns": 178,
+      "observed_closes": 185,
+      "latest_observed_session": "2026-10-23",
+      "cutoff": "2026-10-30",
+      "history_window": [
+        "2026-01-23",
+        "2026-10-30"
+      ],
+      "reasons": [
+        "ACTION_COVERAGE_INTERVAL_NOT_CURRENT",
+        "CURRENT_COMPLETED_FEATURE_CUTOFF_MISSING_OR_MASKED",
+        "CURRENT_CUTOFF_NOT_OBSERVED_STABLE_TWICE",
+        "IDENTITY_INTERVAL_NOT_CURRENT",
+        "PRICE_BASIS_INTERVAL_NOT_CURRENT"
+      ]
+    }
+  ],
+  "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "model_file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "current_signal_computed": false,
+  "scores": null,
+  "recorder": "OFF",
+  "genuine_ledger_written": false,
+  "orders_executed": 0
+}

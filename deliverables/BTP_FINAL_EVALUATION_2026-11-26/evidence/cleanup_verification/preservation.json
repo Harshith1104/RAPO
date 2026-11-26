@@ -1,0 +1,26 @@
+{
+  "old_final_manifest_files_verified": 243,
+  "old_runtime_files_verified": 130,
+  "old_sealed_artifacts_verified": 202,
+  "state_equal_to_precleanup": true,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "predictions": 0,
+    "outcomes": 0
+  },
+  "account": {
+    "cash_paise": 61388927,
+    "revision": 5,
+    "positions": [
+      [
+        "APOLLOHOSP",
+        50,
+        38572500
+      ]
+    ],
+    "existing_orders": 1
+  },
+  "model_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "recorder_mode": "OFF"
+}

@@ -1,0 +1,13 @@
+{
+  "namespace": "HISTORICAL_ENGINEERING_PREVIEW_RECONSTRUCTION_ONLY",
+  "two_equal": true,
+  "saved_preview_equal": true,
+  "input_hash": "7c13dfb1b38562fd70554574f8dac556e16c8b452381af9e44bfa20f5f4e31af",
+  "score_count": 33,
+  "original_preview_at": "2026-10-24T11:12:19.047269+00:00",
+  "rechecked_at": "2026-10-24T12:00:04.563974+00:00",
+  "new_forward_prediction": false,
+  "monthly_candidate": false,
+  "genuine_ledger_writes": false,
+  "reason": "October26 was not first exchange session of its month;do not relabel the old real-data preview as a monthly commitment"
+}

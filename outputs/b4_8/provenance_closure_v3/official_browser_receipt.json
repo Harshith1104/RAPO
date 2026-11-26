@@ -1,0 +1,61 @@
+{
+  "browser": "firefox",
+  "version": "156.0.1",
+  "actual_headless_firefox": true,
+  "original_user_profile_accessed": false,
+  "no_headers_cookies_or_credentials_saved": true,
+  "pages": [
+    {
+      "page": "actions",
+      "requested_url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "started_at": "2026-10-24T10:54:47.975086+00:00",
+      "normal_firefox": true,
+      "credentials_used": false,
+      "filter_settings_observed": false,
+      "successful_export": false,
+      "observed_at": "2026-10-24T10:54:49.741362+00:00",
+      "location": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "title": "Corporate Filings Corporate Actions - Equity, SME, Debt, MF - NSE India",
+      "ready_state": "complete",
+      "content_bytes": 3624,
+      "controls_file": "actions_controls.json",
+      "links_file": "actions_links.json",
+      "status": "OFFICIAL_INTERFACE_VISIBLE_NOT_YET_FILTER_VERIFIED"
+    },
+    {
+      "page": "reports",
+      "requested_url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "started_at": "2026-10-24T10:54:49.808549+00:00",
+      "normal_firefox": true,
+      "credentials_used": false,
+      "filter_settings_observed": false,
+      "successful_export": false,
+      "observed_at": "2026-10-24T10:54:50.543345+00:00",
+      "location": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "title": "All Reports- Equities, Indices, Mutual Fund, Securities Lending & Borrowing, SME - NSE India",
+      "ready_state": "complete",
+      "content_bytes": 3637,
+      "controls_file": "reports_controls.json",
+      "links_file": "reports_links.json",
+      "status": "PAGE_OBSERVED_NOT_SOURCE_AUTHENTICATION"
+    },
+    {
+      "page": "securities",
+      "requested_url": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "started_at": "2026-10-24T10:54:50.595788+00:00",
+      "normal_firefox": true,
+      "credentials_used": false,
+      "filter_settings_observed": false,
+      "successful_export": false,
+      "observed_at": "2026-10-24T10:54:51.398346+00:00",
+      "location": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "title": "Securities available for Trading - NSE India",
+      "ready_state": "complete",
+      "content_bytes": 3145,
+      "controls_file": "securities_controls.json",
+      "links_file": "securities_links.json",
+      "status": "PAGE_OBSERVED_NOT_SOURCE_AUTHENTICATION"
+    }
+  ],
+  "no_filter_configuration_claimed_without_observation": true
+}

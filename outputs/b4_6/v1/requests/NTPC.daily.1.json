@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE733E01010/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:21.798901+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "NTPC",
+  "instrument_key": "NSE_EQ|INE733E01010",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:21.282179+00:00",
+  "sha256": "3e8837f818b7c94e887b73535b1591d6c2f81ce9321351146116a42eacb03df7",
+  "file": "private/3e8837f818b7c94e887b73535b1591d6c2f81ce9321351146116a42eacb03df7.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

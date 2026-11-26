@@ -1,0 +1,11 @@
+forty_official_keys_to_protobuf_ledger_browser_traces PASS
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b3_1_browser.py", line 176, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b3_1_browser.py", line 112, in main
+    assert all(x['changed'] for x in changes.values()),'Changing prices were not observed for both stocks in the bounded open-session window; do not claim live-change verification'
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Changing prices were not observed for both stocks in the bounded open-session window; do not claim live-change verification

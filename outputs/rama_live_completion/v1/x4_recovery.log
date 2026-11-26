@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/rama_x_deployment.py", line 92, in recover_archived_components
+    result=project_x4(m,signals[j,columns],c[j],p[j],model.transmat_,median,
+        feature_order=bundle['feature_order'],control_order=bundle['control_order'])
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/rama_x_deployment.py", line 45, in project_x4
+    if s.ndim!=2 or s.shape[1]!=2 or c.shape!=(4,) or p.shape!=(2,) or a.shape!=(2,2) or not all(np.isfinite(v).all() for v in [s,c,p,a]) or control_median is None or not np.isfinite(control_median):raise ValueError('X4_INPUTS_OR_FROZEN_MEDIAN_MISSING')
+                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: X4_INPUTS_OR_FROZEN_MEDIAN_MISSING

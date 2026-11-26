@@ -1,0 +1,112 @@
+{
+  "scope": "BOUNDED_BACKLOG_ONLY_NO_B497START",
+  "items": [
+    {
+      "id": "B496-N01",
+      "severity": "HIGH",
+      "defect": "Composite finality omits late consumed history observations",
+      "affected_path": [
+        "research/safety_b495/finality.py:10",
+        "research/monthly_b491/ingress.py:93",
+        "research/safety_b495/adapter.py:142"
+      ],
+      "reproduction_cases": [
+        "test_F01_review_must_follow_all_consumed_observations[prediction]",
+        "test_F01_review_must_follow_all_consumed_observations[outcome]"
+      ],
+      "existing_evidence_sha256": "34650257e3b8ef83f90d7aa8b315aeffc89d642913c728c7f50e5270299bbcd7",
+      "scientific_or_operational_consequence": "The source hash proof covers files whose relevant receipt availability was not causally checked against the composite endorsement",
+      "potential_minimal_repair": "Bind composite finality to every consumed receipt/version and explicitly distinguish static support from current endorsement",
+      "acceptance_criteria": "Late history,prediction/outcome,timezone/equal-time and commit races reject without scientific event;valid earlier histories still work",
+      "dependencies": [],
+      "disposition": "OPEN_UNREPAIRED_NOT_PART_OF_AX1_IMPLEMENTATION",
+      "activation_impact": "BLOCKS_B49ACTIVATION"
+    },
+    {
+      "id": "B496-N02",
+      "severity": "HIGH",
+      "defect": "Mixed valid/unsupported actions plus a same-symbol gap erase a known correction",
+      "affected_path": [
+        "research/safety_b495/dependencies.py:25",
+        "research/safety_b495/dependencies.py:37",
+        "research/safety_b495/adapter.py:177"
+      ],
+      "reproduction_cases": [
+        "test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]"
+      ],
+      "existing_evidence_sha256": "34650257e3b8ef83f90d7aa8b315aeffc89d642913c728c7f50e5270299bbcd7",
+      "scientific_or_operational_consequence": "Valid positive correction is gated by all events being supported,then the action-mask fallback is suppressed by incompleteness;known history is lost",
+      "potential_minimal_repair": "Preserve source-bound valid positive events individually despite other unsupported entries and gaps",
+      "acceptance_criteria": "Mixed Dividend/unknown-action/same-symbol gap permanently invalidates;later incomplete/clean review cannot silently restore matched metrics",
+      "dependencies": [
+        "B496-N01"
+      ],
+      "disposition": "OPEN_UNREPAIRED_NOT_PART_OF_AX1_IMPLEMENTATION",
+      "activation_impact": "BLOCKS_B49ACTIVATION"
+    },
+    {
+      "id": "B496-N03",
+      "severity": "MEDIUM",
+      "defect": "Batch response cache returns accepted metrics after durable invalidation",
+      "affected_path": [
+        "research/safety_b495/adapter.py:96",
+        "research/safety_b495/adapter.py:122",
+        "research/safety_b495/adapter.py:258",
+        "research/safety_b495/operations.py:69"
+      ],
+      "reproduction_cases": [
+        "test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current"
+      ],
+      "existing_evidence_sha256": "34650257e3b8ef83f90d7aa8b315aeffc89d642913c728c7f50e5270299bbcd7",
+      "scientific_or_operational_consequence": "Batch SUCCESS response lacks receipt_hash,so invalidation/current-dependency checks are skipped",
+      "potential_minimal_repair": "Make batch cached responses explicitly historical or check each current dependency/invalidation before returning accepted results",
+      "acceptance_criteria": "Cached batch after known correction has no unmarked current metrics;no duplicate observations",
+      "dependencies": [
+        "B496-N02"
+      ],
+      "disposition": "OPEN_UNREPAIRED_NOT_PART_OF_AX1_IMPLEMENTATION",
+      "activation_impact": "BLOCKS_B49ACTIVATION"
+    },
+    {
+      "id": "B496-N04",
+      "severity": "LOW",
+      "defect": "Lost intent acknowledgement is falsely reported as intent absent",
+      "affected_path": [
+        "research/safety_b495/adapter.py:114"
+      ],
+      "reproduction_cases": [
+        "test_F04_intent_ack_loss_must_not_claim_intent_absent"
+      ],
+      "existing_evidence_sha256": "34650257e3b8ef83f90d7aa8b315aeffc89d642913c728c7f50e5270299bbcd7",
+      "scientific_or_operational_consequence": "Recovery metadata claims absence where commit result is ambiguous or already durable",
+      "potential_minimal_repair": "Use a truthful unknown/present state after ambiguous intent commit;read recovery when permitted",
+      "acceptance_criteria": "ACKloss never asserts intent absent when persisted;retry recovers exact operation once",
+      "dependencies": [],
+      "disposition": "OPEN_UNREPAIRED_NOT_PART_OF_AX1_IMPLEMENTATION",
+      "activation_impact": "BLOCKS_B49ACTIVATION"
+    },
+    {
+      "id": "B496-N05",
+      "severity": "MEDIUM",
+      "defect": "Concurrent namespace initialization leaks an unattributed bare TypeError",
+      "affected_path": [
+        "research/prospective_b45/ledger.py:24",
+        "research/prospective_b45/ledger.py:42",
+        "research/safety_b495/adapter.py:73",
+        "research/safety_b495/adapter.py:114"
+      ],
+      "reproduction_cases": [
+        "test_F04_namespace_initialization_race_is_explicitly_unresolved"
+      ],
+      "existing_evidence_sha256": "34650257e3b8ef83f90d7aa8b315aeffc89d642913c728c7f50e5270299bbcd7",
+      "scientific_or_operational_consequence": "No attributed reader intent/rejection and no explicit PersistenceUnresolved state for this unavailable initialization window",
+      "potential_minimal_repair": "Atomic/robust namespace initialization and typed fail-closed handling around every initial intent read/write",
+      "acceptance_criteria": "Deterministic DDL/namespace race yields durable attribution or explicit unresolved state,no bare exception,no duplicate cross-section",
+      "dependencies": [
+        "B496-N04"
+      ],
+      "disposition": "OPEN_UNREPAIRED_NOT_PART_OF_AX1_IMPLEMENTATION",
+      "activation_impact": "BLOCKS_B49ACTIVATION"
+    }
+  ]
+}

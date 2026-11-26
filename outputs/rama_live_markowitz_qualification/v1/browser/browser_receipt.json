@@ -1,0 +1,95 @@
+{
+  "passed": 20,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "actual QuantLab workspace and current qualification",
+      "status": "PASS"
+    },
+    {
+      "check": "all15 admitted scores displayed",
+      "status": "PASS"
+    },
+    {
+      "check": "source cutoff and both gates shown",
+      "status": "PASS"
+    },
+    {
+      "check": "actual history count and no optimizer computation",
+      "status": "PASS"
+    },
+    {
+      "check": "Portfolio Targets honest missing values",
+      "status": "PASS"
+    },
+    {
+      "check": "HMM Regime honest missing values",
+      "status": "PASS"
+    },
+    {
+      "check": "Paper Trade Preview honest missing values",
+      "status": "PASS"
+    },
+    {
+      "check": "Strategy Monitoring honest missing values",
+      "status": "PASS"
+    },
+    {
+      "check": "execution control remains disabled",
+      "status": "PASS"
+    },
+    {
+      "check": "refresh only reads sealed evidence",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /markets route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /portfolio route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /orders route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /quant route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "existing /settings route preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "return to current Live Strategies",
+      "status": "PASS"
+    },
+    {
+      "check": "no page overflow 390",
+      "status": "PASS"
+    },
+    {
+      "check": "no page overflow 1500",
+      "status": "PASS"
+    },
+    {
+      "check": "no mutating network requests",
+      "status": "PASS"
+    },
+    {
+      "check": "no JavaScript runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "javascript_errors": [],
+  "actual_app": true,
+  "current_real_Rank_snapshot_displayed": true,
+  "S2_weights_emitted": false,
+  "S3_weights_emitted": false,
+  "credentials_loaded": false,
+  "new_provider_requests": 0,
+  "new_inference_calls": 0,
+  "orders_executed": 0
+}

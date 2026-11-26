@@ -1,0 +1,208 @@
+[
+  {
+    "id": "B496-N01",
+    "severity": "HIGH",
+    "findings": [
+      "F01"
+    ],
+    "title": "Composite finality omits late consumed history observations",
+    "cases": [
+      "test_F01_review_must_follow_all_consumed_observations[prediction]",
+      "test_F01_review_must_follow_all_consumed_observations[outcome]"
+    ],
+    "code": [
+      "research/safety_b495/finality.py:10",
+      "research/monthly_b491/ingress.py:93",
+      "research/safety_b495/adapter.py:142"
+    ],
+    "observed": "Early cutoff receipts16:50:07 and review16:51;consumed history receipts17:10:07;candidate6 accepts prediction and outcome",
+    "consequence": "The source hash proof covers files whose relevant receipt availability was not causally checked against the composite endorsement",
+    "boundary": "No invented TTL or required freshness for static identity claims;this challenges current composite finality and later consumed provider history;no genuine incorrect price is alleged",
+    "evidence": [
+      {
+        "id": "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[prediction]",
+        "status": "failed",
+        "witness": {
+          "phase": "prediction",
+          "accepted_kind": "B491_PREDICTION",
+          "reviewed_at": "2026-10-30T16:51:00+05:30",
+          "history_observed_at": "17:10:07+05:30"
+        },
+        "failure": "AssertionError: Composite finality review precedes consumed history observations but scientific event accepted\nassert 'B491_PREDICTION' not in ['B491_PREDICTION', 'B491_OUTCOME']\n +  where 'B491_PREDICTION' = <built-in method get of dict object at 0x7f36f0515400>('kind')\n +    where <built-in method get of dict object at 0x7f36f0515400> = {'seq': 3, 'event_key': 'B491_PREDICTION:9a1381839d4cc9831575d654350ef575308f58e4f7e3364ac24333864b105647:2026-11-02', 'kind': 'B491_PREDICTION', 'created_at': '2026-11-01T04:30:00+00:00', ...}.get"
+      },
+      {
+        "id": "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[outcome]",
+        "status": "failed",
+        "witness": {
+          "phase": "outcome",
+          "accepted_kind": "B491_OUTCOME",
+          "reviewed_at": "2026-11-30T16:51:00+05:30",
+          "history_observed_at": "17:10:07+05:30"
+        },
+        "failure": "AssertionError: Composite finality review precedes consumed history observations but scientific event accepted\nassert 'B491_OUTCOME' not in ['B491_PREDICTION', 'B491_OUTCOME']\n +  where 'B491_OUTCOME' = <built-in method get of dict object at 0x7f36f17c0200>('kind')\n +    where <built-in method get of dict object at 0x7f36f17c0200> = {'seq': 7, 'event_key': 'B491_OUTCOME:c319dc7f95a27c8dc8c818d54f1bb713fe2cbf783a67fd84a3d6bc62b85b631d:f6fb8cb9d5afea2...c170239178f42557deea1f160931a60ca76344afc9bf8', 'kind': 'B491_OUTCOME', 'created_at': '2026-11-30T13:30:00+00:00', ...}.get"
+      }
+    ]
+  },
+  {
+    "id": "B496-N02",
+    "severity": "HIGH",
+    "findings": [
+      "F02"
+    ],
+    "title": "Mixed valid/unsupported actions plus a same-symbol gap erase a known correction",
+    "cases": [
+      "test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]"
+    ],
+    "code": [
+      "research/safety_b495/dependencies.py:25",
+      "research/safety_b495/dependencies.py:37",
+      "research/safety_b495/adapter.py:177"
+    ],
+    "observed": "Source-bound historical Dividend plus unresolved action and missing raw receipts yields changed=false,known={},no invalidation;later clean review restores matched_months from0to1",
+    "consequence": "Valid positive correction is gated by all events being supported,then the action-mask fallback is suppressed by incompleteness;known history is lost",
+    "boundary": "Raw files remain unchanged;the other-symbol-gap contrast invalidates correctly. Unsupported structural action is not itself used as valid evidence",
+    "evidence": [
+      {
+        "id": "tests.test_adversarial_b496::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]",
+        "status": "failed",
+        "witness": {
+          "assessment": {
+            "state": "UNKNOWN_OR_INCOMPLETE",
+            "changed": false,
+            "incomplete": true,
+            "known_corrections": {},
+            "unknown_components": {
+              "ICICIBANK": [
+                "CONSUMED_RAW_SOURCE_MISSING"
+              ]
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "65bb32436646e430341e27f6f3c78e7c22f941c00299943c7421c63fa7b2de24",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          },
+          "invalidated": [],
+          "matched_before_clean": 0,
+          "matched_after_clean": 1,
+          "invalidated_after_clean": []
+        },
+        "failure": "AssertionError: Known valid historical Dividend was suppressed by a different unsupported action and a source gap\nassert '41e746e64bce1c92808fe954dc2b26bbab227ef6c5adf9926aba8d61f538aab1' in []"
+      }
+    ]
+  },
+  {
+    "id": "B496-N03",
+    "severity": "MEDIUM",
+    "findings": [
+      "F01",
+      "F02"
+    ],
+    "title": "Batch response cache returns accepted metrics after durable invalidation",
+    "cases": [
+      "test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current"
+    ],
+    "code": [
+      "research/safety_b495/adapter.py:96",
+      "research/safety_b495/adapter.py:122",
+      "research/safety_b495/adapter.py:258",
+      "research/safety_b495/operations.py:69"
+    ],
+    "observed": "mature_due retry returns cached B491_OUTCOME with non-null40-name metrics after a persisted basis invalidation",
+    "consequence": "Batch SUCCESS response lacks receipt_hash,so invalidation/current-dependency checks are skipped",
+    "boundary": "evaluate correctly suppresses these metrics and no second outcome is appended;the defect is stale/unmarked batch output,not mutation of the old historical event or an executed trade",
+    "evidence": [
+      {
+        "id": "tests.test_adversarial_b496::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current",
+        "status": "failed",
+        "witness": {
+          "invalidated": [
+            "44299b945eca95dcf09c82133342e8a991d25b2e035f0348b05baac1b1316771"
+          ],
+          "batch_kinds": [
+            "B491_OUTCOME"
+          ],
+          "batch_metrics": [
+            {
+              "delta_ic": 0.9390243902439026,
+              "momentum": -0.2868667917448406,
+              "n": 40,
+              "ridge": 0.652157598499062
+            }
+          ]
+        },
+        "failure": "AssertionError: Batch response reused an old accepted outcome after durable input invalidation without a stale/sensitivity marker\nassert not True\n +  where True = any(<generator object test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current.<locals>.<genexpr> at 0x7f37465bfa00>)"
+      }
+    ]
+  },
+  {
+    "id": "B496-N04",
+    "severity": "LOW",
+    "findings": [
+      "F04"
+    ],
+    "title": "Lost intent acknowledgement is falsely reported as intent absent",
+    "cases": [
+      "test_F04_intent_ack_loss_must_not_claim_intent_absent"
+    ],
+    "code": [
+      "research/safety_b495/adapter.py:114"
+    ],
+    "observed": "Intent transaction commits;response loss raises PersistenceUnresolved(intent_persisted=false),but the matching operation_id is present",
+    "consequence": "Recovery metadata claims absence where commit result is ambiguous or already durable",
+    "boundary": "Exception remains explicitly unresolved and does not claim business success;this is inaccurate persistence attribution,not lost ledger data",
+    "evidence": [
+      {
+        "id": "tests.test_adversarial_b496::test_F04_intent_ack_loss_must_not_claim_intent_absent",
+        "status": "failed",
+        "witness": {
+          "reported_intent_persisted": false,
+          "actual_intent_present": true
+        },
+        "failure": "AssertionError: Persisted intent falsely reported absent after commit acknowledgement loss\nassert (False is not False or not True)\n +  where False = PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError').intent_persisted\n +    where PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError') = <ExceptionInfo PersistenceUnresolved('SAFETY_STORAGE_UNRESOLVED:OSError') tblen=4>.value"
+      }
+    ]
+  },
+  {
+    "id": "B496-N05",
+    "severity": "MEDIUM",
+    "findings": [
+      "F04"
+    ],
+    "title": "Concurrent namespace initialization leaks an unattributed bare TypeError",
+    "cases": [
+      "test_F04_namespace_initialization_race_is_explicitly_unresolved"
+    ],
+    "code": [
+      "research/prospective_b45/ledger.py:24",
+      "research/prospective_b45/ledger.py:42",
+      "research/safety_b495/adapter.py:73",
+      "research/safety_b495/adapter.py:114"
+    ],
+    "observed": "A second authorized scratch attempt passes its initial empty-ledger read,then reads between schema creation and namespace INSERT;TypeError escapes initial intent write",
+    "consequence": "No attributed reader intent/rejection and no explicit PersistenceUnresolved state for this unavailable initialization window",
+    "boundary": "Deterministic barriers pause actual scratch initialization only;writer completes and one prediction persists safely. No false scientific event,real account alteration or real-recorder call is alleged",
+    "evidence": [
+      {
+        "id": "tests.test_adversarial_b496::test_F04_namespace_initialization_race_is_explicitly_unresolved",
+        "status": "failed",
+        "witness": {
+          "writer_kind": "B491_PREDICTION",
+          "reader_result": "TypeError",
+          "explicit_unresolved": false,
+          "reader_message": "'NoneType' object is not subscriptable",
+          "kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B491_PREDICTION",
+            "B495_ATTEMPT_RESULT"
+          ]
+        },
+        "failure": "AssertionError: Concurrent namespace initialization leaked a bare exception before an attributed intent or explicit unresolved state\nassert False\n +  where False = isinstance(TypeError(\"'NoneType' object is not subscriptable\"), PersistenceUnresolved)"
+      }
+    ]
+  }
+]

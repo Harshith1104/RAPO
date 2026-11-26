@@ -1,0 +1,38 @@
+{
+  "schema_version": "B496_SAFETY_ACCEPTANCE_V1",
+  "verdict": "FAIL",
+  "findings": {
+    "F01": "PARTIALLY CLOSED",
+    "F02": "PARTIALLY CLOSED",
+    "F03": "CLOSED",
+    "F04": "PARTIALLY CLOSED",
+    "F05": "CLOSED",
+    "F06": "CLOSED",
+    "F07": "CLOSED"
+  },
+  "new_issues": 5,
+  "new_failed_cases": 6,
+  "protocol_approval": "NOT_GRANTED",
+  "revision4": "UNAPPROVED_UNCHANGED",
+  "revision5": "PRESERVED_INACTIVE_PARENT_CANDIDATE",
+  "revision6": "UNREGISTERED_UNAPPROVED_INACTIVE",
+  "recorder": "OFF",
+  "paused": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "November2_operation": "BLOCKED",
+  "repairs_performed": false,
+  "independent_counts": {
+    "passed": 37,
+    "failed": 6,
+    "xfail": 0,
+    "skipped": 0
+  },
+  "full_python_counts": {
+    "passed": 1185,
+    "failed": 16,
+    "xfail": 7,
+    "skipped": 0
+  },
+  "additional_unclassified_failures": []
+}

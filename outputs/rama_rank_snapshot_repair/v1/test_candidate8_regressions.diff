@@ -1,0 +1,54 @@
+--- tests/test_safety_stabilization.py
++++ outputs/rama_rank_snapshot_repair/v1/test_candidate8_regressions.py
+@@ -16,12 +16,12 @@
+ 
+ import pytest
+ from research.prospective_b45.ledger import Ledger as OriginalLedger,instant,sha
+-from research.safety_stabilization.adapter import SafetyRecorder
++from research.safety_snapshot.adapter import SafetyRecorder
+ from research.safety_stabilization.storage import Ledger
+-from research.safety_stabilization import binding
++from research.safety_snapshot import binding
+ from research.safety_b495.operations import AuditRejection,PersistenceUnresolved
+ 
+-ROOT=Path(__file__).resolve().parents[1]
++ROOT=Path(__file__).resolve().parents[3]
+ spec=importlib.util.spec_from_file_location('_STABILIZATION_B496_UNCHANGED',ROOT/'tests/test_adversarial_b496.py')
+ old=importlib.util.module_from_spec(spec);spec.loader.exec_module(old)
+ old.SafetyRecorder=SafetyRecorder;old.binding=binding
+@@ -31,7 +31,7 @@
+ 
+ @pytest.fixture(scope='session')
+ def protocol():
+-    p=binding.OUT/'candidate_protocol_revision7.json'
++    p=binding.OUT/'candidate_protocol_revision8.json'
+     value=binding.read(p) if p.exists() else binding.candidate();binding.validate(value,sha(value));return value
+ 
+ # Exact unedited assertion functions,including all6counterexamples.
+@@ -73,7 +73,7 @@
+     tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+     for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+         dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+-    binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_5/v1/candidate_protocol_revision6.json')
++    binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_stabilization/v1/candidate_protocol_revision7.json')
+     binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# NEW_COPY_TAMPER\n')
+     with pytest.raises(ValueError,match='DEPENDENCY_HASH_CHANGED'):binding.validate(lab.p,sha(lab.p))
+     assert old.h(ROOT/target)==lab.p['processing']['code_hashes'][target]
+@@ -81,7 +81,7 @@
+ 
+ def test_routing_candidate7_and_exact_scientific_preservation(lab):
+     p=decision(lab)
+-    assert type(lab.a).__module__=='research.safety_stabilization.adapter' and p['payload']['protocol_revision']==7
++    assert type(lab.a).__module__=='research.safety_snapshot.adapter' and p['payload']['protocol_revision']==8
+     parent=read(binding.PARENT)
+     assert all(lab.p[k]==parent[k] for k in binding.SCIENCE)
+     assert lab.p['safety_candidate']['registered'] is lab.p['safety_candidate']['approved'] is False
+@@ -240,7 +240,7 @@
+ 
+ def test_A5_independent_process_initialization_and_duplicate_decision(lab):
+     config=lab.a.config;cfg=lab.a.path;cal=put(lab.root/'process_calendar.json',lab.cal)
+-    program='''import json,sys\nfrom pathlib import Path\nfrom research.prospective_b45.ledger import Ledger,instant\nfrom research.safety_stabilization.adapter import SafetyRecorder\nroot=Path(sys.argv[1]);original=Ledger.connect\ndef fused(obj):\n assert obj.path.resolve().is_relative_to(root.resolve())\n return original(obj)\nLedger.connect=fused\na=SafetyRecorder(sys.argv[2],qa=True,now=lambda:instant('2026-11-01T10:00:00+05:30'))\ntry:\n r=a.record(json.loads(Path(sys.argv[3]).read_text()),sys.argv[4],'2026-11-02');print(json.dumps(dict(kind=r.get('kind'),hash=r.get('record_hash'))))\nexcept Exception as ex:\n print(json.dumps(dict(error=type(ex).__name__,unresolved=getattr(ex,'audit_state',None))))'''
++    program='''import json,sys\nfrom pathlib import Path\nfrom research.prospective_b45.ledger import Ledger,instant\nfrom research.safety_snapshot.adapter import SafetyRecorder\nroot=Path(sys.argv[1]);original=Ledger.connect\ndef fused(obj):\n assert obj.path.resolve().is_relative_to(root.resolve())\n return original(obj)\nLedger.connect=fused\na=SafetyRecorder(sys.argv[2],qa=True,now=lambda:instant('2026-11-01T10:00:00+05:30'))\ntry:\n r=a.record(json.loads(Path(sys.argv[3]).read_text()),sys.argv[4],'2026-11-02');print(json.dumps(dict(kind=r.get('kind'),hash=r.get('record_hash'))))\nexcept Exception as ex:\n print(json.dumps(dict(error=type(ex).__name__,unresolved=getattr(ex,'audit_state',None))))'''
+     args=[sys.executable,'-c',program,str(lab.root),str(cfg),str(cal),str(lab.start)]
+     children=[subprocess.Popen(args,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True) for _ in range(2)]
+     values=[]

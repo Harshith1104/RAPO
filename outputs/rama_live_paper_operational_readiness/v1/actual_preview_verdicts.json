@@ -1,0 +1,397 @@
+{
+  "evaluated_at": "2026-10-31T09:11:17.667402+00:00",
+  "strategies": {
+    "S1": {
+      "status": "BLOCKED",
+      "mode": "PREVIEW_ONLY",
+      "executable": false,
+      "execution_authority": "DISABLED",
+      "reasons": [
+        "PROVIDER_NOT_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "BEFORE_INTENDED_SESSION",
+        "HOLDINGS_IDENTITY_OR_LONG_ONLY"
+      ],
+      "orders": [],
+      "before": {
+        "initialized": true,
+        "account_id": "AUTHORIZED_LIVE",
+        "account_file": "paper_trading/runtime/b0-authorized.sqlite3",
+        "holdings": {
+          "APOLLOHOSP": 50
+        },
+        "positions": [
+          {
+            "symbol": "APOLLOHOSP",
+            "quantity": 50,
+            "cost_paise": 38572500
+          }
+        ],
+        "existing_orders": 1,
+        "revision": 5,
+        "id": 1,
+        "epoch": 1,
+        "initial_paise": 100000000,
+        "cash_paise": 61388927,
+        "reserved_paise": 0,
+        "fee_bps": 10,
+        "created_at": "2026-10-23T07:51:50.007039+00:00",
+        "available_paise": 61388927,
+        "sha256": "8b6453eb8032975e41c13ef302b793e0ff25e6f65129c85ee82e1186510587e5",
+        "equity_valuation_paise": null,
+        "total_nav_paise": null,
+        "valuation_reason": "No eligible current quote for existing APOLLOHOSP holding; cost basis is not a current mark",
+        "read_only": true,
+        "orders_created": 0
+      },
+      "after": null,
+      "diagnostics": null,
+      "target": {
+        "status": "QUALIFIED_SAVED_SHADOW_TARGET",
+        "version": "RAMA_RANK_CUTOFF_EXTENSION_SHADOW_V1",
+        "weights": {
+          "ASIANPAINT": 0.09,
+          "BAJAJ-AUTO": 0.09,
+          "BRITANNIA": 0.09,
+          "CIPLA": 0.09,
+          "DIVISLAB": 0.0,
+          "EICHERMOT": 0.0,
+          "GRASIM": 0.09,
+          "HDFCBANK": 0.09,
+          "HINDALCO": 0.09,
+          "ICICIBANK": 0.09,
+          "INDUSINDBK": 0.09,
+          "INFY": 0.0,
+          "JSWSTEEL": 0.0,
+          "LT": 0.0,
+          "MARUTI": 0.09
+        },
+        "cash": 0.1,
+        "computed_at": "2026-10-31T06:20:01.902492+00:00",
+        "cutoff": "2026-10-30",
+        "signal_session": "2026-11-02",
+        "identities": {
+          "ASIANPAINT": {
+            "isin": "INE021A01026",
+            "instrument_key": "NSE_EQ|INE021A01026"
+          },
+          "BAJAJ-AUTO": {
+            "isin": "INE917I01010",
+            "instrument_key": "NSE_EQ|INE917I01010"
+          },
+          "BRITANNIA": {
+            "isin": "INE216A01030",
+            "instrument_key": "NSE_EQ|INE216A01030"
+          },
+          "CIPLA": {
+            "isin": "INE059A01026",
+            "instrument_key": "NSE_EQ|INE059A01026"
+          },
+          "DIVISLAB": {
+            "isin": "INE361B01024",
+            "instrument_key": "NSE_EQ|INE361B01024"
+          },
+          "EICHERMOT": {
+            "isin": "INE066A01021",
+            "instrument_key": "NSE_EQ|INE066A01021"
+          },
+          "GRASIM": {
+            "isin": "INE047A01021",
+            "instrument_key": "NSE_EQ|INE047A01021"
+          },
+          "HDFCBANK": {
+            "isin": "INE040A01034",
+            "instrument_key": "NSE_EQ|INE040A01034"
+          },
+          "HINDALCO": {
+            "isin": "INE038A01020",
+            "instrument_key": "NSE_EQ|INE038A01020"
+          },
+          "ICICIBANK": {
+            "isin": "INE090A01021",
+            "instrument_key": "NSE_EQ|INE090A01021"
+          },
+          "INDUSINDBK": {
+            "isin": "INE095A01012",
+            "instrument_key": "NSE_EQ|INE095A01012"
+          },
+          "INFY": {
+            "isin": "INE009A01021",
+            "instrument_key": "NSE_EQ|INE009A01021"
+          },
+          "JSWSTEEL": {
+            "isin": "INE019A01038",
+            "instrument_key": "NSE_EQ|INE019A01038"
+          },
+          "LT": {
+            "isin": "INE018A01030",
+            "instrument_key": "NSE_EQ|INE018A01030"
+          },
+          "MARUTI": {
+            "isin": "INE585B01010",
+            "instrument_key": "NSE_EQ|INE585B01010"
+          }
+        },
+        "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+        "source_available_at": "2026-10-31T06:20:01.902492+00:00"
+      },
+      "virtual_orders_executed": 0
+    },
+    "S2": {
+      "status": "BLOCKED",
+      "mode": "PREVIEW_ONLY",
+      "executable": false,
+      "execution_authority": "DISABLED",
+      "reasons": [
+        "PROVIDER_NOT_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "BEFORE_INTENDED_SESSION",
+        "HOLDINGS_IDENTITY_OR_LONG_ONLY"
+      ],
+      "orders": [],
+      "before": {
+        "initialized": true,
+        "account_id": "AUTHORIZED_LIVE",
+        "account_file": "paper_trading/runtime/b0-authorized.sqlite3",
+        "holdings": {
+          "APOLLOHOSP": 50
+        },
+        "positions": [
+          {
+            "symbol": "APOLLOHOSP",
+            "quantity": 50,
+            "cost_paise": 38572500
+          }
+        ],
+        "existing_orders": 1,
+        "revision": 5,
+        "id": 1,
+        "epoch": 1,
+        "initial_paise": 100000000,
+        "cash_paise": 61388927,
+        "reserved_paise": 0,
+        "fee_bps": 10,
+        "created_at": "2026-10-23T07:51:50.007039+00:00",
+        "available_paise": 61388927,
+        "sha256": "8b6453eb8032975e41c13ef302b793e0ff25e6f65129c85ee82e1186510587e5",
+        "equity_valuation_paise": null,
+        "total_nav_paise": null,
+        "valuation_reason": "No eligible current quote for existing APOLLOHOSP holding; cost basis is not a current mark",
+        "read_only": true,
+        "orders_created": 0
+      },
+      "after": null,
+      "diagnostics": null,
+      "target": {
+        "status": "QUALIFIED_SAVED_SHADOW_TARGET",
+        "version": "FROZEN_S2_FINAL_V1",
+        "weights": {
+          "ASIANPAINT": 0.0974933555517721,
+          "BAJAJ-AUTO": 0.026077252319309092,
+          "BRITANNIA": 0.1,
+          "CIPLA": 0.1,
+          "DIVISLAB": 0.09999999999999999,
+          "EICHERMOT": 4.500885233031501e-17,
+          "GRASIM": 0.047986462657479835,
+          "HDFCBANK": 0.1,
+          "HINDALCO": 0.03260918213221662,
+          "ICICIBANK": 0.1,
+          "INDUSINDBK": 3.404806176090417e-18,
+          "INFY": 0.1,
+          "JSWSTEEL": 1.2386474939762625e-17,
+          "LT": 2.6382552528353787e-17,
+          "MARUTI": 0.09583374733922237
+        },
+        "cash": 0.1,
+        "computed_at": "2026-10-31T08:02:19.013760+00:00",
+        "cutoff": "2026-10-30",
+        "signal_session": "2026-11-02",
+        "identities": {
+          "ASIANPAINT": {
+            "isin": "INE021A01026",
+            "instrument_key": "NSE_EQ|INE021A01026"
+          },
+          "BAJAJ-AUTO": {
+            "isin": "INE917I01010",
+            "instrument_key": "NSE_EQ|INE917I01010"
+          },
+          "BRITANNIA": {
+            "isin": "INE216A01030",
+            "instrument_key": "NSE_EQ|INE216A01030"
+          },
+          "CIPLA": {
+            "isin": "INE059A01026",
+            "instrument_key": "NSE_EQ|INE059A01026"
+          },
+          "DIVISLAB": {
+            "isin": "INE361B01024",
+            "instrument_key": "NSE_EQ|INE361B01024"
+          },
+          "EICHERMOT": {
+            "isin": "INE066A01021",
+            "instrument_key": "NSE_EQ|INE066A01021"
+          },
+          "GRASIM": {
+            "isin": "INE047A01021",
+            "instrument_key": "NSE_EQ|INE047A01021"
+          },
+          "HDFCBANK": {
+            "isin": "INE040A01034",
+            "instrument_key": "NSE_EQ|INE040A01034"
+          },
+          "HINDALCO": {
+            "isin": "INE038A01020",
+            "instrument_key": "NSE_EQ|INE038A01020"
+          },
+          "ICICIBANK": {
+            "isin": "INE090A01021",
+            "instrument_key": "NSE_EQ|INE090A01021"
+          },
+          "INDUSINDBK": {
+            "isin": "INE095A01012",
+            "instrument_key": "NSE_EQ|INE095A01012"
+          },
+          "INFY": {
+            "isin": "INE009A01021",
+            "instrument_key": "NSE_EQ|INE009A01021"
+          },
+          "JSWSTEEL": {
+            "isin": "INE019A01038",
+            "instrument_key": "NSE_EQ|INE019A01038"
+          },
+          "LT": {
+            "isin": "INE018A01030",
+            "instrument_key": "NSE_EQ|INE018A01030"
+          },
+          "MARUTI": {
+            "isin": "INE585B01010",
+            "instrument_key": "NSE_EQ|INE585B01010"
+          }
+        },
+        "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+        "source_available_at": "2026-10-31T07:56:51.694008+00:00"
+      },
+      "virtual_orders_executed": 0
+    },
+    "S3": {
+      "status": "BLOCKED",
+      "mode": "PREVIEW_ONLY",
+      "executable": false,
+      "execution_authority": "DISABLED",
+      "reasons": [
+        "PROVIDER_NOT_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "CUTOFF_REQUIRES_AT_LEAST30_ADMITTED_RETURNS",
+        "FULL_SAME_MODEL_CONTINUATION_CALENDAR_UNQUALIFIED",
+        "SAME_MODEL_OBSERVATION_PATH_UNQUALIFIED",
+        "537_S2_RISK_DATES_REQUIRE_MATCHED_CAUSAL_STATE_WEIGHTS",
+        "ORIGINAL36_STOCK_FEATURE_BASIS_NOT_QUALIFIED_THROUGH_CUTOFF"
+      ],
+      "orders": [],
+      "before": {
+        "initialized": true,
+        "account_id": "AUTHORIZED_LIVE",
+        "account_file": "paper_trading/runtime/b0-authorized.sqlite3",
+        "holdings": {
+          "APOLLOHOSP": 50
+        },
+        "positions": [
+          {
+            "symbol": "APOLLOHOSP",
+            "quantity": 50,
+            "cost_paise": 38572500
+          }
+        ],
+        "existing_orders": 1,
+        "revision": 5,
+        "id": 1,
+        "epoch": 1,
+        "initial_paise": 100000000,
+        "cash_paise": 61388927,
+        "reserved_paise": 0,
+        "fee_bps": 10,
+        "created_at": "2026-10-23T07:51:50.007039+00:00",
+        "available_paise": 61388927,
+        "sha256": "8b6453eb8032975e41c13ef302b793e0ff25e6f65129c85ee82e1186510587e5",
+        "equity_valuation_paise": null,
+        "total_nav_paise": null,
+        "valuation_reason": "No eligible current quote for existing APOLLOHOSP holding; cost basis is not a current mark",
+        "read_only": true,
+        "orders_created": 0
+      },
+      "after": null,
+      "diagnostics": null,
+      "target": {
+        "status": "BLOCKED",
+        "weights": null,
+        "reasons": [
+          "CUTOFF_REQUIRES_AT_LEAST30_ADMITTED_RETURNS",
+          "FULL_SAME_MODEL_CONTINUATION_CALENDAR_UNQUALIFIED",
+          "SAME_MODEL_OBSERVATION_PATH_UNQUALIFIED",
+          "537_S2_RISK_DATES_REQUIRE_MATCHED_CAUSAL_STATE_WEIGHTS",
+          "ORIGINAL36_STOCK_FEATURE_BASIS_NOT_QUALIFIED_THROUGH_CUTOFF"
+        ]
+      },
+      "virtual_orders_executed": 0
+    },
+    "S4": {
+      "status": "BLOCKED",
+      "mode": "PREVIEW_ONLY",
+      "executable": false,
+      "execution_authority": "DISABLED",
+      "reasons": [
+        "PROVIDER_NOT_CONNECTED",
+        "MARKET_CLOSED_OR_SESSION_UNQUALIFIED",
+        "RAMA_X_PUBLICATION_CORRECTION_IDENTITY_VOLUME_UNIT_GATES",
+        "SOURCE_PERMISSION_AND_SCIENTIFIC_DESIGN_UNQUALIFIED"
+      ],
+      "orders": [],
+      "before": {
+        "initialized": true,
+        "account_id": "AUTHORIZED_LIVE",
+        "account_file": "paper_trading/runtime/b0-authorized.sqlite3",
+        "holdings": {
+          "APOLLOHOSP": 50
+        },
+        "positions": [
+          {
+            "symbol": "APOLLOHOSP",
+            "quantity": 50,
+            "cost_paise": 38572500
+          }
+        ],
+        "existing_orders": 1,
+        "revision": 5,
+        "id": 1,
+        "epoch": 1,
+        "initial_paise": 100000000,
+        "cash_paise": 61388927,
+        "reserved_paise": 0,
+        "fee_bps": 10,
+        "created_at": "2026-10-23T07:51:50.007039+00:00",
+        "available_paise": 61388927,
+        "sha256": "8b6453eb8032975e41c13ef302b793e0ff25e6f65129c85ee82e1186510587e5",
+        "equity_valuation_paise": null,
+        "total_nav_paise": null,
+        "valuation_reason": "No eligible current quote for existing APOLLOHOSP holding; cost basis is not a current mark",
+        "read_only": true,
+        "orders_created": 0
+      },
+      "after": null,
+      "diagnostics": null,
+      "target": {
+        "status": "BLOCKED",
+        "weights": null,
+        "reasons": [
+          "RAMA_X_PUBLICATION_CORRECTION_IDENTITY_VOLUME_UNIT_GATES",
+          "SOURCE_PERMISSION_AND_SCIENTIFIC_DESIGN_UNQUALIFIED"
+        ]
+      },
+      "virtual_orders_executed": 0
+    }
+  },
+  "actual_provider_observations_inspected": 15,
+  "eligible_quotes": 0,
+  "orders": 0,
+  "archived_probe_prices_used_for_quantity_calculation": false
+}

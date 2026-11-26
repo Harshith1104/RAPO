@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "browser": "Real headless Firefox,existing BiDi helper",
+  "checks": [
+    {
+      "check": "comparison renders all four supported configurations",
+      "status": "PASS"
+    },
+    {
+      "check": "no account/order mutation controls",
+      "status": "PASS"
+    },
+    {
+      "check": "rank table renders archived rows and explanations",
+      "status": "PASS"
+    },
+    {
+      "check": "rank sort is interactive",
+      "status": "PASS"
+    },
+    {
+      "check": "historical date changes without current-data fallback",
+      "status": "PASS"
+    },
+    {
+      "check": "HMM timeline and probability distribution render",
+      "status": "PASS"
+    },
+    {
+      "check": "training statistics and failed incremental claim visible",
+      "status": "PASS"
+    },
+    {
+      "check": "weights covariance and cost arithmetic render",
+      "status": "PASS"
+    },
+    {
+      "check": "allocation baseline selector changes",
+      "status": "PASS"
+    },
+    {
+      "check": "negative V1 and proposed inactive revision visible",
+      "status": "PASS"
+    },
+    {
+      "check": "strict PIT setting refuses unsupported evidence",
+      "status": "PASS"
+    },
+    {
+      "check": "responsive no horizontal page overflow at390",
+      "status": "PASS"
+    },
+    {
+      "check": "responsive no horizontal page overflow at768",
+      "status": "PASS"
+    },
+    {
+      "check": "responsive no horizontal page overflow at1500",
+      "status": "PASS"
+    },
+    {
+      "check": "light theme renders",
+      "status": "PASS"
+    },
+    {
+      "check": "all evidence classes explicitly explained",
+      "status": "PASS"
+    },
+    {
+      "check": "browser network remains GET-only",
+      "status": "PASS"
+    },
+    {
+      "check": "browser calls no account quote broker routes",
+      "status": "PASS"
+    },
+    {
+      "check": "no JavaScript runtime errors",
+      "status": "PASS"
+    },
+    {
+      "check": "faculty guide is served read-only",
+      "status": "PASS"
+    }
+  ],
+  "passed": 20,
+  "failed": 0,
+  "javascript_errors": [],
+  "methods": [
+    "GET"
+  ],
+  "account_or_order_requests": 0,
+  "screenshots": [
+    "comparison_1500.png",
+    "comparison_390.png",
+    "comparison_768.png",
+    "comparison_desktop.png",
+    "comparison_light.png",
+    "hmm_desktop.png",
+    "markowitz_desktop.png"
+  ]
+}

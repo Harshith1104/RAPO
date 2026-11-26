@@ -1,0 +1,16 @@
+--- a/paper_trading/frontend/src/QuantTerminal.tsx
++++ b/paper_trading/frontend/src/QuantTerminal.tsx
+@@ -65,11 +65,11 @@
+  const symbolStatus=market.instrumentStatuses[symbol],currentIdentity=symbolStatus?.current_identity;
+  const quoteView=quoteState(mode,quote,symbolStatus,market.status,now);
+  const historicalMeta=historyEvidence?.data as {price_basis?:string;source_name?:string}|undefined;
+- const refresh=useCallback(async()=>{const [a,l]=await Promise.all([b2<Account>('/account?mode='+mode),b2<Ledger>('/activity?mode='+mode)]);setAccount(old=>reconcileAccount(old,a));setActivity(l)},[mode]);
++ const refresh=useCallback(async()=>{if(mode==='HISTORICAL_RESEARCH')return;const [a,l]=await Promise.all([b2<Account>('/account?mode='+mode),b2<Ledger>('/activity?mode='+mode)]);setAccount(old=>reconcileAccount(old,a));setActivity(l)},[mode]);
+  async function act(task:()=>Promise<void>){setBusy(true);setError('');try{await task()}catch(e){setError(e instanceof Error?e.message:'Request failed')}finally{setBusy(false)}}
+  useEffect(()=>{Promise.all([api<Instrument[]>('/instruments'),b2<string[]>('/watchlist'),b2<Status>('/status')]).then(([i,w,s])=>{setInstruments(i);setWatch(w);setStatus(s)}).catch(e=>setError(String(e)));const timer=setInterval(()=>setNow(Date.now()),1000);return()=>clearInterval(timer)},[]);
+  useEffect(()=>{let active=true;setAccount(null);setActivity(null);setReview(null);setAck(false);setPending(null);localStorage.setItem('qlab-mode',mode);
+-  Promise.all([b2<Account>('/account?mode='+mode),b2<Ledger>('/activity?mode='+mode)]).then(([a,l])=>{if(active){updateAccount(a);setActivity(l)}}).catch(e=>{if(active)setError(String(e))});
++  if(mode!=='HISTORICAL_RESEARCH')Promise.all([b2<Account>('/account?mode='+mode),b2<Ledger>('/activity?mode='+mode)]).then(([a,l])=>{if(active){updateAccount(a);setActivity(l)}}).catch(e=>{if(active)setError(String(e))});
+   setPoints([]);if(mode==='HISTORICAL_RESEARCH')setChartMode('historical');else setChartMode('synthetic');return()=>{active=false};
+  },[mode,updateAccount]);
+  useLayoutEffect(()=>{localStorage.setItem('qlab-theme',dark?'dark':'light');document.documentElement.dataset.theme=dark?'dark':'light';document.documentElement.style.colorScheme=dark?'dark':'light';document.querySelector('meta[name="theme-color"]')?.setAttribute('content',dark?'#080d18':'#eef2f7')},[dark]);

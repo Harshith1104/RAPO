@@ -1,0 +1,34 @@
+{
+  "new_contract_tests": {
+    "tests": 34,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "retained_covariance_tests": {
+    "tests": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "post_calculation_replay_tests": {
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "total_passed": 96,
+  "total_failed": 0,
+  "current_covariance_estimator_calls": 1,
+  "current_S2_allocator_calls": 1,
+  "current_allocator_includes_frozen_minimum_variance_reference": true,
+  "current_Ridge_or_HMM_fits": 0,
+  "new_Ridge_inference_calls": 0,
+  "orders": 0,
+  "current_solver_rerun": false,
+  "metric_replay_without_estimation": true,
+  "frontend_rebuilt": false,
+  "whole_repository_pass_claimed": false,
+  "credentials_read": false,
+  "original_scope_validation_failure_retained": true
+}

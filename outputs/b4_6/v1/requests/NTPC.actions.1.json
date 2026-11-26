@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE733E01010/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:24.529974+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "NTPC",
+  "instrument_key": "NSE_EQ|INE733E01010",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:24.020582+00:00",
+  "sha256": "268eeef1e624f6ff7d159d52898bc0e70df4e6d59dde3f69be8945d9218eb635",
+  "file": "private/268eeef1e624f6ff7d159d52898bc0e70df4e6d59dde3f69be8945d9218eb635.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

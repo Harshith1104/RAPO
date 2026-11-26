@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-10-30T04:51:48.010596+00:00",
+  "rank": "NO_GO_PROSPECTIVE_COLLECTION",
+  "rank_package_identity": "PASS",
+  "rank_engineering_acceptance": "PASS_RETAINED_SCOPED",
+  "historical_universe": "FAIL_0_OF14",
+  "full_expansion": "NO_GO",
+  "model_fits": 0,
+  "rank_report": "outputs/rama_rank_operational_readiness/v1/OPERATOR_READINESS_DECISION.md",
+  "universe_report": "outputs/rama_x_universe_evidence_pilot/v1/PILOT_RESULTS.md",
+  "preserved_ledger_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+  "recorder": "OFF",
+  "stopping_point": "Bounded evidence handoff; no automatic implementation, acceptance, acquisition or training cycle"
+}

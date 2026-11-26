@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "protected_files": 7249,
+  "runtime_files": 130,
+  "mismatches": [],
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "predictions": 0,
+    "outcomes": 0,
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    }
+  },
+  "recorder": "OFF_PAUSED",
+  "candidate9": "INACTIVE",
+  "approvals_unchanged": true,
+  "frozen_Ridge_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "candidate_protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "predecessor_S2_seal_verified_at_entry": true,
+  "S2_receipt_sha256": "2eca8375f5c7df5f6e137a751cf1a7833445c36ba33405fe33ac1eef7b2c6985",
+  "S2_unchanged": true,
+  "credentials_read": false,
+  "credentials_modified": false,
+  "credential_values_logged": false,
+  "new_provider_requests": 0,
+  "new_current_HMM_filter_calls": 0,
+  "new_current_S3_solves": 0,
+  "new_current_S2_solves": 0,
+  "Ridge_or_HMM_retraining": 0,
+  "new_Ridge_inference": 0,
+  "genuine_ledger_writes": 0,
+  "virtual_orders": 0,
+  "brokerage_orders": 0,
+  "scheduler": false,
+  "unattended_collection": false,
+  "prior_dashboard_bundles_preserved": true,
+  "dashboard_rebuilt": false,
+  "HMM_mission_preserved": true
+}

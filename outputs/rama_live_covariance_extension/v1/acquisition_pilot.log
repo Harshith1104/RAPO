@@ -1,0 +1,5 @@
+ICICIBANK 1 1 RECEIVED_NOT_ADMITTED
+ICICIBANK 1 2 RECEIVED_NOT_ADMITTED
+ICICIBANK 2 1 RECEIVED_NOT_ADMITTED
+ICICIBANK 2 2 RECEIVED_NOT_ADMITTED
+{'started_at': '2026-10-31T07:12:24.324557+00:00', 'logical_requests': 4, 'successful_requests': 4, 'secure_loader_used': True, 'credentials_logged': False, 'token_refresh': False, 'completed_symbols': ['ICICIBANK'], 'stop_reason': None, 'orders': 0, 'finished_at': '2026-10-31T07:12:29.755099+00:00'}

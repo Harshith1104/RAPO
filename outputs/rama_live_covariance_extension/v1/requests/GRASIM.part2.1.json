@@ -1,0 +1,23 @@
+{
+  "symbol": "GRASIM",
+  "instrument_key": "NSE_EQ|INE047A01021",
+  "kind": "daily",
+  "part": 2,
+  "snapshot": 1,
+  "start": "2025-01-16",
+  "end": "2026-01-16",
+  "started_at": "2026-10-31T07:13:37.903695+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE047A01021/days/1/2026-01-16/2025-01-16",
+  "retrieved_at": "2026-10-31T07:13:38.417324+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/300531a966e57e9153f1a474c81375caa49c3ad1b0efa7747162ebcfbe2a9be2.json",
+  "sha256": "300531a966e57e9153f1a474c81375caa49c3ad1b0efa7747162ebcfbe2a9be2",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 249,
+  "earliest": "2025-01-16",
+  "latest": "2026-01-16",
+  "bytes": 16836
+}

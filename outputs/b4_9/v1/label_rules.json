@@ -1,0 +1,13 @@
+{
+  "sessions": 20,
+  "start": "Cutoff close anchor;first return is decision-session close / cutoff close -1",
+  "end": "20th subsequent exchange-session close AFTER anchor;decision session counts1;decision+19",
+  "formula": "product(1+r) on20 explicit consecutive exchange slots = endpoint_close/anchor_close-1 when all admitted",
+  "masks": "All known action effective sessions and next session plus original quality screens;masked interval censors stock,never bridge/adjust",
+  "clock": "After actual20th session end+30min and actual stable source observations and review; never maturity by date alone",
+  "missing": "PENDING until5 scheduled exchange sessions after endpoint+30min;then CENSORED,never extend20-session horizon",
+  "permanent_disruption": "Suspension,delisting,unresolved identity/action/basis censored without zero-return/replacement assumptions",
+  "revisions": "Input revision invalidates affected candidate;outcome revision appends new lineage assessment,never overwrites;old and revised both retained",
+  "calendar_revision": "Changed committed20-session sequence becomes unscorable;no silent endpoint substitution",
+  "late": "After5-session deadline,late data only a revision sensitivity,never promote primary previously censored labels"
+}

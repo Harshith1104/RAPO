@@ -1,0 +1,120 @@
+[
+  {
+    "priority": "REQUIRED NOW",
+    "document_name": "Source-binding and export-scope receipt bundle for already-present NSE files",
+    "exact_existing_files": [
+      {
+        "filename": "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+        "sha256": "0e3cdf3275a5bd9d4303257f79ae5942996636b52709b3618b70cf6f1d7ce8c7"
+      },
+      {
+        "filename": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv (1).zip",
+        "sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde"
+      },
+      {
+        "filename": "BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+        "sha256": "009b57f15cb36e14fa956b2e585b69b23f279eb8532c2c63c0adf0aa2ed77689"
+      },
+      {
+        "filename": "NSE_CM_security_16012026.csv.gz",
+        "sha256": "ef95d927023081172231bc5ad2225fbdedfa11ba891eefe9eb372789c59b84df"
+      },
+      {
+        "filename": "NSE_CM_security_19102026.csv.gz",
+        "sha256": "708b64ef1d85cfdc38c8303cd6a526f2dfcfa137d552104d52cc1164957a8346"
+      },
+      {
+        "filename": "NSE_CM_security_23102026.csv.gz",
+        "sha256": "0fe698b7513e86d257fc96c476a6f3c520f2494155684c24d781a82e27fd69d3"
+      },
+      {
+        "filename": "EQUITY_L.csv",
+        "sha256": "6d8b5e219f2877136346831610975a1286f6aac3591d7566d78a22556adbab6a"
+      },
+      {
+        "filename": "namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "filename": "symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "filename": "CF-CA-equities-16-01-2026-to-23-10-2026.csv",
+        "sha256": "6882f9824d555cc76fb4c1ed8e506361b6819cb9f511716e12ccf9e381a85e63"
+      }
+    ],
+    "relevant_stocks": [
+      "INFY",
+      "HDFCBANK",
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI",
+      "TATASTEEL"
+    ],
+    "date_range": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "why": "Bind supplied bytes to official download records and establish that the1856-row actions export used equities, full custom interval and no restrictive company/purpose filter.",
+    "equivalent_official_payload_already_present": true,
+    "equivalent_receipt_present": false,
+    "do_not_redownload_payloads": true,
+    "official_source_pages": [
+      "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "https://www.nseindia.com/companies-listing/corporate-filings-actions"
+    ],
+    "verified_direct_download_url": null,
+    "how": "Save redacted browser download-details evidence showing the actual official HTTPS source and local filename, plus unmodified-file attestation/hash; save the action-export filter/range context. If original download times are unavailable, leave them unknown. An independently fetched official exact-byte match is an alternative source binding; original publication times are not demanded for a new prospective preview.",
+    "privacy": "No credentials, cookies, access tokens, or unredacted HAR files.",
+    "browser_export_required": "Receipt/filter context only; not another market-data export",
+    "genuinely_obtainable": "User already obtained the payloads. Browser source/filter evidence may remain available; not asserted until supplied. Direct NSE byte recheck timed out and was stopped."
+  },
+  {
+    "priority": "CONDITIONAL",
+    "document_name": "Scoped Upstox historical-candle raw/adjusted semantics confirmation, if basis remains unresolved after receipt review",
+    "relevant_stocks": [
+      "INFY",
+      "HDFCBANK",
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI",
+      "TATASTEEL"
+    ],
+    "date_range": [
+      "2026-01-16",
+      "2026-10-23"
+    ],
+    "why": "Current three-date raw-unit matches are encouraging but do not alone certify the full interval. Resolve source treatment of cash dividends, splits/bonuses, rights/demergers and any share-unit restatements without guessed adjustment factors.",
+    "equivalent_official_payload_already_present": false,
+    "existing_evidence": "48 exact cohort OHLC/ISIN anchor records and17 coherent local action records; old training basis audited separately",
+    "official_source_pages": [
+      "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/"
+    ],
+    "verified_direct_download_url": null,
+    "manual_browser_export_required": false,
+    "genuinely_obtainable": "No public raw-adjustment guarantee or specific downloadable document verified. A scoped provider clarification may be necessary; no fictional PDF filename is proposed.",
+    "condition": "First authenticate the already-present NSE evidence and re-review its combined scoped support under the unchanged basis gate. Obtain this additional clarification only if that review still cannot support the interval. No new190-session panel or automatic certification from3 anchors."
+  }
+]

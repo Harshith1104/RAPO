@@ -1,0 +1,79 @@
+[
+  {
+    "gate": "A Independent engineering acceptance",
+    "evidence": "Candidate9 independent PASS: 15 mandatory cases,82 retained regressions; exact accepted subject and closure revalidate",
+    "prerequisites": "Unchanged 95 code/13 data pins, libraries, model and parent/science definitions",
+    "satisfied": "YES, scoped engineering only",
+    "unknown": "No unrestricted security/live-source guarantee; unsigned receipts; post-observation changes not covered",
+    "role": "Independent acceptance reviewer; no named person established",
+    "action": "No action now; any new processing closure requires separately authorized acceptance",
+    "reversal": "Keep inactive; supersede acceptance only with retained new evidence",
+    "verify": "Subject hashes, scope, test evidence, seal and no operational authority"
+  },
+  {
+    "gate": "B Inactive processing registration",
+    "evidence": "Exact external unsubmitted preview; review-only payload validation PASS; action scope fixes a new external file destination",
+    "prerequisites": "Explicit human instruction for this subject, one-file mechanism, authority reference, actual timestamp, exclusive creation and fresh drift check",
+    "satisfied": "READY TO REQUEST; NOT REGISTERED",
+    "unknown": "Human decision, designated executing authority and execution timestamp absent",
+    "role": "Authorized operator/registration authority per prior approval matrix; individual not identified",
+    "action": "Exclusively create outputs/rama_rank_external_inactive_registration/v1/registration_record.json as an external INACTIVE administrative record only",
+    "reversal": "Append withdrawal/supersession retaining original; keep OFF and deny runtime consumption",
+    "verify": "One new record only; exact subject/evidence/pins; actual authority/time; all operational flags false; registry/config/runtime/ledger unchanged"
+  },
+  {
+    "gate": "C Scientific design/protocol approval",
+    "evidence": "Revision4 scientific definitions and frozen Ridge/recorder match candidate9; current approval flags false",
+    "prerequisites": "Separate scientific decision on frozen question, cohort, outcome/censor rules, power and real evidence readiness",
+    "satisfied": "NO approval; compatibility YES",
+    "unknown": "Scientific acceptance and approval evidence absent; engineering PASS is insufficient",
+    "role": "Scientific reviewer per existing documentation; no named signer",
+    "action": "Only after separate authorization, issue scoped scientific approval evidence under its reviewed protocol process",
+    "reversal": "Withdraw/suspend authority prospectively; retain original approval and observations",
+    "verify": "Exact protocol/model identity, scope/date/order and revocation status; no activation implied"
+  },
+  {
+    "gate": "D Passive/source-data authorization",
+    "evidence": "No current design/passive/first-signal/review acknowledgment; historical evidence limitations retained",
+    "prerequisites": "Source-specific use/automation/retention rights plus complete identity/action/unit/status/calendar evidence and clocks",
+    "satisfied": "NO",
+    "unknown": "Entitlement, complete delivery, permitted research purpose, eligible user and real-source qualification",
+    "role": "Data-entitlement owner and authorized operator per existing matrix",
+    "action": "Separately authorize permitted source route, capture scope, namespace, destination, start and expiry; no capture now",
+    "reversal": "Stop capture; follow agreed retention/deletion terms while retaining permitted audit evidence",
+    "verify": "Provider entitlement, complete scopes, availability bounds, no trading grant, independent preflight"
+  },
+  {
+    "gate": "E Genuine prospective prediction recording",
+    "evidence": "Intentional inherited genuine guard denies; active-registry pin prevents simple repointing; no working genuine registered-entrypoint acceptance",
+    "prerequisites": "A separately authorized registered-entrypoint design/identity and fresh acceptance for changed pins, scientific/passive approvals and exact proof bindings",
+    "satisfied": "NO; concrete authorization/design barrier",
+    "unknown": "Future closure, genuine adapter/registry integration and approved real evidence not established",
+    "role": "Authorized operator plus independent acceptance/scientific roles within their separate scopes",
+    "action": "Future separately reviewed recording authority only; no candidate9 code or registry change authorized here",
+    "reversal": "Disable append path and keep OFF; preserve all ledger history",
+    "verify": "Exact new accepted identity if applicable, denied cases, destination, start/expiry, commit-time proofs and genuine guard semantics"
+  },
+  {
+    "gate": "F Recorder activation",
+    "evidence": "OFF/paused configuration; genuine ledger MODE OFF; no scheduling/activation permission",
+    "prerequisites": "All preceding relevant gates, explicit final operator instruction, future first signal, expiry, monitored clocks/calendar, restart/disable checks",
+    "satisfied": "NO",
+    "unknown": "Future approved activation process and live monitoring evidence",
+    "role": "Authorized operator per existing documentation",
+    "action": "Separate final activation only through a later accepted control path; no action now",
+    "reversal": "Stop scheduling/append capability; apply approved OFF/paused controls; do not rewind ledger",
+    "verify": "Independent observation of controls/ledger mode and absence of unintended writes; no automatic restart activation"
+  },
+  {
+    "gate": "G Trading or deployment",
+    "evidence": "All supplied missions exclude trading and broker/account operations",
+    "prerequisites": "Outside this review; no authority or readiness assessed",
+    "satisfied": "OUT OF SCOPE / PROHIBITED",
+    "unknown": "No trading-readiness conclusion",
+    "role": "No trading approver or entitlement established by this package",
+    "action": "None authorized",
+    "reversal": "No deployment exists to roll back",
+    "verify": "No order, broker, account, position or production deployment mutation"
+  }
+]

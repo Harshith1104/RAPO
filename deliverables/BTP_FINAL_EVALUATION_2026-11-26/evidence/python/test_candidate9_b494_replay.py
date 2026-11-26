@@ -1,0 +1,19 @@
+"""Unchanged B4.9.4 assertion functions with a candidate 9 fixture."""
+import importlib.util
+from pathlib import Path
+
+from research.candidate9_independent_acceptance.v1.test_acceptance import protocol
+from research.safety_control_capture.adapter import SafetyRecorder
+
+ROOT=Path(__file__).resolve().parents[4]
+spec=importlib.util.spec_from_file_location("_drishtiq_c9_b494",ROOT/"tests/test_adversarial_b494.py")
+legacy=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(legacy)
+legacy.SafetyRecorder=SafetyRecorder
+lab=legacy.lab
+scratch_writer_fuse=legacy.scratch_writer_fuse
+
+test_F01_final_source_review_cannot_predate_the_source_session=legacy.test_F01_final_source_review_cannot_predate_the_source_session
+test_F02_known_correction_cannot_be_suppressed_by_missing_dependency=legacy.test_F02_known_correction_cannot_be_suppressed_by_missing_dependency
+test_F04_source_rejection_just_before_commit_must_leave_durable_reason=legacy.test_F04_source_rejection_just_before_commit_must_leave_durable_reason
+test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome=legacy.test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome

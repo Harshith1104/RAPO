@@ -1,0 +1,15 @@
+# B4.9.6 — Frozen science and proposed binding
+
+All ten scientific sections are value-identical across revisions 4,5 and 6. The exact 40 identities/order match the preserved B48 forty-stock matrix;the predefined 16 secondary names match its separate matrix. Eligibility remains dynamic all-qualified,minimum 15 names and 126 valid returns from 190 closes/189 return slots. Original frozen 36-model historical universe is retained separately;the 40-member prospective design is the already documented amendment,not a retroactive rewrite of the model's historical universe.
+
+Model file hash `e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1` and canonical artifact `60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4` match the actual original JSON and frozen manifest;features match exactly. Monthly first-exchange-session/previous-close decision,20 exchange-session outcome plus 5-session censor deadline,matched Spearman Ridge-minus-momentum IC,9%each Top 10 plus 10%cash,126/180 stopping and fixed HAC2/block 3 methods are retained. This is written/source conformance,not complete safe implementation or certified financial performance. No genuine inference or original model fit was executed.
+
+| Revision | Canonical protocol hash | Canonical processing hash |
+| --- | --- | --- |
+| 4 | `34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c` | `6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4` |
+| 5 | `f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e` | `8e8b72995c7712c5728e699a814a6c5acf6731f107aca87eefe214f18466a394` |
+| 6 | `9a1381839d4cc9831575d654350ef575308f58e4f7e3364ac24333864b105647` | `1ee9dcab428e26f6288e4e8490b07aa3d1e6fee5f3cdd66b13e616752499d7de` |
+
+Candidate 6 byte SHA `7b6e4e903bd914394f8d7027e54611ea12c7a2b2fc273519f740e2a1d5f48860` is distinct from the canonical hash. Independently walked runtime graph:84 local files,exactly the candidate pins;all 84 code and 10 data byte hashes match. Python/SQLite/NumPy/pandas/SciPy versions also match. Copied edits in finality,commit,operations and transitive normalization reject;missing pins and library-version changes reject. Cached graph structure does not cache byte verification. Binary/admin/memory integrity remains outside this boundary.
+
+Actual proposed registry still points to revision 4 with approval=false and activation=false;the separate older registered parent is revision 2 without operator approvals. Candidate 6 has no registration/approval record. Its `registered_at`proposal field and proposed parent supersession hash do not constitute registration. Candidate 5 is preserved as the inactive parent. No active pointer was replaced. Any repair requires separately authorized code work,new immutable binding/registration and re-audit before separate design and later passive approvals. This failed audit grants none. Existing non-overlap-sensitivity selection and generic formal-inference-label interpretation still require design clarification before approval;no outcome-driven reinterpretation was chosen.

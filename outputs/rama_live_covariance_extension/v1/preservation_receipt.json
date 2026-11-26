@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "protected_files": 6894,
+  "mismatches": [],
+  "predecessor_seal_chain_verified": true,
+  "full_predecessor_verification_at_entry": true,
+  "predecessor_receipt_sha256": "925effb2448483a0397f332be4b1f65068833e95f6c5d81add6bbc0b3bd05b81",
+  "runtime_files": 130,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "predictions": 0,
+    "outcomes": 0,
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    }
+  },
+  "recorder": "OFF_PAUSED",
+  "candidate9": "INACTIVE",
+  "approvals_unchanged": true,
+  "frozen_Ridge_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "candidate_protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "secure_backend_credential_loader_used": true,
+  "credentials_modified": false,
+  "credential_values_logged": false,
+  "token_refreshed": false,
+  "provider_permissions_modified": false,
+  "virtual_orders": 0,
+  "brokerage_orders": 0,
+  "new_Ridge_inference_calls": 0,
+  "model_fits": 0,
+  "current_optimizer_calls": 0,
+  "current_covariance_estimation_calls": 0,
+  "genuine_ledger_writes": 0,
+  "unattended_collector": false,
+  "scheduler": false,
+  "registration": false,
+  "approval": false
+}

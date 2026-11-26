@@ -1,0 +1,182 @@
+{
+  "schema_version": "AX1_COMPLETION_V1",
+  "recorded_at": "2026-10-27T08:29:48.398234+00:00",
+  "decision": "INCONCLUSIVE",
+  "execution_status": "BLOCKED_REQUIRED_DATA",
+  "preservation": {
+    "protected": {
+      "total": 5543,
+      "matched": 5543,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 130,
+      "matched": 130,
+      "mismatches": []
+    },
+    "ledger": {
+      "events": 47,
+      "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+      "types": {
+        "CALENDAR": 1,
+        "MODE": 3,
+        "FREEZE": 3,
+        "SOURCE": 7,
+        "IDENTITY": 2,
+        "ACTIONS": 2,
+        "BAR": 28,
+        "ABSTAIN": 1
+      },
+      "mode": {
+        "mode": "OFF",
+        "reason": "new experiment requires explicit opt-in"
+      },
+      "predictions": 0,
+      "outcomes": 0
+    },
+    "ledger_unchanged": true,
+    "runtime_file_set_unchanged": true,
+    "env_metadata_unchanged": true,
+    "env_contents_not_read_or_hashed": true,
+    "controls": {
+      "real_configs": {
+        "outputs/b4_9_1/v1/recorder_OFF_revision4.json": {
+          "schema_version": "B491_OPERATOR_CONFIG_V1",
+          "mode": "OFF",
+          "namespace": "REAL_OBSERVATION",
+          "protocol_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/proposed_protocol_revision4.json",
+          "protocol_sha256": "67e644c53eb5c300ef5c63706fd5292fac8e2186f87dfe3ef66ba03caa43e3d1",
+          "protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+          "processing_hash": "6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4",
+          "ledger": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/runtime/prospective-b45.sqlite3",
+          "design_approval": null,
+          "passive_approval": null,
+          "first_signal": null,
+          "paused": true
+        },
+        "outputs/b4_9_3/v1/candidate_recorder_OFF.json": {
+          "schema_version": "B491_OPERATOR_CONFIG_V1",
+          "mode": "OFF",
+          "paused": true,
+          "namespace": "REAL_OBSERVATION",
+          "protocol_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_3/v1/candidate_protocol_revision5.json",
+          "protocol_sha256": "d7e01ebc8f30afe1f7b151c5e1aedb18c170c4f0474dc29a2dbbb5a57dd1633f",
+          "protocol_hash": "f50266f50142c4c91f8766a1665ae89458839cf00a499e9ee7285302ebb65c9e",
+          "processing_hash": "8e8b72995c7712c5728e699a814a6c5acf6731f107aca87eefe214f18466a394",
+          "ledger": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/runtime/prospective-b45.sqlite3",
+          "design_approval": null,
+          "passive_approval": null,
+          "first_signal": null,
+          "review_ack": null
+        },
+        "outputs/b4_9_5/v1/candidate_recorder_OFF.json": {
+          "schema_version": "B491_OPERATOR_CONFIG_V1",
+          "mode": "OFF",
+          "paused": true,
+          "namespace": "REAL_OBSERVATION",
+          "protocol_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_5/v1/candidate_protocol_revision6.json",
+          "protocol_sha256": "7b6e4e903bd914394f8d7027e54611ea12c7a2b2fc273519f740e2a1d5f48860",
+          "protocol_hash": "9a1381839d4cc9831575d654350ef575308f58e4f7e3364ac24333864b105647",
+          "processing_hash": "1ee9dcab428e26f6288e4e8490b07aa3d1e6fee5f3cdd66b13e616752499d7de",
+          "ledger": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/runtime/prospective-b45.sqlite3",
+          "design_approval": null,
+          "passive_approval": null,
+          "first_signal": null,
+          "review_ack": null
+        }
+      },
+      "candidate6": {
+        "protocol_hash": "9a1381839d4cc9831575d654350ef575308f58e4f7e3364ac24333864b105647",
+        "processing_hash": "1ee9dcab428e26f6288e4e8490b07aa3d1e6fee5f3cdd66b13e616752499d7de",
+        "registered": false,
+        "approved": false
+      },
+      "safety": "B496_FAIL_UNREPAIRED"
+    },
+    "prior_seals": {
+      "B495": {
+        "total": 52,
+        "matched": 52,
+        "mismatches": []
+      },
+      "B496": {
+        "total": 64,
+        "matched": 64,
+        "mismatches": []
+      }
+    }
+  },
+  "sha256": {
+    "outputs/rama_x_ax1/v1/AX1_ARCHITECTURE_AND_REUSE.md": "ddbfa06aa08fe5e217843e3aa6f08c3268c4ea88f5cd42b7b97baed006c52afc",
+    "outputs/rama_x_ax1/v1/AX1_BASELINE_AND_PREDICTION_RESULTS.md": "bc9fc494768d376f85c8ca2b8dfa0e53db4630865f691b2c21263a7a014b0a4e",
+    "outputs/rama_x_ax1/v1/AX1_DATA_INVENTORY.md": "0d624ffdb1925571cd6b75b915c744a95e288fb45b692167acf81e8191b9a137",
+    "outputs/rama_x_ax1/v1/AX1_ECONOMIC_AND_RISK_EVALUATION.md": "10fcc42b3e00e5977749743544678635d9b61799b49f9f9cf237cc736a2e7589",
+    "outputs/rama_x_ax1/v1/AX1_FEATURES_AND_CUTOFF_PROOFS.md": "faa931f56fedbbcee478cab9169b19201880096af87fd5e658972193e0b8b60d",
+    "outputs/rama_x_ax1/v1/AX1_FINAL_RESEARCH_VERDICT.md": "bb489174519b4f01714723ebea4932e3ee6b532a0862455844db4fea996abb3d",
+    "outputs/rama_x_ax1/v1/AX1_FROZEN_PROTOCOL_AND_REGISTRY.md": "613b8f5de47195b71c5d5ae0205a08494fe2ed7e349143937d1894a38dca4c05",
+    "outputs/rama_x_ax1/v1/AX1_MODEL_CONFIGURATIONS_AND_CHRONOLOGY.md": "7bac869f608831c543c51154ebd62e72b4a782da3fb72443ac130f66865b209b",
+    "outputs/rama_x_ax1/v1/AX1_NEW_predictions.parquet": "d47f2ead56acb4991fe899bf00b8832f545534599b85131644f562fdc2eecc7e",
+    "outputs/rama_x_ax1/v1/AX1_PAIRED_IC_AND_UNCERTAINTY.md": "0ab3cf10ef38702fc90ac6cd6426bed745e3040956ec48206d9d7e39eed0f758",
+    "outputs/rama_x_ax1/v1/AX1_RAMA_RANK_STABILIZATION_BACKLOG.md": "3a433a13f7256909f6f06e4e657c1a73e50fcc226cb272345ebfbd10e58c76a7",
+    "outputs/rama_x_ax1/v1/AX1_RAMA_X_REGIME_AND_RELIABILITY.md": "94991fa47327140c0bd272e19d7273f204845611616eb37c52d7c2db4d67244e",
+    "outputs/rama_x_ax1/v1/AX1_REQUIRED_DATA_AND_NEXT_EXPERIMENT.md": "33ece33c2895614aead6b3b05dedf0b4f168d11c88c2a4a21892239d4b28d5d9",
+    "outputs/rama_x_ax1/v1/AX1_SELECTION_AND_EXPOSED_PERIOD_LIMITS.md": "aa4f4ba51c105caa75a8d09115b648023887ed68949803f0a38a710a8e7ec84d",
+    "outputs/rama_x_ax1/v1/AX1_SOURCE_VERSION_RECONCILIATION.md": "386b32d2373007239e137cb4230c015068340e47a84110f7c04c61fb74a23982",
+    "outputs/rama_x_ax1/v1/AX1_TEST_AND_PRESERVATION_REPORT.md": "ba9efa8508bcb33dc2aa4e752fe2a48a336298b08fa215e77edb7eff33931311",
+    "outputs/rama_x_ax1/v1/AX1_UNIVERSE_AND_TEMPORAL_LIMITS.md": "66f3ae055d6aed91cc00a7b9e35b2d26835bcdaad726579085d8b88b86a0db50",
+    "outputs/rama_x_ax1/v1/AX1_VOLUME_AND_SECTOR_ABLATIONS.md": "7b756385dc0d3b25dc48f2b2f527f3973b27f31b8727f1639da370185697ca5e",
+    "outputs/rama_x_ax1/v1/REPRODUCE.md": "8cb8de1485b719e2a7ce1a6bc8e15c7206995bec0aeabbd279de5fda07a7f2c9",
+    "outputs/rama_x_ax1/v1/archived_date_IC.csv": "022f37fee8361fba99d861ff8b6bc616cc43c99b7edf731afa50e14fb1db0f8b",
+    "outputs/rama_x_ax1/v1/archived_result_reproduction.json": "be8490adc20c02700e46031ed1cddf5b69d3474798a792e464092f5a3105f44a",
+    "outputs/rama_x_ax1/v1/before.json": "362f60370d22fe309c5f6142a4500710e35027fe0e2e5721c1239bf865b1eaf2",
+    "outputs/rama_x_ax1/v1/comparison_bridge.json": "8d7fc6004b9aff0d8320df786de23fb249172a569c21259332340a4da657719e",
+    "outputs/rama_x_ax1/v1/current_quality_version_reconciliation.json": "42ecf8c295e9d4f9ab8c005262f6f7878787f1e2f44405ada0469854a8dd2841",
+    "outputs/rama_x_ax1/v1/data_audit.json": "7eafda9784c73ceef60c6d34360c103781912c06eb2ef794ab41c70aa26a8670",
+    "outputs/rama_x_ax1/v1/drafts/publication_attempt1/NOT_FINAL.json": "ad503fb7c46c7a17d871fba259aeee968820dc2238c65bb78e39770eecc05b99",
+    "outputs/rama_x_ax1/v1/drafts/publication_attempt1/preservation_receipt.json": "a67fbdf4a807eaa12b98d4be9a37204b6e803b6d5f084b0b2aa2731b733357bf",
+    "outputs/rama_x_ax1/v1/drafts/publication_attempt1/validation_receipt.json": "c7d37ad94c0d75f4cab8eb4d0c1fc8a27529931dff807bcbfaa34f4b8407bad5",
+    "outputs/rama_x_ax1/v1/execution.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/rama_x_ax1/v1/execution_receipt.json": "f93acc1cb2681a59218370090335373503391b55ce575da062af22fba790004d",
+    "outputs/rama_x_ax1/v1/experiment_registry.json": "c07ebb1d22d0ebb4152940455bf0b0650efb6be5af4521ddd1eb78c040795527",
+    "outputs/rama_x_ax1/v1/final_gate_decision.json": "4e2738d97bcd870fae4542712bf9a91684669fd501b8062b8d12671c273b08e7",
+    "outputs/rama_x_ax1/v1/implementation_manifest.json": "e843858972d5fe4bf45b9bcae337bbd22185030ebc9eb3c395d3b3121d7f564e",
+    "outputs/rama_x_ax1/v1/missing_original_sessions_request.csv": "cdb9456bd7bcf2b3884b3188b12811463408c6e6845eaa23bec3a9fc6271ff25",
+    "outputs/rama_x_ax1/v1/missing_sessions.csv": "4b32e253d4001df1425ab9f03dde815314f5060d4b631324b9846a29301ba1ca",
+    "outputs/rama_x_ax1/v1/official_source_reference_review.json": "21e29260154bc71ee5a781e415bda8a9600b934afa9d37f982ca0dca605b2c35",
+    "outputs/rama_x_ax1/v1/official_volume_checks.csv": "11f6f99e461d6b504a1940464a3a499944fd5a8a95b00848a554275c7cf2afef",
+    "outputs/rama_x_ax1/v1/per_asset.csv": "6e7b1f9cdabf2565e69b187bce13c93d16cbbde045e377a1a1c76b8c198678b4",
+    "outputs/rama_x_ax1/v1/preservation_receipt.json": "a67fbdf4a807eaa12b98d4be9a37204b6e803b6d5f084b0b2aa2731b733357bf",
+    "outputs/rama_x_ax1/v1/protocol_freeze_receipt.json": "6b75bd9589ef4949e0b5e0f192b2071345b86584180e9da2717d378da204e5e9",
+    "outputs/rama_x_ax1/v1/publication.log": "b3e60a4f46705c8f75bf936cc277a8f37d5fe09102f589a7e13faccd35ee0d5a",
+    "outputs/rama_x_ax1/v1/publication_final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/rama_x_ax1/v1/qualification_and_freeze.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/rama_x_ax1/v1/rama_rank_stabilization_backlog.json": "076cfa2c081c52fa6c3a27c2e55605769ba8e7598cc0de53319b3e68874627d5",
+    "outputs/rama_x_ax1/v1/required_observations.parquet": "7cc025d1b83f1e7183ce2ba27b5aa0d199da1862fdde949220d0800cbad21aec",
+    "outputs/rama_x_ax1/v1/research_protocol.json": "c5f2f97fa3db50718c080ba6476d1d3ca5eccacdab3b41065fc53326062771ca",
+    "outputs/rama_x_ax1/v1/research_regression.log": "c3f3f9e1f3708ef7e7ab8e8f71f9f57909ebe322ebfdb600f0ee3db0e641f950",
+    "outputs/rama_x_ax1/v1/research_regression.xml": "90d851379124f043eca66ee7141ebbabba176aa507c57e3df47b4ed04bb78c0b",
+    "outputs/rama_x_ax1/v1/research_regression_final.log": "5fd569166b027c7f13df5c5b1daa5981817a3bddac5c80bb3b386d4bf2a5cb86",
+    "outputs/rama_x_ax1/v1/research_regression_final.xml": "43edf7bdf303347ad04e2336cc0bf00f1b4ae8351514db9713209ce81900fe6b",
+    "outputs/rama_x_ax1/v1/research_regression_verified.log": "a43374eb2dfc284e7e8fb015e14d03a6171418d102b47357f97ebb1bc1cdfe0f",
+    "outputs/rama_x_ax1/v1/research_regression_verified.xml": "aac92c8bbbfe3b0728e69ed95eae88e318012132bc073f2f8470f0428feeb1bd",
+    "outputs/rama_x_ax1/v1/reuse_source_map.json": "1760f7e15bd7611e5452b171f4614ca0ef488334626653608c97ee7aa9082418",
+    "outputs/rama_x_ax1/v1/supplemental_quality_inventory.json": "541a3a13a28992211762dbdabace7712b9bc81741065a02d973b58106b4b4305",
+    "outputs/rama_x_ax1/v1/supplemental_sector_schema_check.json": "47d86d8fe538ef8c48c8e38ab18b92e7ced557fc3a4ba23e50d7a6a62d4b1680",
+    "outputs/rama_x_ax1/v1/targeted_attempt1.log": "10ab4c714884e575b8851d0f46e8320486cc610ae64181581cc31b5b24a2de5d",
+    "outputs/rama_x_ax1/v1/targeted_attempt1.xml": "c1a45aaa951220c0eb3a1772ea903f8d699666483ee3880468b9c3705ce2d9a1",
+    "outputs/rama_x_ax1/v1/validation_receipt.json": "c7d37ad94c0d75f4cab8eb4d0c1fc8a27529931dff807bcbfaa34f4b8407bad5",
+    "research/rama_x_ax1/__init__.py": "5b6ba0ecf4df424e75d5f39b5120d4a00f170ed7ff1dec41128f37ce93361eb0",
+    "research/rama_x_ax1/integrity.py": "3e98e908c746d51172ce21df620c12fcced592904facf0920a36ce23cde4e743",
+    "research/rama_x_ax1/protocol.py": "082e407bd289359f20a81c0b8c52e0e575528403ce25863716080edda75d274b",
+    "research/rama_x_ax1/qualification.py": "11d1a0c903975be1b80772cd7e5e1311bfffa506c34a17dd569bf9dc1985e6da",
+    "research/rama_x_ax1/report.py": "f0ef3f7167d8d4ca42f1a64da3fffe6da5fd69950b2a1c327c9c5e4f7f29d3c9",
+    "research/rama_x_ax1/research.py": "d48b03de7b946f400a24ff3d6a9c969b00e292eb96bf034c50e938c69cff7670",
+    "research/rama_x_ax1/run.py": "c94868ce3f4b47d8d032918b6fc5c2b93161ff448c2fccb164851eb394aff887",
+    "tests/test_rama_x_ax1.py": "5f224e6b1d4d52ad9a4ff7fbfa72a0aa284f4ed250bcbbc71fc44a704222112f"
+  },
+  "self_hash_excluded": true,
+  "no_market_fit": true,
+  "no_recorder_calls": true,
+  "no_account_or_order_calls": true,
+  "no_old_source_changes": true
+}

@@ -1,0 +1,17 @@
+{
+  "symbol": "LT",
+  "instrument_key": "NSE_EQ|INE018A01030",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-31T06:14:08.945661+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE018A01030/corporate-actions",
+  "retrieved_at": "2026-10-31T06:14:09.495535+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_cutoff_extension/v1/private/56ea6baf0823eacf64e345a01dfb47a008682a4e112aad9cd3a51ae414eb1e64.json",
+  "sha256": "56ea6baf0823eacf64e345a01dfb47a008682a4e112aad9cd3a51ae414eb1e64",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "records": 1
+}

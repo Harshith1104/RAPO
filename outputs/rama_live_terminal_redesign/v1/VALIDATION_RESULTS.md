@@ -1,0 +1,9 @@
+# Focused validation passed
+
+**107 frontend tests passed**, including real React SVG/disclosure rendering, artifact allocation totals, missing-value formatting and stale-valuation invalidation. **TypeScript `tsc --noEmit` and the Vite production build passed**. Production assets are in this namespace's `web/`, using `/terminal-assets/`; no historical sealed build was overwritten. Existing motion bundler and Starlette/httpx warnings remain in logs.
+
+**91 Python/API tests passed**: 11 new projection/valuation/source/write-boundary checks plus 80 retained operational and proposal-bridge checks. They cover actual authorized-account isolation, preserved holdings, exact saved targets, stale/future rejection even if a port claims eligibility, synthetic-source refusal, expiry, hash drift, unchanged account/activity and disabled order endpoints. Positive price/valuation scenarios use synthetic fixtures in isolated scratch accounts, never the user account.
+
+**38 real Firefox checks passed**, zero failures: native React/no injected panels, correct cash/holding/source context, S1/S2-dependent views, 100% target totals, filter and clear, chart legends/tooltips/keyboard inspection, blocked explicit preview, unavailable fees, all five tabs at three sizes, global-mode isolation, existing authorized Portfolio/Orders and Markets navigation, one explicit preview POST only and no JavaScript runtime errors. Forty-five screenshots were captured and inspected.
+
+Final receipts: `validated_api.xml/log`, `final_frontend_tests.log`, `final_build.log`, `browser/receipt.json`, `validated_browser.log`, screenshots and browser network events. Earlier runs are not pooled into final counts. No repository-wide test pass is claimed. No new upstream quotes, credential loading, fitting or account/order mutation was needed for validation. The owned test server and Firefox are stopped.

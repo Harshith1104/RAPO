@@ -1,0 +1,25 @@
+{
+  "current_version": "direct-v2",
+  "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research_data/free_sources/v2/normalized/return_quality_flags.parquet",
+  "sha256": "16053401308ed774dba2ea572bd3ad2e533c8548c1c60a03daa0b922b04873dc",
+  "counts": {
+    "missing_source": 320,
+    "invalid_bar": 320,
+    "invalid_volume": 320,
+    "invalid_identity": 320,
+    "identity_transition": 6,
+    "action_effective_date": 469,
+    "prev_close_mismatch": 0,
+    "extreme_or_nonfinite_return": 693,
+    "suspicious_flat_run": 0,
+    "following_rejected_interval": 1156,
+    "admitted": 67336,
+    "duplicate_source_key": 0
+  },
+  "rows": 69320,
+  "sessions": 1733,
+  "legacy_v1_scope": "supplemental_quality_inventory.json explicitly hashes the old v1flag table;it is not current gating evidence",
+  "actual_AX1_masks": "Current V2returns from FreeSourceStore;old v1flag frame was not used for structural-volume windows or fitting",
+  "return_mask_consistent": true,
+  "historical_fits": 0
+}

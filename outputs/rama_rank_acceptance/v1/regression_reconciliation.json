@@ -1,0 +1,67 @@
+{
+  "new_independent": {
+    "passed": 14,
+    "failed": 2,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "repeat": {
+    "passed": 0,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "ack_contract": {
+    "passed": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "original_harness": {
+    "passed": 0,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "original_harness_deselected": 53,
+  "repeat_deselected": 15,
+  "new_data_evidence": {
+    "passed": 6,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "retained_engineering": {
+    "passed": 63,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "retained_AX2": {
+    "passed": 37,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "retained_broad": {
+    "passed": 1053,
+    "failed": 16,
+    "xfail": 7,
+    "deselected": 186,
+    "ordinary_old_candidate_counterexamples": 11,
+    "historical_account_baseline_mismatches": 4,
+    "audit_harness_conflicts": 1
+  },
+  "original_harness_conflict_independently_reproduced_and_resolved": true,
+  "distinct_material_candidate7_findings": 1,
+  "stricter_ack_test_expectation_failure_retained": true,
+  "counts_are_per_run_not_pooled": true,
+  "no_broad_suite_repeated": true
+}

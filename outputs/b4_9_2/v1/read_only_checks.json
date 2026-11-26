@@ -1,0 +1,570 @@
+{
+  "schema_version": "B492_INDEPENDENT_READ_ONLY_CHECKS_V1",
+  "recorded_at": "2026-10-25T16:24:09.730274+00:00",
+  "method": "stdlib byte comparisons, AST data-flow inspection, original OFF-guard AST execution, calendar indexing, independent arithmetic on EXISTING saved QA labels; no new predictions/outcomes or fits",
+  "scope_limitations": [
+    "No complete pytest/frontend/C++ suite rerun",
+    "No new official-source or provider request",
+    "No production model or candidate/maturation invocation",
+    "AST guard execution is a bounded check, not a full adapter integration test"
+  ],
+  "registration": {
+    "revision": 4,
+    "registered_at": "2026-10-24T13:20:41.865727+00:00",
+    "protocol_hash": "34300e0a83397a0854a7fb15eaf91265203ede3269edeb68a2aeac796f852b1c",
+    "processing_hash": "6dfb0916182ed78d94fdf0b459e8837481b5374cca648c4b80777ce26cb27ae4",
+    "protocol_hash_matches": true,
+    "processing_hash_matches": true,
+    "calendar_hash_matches": true,
+    "active_references": {
+      "protocol": true,
+      "config": true,
+      "calendar": true
+    },
+    "approved": false,
+    "activated": false,
+    "config_mode": "OFF",
+    "paused": true,
+    "design_approval": null,
+    "passive_approval": null,
+    "first_signal": null
+  },
+  "scientific_sections_unchanged_from_revision2": {
+    "population": true,
+    "robustness_cohort": true,
+    "model": true,
+    "eligibility": true,
+    "schedule": true,
+    "ranking": true,
+    "analysis": true,
+    "top10": true
+  },
+  "frozen_model": {
+    "file_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+    "file_hash_matches": true,
+    "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+    "artifact_matches": true,
+    "features_match": true,
+    "minimum_history": 126,
+    "horizon": 20,
+    "frozen_manifest_code_hashes": {
+      "total": 6,
+      "matched": 6,
+      "mismatches": []
+    }
+  },
+  "universe": {
+    "count": 40,
+    "population_matches": true,
+    "secondary_count": 16,
+    "secondary_matches": true,
+    "historical_reference_eligible": 33,
+    "historical_reference_excluded": [
+      "BAJFINANCE",
+      "DRREDDY",
+      "HCLTECH",
+      "KOTAKBANK",
+      "NESTLEIND",
+      "TCS",
+      "TECHM"
+    ]
+  },
+  "seals": {
+    "B49": {
+      "total": 66,
+      "matched": 66,
+      "mismatches": []
+    },
+    "B48_V3": {
+      "total": 89,
+      "matched": 89,
+      "mismatches": []
+    },
+    "B491": {
+      "total": 1496,
+      "matched": 1496,
+      "mismatches": []
+    }
+  },
+  "registered_code": {
+    "code_hashes": {
+      "total": 7,
+      "matched": 7,
+      "mismatches": []
+    },
+    "base_code_hashes": {
+      "total": 6,
+      "matched": 6,
+      "mismatches": []
+    }
+  },
+  "top10_archived_weight_groups": {
+    "groups": 33,
+    "mismatches": [],
+    "source_hash": "5e5696b95dab64c1c1dc740812c3aaaf0e92fca40dec600a850e56e530dbe1b3"
+  },
+  "top10_source_receipt": {
+    "total": 6,
+    "matched": 6,
+    "mismatches": []
+  },
+  "calendar_windows": {
+    "2026-11-02": {
+      "first_of_month": true,
+      "anchor": "2026-10-30",
+      "lookback_start": "2026-01-23",
+      "lookback_closes": 190,
+      "outcome_sessions": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30"
+      ],
+      "endpoint": "2026-11-30",
+      "deadline": "2026-12-07",
+      "deadline_supported": true,
+      "calendar_last_date": "2026-12-31"
+    },
+    "2026-12-01": {
+      "first_of_month": true,
+      "anchor": "2026-11-30",
+      "lookback_start": "2026-02-20",
+      "lookback_closes": 190,
+      "outcome_sessions": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "endpoint": "2026-12-29",
+      "deadline": null,
+      "deadline_supported": false,
+      "calendar_last_date": "2026-12-31"
+    }
+  },
+  "calendar_exceptions": {
+    "2026-01-15": false,
+    "2026-02-01": true,
+    "2026-11-08": true,
+    "2026-11-10": false,
+    "2026-11-24": false
+  },
+  "circular": {
+    "root_sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+    "independent_saved_sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+    "same_bytes": true,
+    "rendered_pages_inspected": true,
+    "fresh_download_performed": false,
+    "receipt": {
+      "source_url": "https://nsearchives.nseindia.com/content/circulars/CMTR76941.pdf",
+      "started_at": "2026-10-24T12:49:14.758069+00:00",
+      "normal_firefox": true,
+      "original_download_time": null,
+      "original_user_profile_used": false,
+      "credentials_used": false,
+      "access_controls_bypassed": false,
+      "independent_file": "outputs/b4_9_1/v1/independent_browser/CMTR76941.pdf",
+      "sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+      "original_sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+      "exact_byte_match": true,
+      "verified_at": "2026-10-24T12:49:18.563265+00:00"
+    }
+  },
+  "genuine_ledger": {
+    "namespace": "REAL_OBSERVATION",
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "chain_valid": true,
+    "event_kinds": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "prediction_or_outcome_events": 0,
+    "last_mode": "OFF"
+  },
+  "executed_original_off_guards": {
+    "record": "RECORDER_OFF_OR_PAUSED",
+    "outcome": "RECORDER_OFF_OR_PAUSED",
+    "mature_due": "RECORDER_OFF_OR_PAUSED"
+  },
+  "static_witnesses": {
+    "input_revision_assignments": [
+      {
+        "lines": {
+          "start": 174,
+          "end": 174
+        },
+        "expression": "input_changed = False"
+      },
+      {
+        "lines": {
+          "start": 180,
+          "end": 180
+        },
+        "expression": "input_changed = True"
+      }
+    ],
+    "outcome_support_projection": {
+      "lines": {
+        "start": 191,
+        "end": 195
+      },
+      "expression": "observations[s] = dict(instrument_key=r['instrument_key'], identity_supported=support('identity') and (not unknown_input), action_coverage_supported=support('actions') and (not any((b for b in r['blockers'] if 'ACTION' in b))), basis_supported=support('basis'), coverage_start=max((r[k]['start'] for k in ['identity', 'basis', 'actions'])), coverage_end=min((r[k]['end'] for k in ['identity', 'basis', 'actions'])), bars=bars, reviewed_at=snap['review']['reviewed_at'], source_hashes=snap['source_hashes'], input_revision=input_changed)"
+    },
+    "append_kinds": [
+      "B491_OUTCOME",
+      "B491_PREDICTION"
+    ],
+    "record_abstention_returns": [
+      {
+        "lines": {
+          "start": 133,
+          "end": 133
+        },
+        "expression": "return dict(status='ABSTAIN', reason='REGISTERED_TERMINAL_SAMPLE_REACHED', recorded=False)"
+      },
+      {
+        "lines": {
+          "start": 135,
+          "end": 135
+        },
+        "expression": "return dict(status='ABSTAIN', reason=result['reason'], recorded=False)"
+      }
+    ],
+    "deadline_branch": {
+      "path": "research/protocol_b49/core.py",
+      "lines": [
+        181,
+        182,
+        209,
+        210
+      ]
+    },
+    "terminal_record_guard": {
+      "path": "research/monthly_b491/adapter.py",
+      "lines": [
+        131,
+        135
+      ]
+    },
+    "empty_evaluation_return": {
+      "path": "research/monthly_b491/evaluation.py",
+      "line": 24
+    },
+    "nonoverlap_metrics_dependency": {
+      "path": "research/monthly_b491/evaluation.py",
+      "lines": [
+        46,
+        50
+      ]
+    }
+  },
+  "critical_dependency_pin_coverage": {
+    "research/prospective_b45/data.py": {
+      "current_sha256": "e155a1712d6c8dab06a19d8e103fda2f784adec33800c0d64ea5b084ea834af3",
+      "in_runtime_validation_pinsets": false,
+      "in_old_frozen_manifest": true
+    },
+    "research/protocol_b49/registry.py": {
+      "current_sha256": "a291ca776ec99ddee4e5fc4ccb26c1477f473859968e87a183c71e76bee954f9",
+      "in_runtime_validation_pinsets": false,
+      "in_old_frozen_manifest": false
+    },
+    "research/monthly_b491/evidence.py": {
+      "current_sha256": "69ce54cf2af94eed10836be8c675a6f4da735476f7e194cd073202c7606cc070",
+      "in_runtime_validation_pinsets": false,
+      "in_old_frozen_manifest": false
+    },
+    "research/nse_data_recovery/controls.py": {
+      "current_sha256": "278362d3505416880d8aaae53bd3e3416fac1c5582e9d6b2043cd4a9ebbd38f4",
+      "in_runtime_validation_pinsets": false,
+      "in_old_frozen_manifest": false
+    }
+  },
+  "archived_failure_rechecks": {
+    "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite": {
+      "baseline": "outputs/b4_8/manual_intake_v2/before.json",
+      "protected": {
+        "total": 1597,
+        "matched": 1597,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          {
+            "path": "paper_trading/runtime/b0.sqlite3",
+            "expected": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+            "actual": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae"
+          }
+        ]
+      },
+      "classification": "Existing runtime preservation mismatch; no new model/adapter execution needed to reproduce assertion"
+    },
+    "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation": {
+      "baseline": "outputs/b4_9_1/v1/before.json",
+      "protected": {
+        "total": 1801,
+        "matched": 1801,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          {
+            "path": "paper_trading/runtime/b0.sqlite3",
+            "expected": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+            "actual": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae"
+          }
+        ]
+      },
+      "classification": "Existing runtime preservation mismatch; no new model/adapter execution needed to reproduce assertion"
+    },
+    "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off": {
+      "baseline": "outputs/b4_9/v1/before.json",
+      "protected": {
+        "total": 1733,
+        "matched": 1733,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          {
+            "path": "paper_trading/runtime/b0.sqlite3",
+            "expected": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+            "actual": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae"
+          }
+        ]
+      },
+      "classification": "Existing runtime preservation mismatch; no new model/adapter execution needed to reproduce assertion"
+    },
+    "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts": {
+      "baseline": "outputs/b4_8/provenance_closure_v3/before.json",
+      "protected": {
+        "total": 1643,
+        "matched": 1643,
+        "mismatches": []
+      },
+      "runtime": {
+        "total": 126,
+        "matched": 125,
+        "mismatches": [
+          {
+            "path": "paper_trading/runtime/b0.sqlite3",
+            "expected": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+            "actual": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae"
+          }
+        ]
+      },
+      "classification": "Existing runtime preservation mismatch; no new model/adapter execution needed to reproduce assertion"
+    },
+    "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved": {
+      "baseline": "outputs/b0/v1/protected_before.json",
+      "comparison": {
+        "total": 1260,
+        "matched": 1259,
+        "mismatches": [
+          {
+            "path": ".gitignore",
+            "expected": "3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411",
+            "actual": "60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355"
+          }
+        ]
+      },
+      "classification": "Existing .gitignore archival mismatch; keep security ignore rules and original baseline"
+    }
+  },
+  "runtime_activity_attribution": {
+    "user_confirmation": "Yes i ran the app",
+    "original_account_hash": "808980875547d8380f532a89357285046361a4c98f1d0da1e37665e298ad55bc",
+    "recorded_observed_account_hash": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae",
+    "current_account_hash": "da4df73c5cec941bb3df83f05fcd11d8c6da7524ad65750e6dd6630aaa03d6ae",
+    "current_matches_acknowledged_observation": true,
+    "post_confirmation_comparison": {
+      "total": 126,
+      "matched": 126,
+      "mismatches": []
+    },
+    "attribution_limit": "Current hashes and archived user confirmation support the existing classification; audit cannot independently prove every historical writer"
+  },
+  "recursive_runtime_additional_paths": [
+    "paper_trading/runtime/acceptance-v2/account.sqlite3",
+    "paper_trading/runtime/b2-final/b2-product-authorized.sqlite3",
+    "paper_trading/runtime/b2-final/b2-product-ui.sqlite3",
+    "paper_trading/runtime/b2-final/b2-product.sqlite3"
+  ],
+  "existing_QA_arithmetic_rechecks_NOT_new_research": [
+    {
+      "path": "outputs/b4_9_1/v1/synthetic31_v4/operator/ISOLATED_DRY_RUN.sqlite3",
+      "source_namespace": "DRY_RUN",
+      "observation_namespace": "SYNTHETIC_QA",
+      "genuine": false,
+      "eligible_count": 31,
+      "stored_outcome_available": false,
+      "metric_max_abs_error": 0,
+      "note": "No saved outcome: no label manufactured or maturation invoked"
+    },
+    {
+      "path": "outputs/b4_9_1/v1/synthetic33_v4/operator/ISOLATED_DRY_RUN.sqlite3",
+      "source_namespace": "DRY_RUN",
+      "observation_namespace": "SYNTHETIC_QA",
+      "genuine": false,
+      "eligible_count": 33,
+      "stored_metrics": {
+        "delta_ic": 0.6778074866310162,
+        "momentum": -0.8509358288770055,
+        "n": 33,
+        "ridge": -0.1731283422459893
+      },
+      "independent_ridge_ic": -0.1731283422459893,
+      "independent_momentum_ic": -0.8509358288770054,
+      "independent_delta": 0.6778074866310161,
+      "metric_max_abs_error": 1.1102230246251565e-16,
+      "top10_targets_match": true,
+      "top10_return_abs_error": 0.0,
+      "subgroup_n": 15,
+      "subgroup_ic_abs_error": 5.551115123125783e-17
+    },
+    {
+      "path": "outputs/b4_9_1/v1/synthetic36_v4/operator/ISOLATED_DRY_RUN.sqlite3",
+      "source_namespace": "DRY_RUN",
+      "observation_namespace": "SYNTHETIC_QA",
+      "genuine": false,
+      "eligible_count": 36,
+      "stored_outcome_available": false,
+      "metric_max_abs_error": 0,
+      "note": "No saved outcome: no label manufactured or maturation invoked"
+    }
+  ],
+  "historical_real_dry_run_classification": "HISTORICAL_REAL_INPUT_DRY_RUN",
+  "archived_regression": {
+    "schema_version": "B491_REGRESSION_V1",
+    "recorded_at": "2026-10-24T13:30:25.970056+00:00",
+    "python": {
+      "log": "python_full_final.log",
+      "passed": 1011,
+      "failed": 5,
+      "summary": "5 failed, 1011 passed, 31 warnings in 417.32s (0:06:57)",
+      "failures": [
+        "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...",
+        "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite",
+        "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation",
+        "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off",
+        "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts"
+      ]
+    },
+    "first_full": {
+      "log": "python_full.log",
+      "passed": 1006,
+      "failed": 5,
+      "summary": "5 failed, 1006 passed, 31 warnings in 402.93s (0:06:42)",
+      "failures": [
+        "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved - Ass...",
+        "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite",
+        "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation",
+        "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off",
+        "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts"
+      ]
+    },
+    "targeted_final": {
+      "log": "python_targeted_verified.log",
+      "passed": 55,
+      "failed": 1,
+      "summary": "1 failed, 55 passed in 102.89s (0:01:42)",
+      "failures": [
+        "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation"
+      ]
+    },
+    "targeted_attempt": {
+      "log": "python_targeted_final.log",
+      "passed": 54,
+      "failed": 2,
+      "summary": "2 failed, 54 passed in 93.89s (0:01:33)",
+      "failures": [
+        "tests/test_monthly_b491.py::test_outcome_special_masks_revisions_censor_or_pending_no_fake_label[premature_special_close]",
+        "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation"
+      ]
+    },
+    "repaired_adversaries": {
+      "log": "repaired_adversaries.log",
+      "passed": 6,
+      "failed": 0,
+      "summary": "6 passed, 50 deselected in 20.65s",
+      "failures": []
+    },
+    "pre_repair_demonstration": {
+      "log": "freshness_adversaries_before.log",
+      "failed": 3,
+      "expected": true
+    },
+    "frontend": {
+      "passed": 87,
+      "failed": 0,
+      "tests_log": "frontend_tests.log",
+      "build_log": "frontend_build.log",
+      "typescript": "PASSED",
+      "production_build": "PASSED_WITH_EXISTING_FRAMER_MOTION_WARNINGS"
+    },
+    "cpp": {
+      "passed": 5,
+      "failed": 0,
+      "log": "cpp_release.log"
+    },
+    "browser": {
+      "platform_ui_changed": false,
+      "new_platform_acceptance_claimed": false,
+      "official_source_authentication": "ACTUAL_HEADLESS_FIREFOX_EXACT_BYTE_DOWNLOAD"
+    },
+    "failure_classification": {
+      "known_pre_B0_gitignore": 1,
+      "user_confirmed_runtime_hash_assertions": 4,
+      "old_tests_unmodified": true,
+      "new_preservation_assertion_not_weakened": true,
+      "fixture_timestamp_failure": "A fixture used November30 review at November8 clock;corrected fixture to actually available October30 review;NOT_MATURE assertion retained"
+    },
+    "unexpected_functional_failures": []
+  },
+  "audit_checker_attempt_note": "Initial stdlib checker stopped on absence of a stored outcome for synthetic31; scratch checker corrected to report absent outcomes, without generating any. No report was published by that failed attempt and no implementation or evidence file was edited."
+}

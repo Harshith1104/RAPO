@@ -1,0 +1,67 @@
+{
+  "schema_version": "stage25b-provenance-amendment-v2",
+  "recorded_on": "2026-10-22",
+  "recorded_on_timezone": "Asia/Calcutta",
+  "amendment_type": "append_only_metadata_update_no_certification_change",
+  "supersedes_provenance_metadata_only": true,
+  "base_certification_manifest": "outputs/nse_a3_4_stage2_5b/v1/certification_manifest.json",
+  "base_certification_manifest_sha256": "b831c8706e162c8f6d471fccd050b551074ab85a28f94cf9a086596a07896612",
+  "original_manifest_and_completion_receipt_preserved": true,
+  "file": {
+    "name": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+    "absolute_path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+    "size_bytes": 205000,
+    "sha256": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+    "checksum_method": "SHA-256 computed directly from existing archive bytes using sha256sum; independently checked against the original v1 import record",
+    "trading_session": "2026-10-19",
+    "schema": "NSE_CM_UDIFF_ISO_SUBSET_v1"
+  },
+  "source": {
+    "source_description": "NSE official All Reports page",
+    "source_landing_page_url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+    "source_assertion_basis": "user-provided source attribution, consistent with previously stated source page",
+    "exact_download_url": null,
+    "download_date": null,
+    "independently_verified_download_timestamp": null,
+    "independently_verified_download_evidence": false,
+    "download_receipt_or_browser_history_provided": false,
+    "rights_status": "No additional licence or redistribution rights inferred from user source attribution. Existing NSE and supplier restrictions unchanged."
+  },
+  "filesystem_timestamps": {
+    "timezone": "Asia/Calcutta",
+    "user_reported_creation": "2026-10-21T16:33:39+05:30",
+    "user_reported_modification": "2026-10-21T16:33:39+05:30",
+    "observed_birth_time_stat": "2026-10-21T16:33:39.715083501+05:30",
+    "observed_modification_time_stat": "2026-10-21T16:33:39.749083215+05:30",
+    "observation_method": "Read-only GNU stat of the existing archive; subsecond values preserve observed precision",
+    "evidence_scope": "Local filesystem creation and last-modification metadata only. These are not independently verified download, exchange publication, or historical ingestion timestamps and may reflect copying or metadata changes.",
+    "used_as_download_evidence": false
+  },
+  "records": [
+    {"symbol": "HDFCBANK", "date": "2026-10-19", "status": "PARTIALLY_VERIFIED", "capabilities": [], "quote_reference": "base_certification_manifest:records[symbol=HDFCBANK,date=2026-10-19]"},
+    {"symbol": "ICICIBANK", "date": "2026-10-19", "status": "PARTIALLY_VERIFIED", "capabilities": [], "quote_reference": "base_certification_manifest:records[symbol=ICICIBANK,date=2026-10-19]"},
+    {"symbol": "INFY", "date": "2026-10-19", "status": "PARTIALLY_VERIFIED", "capabilities": [], "quote_reference": "base_certification_manifest:records[symbol=INFY,date=2026-10-19]"},
+    {"symbol": "RELIANCE", "date": "2026-10-19", "status": "PARTIALLY_VERIFIED", "capabilities": [], "quote_reference": "base_certification_manifest:records[symbol=RELIANCE,date=2026-10-19]"},
+    {"symbol": "TCS", "date": "2026-10-19", "status": "PARTIALLY_VERIFIED", "capabilities": [], "quote_reference": "base_certification_manifest:records[symbol=TCS,date=2026-10-19]"}
+  ],
+  "gate": {
+    "historical_execution": "UNCHANGED_BLOCKED",
+    "certification_upgrade": false,
+    "new_capabilities_granted": [],
+    "remaining_limitations": [
+      "No independently verified download evidence or exact archive download URL supplied.",
+      "Filesystem timestamps do not establish source publication or download time.",
+      "Authoritative format-workbook verification remains incomplete as recorded in v1.",
+      "No same-date qualified vendor data for 2026-10-19; this file does not repair 2017-2023 pilot coverage."
+    ]
+  },
+  "execution_scope": {
+    "archive_modified": false,
+    "prior_research_files_modified": false,
+    "network_requests": 0,
+    "backtests_rerun": false,
+    "model_fits_run": false,
+    "trading_simulations_run": false,
+    "validation_scope": "Read-only checksum/stat inspection plus JSON, inherited-status and original-v1 receipt-hash consistency checks; no full test-suite rerun claimed."
+  }
+}

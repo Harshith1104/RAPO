@@ -1,0 +1,16 @@
+{
+  "protected": {
+    "total": 5610,
+    "matched": 5610,
+    "mismatches": []
+  },
+  "runtime": {
+    "total": 130,
+    "matched": 130,
+    "mismatches": []
+  },
+  "coordinator_baseline_sha256": "c7d27f58b58b5178f3e872602a0b587c9763a36314c83ea1dff17ee565b19fe3",
+  "no_old_source_changes": true,
+  "no_recorder_calls": true,
+  "no_account_calls": true
+}

@@ -1,0 +1,4 @@
+horizon,label_overlap_lower_bound,design_effect_scenarios,fixed_scheduled_dates,nonoverlap_possible,mechanism_fit,chosen
+5,5,at least horizon; may be much greater,504,101,weekly liquidity-demand reversal,True
+10,10,at least horizon; may be much greater,504,51,longer label dilutes selected weekly reversal; not chosen,False
+20,20,at least horizon; may be much greater,504,26,longer label dilutes selected weekly reversal; not chosen,False

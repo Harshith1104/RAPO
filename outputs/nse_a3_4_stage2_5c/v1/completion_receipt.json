@@ -1,0 +1,21 @@
+{
+  "output_sha256": {
+    "all_40_OHLC_comparisons.csv": "153ad099372b9ff0ec4ed637ce5206861e1282850df00c1071ea604513c6eaa8",
+    "python_tests.log": "67adfa0539f9edb2b16637f106f38f3eefee6b3d32c5915044a494c7151503df",
+    "certification_manifest.json": "7e803743fcbbcf3a881025930eda901355854c10e4301752d8278a24de0b397e",
+    "cpp_release_build.log": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+    "archive_inspection.json": "887380b2f4eb46812d8a380b2a7888166bba7417f8182e5da3454922928dd973",
+    "protected_inventory.json": "f3a7fd6846a795468a343138047f7309b997b662fce65e0866ea6698211a8c6c",
+    "cpp_release_tests.log": "61e5f4e57ee98d0b81c3f19ba066d8994f7eb4f4d394db34ad565002d171e4f4",
+    "test_results.json": "cc00a8cd631c430c616f21e0d7bfce3982b623b92cca40bc227f29ff6df73b39",
+    "validation_receipt.json": "5d6517fdd3bdcd9fbc519d9f6082a3697fd2991e1b080ea249330d2182ae18f8"
+  },
+  "report_sha256": {
+    "A3_4_STAGE2_5C_PRICE_RECONCILIATION.md": "5a193a3fc403d18cf4b170b2f6c42ea5a87fd5c7e1d14d60655b64b8715b8559",
+    "A3_4_STAGE2_5C_TEST_REPORT.md": "f5a6213d30000de60445b21f2eb558b3ff45e1a35b125f0e0aedad6ceb86fad6",
+    "A3_4_STAGE2_5C_GATE_DECISION.md": "eecdfe226a0d8c03bf4b2a4dffdbee8ee4693b64498bd108f0939a700d0b5b88",
+    "A3_4_STAGE2_5C_CERTIFICATION_MANIFEST.json": "7e803743fcbbcf3a881025930eda901355854c10e4301752d8278a24de0b397e"
+  },
+  "protected_files_unchanged": 733,
+  "no_strategy_runs": true
+}

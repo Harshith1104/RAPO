@@ -1,0 +1,86 @@
+INFO:     Started server process [7972]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:43128 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43128 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43128 - "POST /api/v1/research/dividends HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:43128 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43128 - "POST /api/v1/research/prospective/status HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:43128 - "OPTIONS /api/v1/research/prospective/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:43140 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43154 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43150 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43166 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43172 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43202 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43216 - "GET /api/v2/stream-history/RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43186 - "GET /api/v1/history/RELIANCE?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43256 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:43240 - "GET /api/v1/research/rama-x HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43236 - "GET /api/v1/research/rama-rank HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43188 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43234 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43192 - "GET /api/v1/research/forecasts?symbol=RELIANCE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43226 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43266 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43260 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43294 - "GET /api/v1/research/qualification HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43272 - "GET /api/v1/research/coverage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43280 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42742 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42732 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42758 - "GET /api/v1/research/prospective/events?limit=10&after=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42756 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42768 - "GET /api/v1/research/prospective/events?limit=10&after=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42764 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42770 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42776 - "GET /api/v1/instruments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42782 - "GET /api/v2/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42798 - "GET /api/v2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42806 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42812 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42844 - "GET /api/v2/strategy/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42864 - "WebSocket /api/v2/stream" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:42824 - "GET /api/v1/research/covariance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42838 - "GET /api/v2/research/hmm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42872 - "GET /api/v2/stream-history/WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42846 - "GET /api/v2/strategy/preview?method=minimum_variance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42856 - "GET /api/v1/history/WIPRO?limit=1733 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42862 - "GET /api/v1/research/forecasts?symbol=WIPRO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42878 - "POST /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42880 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42882 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42770 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42884 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42900 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42906 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42916 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42924 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42932 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42770 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42770 - "GET /api/v2/activity HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42936 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:35296 - "POST /api/v2/orders?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35312 - "GET /api/v2/account?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35316 - "GET /api/v2/activity?mode=SYNTHETIC_STREAM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42770 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42770 - "GET /api/v2/account?mode=AUTHORIZED_LIVE HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7972]
+INFO:     Started server process [8523]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:35514 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35514 - "GET /api/v1/research/prospective/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35514 - "GET /api/v1/research/dividends HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35514 - "GET /api/v2/account HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8523]

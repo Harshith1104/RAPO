@@ -1,0 +1,14 @@
+{
+  "operation": "public_master",
+  "started_at": "2026-10-31T05:52:57.326471+00:00",
+  "credential_used": false,
+  "provider": "Upstox",
+  "url": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz",
+  "retrieved_at": "2026-10-31T05:52:57.661300+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "status": "VALIDATED_PUBLIC_MASTER",
+  "file": "outputs/rama_live_signal_qualification/v1/private/77cda8e87e1e52055c5485103468a8849acf4dcb89dcfd1a49d0670bd68828d8.gz",
+  "sha256": "77cda8e87e1e52055c5485103468a8849acf4dcb89dcfd1a49d0670bd68828d8",
+  "mapped": 40
+}

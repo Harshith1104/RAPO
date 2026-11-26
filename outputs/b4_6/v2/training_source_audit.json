@@ -1,0 +1,23 @@
+{
+  "source_run": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_5_direct/v2",
+  "basis": "screened exchange-derived close price returns; action interval + following interval excluded; NOT dividend total returns",
+  "training_feature_price_source": "FreeSourceStore exchange-derived tejhq panel, not the newer aswinv90 adjusted-reference panel",
+  "original_training_source_period": [
+    "2017-01-02",
+    "2023-12-29"
+  ],
+  "new_provider_period": [
+    "2026-01-02",
+    "2026-10-22"
+  ],
+  "exact_training_source_overlap_sessions": 0,
+  "auxiliary_vendor_overlap": "Measured in overlap_reconciliation.json; corroboration is not independence",
+  "no_training_done": true,
+  "no_inference_done": true,
+  "source_hashes": {
+    "research/rama_rank/data.py": "44333e84c3583989fbd92d9953537ac89b92b0adaeb526e415cee91ed3e5e9a3",
+    "research/nse_direct_a35/data.py": "96eff21043b9e52ec9eb28f204152b9cb9e7e908d7bc7897982bd0226e5852dc",
+    "outputs/b4_3/v2/data_coverage.json": "1847fae4316bb6eea14328871e6bb87fa0be6b881f84047945d3007b035ddb4a",
+    "outputs/b4_3/v2/screened_returns.parquet": "6baa70385059b8c27fe172d093a162b393b80d9d132db9b7475a84402addfcef"
+  }
+}

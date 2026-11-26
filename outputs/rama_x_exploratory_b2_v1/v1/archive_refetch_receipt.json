@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/OCT/cm19OCT2017bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:05.715027+00:00",
+    "session": "2017-10-19",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/OCT/cm19OCT2017bhav.csv.zip",
+    "sha256": "6d7e502b7abe4e3cb39d52eed41e14515bf7e09db28cf2774d6ffbdfca307d86",
+    "bytes": 61712,
+    "retrieved_at_utc": "2026-10-30T03:35:06.767939+00:00",
+    "matches_staged": true
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/NOV/cm07NOV2018bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:05.716603+00:00",
+    "session": "2018-11-07",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/NOV/cm07NOV2018bhav.csv.zip",
+    "sha256": "34cb7742d962b69efaf6da9606dbd0386a0361c884bddfc63c3248a4d9c2b939",
+    "bytes": 62014,
+    "retrieved_at_utc": "2026-10-30T03:35:06.657418+00:00",
+    "matches_staged": true
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/OCT/cm27OCT2019bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:05.717463+00:00",
+    "session": "2019-10-27",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/OCT/cm27OCT2019bhav.csv.zip",
+    "sha256": "b881a41ca300bb9c91d3e532e85cfa6e4f0b79b52840bfee5b921f19e6b38481",
+    "bytes": 62064,
+    "retrieved_at_utc": "2026-10-30T03:35:06.915657+00:00",
+    "matches_staged": true
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/FEB/cm01FEB2020bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:05.719469+00:00",
+    "session": "2020-02-01",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/FEB/cm01FEB2020bhav.csv.zip",
+    "sha256": "ebed0938cc885e7f450c19d751fc70dcb8f905384fc96617bec889b9004ffd90",
+    "bytes": 67476,
+    "retrieved_at_utc": "2026-10-30T03:35:06.467124+00:00",
+    "matches_staged": true
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/NOV/cm14NOV2020bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:06.467562+00:00",
+    "session": "2020-11-14",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/NOV/cm14NOV2020bhav.csv.zip",
+    "sha256": "652f8a54ba1481baa92032062aec5d3aa00a9db9e919001fec624d69771f1610",
+    "bytes": 66823,
+    "retrieved_at_utc": "2026-10-30T03:35:06.936187+00:00",
+    "matches_staged": true
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/NOV/cm04NOV2021bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:06.658261+00:00",
+    "session": "2021-11-04",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/NOV/cm04NOV2021bhav.csv.zip",
+    "sha256": "3c6b0e631b0ff18946537ba98dd78a4307a9fbc60d70c85e8e529e8acd1de1d8",
+    "bytes": 74500,
+    "retrieved_at_utc": "2026-10-30T03:35:07.060768+00:00",
+    "matches_staged": true
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/OCT/cm24OCT2022bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:06.768316+00:00",
+    "session": "2022-10-24",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/OCT/cm24OCT2022bhav.csv.zip",
+    "sha256": "c8aa044e671cdb4dd8d2f312d3894a30a3201d8bc17287963a88c937fcb8c208",
+    "bytes": 82307,
+    "retrieved_at_utc": "2026-10-30T03:35:07.247826+00:00",
+    "matches_staged": true
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/NOV/cm12NOV2023bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T03:35:06.916441+00:00",
+    "session": "2023-11-12",
+    "status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/NOV/cm12NOV2023bhav.csv.zip",
+    "sha256": "5c19dae327d0290f55dab56e09d481f654950b5804407b075000b98335141dc3",
+    "bytes": 90595,
+    "retrieved_at_utc": "2026-10-30T03:35:07.304648+00:00",
+    "matches_staged": true
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "schema_version": "a35-stageA-registry-v1",
+  "protocol_sha256": "eded8f3d36302708e720952352b6f87e0d02ec2c3accc00a1720e0f9dab1fc0e",
+  "historical_trials": [],
+  "historical_fit_count": 0,
+  "synthetic_only_definitions": [
+    "historical_mean",
+    "pooled_shrinkage",
+    "signal_reversal3",
+    "signal_lowvol63",
+    "signal_volmom126",
+    "signal_residual_reversal3_NEGATIVE_CONTROL",
+    "robust_combination"
+  ],
+  "synthetic_demo_count": 7,
+  "model_selection": "NONE",
+  "stages": {
+    "A": "NUMERICAL_COMPONENTS_ONLY_HISTORICAL_INPUT_BLOCKED",
+    "B": "NOT_STARTED",
+    "C": "NOT_STARTED",
+    "D": "NOT_STARTED"
+  },
+  "prior_HMM_gate_E": "FAIL_UNCHANGED"
+}

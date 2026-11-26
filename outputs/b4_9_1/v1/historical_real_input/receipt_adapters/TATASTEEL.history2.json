@@ -1,0 +1,14 @@
+{
+  "namespace": "REAL_OBSERVATION",
+  "source_url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE081A01020/days/1/2026-10-23/2026-01-02",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE081A01020",
+  "retrieved_at": "2026-10-23T17:01:43.648495+00:00",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_6/v1/private/d03e63295a37fdcc93b09e55c1b8d53f35cb84810aa2bfcbc94c3d9d8b0a701d.json",
+  "payload_sha256": "d03e63295a37fdcc93b09e55c1b8d53f35cb84810aa2bfcbc94c3d9d8b0a701d",
+  "original_receipt": {
+    "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_6/v1/requests/TATASTEEL.daily.2.json",
+    "sha256": "7fd25dcf6b622b462cc253a515e16a785feedacc4d18907ace62a187ae687b5f"
+  },
+  "adaptation": "Schema wrapper only;original source bytes/timestamps unchanged"
+}

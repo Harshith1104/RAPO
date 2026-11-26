@@ -1,0 +1,7 @@
+{
+  "previous": "outputs/b4_2/v1",
+  "reason": "Strict-window sensitivity had fewer than 126 completed calibration rows; record rejection instead of aborting all controls.",
+  "prior_outer_evaluation_completed": false,
+  "thresholds_unchanged": true,
+  "previous_preregistration_sha256": "8c119ef7252d5a6a8169b65d174d8e51708b901d139fda889aaa5c1e06b6436e"
+}

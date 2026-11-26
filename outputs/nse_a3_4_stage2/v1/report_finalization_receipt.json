@@ -1,0 +1,13 @@
+{
+  "mode": "REPORT_ONLY_NO_FITS",
+  "critical_saved_result_hashes_before_and_after_identical": {
+    "chronological_predictions.parquet": "954213173a53c1c693b731147aa0290dcbb3738183c78e4db9ddebcc0784ce00",
+    "targets.parquet": "c9bc15f896ac1038058531bda90775ec243acd78968aacc349df579f5a85965e",
+    "hmm_parameters_and_diagnostics.json": "cc2f6076cf8ec62b526077598e6cbcf7ce5a5773749afaea1cee802f7e75a304",
+    "baseline_predictions.parquet": "e40b3b1cf6cdae17eb7100a965fcd04f4ca06caf4d5586eab4e098581391ad1e",
+    "paired_comparisons.csv": "7920c509617080f518325ee55d92ee9958a2e9f4ae293d3052044cee94a477e3",
+    "chronological_fold_metrics.csv": "2de9be23af5f1ebd69d57f2621241daf5151297ff7d8a2838acda5577940740c",
+    "trial_registry.json": "51b114a154b8c026add76b274cafd24e2714f412eddd6534d2c63e7a4edbdd6a"
+  },
+  "reason": "Pandas 3 read-only boolean view fix; saved forecasts, fits, losses, thresholds and trials unchanged. Full Python suite rerun."
+}

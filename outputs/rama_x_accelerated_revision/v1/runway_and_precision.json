@@ -1,0 +1,156 @@
+{
+  "calculated_at_utc": "2026-10-30T07:44:20.278752+00:00",
+  "normal_approximation_only": true,
+  "robust_block_union_can_be_wider": true,
+  "quality_overlaps_warmup": true,
+  "permissions_delay_excluded": true,
+  "reference005_not_validated_economic_threshold": true,
+  "scenarios": [
+    {
+      "case": "optimistic",
+      "assumed_daily_paired_SD": 0.06,
+      "assumed_design_effect": 6,
+      "missing_fraction": 0.05,
+      "scheduled_dates": 504,
+      "expected_usable_dates": 478.79999999999995,
+      "effective_date_proxy": 79.8,
+      "normal_CI95_halfwidth": 0.013164303785869276,
+      "target_halfwidth": 0.03,
+      "minimum_effective_dates": 40,
+      "normal_precision_target_met": true,
+      "ESS_gate_expected_pass": true,
+      "coverage_gate_expected_pass": true,
+      "scheduled_dates_for_precision_plus_ESS": 253,
+      "minimum_estimation_years_if_all_gates_possible": 1.292,
+      "fixed_stage2_completion_years": 2.296,
+      "descriptive126_years": 0.784,
+      "usable_dates_at_stride5": 95.75999999999999,
+      "stride5_assumed_D": 1.2,
+      "effective_dates_at_stride5": 79.8,
+      "quality_calendar_days": [
+        30,
+        90
+      ],
+      "scenario_inputs_not_empirically_estimated": true,
+      "lower_frequency_does_not_shorten_calendar": true,
+      "conservative_outage_scenario_is_blocked": false,
+      "effects": [
+        {
+          "delta": 0.005,
+          "nominal_two_sided_power": 0.11550156951810242,
+          "required_scheduled80": 7139
+        },
+        {
+          "delta": 0.01,
+          "nominal_two_sided_power": 0.31906028146539234,
+          "required_scheduled80": 1785
+        },
+        {
+          "delta": 0.02,
+          "nominal_two_sided_power": 0.8455974598073553,
+          "required_scheduled80": 447
+        }
+      ]
+    },
+    {
+      "case": "base",
+      "assumed_daily_paired_SD": 0.1,
+      "assumed_design_effect": 10,
+      "missing_fraction": 0.1,
+      "scheduled_dates": 504,
+      "expected_usable_dates": 453.6,
+      "effective_date_proxy": 45.36,
+      "normal_CI95_halfwidth": 0.029101244922877693,
+      "target_halfwidth": 0.03,
+      "minimum_effective_dates": 40,
+      "normal_precision_target_met": true,
+      "ESS_gate_expected_pass": true,
+      "coverage_gate_expected_pass": true,
+      "scheduled_dates_for_precision_plus_ESS": 475,
+      "minimum_estimation_years_if_all_gates_possible": 2.264,
+      "fixed_stage2_completion_years": 2.38,
+      "descriptive126_years": 0.868,
+      "usable_dates_at_stride5": 90.72,
+      "stride5_assumed_D": 2.0,
+      "effective_dates_at_stride5": 45.36,
+      "quality_calendar_days": [
+        30,
+        90
+      ],
+      "scenario_inputs_not_empirically_estimated": true,
+      "lower_frequency_does_not_shorten_calendar": true,
+      "conservative_outage_scenario_is_blocked": false,
+      "effects": [
+        {
+          "delta": 0.005,
+          "nominal_two_sided_power": 0.06308931487413183,
+          "required_scheduled80": 34884
+        },
+        {
+          "delta": 0.01,
+          "nominal_two_sided_power": 0.10336625960373047,
+          "required_scheduled80": 8721
+        },
+        {
+          "delta": 0.02,
+          "nominal_two_sided_power": 0.2704205431819211,
+          "required_scheduled80": 2181
+        }
+      ]
+    },
+    {
+      "case": "conservative",
+      "assumed_daily_paired_SD": 0.15,
+      "assumed_design_effect": 20,
+      "missing_fraction": 0.2,
+      "scheduled_dates": 504,
+      "expected_usable_dates": 403.20000000000005,
+      "effective_date_proxy": 20.160000000000004,
+      "normal_CI95_halfwidth": 0.0654778010764748,
+      "target_halfwidth": 0.03,
+      "minimum_effective_dates": 40,
+      "normal_precision_target_met": false,
+      "ESS_gate_expected_pass": false,
+      "coverage_gate_expected_pass": false,
+      "scheduled_dates_for_precision_plus_ESS": 2401,
+      "minimum_estimation_years_if_all_gates_possible": 10.136,
+      "fixed_stage2_completion_years": 2.548,
+      "descriptive126_years": 1.036,
+      "usable_dates_at_stride5": 80.64,
+      "stride5_assumed_D": 4.0,
+      "effective_dates_at_stride5": 20.16,
+      "quality_calendar_days": [
+        30,
+        90
+      ],
+      "scenario_inputs_not_empirically_estimated": true,
+      "lower_frequency_does_not_shorten_calendar": true,
+      "conservative_outage_scenario_is_blocked": true,
+      "effects": [
+        {
+          "delta": 0.005,
+          "nominal_two_sided_power": 0.0525699246538871,
+          "required_scheduled80": 176600
+        },
+        {
+          "delta": 0.01,
+          "nominal_two_sided_power": 0.060326221351669096,
+          "required_scheduled80": 44150
+        },
+        {
+          "delta": 0.02,
+          "nominal_two_sided_power": 0.09196392926802566,
+          "required_scheduled80": 11038
+        }
+      ]
+    }
+  ],
+  "stage3": {
+    "status": "UNSPECIFIED_REQUIRES_NEW_HUMAN_DECISION",
+    "small_effect_power_not_solved": true
+  },
+  "inherited_long_runway_years": [
+    7.208,
+    8.292
+  ]
+}

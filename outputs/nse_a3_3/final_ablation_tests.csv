@@ -1,0 +1,7 @@
+strategy,control,mean_difference,p_value,p_value_bh,significant_5pct_after_bh
+momentum_hmm,momentum,-0.00010658398264816772,0.058,0.08700000000000001,False
+multi_factor_hmm,multi_factor,-6.165673965888593e-05,0.158,0.158,False
+robust_mvo_hmm,robust_mvo,-0.00011516950093909664,0.01,0.03,True
+momentum_hmm,momentum_risk_matched,-0.00010513737075586297,0.05,0.08700000000000001,False
+multi_factor_hmm,multi_factor_risk_matched,-5.961927940509736e-05,0.154,0.158,False
+robust_mvo_hmm,robust_mvo_risk_matched,-0.00011277988877984388,0.01,0.03,True

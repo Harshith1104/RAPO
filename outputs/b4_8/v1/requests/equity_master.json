@@ -1,0 +1,9 @@
+{
+  "kind": "equity_master",
+  "url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+  "started_at": "2026-10-24T08:00:16.988567+00:00",
+  "attempts": 1,
+  "authorized_public_get": true,
+  "status": "UNAVAILABLE_TIMEOUT_OR_TRANSFER_VALIDATION",
+  "retrieved_at": "2026-10-24T08:00:29.262978+00:00"
+}

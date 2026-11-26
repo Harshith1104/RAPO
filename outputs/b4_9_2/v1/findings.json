@@ -1,0 +1,225 @@
+{
+  "schema_version": "B492_FINDINGS_V1",
+  "recorded_at": "2026-10-25T16:32:23.602536+00:00",
+  "findings": [
+    {
+      "id": "B492-F01",
+      "severity": "HIGH",
+      "verdict": "FAIL",
+      "title": "Outcome admission discards mandatory evidence blockers",
+      "rule": "Supported, source-bound identity/action/basis evidence is mandatory for every scored outcome; unavailable or unverified evidence must fail closed.",
+      "evidence": [
+        {
+          "path": "research/monthly_b491/ingress.py",
+          "start": 79,
+          "end": 89
+        },
+        {
+          "path": "research/monthly_b491/adapter.py",
+          "start": 181,
+          "end": 196
+        },
+        {
+          "path": "research/protocol_b49/core.py",
+          "start": 185,
+          "end": 205
+        }
+      ],
+      "observed": "Ingress adds SOURCE_PROVENANCE_UNVERIFIED, MIXED_CUTOFF_REVIEW and identity/basis SOURCE_NOT_BOUND_TO_REVIEW blockers. Outcome projects only supported flags and nonempty source_refs for identity/basis, and checks only blockers containing ACTION for action support. origin_verified and the other rejection reasons are not propagated. Prediction eligibility correctly rejects all blockers; maturation does not.",
+      "consequence": "A newly reviewed outcome row with unverified provenance, mixed review cutoff, or unbound identity/basis attribution can still reach valid-return/IC computation if the remaining bar and interval checks pass. No such genuine outcome exists now.",
+      "reproducibility": "Reproduced by source AST data-flow inspection. Compare load_snapshot blocker construction with the exact observations[s] assignment stored in read_only_checks.json/static_witnesses/outcome_support_projection. No outcome generation or modified fixture was executed.",
+      "correction": "Apply a typed, fail-closed outcome admission decision to every relevant provenance/identity/action/basis/cutoff blocker; preserve pending/censoring reasons. Register changed processing and obtain separate authorization before any implementation."
+    },
+    {
+      "id": "B492-F02",
+      "severity": "HIGH",
+      "verdict": "FAIL",
+      "title": "Historical mask and support revisions do not invalidate the shared input basket",
+      "rule": "Changes to consumed inputs invalidate the committed cross-section because market/basket/rank features are shared. Retain original scores and append invalidation/revision lineage.",
+      "evidence": [
+        {
+          "path": "research/monthly_b491/adapter.py",
+          "start": 174,
+          "end": 200
+        },
+        {
+          "path": "research/monthly_b491/ingress.py",
+          "start": 109,
+          "end": 125
+        },
+        {
+          "path": "research/protocol_b49/core.py",
+          "start": 127,
+          "end": 164
+        },
+        {
+          "path": "research/monthly_b491/evaluation.py",
+          "start": 35,
+          "end": 45
+        }
+      ],
+      "observed": "input_changed is initialized false and becomes true only when a normalized historical raw bar hash differs. The candidate stores a hash of its input evidence but the outcome path does not compare the old and new screened-return masks, corporate-action semantics, or identity/basis support over the original full consumed lookback. The current mask is used only when admitting anchor-to-endpoint bars. Rehashing the old, unchanged source files does not detect a separately appended corrected review.",
+      "consequence": "A newly established Dividend/BuyBack effective inside the consumed lookback, away from the outcome interval, can change old feature and basket semantics while leaving every raw bar unchanged. The old comparison is not marked invalidated. A correction to identity/basis support in that old window has the same missing revalidation concern. This is distinct from raw-price revisions, which are propagated across the basket correctly.",
+      "reproducibility": "The only assignments to input_changed and their source lines are captured verbatim in read_only_checks.json/static_witnesses/input_revision_assignments. Trace the independent mask computation and lack of a semantic comparison. Static counterexample path only; no event, score or label was manufactured.",
+      "correction": "Bind and compare the consumed admission masks, identity/unit/action support and return semantics for the original full window and basket. Append invalidation without rescoring or rescuing the original primary sample. Requires separately authorized code and a new processing/protocol registration."
+    },
+    {
+      "id": "B492-F03",
+      "severity": "HIGH",
+      "verdict": "FAIL",
+      "title": "Missing censoring-deadline calendar coverage disables the deadline",
+      "rule": "A missing label becomes censored after exactly five scheduled exchange sessions beyond the fixed endpoint; late evidence is sensitivity only. Unknown calendar coverage must fail closed.",
+      "evidence": [
+        {
+          "path": "research/protocol_b49/core.py",
+          "start": 52,
+          "end": 63
+        },
+        {
+          "path": "research/protocol_b49/core.py",
+          "start": 174,
+          "end": 182
+        },
+        {
+          "path": "research/protocol_b49/core.py",
+          "start": 187,
+          "end": 210
+        },
+        {
+          "path": "research/monthly_b491/calendar.py",
+          "start": 67,
+          "end": 81
+        }
+      ],
+      "observed": "decision_window requires the 20-session endpoint but not the following five-session deadline. mature sets deadline=None when those rows are absent, sets late=False, and conditionally skips its late-evidence check. The actual saved 2026 calendar admits December 1 with endpoint December 29 but lacks the fifth subsequent session. It ends December 31.",
+      "consequence": "Missing labels can stay pending indefinitely, and evidence arriving after the intended deadline is not recognized as late when deadline=None. November 2 itself has a supported December 7 deadline; the defect appears at the year boundary and must be addressed before broader use.",
+      "reproducibility": "Executed the original calendar_rows/decision_window AST functions on the existing calendar only: December 1 is accepted with 20 slots ending December 29. Independent date indexing shows deadline null. See read_only_followup.json/calendar_only_function_results and read_only_checks.json/calendar_windows. No prediction or maturation was invoked.",
+      "correction": "Require reviewed calendar coverage through the complete five-session deadline before admission and fail closed if that coverage is lost. Never invent a 2027 date or silently extend a label. Any new calendar/processing version and code repair require separate authorization."
+    },
+    {
+      "id": "B492-F04",
+      "severity": "MEDIUM",
+      "verdict": "FAIL",
+      "title": "Abstention reasons and the three-month review trigger lack a durable path",
+      "rule": "Log monthly abstentions, retain missing/negative evidence, and trigger operational review after three consecutive monthly abstentions without retuning.",
+      "evidence": [
+        {
+          "path": "research/monthly_b491/adapter.py",
+          "start": 123,
+          "end": 145
+        },
+        {
+          "path": "research/monthly_b491/operator.py",
+          "start": 17,
+          "end": 29
+        },
+        {
+          "path": "tests/test_monthly_b491.py",
+          "start": 122,
+          "end": 125
+        }
+      ],
+      "observed": "Preflight/terminal rejection returns an ABSTAIN object; the CLI prints it. The adapter appends only B491_PREDICTION and B491_OUTCOME. There is no durable monthly abstention receipt, reason history, consecutive-abstention counter or review trigger in this path. The under-15 test explicitly expects an empty event list. The evaluator can retain calendar gaps after a prediction exists, but cannot reconstruct their causes.",
+      "consequence": "The registered operating review cannot be enforced or audited from the implementation alone. An operator-maintained log could mitigate this only through a separately reviewed operating procedure; none is supplied as an enforced integration contract.",
+      "reproducibility": "AST enumeration of all _append kinds and ABSTAIN returns is saved in read_only_checks.json/static_witnesses. The existing under-15 receipt confirms an abstention without a prediction. No abstention was appended during this audit.",
+      "correction": "Separately authorize an append-only operational receipt/review mechanism, or an explicit durable external operating procedure. Define what counts as a monthly abstention and how the three-month review is recorded. Preserve the no-partial-prediction behavior."
+    },
+    {
+      "id": "B492-F05",
+      "severity": "MEDIUM",
+      "verdict": "FAIL",
+      "title": "The 180-month cap is not fully accounted for at admission boundaries",
+      "rule": "Retain scheduled missing months and stop at 126 matched dates or the maximum 180 scheduled month slots.",
+      "evidence": [
+        {
+          "path": "research/monthly_b491/evaluation.py",
+          "start": 19,
+          "end": 24
+        },
+        {
+          "path": "research/monthly_b491/evaluation.py",
+          "start": 63,
+          "end": 75
+        },
+        {
+          "path": "research/monthly_b491/adapter.py",
+          "start": 130,
+          "end": 135
+        }
+      ],
+      "observed": "With no predictions, evaluate returns before computing any scheduled-month count. record defaults that missing count to zero. After at least one prediction, evaluate counts the current calendar month even before its scheduled opening; record rejects scheduled_month_slots>=180. Thus an experiment with no successful commitment has no cap accounting, while an existing experiment loses its 180th admission opportunity at the start of that month.",
+      "consequence": "The cap depends on whether an earlier prediction exists and can terminate one opportunity early. Future calendar registration is already required for multi-year operation; this is a lifecycle defect in the promised long-run orchestration, not an imminent 2026 activation.",
+      "reproducibility": "Executed the original evaluate AST on the actual 47-event genuine ledger: it returns NO_GENUINE_PREDICTIONS with no scheduled_month_slots field. The current-month period_range and >=180 admission branch are directly inspectable. No hypothetical future event series was constructed.",
+      "correction": "Bind the experiment start independently of successful predictions, define elapsed versus current eligible slots precisely, and enforce the inclusive 180-slot boundary consistently. Requires separate authorization and reviewed lifecycle semantics."
+    },
+    {
+      "id": "B492-F06",
+      "severity": "MEDIUM",
+      "verdict": "FAIL",
+      "title": "A terminal primary sample is not durably frozen",
+      "rule": "One formal terminal primary assessment at the first 126 matched monthly dates or the 180-slot cap; no reopening collection in response to evolving results.",
+      "evidence": [
+        {
+          "path": "research/monthly_b491/evaluation.py",
+          "start": 25,
+          "end": 45
+        },
+        {
+          "path": "research/monthly_b491/evaluation.py",
+          "start": 63,
+          "end": 85
+        },
+        {
+          "path": "research/monthly_b491/adapter.py",
+          "start": 130,
+          "end": 135
+        }
+      ],
+      "observed": "Each evaluate call selects the latest outcomes and recomputes which dates constitute the first 126 valid months. The next record call uses that current count as its stop guard. No terminal event/snapshot or durable stopped state exists in the adapter. If a previously terminal source becomes unavailable or a later assessment invalidates one date, the count can fall below 126 and the guard can permit another date under the same experiment.",
+      "consequence": "Good source invalidation can unintentionally reopen the primary collection window and change the originally terminal sample. Original outcome records are append-only, but that alone does not seal a terminal analysis. No genuine sample has reached any terminal threshold.",
+      "reproducibility": "Static lifecycle trace: latest-outcome selection -> source invalidation -> matched_months recomputation -> next record admission. The complete append-kind enumeration contains no terminal marker. No 126-month sample or statistical experiment was generated.",
+      "correction": "Durably bind terminal sample membership and the stopped state. Later invalidations/corrections should retain the original assessment and produce explicit amendments/sensitivities, not silently restart collection. Define the policy before approval and authorize code/registration separately."
+    },
+    {
+      "id": "B492-F07",
+      "severity": "MEDIUM",
+      "verdict": "FAIL",
+      "title": "Runtime processing validation omits critical imported dependencies",
+      "rule": "The approved processing identity must detect changed scoring/normalization/calendar inputs before admission, with new versions for material code changes.",
+      "evidence": [
+        {
+          "path": "research/monthly_b491/ingress.py",
+          "start": 14,
+          "end": 19
+        },
+        {
+          "path": "research/monthly_b491/registry.py",
+          "start": 58,
+          "end": 67
+        },
+        {
+          "path": "research/protocol_b49/core.py",
+          "start": 17,
+          "end": 34
+        },
+        {
+          "path": "research/prospective_b45/data.py",
+          "start": 27,
+          "end": 35
+        }
+      ],
+      "observed": "The normalizer research/prospective_b45/data.py is called by ingress but absent from both code_hashes and base_code_hashes checked at runtime. It is recorded in the old frozen manifest, whose code_hashes are not iterated by this admission validator. Other directly imported control dependencies such as protocol_b49/registry.py and nse_data_recovery/controls.py are also outside the pin sets. The completion seals/manual preservation checks cover current bytes, but admission does not verify those seals.",
+      "consequence": "A change to normalization or a critical omitted helper can change new processing behavior without the current registered processing validator rejecting it. All inspected current dependencies match their archived bytes; this finding identifies an incomplete detection boundary, not evidence of tampering.",
+      "reproducibility": "Set membership and current hashes are recorded in read_only_checks.json/critical_dependency_pin_coverage. Compare the actual normalize import and validator loops. No file was changed to demonstrate the gap.",
+      "correction": "Define and validate a reviewed dependency closure, including material calendar source products, normalization and control helpers; retain all original files. A new registration is required for changed runtime bindings, even if model mathematics remain identical."
+    }
+  ],
+  "counts": {
+    "HIGH": 3,
+    "MEDIUM": 4
+  },
+  "overall_safety_acceptance": "FAIL",
+  "prospective_operation": "BLOCKED",
+  "current_off_and_preservation": "PASS",
+  "repairs_authorized": false
+}

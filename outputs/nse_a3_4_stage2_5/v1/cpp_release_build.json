@@ -1,0 +1,7 @@
+{
+  "name": "cpp_release_build",
+  "command": "cmake --build hft_engine/build-release -j2",
+  "exit_code": 0,
+  "summary": "",
+  "executed_at_utc": "2026-10-21T09:44:15.819015+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "evaluated_at": "2026-10-31T09:11:17.667402+00:00",
+  "cutoff": "2026-10-30",
+  "intended_session": "2026-11-02",
+  "current_reasons": [
+    "BEFORE_INTENDED_SESSION"
+  ],
+  "exchange_status": "CLOSING_END",
+  "intended_session_currently_eligible": false,
+  "expired": false,
+  "future_session_not_yet_open": true
+}

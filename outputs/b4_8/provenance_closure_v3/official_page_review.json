@@ -1,0 +1,37 @@
+{
+  "schema_version": "B48_V3_OFFICIAL_WEB_REVIEW_V1",
+  "review_date": "2026-10-24",
+  "representation": "Tool-extracted official page observations, NOT original binary file bytes",
+  "original_document_sha256": null,
+  "pages": [
+    {
+      "url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+      "observations": [
+        "CM-UDiFF Common Bhavcopy Final (zip) report category is listed",
+        "CM - MII - Security File (.gz) (NSE Listed securities) report category is listed",
+        "A separate MII file for NSE Listed and BSE Exclusive securities is also listed; it must not be silently substituted",
+        "Historical date and multiple-file download controls are present; this extraction does not establish the saved user selection",
+        "The page distinguishes adjusted 52-week statistics from unadjusted bhavcopy values"
+      ]
+    },
+    {
+      "url": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
+      "official_file_links_observed": [
+        "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+        "https://nsearchives.nseindia.com/content/equities/namechange.csv",
+        "https://nsearchives.nseindia.com/content/equities/symbolchange.csv"
+      ],
+      "file_content_check_result": "Official links resolved through the web reader but CSV response bodies were not exposed: Unsupported content-type: text/csv. No byte or canonical-row hash match was obtained."
+    },
+    {
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "observations": [
+        "Company, Purpose, Custom date range, CSV download and pagination controls exist",
+        "Static extraction shows an unpopulated dynamic table; it is not proof of no actions",
+        "Current or original active filters, full row count, pagination/export truncation limits cannot be inferred from this extraction"
+      ]
+    }
+  ],
+  "no_other_company_or_market_claims_from_search_results": true,
+  "no_file_authenticated_from_link_or_content_type_alone": true
+}

@@ -1,0 +1,104 @@
+{
+  "verified_at_utc": "2026-10-30T07:53:51.679350+00:00",
+  "current_verification_files": [
+    "source_verification_1.json",
+    "source_verification_2.json"
+  ],
+  "prior_source_matrix_sha256": "e2bdd30ebe33a38228a23340bf2a2557291f412e30394e47190e36b306997784",
+  "sources": [
+    {
+      "dataset": "Daily prices and share volumes",
+      "official_url": "https://www.nseindia.com/all-reports",
+      "specification": "CM-UDiFF Common Bhavcopy Final(zip); OHLC,traded share quantity,turnover,series,ISIN/instrument identifier,trade date; exact current decoder needed",
+      "public_readable": "YES catalogue, not verified complete downloadable delivery in this mission",
+      "automation_permission": "NOT ESTABLISHED; website terms prohibit systematic/automated collection absent separately permitted route",
+      "api_license_permission": "Obtain provider-approved delivery/use/retention terms; website publication is not an API grant",
+      "planned_frequency": "One final full-market file per actual session; bounded correction checks only if expressly permitted",
+      "resource": "Full file plus all retained versions/hash manifests; exact bytes and retry quota UNKNOWN",
+      "free_adequacy": "Price/volume research catalogue exists; complete free automated route and eligibility NOT DEMONSTRATED",
+      "late_revision_rule": "No substitute/fabricated bar; strict cutoff deny/abstain; append corrections with first-seen/commit and amendment lineage",
+      "unknown": "Unit schema,current transport,file-completeness guarantee,release/version SLA,permitted frequency"
+    },
+    {
+      "dataset": "Dated EQ master and identity",
+      "official_url": "https://www.nseindia.com/all-reports ; https://www.nseindia.com/static/market-data/securities-available-for-trading ; https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf",
+      "specification": "CM-MII-Security File(.gz),NSE-listed scope; circular MSD60315 identifies NSE_CM_security_ddmmyyyy.csv.gz; need dated ID,ISIN,symbol,series,instrument,listing/status/effective intervals",
+      "public_readable": "YES catalogue and format circular; no market file fetched",
+      "automation_permission": "NOT ESTABLISHED",
+      "api_license_permission": "Confirm complete master/change route; paid master product exists but not purchased",
+      "planned_frequency": "Pre-open current full scope or complete prior snapshot plus verified effective-change bridge, each decision session",
+      "resource": "Whole relevant pool,versions,change bridge;100 selections do not permit100-name-only master scope",
+      "free_adequacy": "Current/traded lists do not establish complete historical or pre-open membership; adequate free route UNKNOWN",
+      "late_revision_rule": "Deny current snapshot if stale/partial; no present-day survivor reconstruction; retain old and new versions",
+      "unknown": "Instrument exclusions,252-session listing-age support,suspended/nontrading pool,complete no-change attestation"
+    },
+    {
+      "dataset": "Actual release/version timestamps",
+      "official_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements ; https://www.nseindia.com/all-reports",
+      "specification": "Announcement received/disseminated metadata where present plus exact attachment/body hash; source release time distinct from receiver first-seen/durable commit",
+      "public_readable": "YES publication fields/catalogues, not guaranteed timestamps for every raw version",
+      "automation_permission": "NOT ESTABLISHED",
+      "api_license_permission": "Request revision identifiers,original/corrected bytes,metadata-retention rights and permitted receiver-clock route",
+      "planned_frequency": "Timestamp each permitted receipt/commit; bounded amendment checks only as agreed",
+      "resource": "Immutable manifests,clock uncertainty,original plus amended bytes; exact volume UNKNOWN",
+      "free_adequacy": "Complete publication history/SLA not demonstrated; forward conservative receipt bounds could suffice where complete",
+      "late_revision_rule": "Use max(first_seen,commit) for availability; straddled cutoff denies; never infer original publication from download or embedded date",
+      "unknown": "Backdated replacements,missing old versions,timestamp accuracy,publication completion semantics"
+    },
+    {
+      "dataset": "Corporate actions, announcements and amendments",
+      "official_url": "https://www.nseindia.com/companies-listing/corporate-filings-actions ; https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "specification": "Dated cash/share entitlement,ex/effective/record dates,ratios,ISINs,rights/merger terms and amendment parent; complete no-action scope",
+      "public_readable": "YES public disclosure catalogues; complete normalized economic terms not established",
+      "automation_permission": "NOT ESTABLISHED",
+      "api_license_permission": "Provider must identify allowed attachment/export transport and research use; subscription alternative is not free entitlement",
+      "planned_frequency": "Pre-open effective/action scope plus authorized new/amended disclosure capture and maturity review",
+      "resource": "Attachments may dominate bytes;complete scope and versions cannot be bounded from observed top100 rows alone",
+      "free_adequacy": "Free completeness,normalization and eligible use UNKNOWN",
+      "late_revision_rule": "Retain originals;apply only supported timely versions;unresolved mixed units deny features;unknown payoff pending then censored",
+      "unknown": "Dividend share basis,same-date action order,entry entitlement,amendment completeness,rights/merger payoff"
+    },
+    {
+      "dataset": "Listing,delisting,suspension,identity changes",
+      "official_url": "https://www.nseindia.com/resources/exchange-communication-circulars ; https://www.nseindia.com/static/market-data/securities-available-for-trading ; https://www.nseindia.com/all-reports",
+      "specification": "Complete effective status/listing/change coverage,stable ID links including nontraded/suspended/exiting names; symbol/name lists are positive facts only",
+      "public_readable": "YES circular/current-list catalogues",
+      "automation_permission": "NOT ESTABLISHED",
+      "api_license_permission": "Ask for current complete master plus exhaustive effective changes/no-change proof under allowed terms",
+      "planned_frequency": "Each pre-open decision plus permitted change notices;monthly selection from complete supported pool",
+      "resource": "Full-pool snapshots/changes,not merely selected survivors;UNKNOWN bytes",
+      "free_adequacy": "No demonstrated free complete status/identity delivery",
+      "late_revision_rule": "Known effective suspension/delist/nonEQ removes from admission without replacement;keep existing forecast/exit accounting",
+      "unknown": "Unannounced/stale status,gaps in notice set,complete negative scope,listing history"
+    },
+    {
+      "dataset": "Action adjustments and terminal payoff",
+      "official_url": "https://www.nseindia.com/companies-listing/corporate-filings-actions ; https://www.nseindia.com/companies-listing/corporate-filings-announcements ; https://www.nseindia.com/resources/exchange-communication-circulars ; https://www.nseindia.com/all-reports",
+      "specification": "Raw unadjusted bars plus supported action-entitlement chain and cash/share terminal outcome; close-out prices are not automatically investor terminal payoffs",
+      "public_readable": "PARTIAL public positive disclosures; no single verified complete terminal-payoff source",
+      "automation_permission": "NOT ESTABLISHED",
+      "api_license_permission": "Written scope/entitlement plus complete economic terms;possibly issuer/clearing evidence in an agreed route",
+      "planned_frequency": "For relevant changes/exits and label endpoint/grace;no unrestricted polling",
+      "resource": "Manual qualification/reconciliation may dominate;bytes and complete scope UNKNOWN",
+      "free_adequacy": "NOT DEMONSTRATED;critical completeness barrier independent of automation",
+      "late_revision_rule": "No incompatible unit concatenation;no zero/last-price fill;after d+9 unresolved becomes primary censored;later versions sensitivity only",
+      "unknown": "Delisting cash,merger conversion,rights value,settlement timing,all-action/no-action coverage"
+    },
+    {
+      "dataset": "Actual trading calendar and special sessions",
+      "official_url": "https://www.nseindia.com/resources/exchange-communication-holidays ; https://www.nseindia.com/resources/exchange-communication-circulars",
+      "specification": "Actual session IDs,opens/closes,holidays/special sessions and revisions,not assumed weekdays",
+      "public_readable": "YES official holiday/timing and circular catalogues",
+      "automation_permission": "NOT ESTABLISHED for automated retrieval",
+      "api_license_permission": "Confirm permitted calendar retention/change delivery with source route",
+      "planned_frequency": "Initial supported calendar and authorized amendments;explicit scope review each decision",
+      "resource": "Small relative to bars/attachments but not measured here",
+      "free_adequacy": "Public documents exist;automation and full effective revision service UNKNOWN",
+      "late_revision_rule": "Quarantine conflicting calendar revision;do not shift outcome endpoints silently",
+      "unknown": "Emergency closure/special session notification SLA and complete revision sequence"
+    }
+  ],
+  "entitlement": false,
+  "real_transport_and_UDiFF_decoder": "NOT_IMPLEMENTED_PENDING_PERMITTED_CURRENT_SCHEMA_SAMPLE",
+  "request_cadence_is_proposal_not_permission": true
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "symbol": "HDFCBANK",
+    "date": "2023-06-15",
+    "nse_close": 1582.05,
+    "provider_close": 791.0,
+    "provider_to_nse_close": 0.4999841977181505,
+    "provider_sha256": "332b31ce6afd362afdba55806f71d3d10c1a42ceea349be7683d629edef3e17c",
+    "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  },
+  {
+    "symbol": "HDFCBANK",
+    "date": "2023-01-16",
+    "nse_close": 1585.3,
+    "provider_close": 792.6,
+    "provider_to_nse_close": 0.49996846022834796,
+    "provider_sha256": "332b31ce6afd362afdba55806f71d3d10c1a42ceea349be7683d629edef3e17c",
+    "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2023-06-15",
+    "nse_close": 926.6,
+    "provider_close": 926.6,
+    "provider_to_nse_close": 1.0,
+    "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+    "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  },
+  {
+    "symbol": "ICICIBANK",
+    "date": "2023-01-16",
+    "nse_close": 865.25,
+    "provider_close": 865.25,
+    "provider_to_nse_close": 1.0,
+    "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+    "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  },
+  {
+    "symbol": "INFY",
+    "date": "2023-06-15",
+    "nse_close": 1286.8,
+    "provider_close": 1286.8,
+    "provider_to_nse_close": 1.0,
+    "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+    "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  },
+  {
+    "symbol": "INFY",
+    "date": "2023-01-16",
+    "nse_close": 1525.5,
+    "provider_close": 1525.5,
+    "provider_to_nse_close": 1.0,
+    "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+    "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-06-15",
+    "nse_close": 3216.3,
+    "provider_close": 3216.3,
+    "provider_to_nse_close": 1.0,
+    "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc",
+    "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  },
+  {
+    "symbol": "TCS",
+    "date": "2023-01-16",
+    "nse_close": 3334.05,
+    "provider_close": 3334.05,
+    "provider_to_nse_close": 1.0,
+    "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc",
+    "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+    "supports": "EXACT_SAMPLED_PRICE_COMPARISON_ONLY",
+    "execution_chain": false
+  }
+]

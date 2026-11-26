@@ -1,0 +1,11 @@
+✔ display preserves missing values and paise units (4.406869ms)
+✔ evidence text is escaped (1.671932ms)
+✔ addon has only explicit preview POST and no order/activation/timer loop (7.968553ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 218.912817

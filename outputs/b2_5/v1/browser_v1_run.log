@@ -1,0 +1,84 @@
+health_local_proxy_and_restricted_cors PASS
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b2_5_browser.py", line 212, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b2_5_browser.py", line 113, in main
+    mode(b);theme(b)
+    ~~~~^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b2_5_browser.py", line 40, in mode
+    b.text('UPSTOX — AUTHORIZED MARKET DATA' if authorized else 'SYNTHETIC STREAM — NOT NSE MARKET DATA')
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 35, in text
+    def text(self,text):self.wait('!!document.body && document.body.innerText.includes('+json.dumps(text)+')')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 34, in wait
+    raise AssertionError(expr+'\n'+self.js('document.body.innerText'))
+AssertionError: !!document.body && document.body.innerText.includes("UPSTOX \u2014 AUTHORIZED MARKET DATA")
+Skip to content
+QuantLab
+NSE research terminal
+
+Workspace
+
+Overview
+Markets
+Watchlist
+Portfolio
+Orders
+Quant Lab
+Research
+Strategy Lab
+Settings
+Private workspace
+Paper trading. No real money.
+Collapse navigation
+/
+Connected
+Synthetic stream
+Virtual equity
+Unavailable
+Q
+SYNTHETIC STREAM — NOT NSE MARKET DATA
+Simulated session
+Market data environment
+Your own virtual capital
+Make room to explore.
+
+Initialize a separate INR paper account. No deposit. No real money.
+
+Initial virtual INR
+Initialize virtual account
+Know your environment.
+
+Private by design. Clear sources. No credentials in the browser.
+
+Synthetic demo
+Market data mode
+Source and account environment
+
+Provider: CONNECTED · no real broker endpoint.
+
+Private localhost display and virtual ledger only; no public redistribution; optional bounded audit recording off by default
+
+Asia/Kolkata. Authenticated provider market/CAS status, not weekday guesses. Closed, pre-open, auction, disconnected and stale references are blocked.
+
+Appearance & accessibility
+
+Preference is saved locally. System preferences are used before your first theme choice. Motion honors your operating system's reduced-motion setting.
+
+Switch to dark theme
+Prefer opaque surfaces
+Demo account controls
+
+Fee rate: — basis points, rounded upward to paise. Long-only. Thirty-second quote lifetime. Old audit epochs are retained.
+
+Reset synthetic demo account
+Research limitations
+
+Historical executable-price and independent-return certification gates remain unchanged. No paid subscription, public redistribution, model refit, unattended strategy or live brokerage execution is enabled.
+
+QuantLab / An independent research workspace
+Local only · Virtual execution · Asia/Kolkata

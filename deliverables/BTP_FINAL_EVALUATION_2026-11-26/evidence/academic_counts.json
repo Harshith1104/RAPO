@@ -1,0 +1,5 @@
+{
+  "python_short": "354 active Python tests passed. Seven historical expected failures reproduced separately.",
+  "native_short": "110 frontend tests and 5 CTest targets passed. TypeScript and Vite build succeeded.",
+  "browser_short": "36 Firefox checks passed. All 130 runtime and 202 sealed-artifact hashes matched."
+}

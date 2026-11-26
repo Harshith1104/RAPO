@@ -1,0 +1,20 @@
+{
+  "python": "3.14.7",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "hmmlearn": "0.3.3",
+    "pyarrow": "26.0.0"
+  },
+  "code_sha256": {
+    "research/b4/__init__.py": "deb1c083b3226c4675f0a4bf0f914836e15e26a2cc979ed0eae828e6768e743c",
+    "research/b4/acquire.py": "7b5b48e5acfc3d7d5c78b3701e943c78134698d4f0a6b07f1bc078117ad9a76f",
+    "research/b4/audit.py": "81a69403ab47acf24e8014a88e575a31917f7432c14bcf248ea91319a7aea4c9",
+    "research/b4/pilot.py": "4ca3f0cd28a99c566f56e77730404635ee49f1d1f12a2b904c7060a7f5f4f13a",
+    "research/b4/tests/test_b4.py": "ee1c0822cf5bb35880388562b048d01fff06ff1bbea13b562c9c9157ece3566c",
+    "research/b4/validation.py": "8e791dced918aea9f8ac363e7eb339ef228e2521a3d6d7e501ac10440891511d"
+  },
+  "note": "Post-run reproducibility binding; the frozen protocol preceded all model comparisons. No strategy candidate is frozen for trading."
+}

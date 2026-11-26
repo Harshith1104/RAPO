@@ -1,0 +1,374 @@
+{
+  "observed_session_slots": 621,
+  "diagnostic_common_dates": 537,
+  "lost_dates": 84,
+  "mutually_exclusive_date_classes": {
+    "INITIAL_RETURN_AND_FOLLOWING": 2,
+    "CORPORATE_ACTION_OR_FOLLOWING": 80,
+    "PRESERVED_HISTORY_BOUNDARY": 2
+  },
+  "lost_stock_date_cells": 164,
+  "overlapping_reason_cell_counts": {
+    "NO_PREVIOUS_CLOSE_AT_WINDOW_START": 15,
+    "FOLLOWING_INITIAL_RETURN_EXCLUSION": 15,
+    "CORPORATE_ACTION_EFFECTIVE": 52,
+    "FOLLOWING_CORPORATE_ACTION": 52,
+    "PRESERVED_ACCEPTED_HISTORY_BOUNDARY_EXCLUSION": 30
+  },
+  "lost_date_reasons": {
+    "2024-05-02": [
+      "NO_PREVIOUS_CLOSE_AT_WINDOW_START"
+    ],
+    "2024-05-03": [
+      "FOLLOWING_INITIAL_RETURN_EXCLUSION"
+    ],
+    "2024-05-10": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-05-13": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-05-31": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-06-03": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-06-11": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-06-12": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-06-14": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-06-18": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-06-20": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-06-21": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-06-28": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-07-01": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-07-09": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-07-10": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-08-02": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-08-05": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-08-06": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-08-07": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-08-08": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-08-09": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-08-12": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-08-13": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-10-29": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-10-30": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2024-11-19": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2024-11-21": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-05-30": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-06-02": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-06-03": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-06-04": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-06-10": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-06-11": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-06-20": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-06-23": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-06-27": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-06-30": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-07-08": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-07-09": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-07-25": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-07-28": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-08-01": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-08-04": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-08-05": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-08-08": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-08-11": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-08-12": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-08-13": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-08-26": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-08-28": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-10-27": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-10-28": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-11-14": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-11-17": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2025-11-18": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2025-11-19": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-01-16": [
+      "PRESERVED_ACCEPTED_HISTORY_BOUNDARY_EXCLUSION"
+    ],
+    "2026-01-19": [
+      "PRESERVED_ACCEPTED_HISTORY_BOUNDARY_EXCLUSION"
+    ],
+    "2026-05-22": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-05-25": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-05-29": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-06-01": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-06-05": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-06-08": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-06-10": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-06-11": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-06-19": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-06-22": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-06-23": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-06-24": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-06-25": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-06-29": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-07-07": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-07-08": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-07-10": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-07-13": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-07-24": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-07-27": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-07-31": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-08-03": [
+      "CORPORATE_ACTION_EFFECTIVE",
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-08-04": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ],
+    "2026-08-07": [
+      "CORPORATE_ACTION_EFFECTIVE"
+    ],
+    "2026-08-10": [
+      "FOLLOWING_CORPORATE_ACTION"
+    ]
+  },
+  "zero_genuine_missing_observations": true,
+  "zero_unexplained_date_losses": true,
+  "frozen_per_asset_required": 600,
+  "frozen_common_required": 126,
+  "requires600_common": false,
+  "qualified_counts": {
+    "status": "BLOCKED",
+    "per_stock_valid_returns": {
+      "ASIANPAINT": 607,
+      "BAJAJ-AUTO": 609,
+      "BRITANNIA": 611,
+      "CIPLA": 611,
+      "DIVISLAB": 611,
+      "EICHERMOT": 611,
+      "GRASIM": 611,
+      "HDFCBANK": 191,
+      "HINDALCO": 611,
+      "ICICIBANK": 611,
+      "INDUSINDBK": 613,
+      "INFY": 605,
+      "JSWSTEEL": 611,
+      "LT": 611,
+      "MARUTI": 611
+    },
+    "risk_eligible_symbols": [
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI"
+    ],
+    "total_slots": 621,
+    "all_cohort_common_dates": 168,
+    "estimator_common_dates": null,
+    "required_per_stock": 600,
+    "maximum_slots": 756,
+    "required_common_dates": 126,
+    "requires_600_common_dates": false,
+    "estimator_called": false
+  },
+  "diagnostic_numeric_counts_NOT_ADMISSION": {
+    "status": "QUALIFIED",
+    "per_stock_valid_returns": {
+      "ASIANPAINT": 607,
+      "BAJAJ-AUTO": 609,
+      "BRITANNIA": 611,
+      "CIPLA": 611,
+      "DIVISLAB": 611,
+      "EICHERMOT": 611,
+      "GRASIM": 611,
+      "HDFCBANK": 607,
+      "HINDALCO": 611,
+      "ICICIBANK": 611,
+      "INDUSINDBK": 613,
+      "INFY": 605,
+      "JSWSTEEL": 611,
+      "LT": 611,
+      "MARUTI": 611
+    },
+    "risk_eligible_symbols": [
+      "ASIANPAINT",
+      "BAJAJ-AUTO",
+      "BRITANNIA",
+      "CIPLA",
+      "DIVISLAB",
+      "EICHERMOT",
+      "GRASIM",
+      "HDFCBANK",
+      "HINDALCO",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "JSWSTEEL",
+      "LT",
+      "MARUTI"
+    ],
+    "total_slots": 621,
+    "all_cohort_common_dates": 537,
+    "estimator_common_dates": 537,
+    "required_per_stock": 600,
+    "maximum_slots": 756,
+    "required_common_dates": 126,
+    "requires_600_common_dates": false,
+    "estimator_called": false
+  }
+}

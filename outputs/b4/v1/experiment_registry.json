@@ -1,0 +1,33 @@
+{
+  "protocol_sha256": "060023b7153097bc022c81670cb402fd11aa8c48f0eabb8c978b55e7d4568292",
+  "attempted_models": [
+    "historical_mean",
+    "pooled_shrinkage",
+    "momentum63",
+    "momentum126",
+    "volatility_momentum",
+    "reversal3",
+    "low_volatility",
+    "ensemble",
+    "hmm2_shrinkage",
+    "hmm3_shrinkage",
+    "hmm2_momentum",
+    "hmm2_reversal"
+  ],
+  "attempted_hmm_fits": 6,
+  "hmm_fit_failures": 0,
+  "scored_rows": 324408,
+  "scored_dates": 714,
+  "allocation_snapshots": 140,
+  "historical_execution": false,
+  "financial_alpha_validated": false,
+  "forward_observations": 0,
+  "blocked_stages": [
+    "execution-aware backtest",
+    "net-cost leaderboard",
+    "candidate trading freeze",
+    "shadow portfolio activation",
+    "UI integration"
+  ],
+  "reason": "Acquired candles not proven unadjusted; action responses do not cover development period. Forecast/weight diagnostics do not grant historical execution capability."
+}

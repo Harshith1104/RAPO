@@ -1,0 +1,11 @@
+[
+  {
+    "id": "B44_COUNT",
+    "source": "research/rama_rank/risk.py:allocation_summary.csv assign(paired_targets=len(common))",
+    "model": "uncertainty_sensitivity",
+    "before": 22,
+    "after": 13,
+    "impact": "reporting denominator only; no saved weights, IC, loss or gate altered",
+    "fix": "new audit corrected_counts and versioned corrected CSV; archived producer/UI projection deliberately unchanged"
+  }
+]

@@ -1,0 +1,209 @@
+{
+  "schema_version": "B48_PROVENANCE_CLOSURE_V3_COMPLETION_V1",
+  "recorded_at": "2026-10-24T11:17:29.520399+00:00",
+  "status": "SCOPED_REAL_INPUT_PREVIEW_VERIFIED_RECORDER_OFF",
+  "counts": {
+    "previous_fixed16_qualified": 0,
+    "previous_fully_qualified": 0,
+    "sources_independently_authenticated": 10,
+    "official_action_csv_rows": 1856,
+    "identity_intervals_supported": 40,
+    "price_basis_intervals_supported": 36,
+    "action_scope_supported": 40,
+    "current_completed_bars": 36,
+    "data_qualified": 36,
+    "fully_qualified": 33,
+    "fixed16_qualified": 16,
+    "minimum_stocks": 15,
+    "independently_certified_adjusted_returns": 0,
+    "historical_execution_ready": false
+  },
+  "qa": {
+    "recorded_at": "2026-10-24T11:17:29.151958+00:00",
+    "python": {
+      "passed": 909,
+      "failed": 1,
+      "seconds": 135.45,
+      "known_failure": "test_every_pre_b0_file_preserved: longstanding pre-B0 .gitignore mismatch; secret-ignore protection retained",
+      "new_targeted_passed": 37,
+      "unexpected_failures": 0
+    },
+    "frontend": {
+      "passed": 87,
+      "failed": 0,
+      "typescript": "PASSED",
+      "production_build": "PASSED",
+      "warnings": "Existing Framer Motion use client/module directive warnings"
+    },
+    "cpp": {
+      "passed": 5,
+      "failed": 0
+    },
+    "browser": {
+      "actual_headless_firefox": true,
+      "scope_screenshots_reviewed": true,
+      "purpose": "Official NSE source authentication and export filters; no new platform UI or trading session tested in V3"
+    },
+    "tests_are_regression_not_new_research_fits": true
+  },
+  "preservation": {
+    "checkpoint": {
+      "total": 1643,
+      "matched": 1643,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 126,
+      "matched": 126,
+      "mismatches": []
+    },
+    "runtime_file_set_unchanged": true,
+    "env_metadata_unchanged": true,
+    "env_contents_not_read": true,
+    "source_originals_unchanged": true,
+    "all_root_evidence_and_prior_research_in_checkpoint": true,
+    "old_seals": {
+      "B43": {
+        "total": 122,
+        "matched": 122,
+        "mismatches": []
+      },
+      "B44": {
+        "total": 58,
+        "matched": 58,
+        "mismatches": []
+      },
+      "B45": {
+        "total": 118,
+        "matched": 118,
+        "mismatches": []
+      },
+      "B46": {
+        "total": 134,
+        "matched": 134,
+        "mismatches": []
+      }
+    },
+    "b47_seal": {
+      "total": 160,
+      "matched": 160,
+      "mismatches": []
+    },
+    "b48_v1_seal": {
+      "total": 333,
+      "matched": 333,
+      "mismatches": []
+    },
+    "b48_manual_v2_seal": {
+      "total": 44,
+      "matched": 44,
+      "mismatches": []
+    }
+  },
+  "model": {
+    "file": "outputs/b4_3/v2/models/ridge_2023.json",
+    "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+    "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+    "unchanged": true,
+    "feature_schema_unchanged": true,
+    "processing_policy": "NEW separately reviewed preview-only policy; old freeze not overwritten or activated",
+    "reviewed_policy_sha256": "4e3f22d48a64230c940e79ee8f5df71052a028372dde3a510bdd41dc3e14c01b"
+  },
+  "ledger_head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+  "recorder": "OFF",
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "scores_committed": false,
+  "new_phase_started": false,
+  "sha256": {
+    "outputs/b4_8/provenance_closure_v3/timestamped_independent_verification_receipt.json": "c781e6063b0cb7e72b30bf7e5dffda55068aa1da6722b964eda51eccb87a8611",
+    "outputs/b4_8/provenance_closure_v3/forty_stock_evidence_matrix.json": "d1d0ff1d0091fff0ae05b48954c7f463c5d84797766829e39569a34a073c5200",
+    "outputs/b4_8/provenance_closure_v3/reviewed_preview_policy.json": "4e3f22d48a64230c940e79ee8f5df71052a028372dde3a510bdd41dc3e14c01b",
+    "outputs/b4_8/provenance_closure_v3/B48_V3_ELIGIBILITY_RECOMPUTATION.md": "7c788c460eca153c5c0ed78b44009a1c9e040ab8eeef6167a562830489724bb5",
+    "outputs/b4_8/provenance_closure_v3/browser.log": "f1b35aa818c8941cac95824c4b42ea9718564113b0a394f73d4c83479af2e925",
+    "outputs/b4_8/provenance_closure_v3/read_only_preview_run2.json": "83484e87d4ab5ecbf7d163840fa1fd0cce25c943311a7ca6e89daa6362f3ff79",
+    "outputs/b4_8/provenance_closure_v3/action_export_coverage_receipt.json": "051b9087ccead30202f8caf652025ab271213b922d46096cf7eea266ccdbf8b4",
+    "outputs/b4_8/provenance_closure_v3/python_full.log": "5f684d928624029a9352f969a23fd1c6ccdff5c307f51ad7559a86238b24ed00",
+    "outputs/b4_8/provenance_closure_v3/official_browser_receipt.json": "4a39216a57a2047d0333663bfac63cd573ec54083d72d21563c3a12288af9ea7",
+    "outputs/b4_8/provenance_closure_v3/inference_preview_receipt.json": "dd2ded2bda1569f38c89ee79025e07dbabc5a1345127beb26118b21150c47973",
+    "outputs/b4_8/provenance_closure_v3/existing_file_source_plan.json": "2a3b78fb361bad7daeec073b2784d564df8d163283bf906c2aa5307c9f05d70e",
+    "outputs/b4_8/provenance_closure_v3/cpp_release.log": "041d5212f417e7e3d49fc6f0db882dde150482ee15413dcaaad904944f85e934",
+    "outputs/b4_8/provenance_closure_v3/frontend_tests.log": "ce6cc53cb1b72c74caa201e76681a9c89336b366f2524dc277cfda433f21e40d",
+    "outputs/b4_8/provenance_closure_v3/read_only_preview_run1.json": "83484e87d4ab5ecbf7d163840fa1fd0cce25c943311a7ca6e89daa6362f3ff79",
+    "outputs/b4_8/provenance_closure_v3/B48_V3_NSE_SOURCE_AUTHENTICATION.md": "dccb3c090f66ab8a191b60683118fdea800a7bceb66d3577574c49ce471d7a34",
+    "outputs/b4_8/provenance_closure_v3/direct.log": "55ba93678c63eadc934785d51eceb7de28d98b2972033bc11c1e7671184f7e25",
+    "outputs/b4_8/provenance_closure_v3/focused.log": "b988fe48c1055a2f8f048aae9aaafdcbfa99c3ad19c550225cfbe2f70def4618",
+    "outputs/b4_8/provenance_closure_v3/bounded_work_plan.json": "8a4a252e05f29989ba0bebc1fd7f7405f9a6ca2cdcf4bd7f99730008348c16bb",
+    "outputs/b4_8/provenance_closure_v3/independent_verification_receipt.json": "5f3c982fa54ea99a8e5a2d38df9986a061eb1f5dca80ef8140b528232e07929a",
+    "outputs/b4_8/provenance_closure_v3/B48_V3_ACTION_EXPORT_SCOPE.md": "fdeec072dda8898ce398716010494c98ea4a92dc35776b9e348934d7f49d0d38",
+    "outputs/b4_8/provenance_closure_v3/official_page_review.json": "6c2b75eb1e49581ff0802e034f046e133496edac41bd07ea330c2a49aa803a20",
+    "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91",
+    "outputs/b4_8/provenance_closure_v3/python_targeted.log": "a62e4db070664bdb321e39168855b9d63044fdba388a7211463a0079074cb358",
+    "outputs/b4_8/provenance_closure_v3/B48_V3_FINAL_DECISION.md": "554478f319af3c4577111e97286af8e406c45b4442d339f341c7e0cf8092ed7f",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_operator_journal_v3.json": "e45e955596dffed6f6c1c21bdb4e365262a9d5b3d06a3519c91540b8023fbf1b",
+    "outputs/b4_8/provenance_closure_v3/focused_browser_receipt.json": "00455a6e3ca67dbba351cd336554257bbb440a425891880bad477557f648bd8b",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_operator_journal.json": "27b9d91173cbf946fba719e8df7c307b512086b67dbd1945bf6138c15bdb135d",
+    "outputs/b4_8/provenance_closure_v3/sixteen_stock_evidence_matrix.json": "5fb04e3b101901dbb32d3d5edfb3d850af739ece6bd8430c24c9cdc98e5b1b8f",
+    "outputs/b4_8/provenance_closure_v3/frontend_build.log": "11798ddd7fd5628df9eecd75e86dfb2e92278f1640b9f8342a7f8c0c82b06fb4",
+    "outputs/b4_8/provenance_closure_v3/regression_receipt.json": "6821db7495880c17bbf0ef500b1490b4c85649d3da90fc03bf9600bbbc3a0f1f",
+    "outputs/b4_8/provenance_closure_v3/before.json": "b31ac8b03db4b2b8b217ac6e109342c3a62ebd726dad314d5a6ceafde137b584",
+    "outputs/b4_8/provenance_closure_v3/model_and_ledger_preservation_receipt.json": "77f9c5f113ca08af5ef4c3270381ed21a8e94234987d38fcc32e4e6289978804",
+    "outputs/b4_8/provenance_closure_v3/unresolved_blockers.json": "9c00f227a0d81902821bc24554b202716f182e745b4d8e3607dfe640efdc5882",
+    "outputs/b4_8/provenance_closure_v3/B48_V3_INTERVAL_PRICE_IDENTITY_REVIEW.md": "e6fad7ba59d2d8b5862066d0710b07af9912a82f2ed2947f63072daaf811cdb4",
+    "outputs/b4_8/provenance_closure_v3/before_after_qualification_counts.json": "c122a7b957051fa1d7180158ed6ea31548aefdd8524fb4bb5e85fb0f08dd9774",
+    "outputs/b4_8/provenance_closure_v3/source_authentication_table.json": "e4f5c722269b32976740a162f369e32bd4aaa1f9ff615181d421af3e8e9cfa4f",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_oct23_download_context.png": "9583c70ffc945f422d9ae0752384b5a5339b6372d64d73de2eb3c30ef3878705",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_oct19_download_context.png": "bf1668e532dfd2d1258b6d31397554dfd6c911822caca3b1fa2975fca7b0559e",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_jan16_download_context.png": "b0aa91808349f544d74a8fe6b7bbf3c396797545a06608afab77453dcd0fc693",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_last_page.png": "1fa704e1e13a327d64f48976c4c95cf179561e7706b72dbe11ee0f5355397660",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_jan16_selection.png": "25e705cba74bdf8affe3fc2fae7057e909a2b73ea1cc7b62e4e233ba11760dc7",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_oct23_selection.png": "73efbb08a84770dd0575f7659e9fdd9eb2b5bde0b7eac2c27ef4925325f44b3d",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_last_page.json": "4497f98f4c3ef216347b639fe1750ebefcb0255a1f2a66c938c88b150905912e",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/firefox.log": "90a0d85aa94fbd81de3efe4a861ff6082fda4a417db4afbe3e03bf9badd5ff00",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_jan16_download_context.json": "7af42bb43cb9da689caf2469e256f26ba86a2f1f87f45932cae6a637be1b9dff",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_oct23_download_context.json": "64d2458cdabda2e8c647dfc5644b7bb6210ad11043cef8a5ad65563618d1ebab",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_range_verified.json": "887d984f839cd9edc49461662a9bedb31b38a35366867848dd46d347788b9db5",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_oct23_selection.json": "6eda7418c225c93533f889e72d9d796f9d871dea4756c64afa0837aec0968788",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_oct19_download_context.json": "3d70c2e0dc4a9dee2219228591918a38c2ec167c40311a6fd1f26ae77c8aeff4",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/actions_range_verified.png": "385681049f21cb3065666f883eca0d562f63afedeb8674427101b1b62c84d1f5",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/reports_jan16_selection.json": "5973b6be497eb4839c7f190d503d41ae3115aa2f691b5cd997ac0bdb991d3d43",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v3/events.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v2/firefox.log": "22268541eff254f9c79450e2de09b0abc81e9ed18880633bc9b962efb6a6ddc2",
+    "outputs/b4_8/provenance_closure_v3/verified_selection_browser_v2/events.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/actions_custom_control.png": "d32d167ac4aada78b66e2601b270e35c16a677f22bfaf7c874ea83394cef0e9a",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/actions_custom_control.json": "e9be2b8f910da1a7e0e39b226c29b62cd2aadf3cdebcbe8e2bb4e663fedd3334",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/actions_initial.json": "16682975c279053282331ec51e5d485dead6dab13c9cf2ae29e6e311af2080a0",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/actions_custom_control.txt": "9e44153d07d688da1fe501a4c14c428299a0d220e64a3b1018795f7f78e81914",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/actions_initial.txt": "552fbd20543597606a194a83f2e336bdb7865edbfea586f1ea2c036b211d8237",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/actions_initial.png": "7f127f51e4f1e4773d412c283ff217c75b83b6137f62d101eae60fdf4efc87d6",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/firefox.log": "cb295d20464e0ca2be8a24f160c609b11edb86f3b65f88291003c6180eb36a5a",
+    "outputs/b4_8/provenance_closure_v3/focused_browser/events.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "outputs/b4_8/provenance_closure_v3/official_browser/securities_links.json": "8da2888ffbf57db48d445e23a33a6e5a5dc4810b753cfffb68e36bd2607cad97",
+    "outputs/b4_8/provenance_closure_v3/official_browser/reports_visible_text.txt": "c68dfe4a738ccc2c99eae04539671fbe7a6ea5c01c377290532f3c43ef93e4f1",
+    "outputs/b4_8/provenance_closure_v3/official_browser/actions_visible_text.txt": "a5ba5db67db2fbd5ced0495fabae6737cc8997429a6a6669e4bdaaae73fe8a82",
+    "outputs/b4_8/provenance_closure_v3/official_browser/actions_links.json": "ba04184ff1442524073b199b3be94c7508eb59f42270725929ec06d59ef33ef8",
+    "outputs/b4_8/provenance_closure_v3/official_browser/actions_controls.json": "997288ab88a6860a4f3e1eb5a01fa3a7fc2f22eebd19bab0d5573836793a36f0",
+    "outputs/b4_8/provenance_closure_v3/official_browser/actions.png": "3ca004d25efac9a67e5b8661963c76b9c4a130e5f33fb0f1df6a737d5fe4cf15",
+    "outputs/b4_8/provenance_closure_v3/official_browser/securities_visible_text.txt": "ff33735d9c968928b916b5db620a7b230cec87f3a9f1730473116121a667f5bf",
+    "outputs/b4_8/provenance_closure_v3/official_browser/reports.png": "07ec9b952002a669551aef6c1071fb95052109bddab56939c0b9df200feeb7cf",
+    "outputs/b4_8/provenance_closure_v3/official_browser/firefox.log": "6541bb51add9d290acd873c1a8fbb860aa8d0f2774a993a56e6c9b7f2380de5d",
+    "outputs/b4_8/provenance_closure_v3/official_browser/securities_controls.json": "dc330bf8700f8663f1592904a122095e8af07af2b99dd21c1040283d73ba8e4f",
+    "outputs/b4_8/provenance_closure_v3/official_browser/reports_controls.json": "d748a71d7233c5190f9df76cd9e0441afc20b9c40869c1cd24fd8c27de5571a2",
+    "outputs/b4_8/provenance_closure_v3/official_browser/reports_links.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "outputs/b4_8/provenance_closure_v3/official_browser/securities.png": "ab9b0bf90cada4c6c01c4b7d1500f90607b309e2d4ef69522a9bba16d98b1750",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/selection_v3/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip": "f0a2e9bf7cb185bb112704355772d2954d662abee3d7295414aabc26d6ecfbde",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/selection_v3/CF-CA-equities-16-01-2026-to-23-10-2026.csv": "6882f9824d555cc76fb4c1ed8e506361b6819cb9f511716e12ccf9e381a85e63",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/selection_v3/NSE_CM_security_19102026.csv.gz": "708b64ef1d85cfdc38c8303cd6a526f2dfcfa137d552104d52cc1164957a8346",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/selection_v3/BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip": "0e3cdf3275a5bd9d4303257f79ae5942996636b52709b3618b70cf6f1d7ce8c7",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/selection_v3/BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip": "009b57f15cb36e14fa956b2e585b69b23f279eb8532c2c63c0adf0aa2ed77689",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/selection_v3/NSE_CM_security_16012026.csv.gz": "ef95d927023081172231bc5ad2225fbdedfa11ba891eefe9eb372789c59b84df",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/selection_v3/NSE_CM_security_23102026.csv.gz": "0fe698b7513e86d257fc96c476a6f3c520f2494155684c24d781a82e27fd69d3",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/browser/EQUITY_L.csv": "6d8b5e219f2877136346831610975a1286f6aac3591d7566d78a22556adbab6a",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e",
+    "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0",
+    "research/qualification_b48/closure_v3.py": "c3a5099967f95ee7696f4e8251a30e15cf1dd17ab742b56b658a24e92b407ea8",
+    "research/qualification_b48/review_v3.py": "efcd5f13f2c2606469d97556284737d05a189d65794c181c6e1a0619eeb6c128",
+    "research/qualification_b48/report_v3.py": "bc05b391c3de946dd6d95b13f7a66c55f218f2224cfbf01c82c2e518ba6e6f83",
+    "tests/test_provenance_closure_b48_v3.py": "51de8ce2a363e6ed53c9ef776edfb1f9b2a4c695b8a7cf6e7d1eee929bca1ef0"
+  }
+}

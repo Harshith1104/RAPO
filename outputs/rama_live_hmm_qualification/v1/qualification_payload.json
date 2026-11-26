@@ -1,0 +1,143 @@
+{
+  "schema": "CURRENT_HMM_QUALIFICATION_V1",
+  "audited_at": "2026-10-31T08:23:57.576189+00:00",
+  "mode": "SHADOW_ONLY",
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "rank": {
+    "status": "ADMITTED_SAVED_RANK",
+    "scores": {
+      "ASIANPAINT": 0.5359804692871344,
+      "BAJAJ-AUTO": 0.517371642766228,
+      "BRITANNIA": 0.5305440472452718,
+      "CIPLA": 0.5206686554487531,
+      "DIVISLAB": 0.47560119024077224,
+      "EICHERMOT": 0.5042553613979911,
+      "GRASIM": 0.5159260453350345,
+      "HDFCBANK": 0.5287516967120447,
+      "HINDALCO": 0.5205886228953104,
+      "ICICIBANK": 0.5196682775321739,
+      "INDUSINDBK": 0.527376688640851,
+      "INFY": 0.4814248921315776,
+      "JSWSTEEL": 0.4946140050433115,
+      "LT": 0.49778241213609914,
+      "MARUTI": 0.5270813512977838
+    },
+    "inference_at": "2026-10-31T06:20:01.902492+00:00",
+    "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4"
+  },
+  "s2": {
+    "status": "QUALIFIED_SAVED_SHADOW_TARGET",
+    "weights": {
+      "ASIANPAINT": 0.0974933555517721,
+      "BAJAJ-AUTO": 0.026077252319309092,
+      "BRITANNIA": 0.1,
+      "CIPLA": 0.1,
+      "DIVISLAB": 0.09999999999999999,
+      "EICHERMOT": 4.500885233031501e-17,
+      "GRASIM": 0.047986462657479835,
+      "HDFCBANK": 0.1,
+      "HINDALCO": 0.03260918213221662,
+      "ICICIBANK": 0.1,
+      "INDUSINDBK": 3.404806176090417e-18,
+      "INFY": 0.1,
+      "JSWSTEEL": 1.2386474939762625e-17,
+      "LT": 2.6382552528353787e-17,
+      "MARUTI": 0.09583374733922237
+    },
+    "cash": 0.09999999999999998,
+    "mu": [
+      1.2823120877876668e-05,
+      -8.548747251917776e-07,
+      1.1113371427493112e-05,
+      4.274373625958888e-06,
+      -1.1113371427493112e-05,
+      -4.27437362595889e-06,
+      -2.564624175575333e-06,
+      9.403621977109557e-06,
+      2.564624175575333e-06,
+      8.548747251917776e-07,
+      7.693872526726001e-06,
+      -9.403621977109557e-06,
+      -7.693872526726e-06,
+      -5.9841230763424455e-06,
+      5.984123076342444e-06
+    ],
+    "risk_daily": 0.0070831958405738644,
+    "expected_daily_active_return": 2.27484512779034e-06,
+    "computed_at": "2026-10-31T08:02:19.013760+00:00",
+    "input_covariance_rows": 537,
+    "source_receipt_sha256": "2eca8375f5c7df5f6e137a751cf1a7833445c36ba33405fe33ac1eef7b2c6985"
+  },
+  "hmm": {
+    "status": "BLOCKED",
+    "admission": {
+      "status": "BLOCKED",
+      "reasons": [
+        "CUTOFF_REQUIRES_AT_LEAST30_ADMITTED_RETURNS",
+        "FULL_SAME_MODEL_CONTINUATION_CALENDAR_UNQUALIFIED",
+        "SAME_MODEL_OBSERVATION_PATH_UNQUALIFIED",
+        "537_S2_RISK_DATES_REQUIRE_MATCHED_CAUSAL_STATE_WEIGHTS",
+        "ORIGINAL36_STOCK_FEATURE_BASIS_NOT_QUALIFIED_THROUGH_CUTOFF"
+      ],
+      "cutoff_valid_stocks": 15,
+      "minimum_valid_stocks": 30,
+      "original_universe_size": 36,
+      "dates_at_least30": 188,
+      "complete_feature_dates": 169,
+      "current_filtered_probabilities": null,
+      "next_session_probabilities": null
+    },
+    "filtered_probabilities": null,
+    "next_session_probabilities": null,
+    "model_hash": "e520a871db142b81352b313f4b895fe48a39b6289ed752d805792acc10932889",
+    "model_parameter_cutoff": "2022-12-31",
+    "filter_calls": 0,
+    "required_cross_section": 30,
+    "current_qualified_names": 15,
+    "original_universe": 36,
+    "cause": "Original market observation basis and same-model causal path unqualified"
+  },
+  "s3": {
+    "status": "BLOCKED",
+    "weights": null,
+    "cash": null,
+    "covariance": null,
+    "expected_daily_active_return": null,
+    "risk_daily": null,
+    "optimizer_calls": 0
+  },
+  "comparison": {
+    "status": "NOT_ESTIMABLE",
+    "L1": null,
+    "one_way": null,
+    "plain_risk_S2": 0.0070831958405738644,
+    "plain_risk_S3": null,
+    "HMM_risk_S2": null,
+    "HMM_risk_S3": null,
+    "concentration_difference": null,
+    "expected_return_difference": null,
+    "anchor_confounded_if_following_frozen_method": true,
+    "reason": "S3weights and conditioned covariance unavailable; missing differences are not zero"
+  },
+  "controls": {
+    "recorder": "OFF",
+    "candidate9": "INACTIVE",
+    "ledger_events": 47,
+    "genuine_predictions": 0,
+    "genuine_outcomes": 0,
+    "new_Upstox_requests": 0,
+    "new_Rank_inference": 0,
+    "HMM_fits": 0,
+    "new_S2_solves": 0,
+    "S3_solves": 0,
+    "virtual_orders": 0,
+    "brokerage_orders": 0,
+    "automatic_evaluation": false
+  },
+  "readiness": {
+    "supervised_virtual_paper": "SEPARATE_EXECUTION_PREREQUISITES_AND_UNCHANGED20_PERCENT_GUARD",
+    "RAMA_X": "SOURCE_PERMISSION_AND_SCIENTIFIC_DESIGN_UNCHANGED; no alpha/promotion",
+    "independent_HMM_benefit": "NOT_ESTABLISHED"
+  }
+}

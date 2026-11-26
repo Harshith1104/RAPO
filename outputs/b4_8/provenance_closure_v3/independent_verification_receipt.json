@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+    "requested_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+    "url_status": "CANDIDATE_TEMPLATE_NOT_A_VERIFIED_DOWNLOAD_SELECTION",
+    "started_at": "2026-10-24T10:54:47.851300+00:00",
+    "attempts": 1,
+    "original_download_time": null,
+    "status": "ORDINARY_GET_TIMED_OUT_OR_TRANSFER_LIMIT_NO_RETRY",
+    "verification_time": "2026-10-24T10:54:58.215784+00:00"
+  },
+  {
+    "filename": "NSE_CM_security_16012026.csv.gz",
+    "requested_url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_16012026.csv.gz",
+    "url_status": "CANDIDATE_TEMPLATE_NOT_A_VERIFIED_DOWNLOAD_SELECTION",
+    "started_at": "2026-10-24T10:54:58.716149+00:00",
+    "attempts": 1,
+    "original_download_time": null,
+    "status": "ORDINARY_GET_TIMED_OUT_OR_TRANSFER_LIMIT_NO_RETRY",
+    "verification_time": "2026-10-24T10:55:09.090694+00:00"
+  }
+]

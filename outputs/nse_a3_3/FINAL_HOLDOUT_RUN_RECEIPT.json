@@ -1,0 +1,24 @@
+{
+  "schema_version": "nse-a3.3-final-receipt-v1",
+  "config_sha256": "226fcce9570ce506702e84314c68b6641a9e51fd12a452965e98494ce43fa42c",
+  "manifest_sha256": "61d987c61d278e03f32aec9f94d7da936c06a4efdee466b9635bee25664ae10b",
+  "git_commit": "not-a-git-worktree",
+  "holdout_start": "2024-01-01",
+  "holdout_end": "2025-12-31",
+  "strategies": [
+    "equal_weight",
+    "momentum",
+    "mean_reversion",
+    "low_volatility",
+    "multi_factor",
+    "robust_mvo",
+    "momentum_hmm",
+    "momentum_risk_matched",
+    "multi_factor_hmm",
+    "multi_factor_risk_matched",
+    "robust_mvo_hmm",
+    "robust_mvo_risk_matched",
+    "momentum_volatility_rule"
+  ],
+  "status": "COMPLETED_ONCE"
+}

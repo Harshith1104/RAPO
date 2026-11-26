@@ -1,0 +1,13 @@
+{
+  "id": "provider",
+  "source_url": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+  "title": "Upstox historical candle V3 documentation",
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "retrieval_method": "web.run HTTPS official/issuer text inspection",
+  "status": "WEB_TEXT_INSPECTED",
+  "observation": "Documents historical-candle path parameters, OHLC and volume fields. Does not establish that an archived 2026 response version was available at a 2017\u20132023 cutoff or certify unadjusted share-unit continuity.",
+  "scope": "Provider schema only; no authenticated API call made",
+  "original_response_bytes_saved": false,
+  "capture_kind": "STRUCTURED_PARAPHRASE_NOT_ORIGINAL_SOURCE_BYTES",
+  "qualifies_historical_OHLCV": false
+}

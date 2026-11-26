@@ -1,0 +1,42 @@
+{
+  "initial_files": 32648,
+  "final_files": 24872,
+  "initial_dirs": 4525,
+  "final_dirs": 3594,
+  "initial_apparent_bytes": 3105878308,
+  "final_apparent_bytes": 2957312893,
+  "apparent_bytes_recovered": 148565415,
+  "initial_allocated_bytes": 3206131712,
+  "final_allocated_bytes": 3036291072,
+  "allocated_bytes_recovered": 169840640,
+  "bytecode_files_deleted": 7866,
+  "pytest_files_deleted": 5,
+  "cache_directories_deleted": 937,
+  "pytest_cache_directories_deleted": 1,
+  "other_temp_files_deleted": 0,
+  "duplicates_removed": 0,
+  "project_files_quarantined": 0,
+  "project_manifest_deleted_rows": 7871,
+  "quarantine_scratch_files_created_by_validation": [
+    [
+      "quantlab-evaluation-p7lhqdr9/b0-authorized.sqlite3",
+      15392768,
+      "273bcf3b38f2b17f25bec93695eb665b44cc927a020873eeb2db3954a5d4e1fe"
+    ],
+    [
+      "quantlab-evaluation-p7lhqdr9/b0-ui.sqlite3",
+      12288,
+      "a28a5e0c85757ce1e9a945c5abecb16f5f8332492445c52da2784cb1ed6df022"
+    ],
+    [
+      "quantlab-evaluation-p7lhqdr9/b0.sqlite3",
+      3293184,
+      "0e32532e5ddd864e703ef3efb4b98a9cf56f3bb21283cc03cbcebc49ac99b4b6"
+    ],
+    [
+      "remote-settings-startup-bundle-",
+      0,
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ]
+  ]
+}

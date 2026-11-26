@@ -1,0 +1,751 @@
+{
+  "started_at": "2026-10-31T09:10:02.923673+00:00",
+  "provider": "Upstox",
+  "authentication": "SUCCESS",
+  "authorization": "SUCCESS",
+  "websocket": "CONNECTED",
+  "master_status": "RECEIVED",
+  "requested_keys": [
+    "NSE_EQ|INE009A01021",
+    "NSE_EQ|INE018A01030",
+    "NSE_EQ|INE019A01038",
+    "NSE_EQ|INE021A01026",
+    "NSE_EQ|INE038A01020",
+    "NSE_EQ|INE040A01034",
+    "NSE_EQ|INE047A01021",
+    "NSE_EQ|INE059A01026",
+    "NSE_EQ|INE066A01021",
+    "NSE_EQ|INE090A01021",
+    "NSE_EQ|INE095A01012",
+    "NSE_EQ|INE216A01030",
+    "NSE_EQ|INE361B01024",
+    "NSE_EQ|INE585B01010",
+    "NSE_EQ|INE917I01010"
+  ],
+  "subscription_messages": 1,
+  "frames_received": 2,
+  "observations_received": 15,
+  "individual_quotes_eligible_at_observation": 0,
+  "quotes_usable_for_virtual_review": 0,
+  "quotes": [
+    {
+      "symbol": "ASIANPAINT",
+      "isin": "INE021A01026",
+      "instrument_key": "NSE_EQ|INE021A01026",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "a9a965f5-59f0-42ac-984b-a4b7692d24ed",
+      "price_paise": 232000,
+      "previous_close_paise": 230200,
+      "market_timestamp": "2026-10-30T10:27:39.135000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81748.624398,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "isin": "INE917I01010",
+      "instrument_key": "NSE_EQ|INE917I01010",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "719c2777-df5f-43c4-b055-9d5983a77b7d",
+      "price_paise": 1035000,
+      "previous_close_paise": 1038300,
+      "market_timestamp": "2026-10-30T10:21:13.099000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 82134.660533,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "isin": "INE216A01030",
+      "instrument_key": "NSE_EQ|INE216A01030",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "2ff6a887-9a18-437a-8f6d-f88a45f2828a",
+      "price_paise": 464000,
+      "previous_close_paise": 465500,
+      "market_timestamp": "2026-10-30T10:25:32.377000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81875.382611,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "isin": "INE059A01026",
+      "instrument_key": "NSE_EQ|INE059A01026",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "daa8ca98-3254-45db-849d-d172f8f1c2cb",
+      "price_paise": 137890,
+      "previous_close_paise": 135800,
+      "market_timestamp": "2026-10-30T10:29:06.199000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81661.560663,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "isin": "INE361B01024",
+      "instrument_key": "NSE_EQ|INE361B01024",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "061e530d-3e4d-4775-aca0-42c48af77bc7",
+      "price_paise": 978000,
+      "previous_close_paise": 966400,
+      "market_timestamp": "2026-10-30T10:25:52.481000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81855.278707,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "isin": "INE066A01021",
+      "instrument_key": "NSE_EQ|INE066A01021",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "e1cce0f2-96e4-402d-b214-0372dc017f1f",
+      "price_paise": 722000,
+      "previous_close_paise": 723800,
+      "market_timestamp": "2026-10-30T10:28:56.286000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81671.473749,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "isin": "INE047A01021",
+      "instrument_key": "NSE_EQ|INE047A01021",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "532b9746-49b6-44a9-81e8-47dc1a4b01ed",
+      "price_paise": 298140,
+      "previous_close_paise": 293280,
+      "market_timestamp": "2026-10-30T10:27:41.273000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81746.486785,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "0bb3f17c-5ccd-42b3-bfdd-b2c6ef345537",
+      "price_paise": 69280,
+      "previous_close_paise": 68330,
+      "market_timestamp": "2026-10-30T10:29:56.506000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81611.253822,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "isin": "INE038A01020",
+      "instrument_key": "NSE_EQ|INE038A01020",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "e3153f35-bcd7-4945-a1f9-137c44eb1452",
+      "price_paise": 88470,
+      "previous_close_paise": 88630,
+      "market_timestamp": "2026-10-30T10:29:53.678000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81614.081865,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "isin": "INE090A01021",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "07ccb648-f4c3-4a84-9e00-1d9832647e40",
+      "price_paise": 139800,
+      "previous_close_paise": 138660,
+      "market_timestamp": "2026-10-30T10:29:57.002000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81610.757901,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "isin": "INE095A01012",
+      "instrument_key": "NSE_EQ|INE095A01012",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "ad698b92-9674-4533-8c29-1115d23a4fad",
+      "price_paise": 83800,
+      "previous_close_paise": 86800,
+      "market_timestamp": "2026-10-30T10:29:51.047000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81616.712938,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "isin": "INE009A01021",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "a16e1c93-e979-4511-93a9-152280412c9b",
+      "price_paise": 118500,
+      "previous_close_paise": 114650,
+      "market_timestamp": "2026-10-30T10:29:44.669000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81623.090974,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "isin": "INE019A01038",
+      "instrument_key": "NSE_EQ|INE019A01038",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "63d85ef5-2ae3-4f21-b67f-8ca9fbc9aaba",
+      "price_paise": 124600,
+      "previous_close_paise": 125540,
+      "market_timestamp": "2026-10-30T10:29:30.265000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81637.495009,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "isin": "INE018A01030",
+      "instrument_key": "NSE_EQ|INE018A01030",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "568934d7-7d97-4bad-bb44-2658b069e82c",
+      "price_paise": 387170,
+      "previous_close_paise": 383710,
+      "market_timestamp": "2026-10-30T10:29:57.468000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81610.292044,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "isin": "INE585B01010",
+      "instrument_key": "NSE_EQ|INE585B01010",
+      "provider": "Upstox",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "quality": "AUTHORIZED_PRIVATE_LTPC",
+      "series": "EQ",
+      "id": "d36fd9f6-2eb5-4e73-a547-9cb44a692d3b",
+      "price_paise": 1139700,
+      "previous_close_paise": 1142600,
+      "market_timestamp": "2026-10-30T10:26:06.666000+00:00",
+      "provider_timestamp": "2026-10-31T09:10:07.695000+00:00",
+      "receive_timestamp": "2026-10-31T09:10:07.757069+00:00",
+      "generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b",
+      "indicative": false,
+      "eligible_at_observation": false,
+      "age_at_observation_seconds": 81841.094078,
+      "market_state": "MARKET_CLOSED",
+      "usable_for_virtual_review": false,
+      "rejection_reasons": [
+        "PROVIDER_SESSION_AGE_OR_CONNECTION_PREFLIGHT_REFUSED"
+      ]
+    }
+  ],
+  "mapping_checks": [
+    {
+      "symbol": "ASIANPAINT",
+      "expected": {
+        "isin": "INE021A01026",
+        "instrument_key": "NSE_EQ|INE021A01026"
+      },
+      "current": {
+        "symbol": "ASIANPAINT",
+        "trading_symbol": "ASIANPAINT",
+        "isin": "INE021A01026",
+        "instrument_key": "NSE_EQ|INE021A01026",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "ASIAN PAINTS LIMITED",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "expected": {
+        "isin": "INE917I01010",
+        "instrument_key": "NSE_EQ|INE917I01010"
+      },
+      "current": {
+        "symbol": "BAJAJ-AUTO",
+        "trading_symbol": "BAJAJ-AUTO",
+        "isin": "INE917I01010",
+        "instrument_key": "NSE_EQ|INE917I01010",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 100.0,
+        "name": "BAJAJ AUTO LIMITED",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "BRITANNIA",
+      "expected": {
+        "isin": "INE216A01030",
+        "instrument_key": "NSE_EQ|INE216A01030"
+      },
+      "current": {
+        "symbol": "BRITANNIA",
+        "trading_symbol": "BRITANNIA",
+        "isin": "INE216A01030",
+        "instrument_key": "NSE_EQ|INE216A01030",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "BRITANNIA INDUSTRIES LTD",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "CIPLA",
+      "expected": {
+        "isin": "INE059A01026",
+        "instrument_key": "NSE_EQ|INE059A01026"
+      },
+      "current": {
+        "symbol": "CIPLA",
+        "trading_symbol": "CIPLA",
+        "isin": "INE059A01026",
+        "instrument_key": "NSE_EQ|INE059A01026",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "CIPLA LTD",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "DIVISLAB",
+      "expected": {
+        "isin": "INE361B01024",
+        "instrument_key": "NSE_EQ|INE361B01024"
+      },
+      "current": {
+        "symbol": "DIVISLAB",
+        "trading_symbol": "DIVISLAB",
+        "isin": "INE361B01024",
+        "instrument_key": "NSE_EQ|INE361B01024",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 50.0,
+        "name": "DIVI S LABORATORIES LTD",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "EICHERMOT",
+      "expected": {
+        "isin": "INE066A01021",
+        "instrument_key": "NSE_EQ|INE066A01021"
+      },
+      "current": {
+        "symbol": "EICHERMOT",
+        "trading_symbol": "EICHERMOT",
+        "isin": "INE066A01021",
+        "instrument_key": "NSE_EQ|INE066A01021",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 50.0,
+        "name": "EICHER MOTORS LTD",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "GRASIM",
+      "expected": {
+        "isin": "INE047A01021",
+        "instrument_key": "NSE_EQ|INE047A01021"
+      },
+      "current": {
+        "symbol": "GRASIM",
+        "trading_symbol": "GRASIM",
+        "isin": "INE047A01021",
+        "instrument_key": "NSE_EQ|INE047A01021",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "GRASIM INDUSTRIES LTD",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "HDFCBANK",
+      "expected": {
+        "isin": "INE040A01034",
+        "instrument_key": "NSE_EQ|INE040A01034"
+      },
+      "current": {
+        "symbol": "HDFCBANK",
+        "trading_symbol": "HDFCBANK",
+        "isin": "INE040A01034",
+        "instrument_key": "NSE_EQ|INE040A01034",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 5.0,
+        "name": "HDFC BANK LTD",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "HINDALCO",
+      "expected": {
+        "isin": "INE038A01020",
+        "instrument_key": "NSE_EQ|INE038A01020"
+      },
+      "current": {
+        "symbol": "HINDALCO",
+        "trading_symbol": "HINDALCO",
+        "isin": "INE038A01020",
+        "instrument_key": "NSE_EQ|INE038A01020",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 5.0,
+        "name": "HINDALCO  INDUSTRIES  LTD",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "ICICIBANK",
+      "expected": {
+        "isin": "INE090A01021",
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      "current": {
+        "symbol": "ICICIBANK",
+        "trading_symbol": "ICICIBANK",
+        "isin": "INE090A01021",
+        "instrument_key": "NSE_EQ|INE090A01021",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "ICICI BANK LTD.",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "expected": {
+        "isin": "INE095A01012",
+        "instrument_key": "NSE_EQ|INE095A01012"
+      },
+      "current": {
+        "symbol": "INDUSINDBK",
+        "trading_symbol": "INDUSINDBK",
+        "isin": "INE095A01012",
+        "instrument_key": "NSE_EQ|INE095A01012",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 5.0,
+        "name": "INDUSIND BANK LIMITED",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "INFY",
+      "expected": {
+        "isin": "INE009A01021",
+        "instrument_key": "NSE_EQ|INE009A01021"
+      },
+      "current": {
+        "symbol": "INFY",
+        "trading_symbol": "INFY",
+        "isin": "INE009A01021",
+        "instrument_key": "NSE_EQ|INE009A01021",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "INFOSYS LIMITED",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "expected": {
+        "isin": "INE019A01038",
+        "instrument_key": "NSE_EQ|INE019A01038"
+      },
+      "current": {
+        "symbol": "JSWSTEEL",
+        "trading_symbol": "JSWSTEEL",
+        "isin": "INE019A01038",
+        "instrument_key": "NSE_EQ|INE019A01038",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "JSW STEEL LIMITED",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "LT",
+      "expected": {
+        "isin": "INE018A01030",
+        "instrument_key": "NSE_EQ|INE018A01030"
+      },
+      "current": {
+        "symbol": "LT",
+        "trading_symbol": "LT",
+        "isin": "INE018A01030",
+        "instrument_key": "NSE_EQ|INE018A01030",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 10.0,
+        "name": "LARSEN & TOUBRO LTD.",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    },
+    {
+      "symbol": "MARUTI",
+      "expected": {
+        "isin": "INE585B01010",
+        "instrument_key": "NSE_EQ|INE585B01010"
+      },
+      "current": {
+        "symbol": "MARUTI",
+        "trading_symbol": "MARUTI",
+        "isin": "INE585B01010",
+        "instrument_key": "NSE_EQ|INE585B01010",
+        "exchange": "NSE",
+        "segment": "NSE_EQ",
+        "instrument_type": "EQ",
+        "series": "EQ",
+        "tick_size": 100.0,
+        "name": "MARUTI SUZUKI INDIA LTD.",
+        "eligible": true,
+        "cas_eligible": true
+      },
+      "qualified": true
+    }
+  ],
+  "retries": 0,
+  "maximum_subscription_keys": 15,
+  "maximum_receive_seconds": 10,
+  "maximum_frames": 32,
+  "provider_loop_started": false,
+  "account_callback_attached": false,
+  "orders": 0,
+  "credentials_exposed": false,
+  "master_url": "https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz",
+  "master_retrieved_at": "2026-10-31T09:10:06.374632+00:00",
+  "master_sha256": "77cda8e87e1e52055c5485103468a8849acf4dcb89dcfd1a49d0670bd68828d8",
+  "status_http": 200,
+  "exchange_status": "CLOSING_END",
+  "status_observed_at": "2026-10-31T09:10:07.059520+00:00",
+  "authorization_http": 200,
+  "subscription_acknowledgment": "No success acknowledgment inferred; only actual observations confirm delivery",
+  "provider_status_at_observation": {
+    "status": "CONNECTED",
+    "market_state": "MARKET_CLOSED",
+    "authentication_verified": true,
+    "live_connection_verified": true,
+    "connection_generation": "1d0ffeb9fdf849a69b00d2b04ab5ac2b"
+  },
+  "websocket_after_check": "CLOSED",
+  "clean_disconnect": true,
+  "finished_at": "2026-10-31T09:10:07.955579+00:00",
+  "review_reason": "Verification snapshot only; connection closed, execution disabled, current intended-session and account gates still apply"
+}

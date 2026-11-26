@@ -1,0 +1,39 @@
+{
+  "schema_version": "a35c-input-audit-v1",
+  "reconciliation": {
+    "old_observations": 68099,
+    "new_observations": 67336,
+    "net_change": -763,
+    "membership_counts": {
+      "BOTH": 67175,
+      "NEITHER": 1060,
+      "OLD_ONLY": 924,
+      "NEW_ONLY": 161
+    },
+    "first_date": "2017-01-02",
+    "last_date": "2023-12-29",
+    "securities": 40,
+    "session_slots": 1733,
+    "return_definitions": "old adjusted vendor vs new screened unadjusted price ratios; not dividend-inclusive total returns",
+    "old_panel_sha256": "f45ca1d1b71a2d9d5028c83fcfe65886a7d90cfaa7a45335988541ebaf99b6c4",
+    "new_panel_sha256": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29"
+  },
+  "capability": "FREE_SOURCE_EXPLORATORY_RETURN",
+  "Gate_A": "CONDITIONAL_EXPLORATORY_SESSION_LAG_VALID; exact historical publication/vintage NOT VERIFIED",
+  "corporate_action_screen": "all source effective events+following session; no numerical reverse-adjustment or future action features",
+  "security_identity": "source EQ/ISIN; missing/transition intervals excluded; fixed survivor universe",
+  "publication": "prior-session-close lag is a conservative convention, not independently attested historical availability",
+  "permissions": "PROCEED_PRIVATE_EDUCATIONAL_EXPLORATORY_USE_BASED_ON_PUBLISHER_DATA_GRANT_AND_USER_SCOPE",
+  "source_revision_risk": true,
+  "exact_historical_PIT_verified": false,
+  "strict_gates_unchanged": true,
+  "input_sha256": {
+    "outputs/nse_a3_5a_2/v1/exploratory_returns.parquet": "f45ca1d1b71a2d9d5028c83fcfe65886a7d90cfaa7a45335988541ebaf99b6c4",
+    "research_data/free_sources/v2/normalized/exploratory_price_returns.parquet": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29",
+    "outputs/nse_a3_5_direct/v2/ingress_receipt.json": "5b0a1c0d75404472b4210cedab1869a2c36b68e3d9454658eb03126f82757b18",
+    "outputs/nse_a3_5_direct/v2/package_completion_receipt.json": "dd46e4d3162ca13df8da8533d3d2857eeb5184b7aa79a9ca4038dc9d9811737e",
+    "research_data/free_sources/v2/research/return_forecasts.parquet": "0b251ed8de9bc83fb607191a7351cf9e550e7fbf09cb9c128b3584bd0aea69d5",
+    "outputs/nse_a3_5_direct/v2/covariance_diagnostics.csv": "87421893c2b5d1b5216a8fd0e29576cf758fe47b4a199b4fedcf8f7520157347",
+    "research_data/free_sources/v2/research/covariance_forecasts.npz": "c53d30fc04a9118a4f26be915b803fe8595740faca95a0fe6f4b2a3cab0f8e3d"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "nse-a3.4-gate-v1",
+  "stage_0_status": "STOP_CORRECTNESS_FINDINGS",
+  "critical_findings": 4,
+  "stage_1_status": "BLOCKED",
+  "stage_2_status": "NOT_STARTED",
+  "stage_3_status": "NOT_STARTED",
+  "stage_4_status": "NOT_STARTED",
+  "reason": "Missing-step HMM propagation, misleading report-refresh guard, execution-price provenance, missing-held-price accounting"
+}

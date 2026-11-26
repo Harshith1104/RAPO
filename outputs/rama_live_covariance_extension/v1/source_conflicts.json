@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "HDFCBANK",
+    "session": "2024-05-02",
+    "fields": [
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "provider": {
+      "open": 761.0,
+      "high": 768.5,
+      "low": 760.2,
+      "close": 766.1,
+      "volume": 33475006
+    },
+    "official": {
+      "open": 1522.0,
+      "high": 1537.0,
+      "low": 1520.35,
+      "close": 1532.25,
+      "volume": 16737503.0
+    },
+    "price_ratio": 2.0000652656311186,
+    "volume_ratio": 2.0,
+    "action_context": "HDFCBANK1:1 bonus26August2025; split/bonus-style price/quantity adjustment is explanatory, not an admitted raw-unit inversion",
+    "silent_correction": false,
+    "whole_long_window_admitted": false
+  }
+]

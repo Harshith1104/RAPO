@@ -1,0 +1,87 @@
+{
+  "files_checked": 18,
+  "tables": [
+    {
+      "file": "FREE_NSE_DATA_CATALOGUE.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "CF-CA-equities-24-Oct-2026.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "NSE_A3_2_DATA_CATALOGUE.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "CF-CA-equities-16-01-2026-to-23-10-2026.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "A3_4_STAGE2_5D_VERIFIED_PRICE_CATALOGUE.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "EQUITY_L.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "symbolchange.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "namechange.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "demo_event_log.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "CF-CA-equities-BAJAJ-AUTO-24-Oct-2026.csv",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "NSE_CM_security_19102026.csv.gz",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "NSE_CM_security_16012026.csv.gz",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "NSE_CM_security_23102026.csv.gz",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "research_data/free_sources/v1/normalized/adjusted_EQ40_REFERENCE_ONLY.parquet",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "research_data/free_sources/v1/normalized/broader_annual_identity_reference.parquet",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "research_data/free_sources/v1/normalized/raw_exchange_derived_EQ40.parquet",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "research_data/free_sources/v1/normalized/exploratory_price_returns.parquet",
+      "sector_industry_columns": []
+    },
+    {
+      "file": "research_data/free_sources/v1/normalized/return_quality_flags.parquet",
+      "sector_industry_columns": []
+    }
+  ],
+  "manifest_top_level_keys": [
+    "auxiliary_assets",
+    "datasets",
+    "generated_at",
+    "manifest_version",
+    "quarantined",
+    "sources"
+  ],
+  "scope": "Root manual CSV/GZand normalized source table headers,not filename inference alone",
+  "historical_sector_mapping_qualified": false
+}

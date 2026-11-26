@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE030A01027",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33_v4/outcome/HINDUNILVR.SYNTHETIC.json",
+  "payload_sha256": "9a11a8695c2ca8cb4ad62e704cc8fb91a22fa9ba836e041b9cf8421bc038c386",
+  "retrieved_at": "2026-11-30T17:00:06+05:30"
+}

@@ -1,0 +1,34 @@
+{
+  "amended_existing": [
+    "paper_trading/frontend/src/QuantTerminal.tsx",
+    "paper_trading/frontend/src/ui/AppShell.tsx"
+  ],
+  "added": [
+    "paper_trading/strategy_terminal_api.py",
+    "paper_trading/frontend/src/ui/StrategyTerminal.tsx",
+    "paper_trading/frontend/src/ui/strategy-terminal.css",
+    "paper_trading/frontend/tests/strategyTerminal.test.mjs",
+    "research/rama_live_terminal_redesign/v1/serve_validation.py",
+    "research/rama_live_terminal_redesign/v1/browser.py",
+    "research/rama_live_terminal_redesign/v1/test_api.py",
+    "research/rama_live_terminal_redesign/v1/finalize.py"
+  ],
+  "before_sha256": {
+    "paper_trading/frontend/src/QuantTerminal.tsx": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+    "paper_trading/frontend/src/ui/AppShell.tsx": "e5324be2020ed51d6116471b183103dd207e944cf2cabf0cff99b60b760f3f6d"
+  },
+  "after_sha256": {
+    "paper_trading/frontend/src/QuantTerminal.tsx": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+    "paper_trading/frontend/src/ui/AppShell.tsx": "59ed7c3c2779825ef7f74994193e99637f74d0a99210f37f60e1b2b64006f83d",
+    "paper_trading/strategy_terminal_api.py": "d96c50ac3181d892ff1da24f7cf9798daf1ffe3d2548d0e3cd39e2a349dc5206",
+    "paper_trading/frontend/src/ui/StrategyTerminal.tsx": "4be3cceca59ba5b9fffb3d04b7212e0b1af61d776f713dd50096d4c1be91311d",
+    "paper_trading/frontend/src/ui/strategy-terminal.css": "8106c817c0af769da46ed76e6e95a1a6601344defb9c6cf1a5f9e06df0481fb1",
+    "paper_trading/frontend/tests/strategyTerminal.test.mjs": "fd02c57811ade5b69a1677364277201027a177780317bfc29da1bcb890d22abc",
+    "research/rama_live_terminal_redesign/v1/serve_validation.py": "53dd8b9ca9afaea83f07350603937c2996ab77b8061208552024e206c45a60ce",
+    "research/rama_live_terminal_redesign/v1/browser.py": "abb078bf4770a01bb1615a73ff8c0215fcb7f4986ad53430e877ac40a5822e07",
+    "research/rama_live_terminal_redesign/v1/test_api.py": "32ff6424d90175649142cc4e6787a5c3e2aef86b5c413784df029db0b1092479",
+    "research/rama_live_terminal_redesign/v1/finalize.py": "19b2921c519b38a52ca2962361f42538223ebf0f56195c0d37f5a7b5fa286e28"
+  },
+  "original_sources": "original_sources/",
+  "existing_order_and_account_engines_modified": false
+}

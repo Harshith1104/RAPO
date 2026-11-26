@@ -1,0 +1,28 @@
+{
+  "sealed_at_utc": "2026-10-30T05:34:35.092147+00:00",
+  "sha256": {
+    "outputs/rama_rank_guard_unblock/v1/GENUINE_WRITE_DECISION.md": "e8a47628be9ed665f2b6b3d7784aa9baec91d2d42db817c19d0870a8ebbab3d2",
+    "outputs/rama_rank_guard_unblock/v1/PRESERVATION_RECEIPT.md": "33f95e4bf04eff1a2efae7d25dc17cfb3ebc15ab6b6f761146e5d21dc01ad4ca",
+    "outputs/rama_rank_guard_unblock/v1/combined_handoff.json": "039ed70d6c450210d32e249c25a4f06a252122150effdaeedbb9d456dc959e36",
+    "outputs/rama_rank_guard_unblock/v1/decision.json": "2c24d3242eb74e054e55c927e73603def29c59bec7485505b1d4be0b755f370b",
+    "outputs/rama_rank_guard_unblock/v1/guard_binding_receipt.json": "5011d36ddcea65d57a751c2580c385726888f5c79f390a64bcdc7700aa9520f8",
+    "outputs/rama_rank_guard_unblock/v1/guard_reproduction.json": "6a2391b53b1cfcdf2209123647f99cc2add8e9fe85cae59bc0f3efb135d9b9e9",
+    "outputs/rama_rank_guard_unblock/v1/guard_tests.xml": "dd7e120989fc8bc999697543a477411925bc6ebdf5806e3e569479397ad26960",
+    "outputs/rama_rank_guard_unblock/v1/operational_dependency_checklist.csv": "368425ac26e2a2dde6849e654484a090a52f80e427f64f394741851d77356eeb",
+    "outputs/rama_rank_guard_unblock/v1/preservation_baseline.json": "3c314540e41cfd61c070e5bb1bb9cbe4a61f83495af1574d1c9462a9c4d13dd0",
+    "outputs/rama_rank_guard_unblock/v1/preservation_receipt.json": "fac4c729f0d7a60f1f744f3ee5d4e1abed8c6675916d1aa2a2ae38e718ecda08",
+    "outputs/rama_rank_guard_unblock/v1/test_receipt.json": "3e90a50c75f37521cbf75418defc8591c9cc0d72ea53e6f01ac9434398794b89",
+    "research/rama_unblock/v1/acquire.py": "e35bf5df2599939f0e56957b99944920f6f9a9528a6d256e76f87e8404c29ac3",
+    "research/rama_unblock/v1/acquire_circulars.py": "bfcf81d2511644cd9cf0f84d4fe6b5183c8d474d9f71ec6688404ae0bf45ea7b",
+    "research/rama_unblock/v1/bridge.py": "8b9fa4064abf0a5e6950469a4dce69b27b5b7e7d848885f1c29d68af15000a83",
+    "research/rama_unblock/v1/common.py": "088fa74b3e7d537f7851d6a54301928a804281d80e2616e39b1d072267ac8e7f",
+    "research/rama_unblock/v1/extract.py": "4e03d21f187bf960a683b5a3b2698451a250511e3c233aa479b1bb338a85b502",
+    "research/rama_unblock/v1/finish.py": "0589fcb138aad601cb5d0d440181319e5361fbf0cefb7b824481b1046ae4348c",
+    "research/rama_unblock/v1/guard_fixtures.py": "e95268e2df20f5ed672af5d6ee8075f1c8570f7c21d87b7f78b033244b6f7468",
+    "research/rama_unblock/v1/provenance.py": "ed27f4bbb0bd14ae7dc2878357b7ac6625a80e6176008d8c4bbce2a81fd8de4c",
+    "research/rama_unblock/v1/test_bridge.py": "6b65ffecb830d197bd749bde2b20efda7792c40f8303a5f29d36441d4697c289",
+    "research/rama_unblock/v1/test_guard.py": "51250969adae9042cac510ffd9cf67fa065304694b9ea1ccec8e0808fd3e796b",
+    "research/rama_unblock/v1/verify.py": "79da553aaccf2c9914c73c1d412b58d94573e93fbb680e1639925ae253c0b6b5"
+  },
+  "scope": "Bounded guard/evidence unblock mission; no deployment or scientific execution authority"
+}

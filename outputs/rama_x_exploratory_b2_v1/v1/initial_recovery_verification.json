@@ -1,0 +1,60 @@
+{
+  "manifest_matches": 29,
+  "hash_mismatches": [],
+  "missing_copied_files": [
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/experiment_registry.json",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/experiment_specification.json",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/freeze_receipt.json",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2/v1/pilot_gap_manifest.csv",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/outputs/rama_x_ax2_evidence/v1/per_stock_per_date_qualification.csv",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research/rama_x_ax2/core.py",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research_data/free_sources/v1/actions/nse_2017_2023.parquet",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research_data/free_sources/v1/normalized/raw_exchange_derived_EQ40.parquet",
+    "research_data/rama_x_ax2_official_recovery/v2/input_snapshots/research_data/rama_x_ax2_evidence/v1/recovered_gap_content_18.csv",
+    "research_data/rama_x_ax2_official_recovery/v2/official_source_rows_128.csv",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm01FEB2020bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm04NOV2021bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm07NOV2018bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm12NOV2023bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm14NOV2020bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm19OCT2017bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm24OCT2022bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/raw/cm27OCT2019bhav.csv.zip",
+    "research_data/rama_x_ax2_official_recovery/v2/source_recovery_fact_panel_27728.csv"
+  ],
+  "copied_seal_sha256": "4fc745359d02fc7285ad287f6e1f3d5cbf8d2d1e6252b79edf7475682fa76a17",
+  "old_54_test_receipt_retained": true,
+  "protected_baseline_files": 7648,
+  "prior_state": {
+    "protected": {
+      "total": 5917,
+      "matched": 5917,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 130,
+      "matched": 130,
+      "mismatches": []
+    },
+    "ledger": {
+      "events": 47,
+      "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+      "types": {
+        "CALENDAR": 1,
+        "MODE": 3,
+        "FREEZE": 3,
+        "SOURCE": 7,
+        "IDENTITY": 2,
+        "ACTIONS": 2,
+        "BAR": 28,
+        "ABSTAIN": 1
+      },
+      "mode": {
+        "mode": "OFF",
+        "reason": "new experiment requires explicit opt-in"
+      },
+      "predictions": 0,
+      "outcomes": 0
+    }
+  }
+}

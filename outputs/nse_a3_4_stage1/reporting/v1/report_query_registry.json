@@ -1,0 +1,99 @@
+{
+  "schema_version": "stage1-report-query-registry-v1",
+  "source": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_4_stage1/v1",
+  "new_strategy_trials": 0,
+  "new_signal_evaluations": 0,
+  "descriptive_missingness_queries": 22,
+  "post_evaluation_presentation_audits": true,
+  "affects_frozen_screen": false,
+  "queries": [
+    {
+      "id": "missingness:C_low_volatility_63:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_low_volatility_63:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_momentum_126:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_momentum_126:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_momentum_12_1:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_momentum_12_1:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_raw_reversal_3:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_raw_reversal_3:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_raw_reversal_5:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:C_raw_reversal_5:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H1_residual_3:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H1_residual_3:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H1_residual_5:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H1_residual_5:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H2_high_activity_residual_3:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H2_high_activity_residual_3:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H3_vol_mom_126:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H3_vol_mom_126:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H3_vol_mom_12_1:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H3_vol_mom_12_1:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H4_equal_composite:h1",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    },
+    {
+      "id": "missingness:H4_equal_composite:h5",
+      "type": "DESCRIPTIVE_MISSING_COVERAGE_AUDIT_NOT_USED_FOR_SELECTION"
+    }
+  ]
+}

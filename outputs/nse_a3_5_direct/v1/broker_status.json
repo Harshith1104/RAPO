@@ -1,0 +1,8 @@
+{
+  "source": "Upstox historical candles V3",
+  "url": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+  "token_environment_present": false,
+  "status": "SKIPPED_NO_AUTHORIZED_CREDENTIAL_AND_PERMISSION_CONFIGURATION",
+  "requests": 0,
+  "note": "token presence alone is not proof of retention/research authorization; no secrets read from other applications"
+}

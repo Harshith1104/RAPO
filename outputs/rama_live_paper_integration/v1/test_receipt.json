@@ -1,0 +1,44 @@
+{
+  "new_python": {
+    "tests": 58,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "existing_app_regressions": {
+    "tests": 153,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_python_passed": 58,
+  "regression_passed": 152,
+  "total_python_passed": 210,
+  "total_python_failed": 1,
+  "known_legacy_failure": {
+    "test": "test_every_pre_b0_file_preserved",
+    "path": ".gitignore",
+    "B0_expected_sha256": "3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411",
+    "current_sha256": "60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355",
+    "last_modified_ns": 1792734750067094246,
+    "mission_baseline_created_ns": 1793382646285856809,
+    "modified_before_this_mission": true,
+    "modified_by_this_mission": false
+  },
+  "frontend_passed": 97,
+  "frontend_failed": 0,
+  "browser_passed": 21,
+  "browser_failed": 0,
+  "typescript": "PASS",
+  "production_build": "PASS",
+  "deterministic_replay": "PASS: identical injected clock/input/request; exact frozen Ridge arithmetic; cached request identity",
+  "initial_development_logs_retained": true,
+  "repeated_runs_not_pooled": true,
+  "new_model_fits": 0,
+  "actual_Upstox_observations_consumed": 0,
+  "nonfixture_shadow_decisions_across_two_browser_runs": 2,
+  "blocked_strategy_results_across_two_runs": 8,
+  "virtual_orders_executed": 0,
+  "broker_orders_executed": 0,
+  "important_scope": "Current market-model inference was not run: no admitted PIT history. Synthetic numeric fixtures are software tests only."
+}

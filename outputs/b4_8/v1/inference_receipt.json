@@ -1,0 +1,18 @@
+{
+  "schema_version": "B48_ABSTENTION_V1",
+  "recorded_at": "2026-10-24T08:11:54.294191+00:00",
+  "status": "ABSTAIN",
+  "fully_qualified": 0,
+  "minimum_stocks": 15,
+  "cutoff": "2026-10-23",
+  "signal_session": "2026-10-26",
+  "scores": null,
+  "reason": "No independently supported full-window identity and raw-price adjustment basis; scoped action coverage incomplete. Current cutoff acquired but is not sufficient.",
+  "no_real_model_inference": true,
+  "model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "processing_version": "B48_EVENT_SCREENED_PROSPECTIVE_V1",
+  "recorder": "OFF",
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "no_backfill": true
+}

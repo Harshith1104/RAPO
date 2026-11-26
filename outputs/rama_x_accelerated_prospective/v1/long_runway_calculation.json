@@ -1,0 +1,20 @@
+{
+  "original_min": 7.208,
+  "original_max": 8.292,
+  "matched_saved": true,
+  "warmup_count": 255,
+  "training_spacing": 249,
+  "label_offset": 19,
+  "grace": 5,
+  "training_runway": 528,
+  "monthly_alignment": 21,
+  "annual_alignment_years": [
+    0,
+    1
+  ],
+  "validation_years": 1,
+  "calibration_years": 1,
+  "evaluation_years": 3,
+  "double_counting_found": false,
+  "comment": "Initial and final label/grace terms belong to different cohorts; both necessary. Monthly alignment is conservative upper bound; not an extra evaluation cadence. Power was never established."
+}

@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE213A01029/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:25.075794+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ONGC",
+  "instrument_key": "NSE_EQ|INE213A01029",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:24.530593+00:00",
+  "sha256": "5ffcfa9f2d35365f98bcfbd85e28b7efc829d39b68d33edbd42e7ba423b4a2fa",
+  "file": "private/5ffcfa9f2d35365f98bcfbd85e28b7efc829d39b68d33edbd42e7ba423b4a2fa.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

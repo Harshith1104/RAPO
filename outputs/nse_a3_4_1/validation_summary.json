@@ -1,0 +1,77 @@
+{
+  "schema_version": "nse-correctness-validation-v2",
+  "engine_version": "nse-correctness-v2.0.0",
+  "validation_run_id": "correctness-ee01f61cf7fa46c5afa089f5c403d0b5",
+  "timestamp_utc": "2026-10-20T18:54:47.361204+00:00",
+  "python": "3.14.7 (main, Aug 10 2026, 07:46:56) [GCC 16.1.1 20260728]",
+  "commands": [
+    {
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/nse_a3_4_1/validation/correctness-ee01f61cf7fa46c5afa089f5c403d0b5/pytest.xml"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "pytest": {
+    "tests": 133,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "passed": true,
+  "expected_failures": 0,
+  "inventory_before": {
+    "inventoried_files": 361,
+    "intentionally_changed": [
+      "research/nse_alpha_lab/tests/test_stage0.py",
+      "run_nse_a3_3.py"
+    ],
+    "unexpected_changes": []
+  },
+  "inventory_after": {
+    "inventoried_files": 361,
+    "intentionally_changed": [
+      "research/nse_alpha_lab/tests/test_stage0.py",
+      "run_nse_a3_3.py"
+    ],
+    "unexpected_changes": []
+  },
+  "a3_3_archive_files_checked": 69,
+  "a3_3_archive_unchanged": true,
+  "manifest_sha256": "61d987c61d278e03f32aec9f94d7da936c06a4efdee466b9635bee25664ae10b",
+  "engine_code_sha256": {
+    "research/nse_alpha_lab/tests/test_stage0.py": "5a601f41a918c7485d1a2c681cdba460834447f0e9a7e17a020d922c9f5c4fb2",
+    "research/nse_alpha_repair/__init__.py": "56a83d3411a37ef82145078c87d738897a910a822af6d3b153c301a928667682",
+    "research/nse_alpha_repair/checkpoint.py": "6384157998d5220cc677c1bef1d25c65d88b54e4305e31a7e1b8d7eed4a4c702",
+    "research/nse_alpha_repair/filtering.py": "197d44cc732de858cb83423854116d71a4099c51bb1a8edaee7c1ae53ac3a5ec",
+    "research/nse_alpha_repair/provenance.py": "3a81702219ccf9b607a9183ee07e58803e8771fe9260ab83465a462612c982fb",
+    "research/nse_alpha_repair/reporting.py": "70a3e75cb2c4ca38a20388b042735a5890babc0f648ac6ab0486edaf5c630d84",
+    "research/nse_alpha_repair/tests/__init__.py": "6ee093bac9f63016e8c40989bf863283723a7252dd1dde1767c0014a007bf474",
+    "research/nse_alpha_repair/tests/test_filtering.py": "5ef51c0453d029bcfc25cfc1598e5869e1ae781f8717050f2cd6beefc12e4bb7",
+    "research/nse_alpha_repair/tests/test_reporting.py": "7ddc8861d7f988a3f603edffb22cb58ad2848796c35b33fcf6b650af529f1da9",
+    "research/nse_alpha_repair/tests/test_valuation.py": "45d07289c46a76237290aa8ac6b2d2994158325e69d3f4c22ecacc4cf78d998b",
+    "research/nse_alpha_repair/validation.py": "54fe6790cd76ccddac00ee8b65db2a692cac0021f3ee92373d6006715af93097",
+    "research/nse_alpha_repair/valuation.py": "cbe20ed99239b95b6fc050bc5f13372021e3d2e83edae55b531bd364dde9eea8",
+    "run_nse_a3_3.py": "24f4018b9d7c86e4ecd79d512b755d1fffb32793c4c2a112bcdcf6a757502d51",
+    "run_nse_a3_4_1.py": "aa89a101adcbe614c14433d7c5c623e0fabc92529f283a47f16f2a7556726156"
+  },
+  "report_refresh_byte_stable": true,
+  "new_historical_strategy_trials": 0,
+  "new_historical_hmm_fits": 0,
+  "synthetic_fixtures_only": true,
+  "realistic_historical_execution": "BLOCKED_PRICE_PROVENANCE",
+  "stage1_started": false
+}

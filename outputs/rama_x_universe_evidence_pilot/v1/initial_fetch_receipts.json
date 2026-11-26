@@ -1,0 +1,366 @@
+[
+  {
+    "date": "2017-01-02",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm02JAN2017bhav.csv.zip",
+    "name": "cm02JAN2017bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:28.957847+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm02JAN2017bhav.csv.zip",
+    "bytes": 61571,
+    "sha256": "dfa61bf8767594c0070ea2489a1ead179d4a7288f3e37357399ff5f3bfb40f5d",
+    "retrieved_at_utc": "2026-10-30T04:32:29.237867+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm02JAN2017bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm02JAN2017bhav.csv"
+    ]
+  },
+  {
+    "date": "2017-01-02",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/PR020117.zip",
+    "name": "PR020117.zip",
+    "attempted_at_utc": "2026-10-30T04:32:28.960547+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2017-07-03",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JUL/cm03JUL2017bhav.csv.zip",
+    "name": "cm03JUL2017bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:28.962425+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JUL/cm03JUL2017bhav.csv.zip",
+    "bytes": 64758,
+    "sha256": "1a368c84fcacade0754200e137bef851404223c585e9bef93c680e777ac4933b",
+    "retrieved_at_utc": "2026-10-30T04:32:29.266180+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm03JUL2017bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm03JUL2017bhav.csv"
+    ]
+  },
+  {
+    "date": "2017-07-03",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JUL/PR030717.zip",
+    "name": "PR030717.zip",
+    "attempted_at_utc": "2026-10-30T04:32:28.964329+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2018-01-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/JAN/cm01JAN2018bhav.csv.zip",
+    "name": "cm01JAN2018bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.197015+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/JAN/cm01JAN2018bhav.csv.zip",
+    "bytes": 69786,
+    "sha256": "59cb7469af0a936a6f165a1c2d39bf2808ad155bf87fa0afa90f443850ce0618",
+    "retrieved_at_utc": "2026-10-30T04:32:29.780449+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JAN2018bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JAN2018bhav.csv"
+    ]
+  },
+  {
+    "date": "2018-01-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/JAN/PR010118.zip",
+    "name": "PR010118.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.242368+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2018-07-02",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/JUL/cm02JUL2018bhav.csv.zip",
+    "name": "cm02JUL2018bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.269601+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/JUL/cm02JUL2018bhav.csv.zip",
+    "bytes": 67873,
+    "sha256": "3cc8863089b3974327a4c5581af16f9b4c7c9c113052fc78ed1171d321431b67",
+    "retrieved_at_utc": "2026-10-30T04:32:29.884231+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm02JUL2018bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm02JUL2018bhav.csv"
+    ]
+  },
+  {
+    "date": "2018-07-02",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2018/JUL/PR020718.zip",
+    "name": "PR020718.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.346638+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2019-01-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/JAN/cm01JAN2019bhav.csv.zip",
+    "name": "cm01JAN2019bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.685579+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/JAN/cm01JAN2019bhav.csv.zip",
+    "bytes": 65605,
+    "sha256": "440711205a499bc28a1b339fcf0ad8d7e0c7a8a7addc689a573972bdda8e3e56",
+    "retrieved_at_utc": "2026-10-30T04:32:29.914006+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JAN2019bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JAN2019bhav.csv"
+    ]
+  },
+  {
+    "date": "2019-01-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/JAN/PR010119.zip",
+    "name": "PR010119.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.720586+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2019-07-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/JUL/cm01JUL2019bhav.csv.zip",
+    "name": "cm01JUL2019bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.787846+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/JUL/cm01JUL2019bhav.csv.zip",
+    "bytes": 68040,
+    "sha256": "a6831c4867a23ad389f9f4f5655db98b1988f2f107674cef34dd31398fce1c62",
+    "retrieved_at_utc": "2026-10-30T04:32:30.048490+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JUL2019bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JUL2019bhav.csv"
+    ]
+  },
+  {
+    "date": "2019-07-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2019/JUL/PR010719.zip",
+    "name": "PR010719.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.889552+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2020-01-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/JAN/cm01JAN2020bhav.csv.zip",
+    "name": "cm01JAN2020bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.919467+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/JAN/cm01JAN2020bhav.csv.zip",
+    "bytes": 67417,
+    "sha256": "0546c1843289df8add7da2a8302360ca4b1096cfa1b0c5d471397ef440795077",
+    "retrieved_at_utc": "2026-10-30T04:32:30.165584+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JAN2020bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JAN2020bhav.csv"
+    ]
+  },
+  {
+    "date": "2020-01-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/JAN/PR010120.zip",
+    "name": "PR010120.zip",
+    "attempted_at_utc": "2026-10-30T04:32:29.950980+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2020-07-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/JUL/cm01JUL2020bhav.csv.zip",
+    "name": "cm01JUL2020bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.051910+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/JUL/cm01JUL2020bhav.csv.zip",
+    "bytes": 70212,
+    "sha256": "c9c219c6a0df442ca23f157c96e0700af0d2e71b87cf29a4488d2c2379b8f80e",
+    "retrieved_at_utc": "2026-10-30T04:32:30.554039+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JUL2020bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JUL2020bhav.csv"
+    ]
+  },
+  {
+    "date": "2020-07-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2020/JUL/PR010720.zip",
+    "name": "PR010720.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.075168+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2021-01-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/JAN/cm01JAN2021bhav.csv.zip",
+    "name": "cm01JAN2021bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.167972+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/JAN/cm01JAN2021bhav.csv.zip",
+    "bytes": 73515,
+    "sha256": "1650987c006502130ce503e333b7cd1a0f698736131bd4e609f5fd5ffb3c2eab",
+    "retrieved_at_utc": "2026-10-30T04:32:30.422948+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JAN2021bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JAN2021bhav.csv"
+    ]
+  },
+  {
+    "date": "2021-01-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/JAN/PR010121.zip",
+    "name": "PR010121.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.168653+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2021-07-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/JUL/cm01JUL2021bhav.csv.zip",
+    "name": "cm01JUL2021bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.396662+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/JUL/cm01JUL2021bhav.csv.zip",
+    "bytes": 76717,
+    "sha256": "1d8b23686ab3cb4e884acc8f5e397a1d64441841a06d3a67dce3beb3a350cf25",
+    "retrieved_at_utc": "2026-10-30T04:32:30.735551+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JUL2021bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JUL2021bhav.csv"
+    ]
+  },
+  {
+    "date": "2021-07-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2021/JUL/PR010721.zip",
+    "name": "PR010721.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.412109+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2022-01-03",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JAN/cm03JAN2022bhav.csv.zip",
+    "name": "cm03JAN2022bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.426584+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JAN/cm03JAN2022bhav.csv.zip",
+    "bytes": 83368,
+    "sha256": "3dd80fd92447a313fc50dec9fac8021013b4037717fdbba8f6c3a4700b2b7e5a",
+    "retrieved_at_utc": "2026-10-30T04:32:30.735041+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm03JAN2022bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm03JAN2022bhav.csv"
+    ]
+  },
+  {
+    "date": "2022-01-03",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JAN/PR030122.zip",
+    "name": "PR030122.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.562564+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2022-07-01",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JUL/cm01JUL2022bhav.csv.zip",
+    "name": "cm01JUL2022bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.641621+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JUL/cm01JUL2022bhav.csv.zip",
+    "bytes": 82132,
+    "sha256": "979e35b2d03385f46642af7dbae4e6f65f559ef586630939a1d3e159f47a7a23",
+    "retrieved_at_utc": "2026-10-30T04:32:30.960100+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm01JUL2022bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm01JUL2022bhav.csv"
+    ]
+  },
+  {
+    "date": "2022-07-01",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2022/JUL/PR010722.zip",
+    "name": "PR010722.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.745470+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2023-01-02",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JAN/cm02JAN2023bhav.csv.zip",
+    "name": "cm02JAN2023bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.748574+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JAN/cm02JAN2023bhav.csv.zip",
+    "bytes": 89253,
+    "sha256": "05d493a78b54736cb5512099ea0001e3d3800c161366015d7c9ce9dc7cd279f4",
+    "retrieved_at_utc": "2026-10-30T04:32:31.008168+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm02JAN2023bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm02JAN2023bhav.csv"
+    ]
+  },
+  {
+    "date": "2023-01-02",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JAN/PR020123.zip",
+    "name": "PR020123.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.822935+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "date": "2023-07-03",
+    "kind": "BHAVCOPY",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JUL/cm03JUL2023bhav.csv.zip",
+    "name": "cm03JUL2023bhav.csv.zip",
+    "attempted_at_utc": "2026-10-30T04:32:30.966098+00:00",
+    "http_status": 200,
+    "final_url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JUL/cm03JUL2023bhav.csv.zip",
+    "bytes": 93577,
+    "sha256": "b10a0017050d77de9fb6dec698f1f927af8bb7309c973821f85eb00b1a712b61",
+    "retrieved_at_utc": "2026-10-30T04:32:31.222025+00:00",
+    "file": "outputs/rama_x_universe_evidence_pilot/v1/raw/cm03JUL2023bhav.csv.zip",
+    "zip_crc_ok": true,
+    "members": [
+      "cm03JUL2023bhav.csv"
+    ]
+  },
+  {
+    "date": "2023-07-03",
+    "kind": "PR_REPORT_BUNDLE",
+    "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2023/JUL/PR030723.zip",
+    "name": "PR030723.zip",
+    "attempted_at_utc": "2026-10-30T04:32:31.013085+00:00",
+    "http_status": 404,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "SYNTHETIC_QA",
+    "requested_eligible": 33,
+    "event_kind": "DRY_CANDIDATE",
+    "actual_count": 33,
+    "reason": null,
+    "namespace": "DRY_RUN",
+    "genuine": false
+  },
+  {
+    "scenario": "SYNTHETIC_QA",
+    "requested_eligible": 31,
+    "event_kind": "DRY_CANDIDATE",
+    "actual_count": 31,
+    "reason": null,
+    "namespace": "DRY_RUN",
+    "genuine": false
+  },
+  {
+    "scenario": "SYNTHETIC_QA",
+    "requested_eligible": 36,
+    "event_kind": "DRY_CANDIDATE",
+    "actual_count": 36,
+    "reason": null,
+    "namespace": "DRY_RUN",
+    "genuine": false
+  },
+  {
+    "scenario": "SYNTHETIC_QA",
+    "requested_eligible": 14,
+    "event_kind": "DRY_ABSTAIN",
+    "actual_count": null,
+    "reason": "TOO_FEW_ELIGIBLE_STOCKS:14",
+    "namespace": "DRY_RUN",
+    "genuine": false
+  }
+]

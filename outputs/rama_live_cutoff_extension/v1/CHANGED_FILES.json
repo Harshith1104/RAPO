@@ -1,0 +1,21 @@
+{
+  "added_source_files": [
+    "research/rama_live_cutoff_extension/v1/normal_sources.py",
+    "research/rama_live_cutoff_extension/v1/acquire.py",
+    "research/rama_live_cutoff_extension/v1/audit.py",
+    "research/rama_live_cutoff_extension/v1/test_extension.py",
+    "research/rama_live_cutoff_extension/v1/preserve.py",
+    "research/rama_live_cutoff_extension/v1/finalize.py"
+  ],
+  "existing_files_modified": [],
+  "added_source_sha256": {
+    "research/rama_live_cutoff_extension/v1/normal_sources.py": "896f2a30a176afc2e1757121459fde79c2fc3e3ac12d3ad30999f839a547495e",
+    "research/rama_live_cutoff_extension/v1/acquire.py": "127ab79de06b36296928be780ca6f2a79504dfb59c0ddc66ea0ae37da190e751",
+    "research/rama_live_cutoff_extension/v1/audit.py": "c92e8afab005ab1c56d2bd07fcad9fa4e8d3db1e984e2d07929638817d37c741",
+    "research/rama_live_cutoff_extension/v1/test_extension.py": "bcf7ff1e958f12bff5ba6837556ba86731ed0ee520f1076a657d5684a6e2d029",
+    "research/rama_live_cutoff_extension/v1/preserve.py": "8d175ab2ceb05bc1c65e409f1ae03179c42cc4caec2ab214dfc95cf332eec29c",
+    "research/rama_live_cutoff_extension/v1/finalize.py": "85f52444b25df287eacbc5948fbec7a10c602a88c13d740b25e69cde780d5a45"
+  },
+  "output_namespace": "outputs/rama_live_cutoff_extension/v1",
+  "frozen_model_protocol_source_and_prior_reports_unchanged": true
+}

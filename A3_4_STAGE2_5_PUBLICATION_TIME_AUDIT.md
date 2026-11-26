@@ -1,0 +1,26 @@
+# Point-in-time daily feature availability
+
+Audit date: 21 October 2026 (Asia/Calcutta). NSE is acknowledged as the origin of its policy, circular and archive content. Local supplier data retain their original non-commercial research licence. No historical quotes recovered by inference.
+
+Observation session identifies what was measured; action effective/ex-date changes entitlements; record date establishes eligible holders; publication identifies what could be known; ingestion identifies when a consumer received it. These are NOT interchangeable. Vendor download receipt 2026-10-20 is a current snapshot ingestion, not historical feature availability. HTTP Last-Modified/Date would not prove original publication. NSE circular 2019-09-18 is a document DATE, not an attested intraday timestamp.
+
+| feature | observation | permitted_availability | historical_exact_publication |
+| --- | --- | --- | --- |
+| equity_daily_OHLC | NSE cash daily report; exact historical final publication unverified | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| equity_daily_volume | NSE daily traded volume; vendor split/bonus units unverified | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| NIFTY50_close | price-index closing level; vendor historical release/revision clock unverified | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| INDIA_VIX_close | annualized percent implied volatility; daily file time unverified | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| corporate_action_notice | requires announcement publication vintage; ex-date/record-date alone insufficient | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| rolling_returns_momentum_reversal | derived from latest admitted equity inputs | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| rolling_volatility_downside_drawdown | derived from latest admitted market/equity returns | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| beta_residual_returns | market and equity inputs plus past-only fit | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| liquidity_volume_traded_proxy | vendor close times volume is proxy, not official turnover; share units unverified | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| market_breadth_cross_section | max availability over all constituents; membership vintage/survivorship unresolved | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| market_momentum_vix_change | latest admitted NIFTY/VIX input availability | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+| HMM_probabilities | latest admitted features AND model fit completion; no new fit here | next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins | UNVERIFIED |
+
+Conservative new-consumer convention: a daily observation for session t is usable no earlier than the CLOSE of t+1 on the canonical clock. A decision after that close can execute no earlier than a later valid session (t+2 or later), and ONLY with separately verified prices and eligibility. This deliberately avoids next-open and same-close ambiguity; it is not a claim that every historical data revision was available by t+1. Known delayed publication/ingestion pushes availability later; unknown vintage corrections remain a strict PIT blocker. No artificial 15:30/18:30 timestamps.
+
+DailyFeatureView.read validates observation availability and rejects missing/nonfinite observations without ffill. permit_feature enforces the session-level delay; require_order_after_decision forbids premature orders. Corporate-action notice access requires publication AND ingestion sessions, not merely an ex-date. Derived rolling return/volatility, momentum, reversal, beta, downside, drawdown, VIX changes, volume proxies, breadth and model probabilities inherit the latest permitted dependency; a new fit must also have completed. No new fit or strategy is run. Broader fundamental/market statistics not inventoried or evidenced remain unavailable by default.
+
+Archived Stage 1/2 causal research assumed nominal close information; those reports are preserved, not silently retroactively latency-certified. This new view does not retrofit or change their outputs. India VIX describes expected 30-calendar-day volatility in annualized percent, not observed future volatility or raw prices; its exact historical file release/revision clock remains unverified. Membership/breadth and corporate-action vintage data are not certified merely by adding a one-session lag.

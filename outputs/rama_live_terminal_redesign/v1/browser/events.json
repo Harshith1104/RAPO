@@ -1,0 +1,6630 @@
+[
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": "20b0165a-8297-4b21-9a7e-67ca00432538",
+      "redirectCount": 0,
+      "request": {
+        "request": "3-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/live-strategies",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 453,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Upgrade-Insecure-Requests",
+            "value": {
+              "type": "string",
+              "value": "1"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "document"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "navigate"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "none"
+            }
+          },
+          {
+            "name": "Sec-Fetch-User",
+            "value": {
+              "type": "string",
+              "value": "?1"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0, i"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "document",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708620.419,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542708631.108,
+          "dnsStart": 1793542708631.108,
+          "dnsEnd": 1793542708631.153,
+          "connectStart": 1793542708631.216,
+          "connectEnd": 1793542708631.324,
+          "tlsStart": 0,
+          "tlsEnd": 1793542708631.324,
+          "requestStart": 1793542708633.857,
+          "responseStart": 1793542708670.444,
+          "responseEnd": 1793542708671.843
+        }
+      },
+      "timestamp": 1793542708699,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/live-strategies",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "text/html; charset=utf-8"
+            }
+          },
+          {
+            "name": "accept-ranges",
+            "value": {
+              "type": "string",
+              "value": "bytes"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "861"
+            }
+          },
+          {
+            "name": "last-modified",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:17:59 GMT"
+            }
+          },
+          {
+            "name": "etag",
+            "value": {
+              "type": "string",
+              "value": "\"f30c2687435dcd19617dd069453ccae0\""
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "text/html;charset=utf-8",
+        "bytesReceived": 1177,
+        "headersSize": 316,
+        "bodySize": 861,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "6-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/index-Cj-QE5oW.css",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 429,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "text/css,*/*;q=0.1"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "style"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=2"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "style",
+        "initiatorType": "link",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708720.126,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542708721.338,
+          "dnsStart": 1793542708721.338,
+          "dnsEnd": 1793542708722.053,
+          "connectStart": 1793542708723.878,
+          "connectEnd": 1793542708723.952,
+          "tlsStart": 0,
+          "tlsEnd": 1793542708723.952,
+          "requestStart": 1793542708724.008,
+          "responseStart": 1793542708735.1,
+          "responseEnd": 1793542708737.482
+        }
+      },
+      "timestamp": 1793542708739,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/index-Cj-QE5oW.css",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "text/css; charset=utf-8"
+            }
+          },
+          {
+            "name": "accept-ranges",
+            "value": {
+              "type": "string",
+              "value": "bytes"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "59840"
+            }
+          },
+          {
+            "name": "last-modified",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:17:59 GMT"
+            }
+          },
+          {
+            "name": "etag",
+            "value": {
+              "type": "string",
+              "value": "\"dded95b3d37e92c6d694864bbd83f321\""
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "text/css;charset=utf-8",
+        "bytesReceived": 60157,
+        "headersSize": 317,
+        "bodySize": 59840,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "5-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/index-BUCZbiwG.js",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 399,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "script",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708720.047,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708723.767,
+          "responseStart": 1793542708730.715,
+          "responseEnd": 1793542708743.626
+        }
+      },
+      "timestamp": 1793542708744,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/index-BUCZbiwG.js",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript; charset=utf-8"
+            }
+          },
+          {
+            "name": "accept-ranges",
+            "value": {
+              "type": "string",
+              "value": "bytes"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "465698"
+            }
+          },
+          {
+            "name": "last-modified",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:17:59 GMT"
+            }
+          },
+          {
+            "name": "etag",
+            "value": {
+              "type": "string",
+              "value": "\"bafd82179469b9c78b94df4b42a25015\""
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "text/javascript;charset=utf-8",
+        "bytesReceived": 466023,
+        "headersSize": 325,
+        "bodySize": 465698,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "7-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 494,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "application/font-woff2;q=1.0,application/font-woff;q=0.9,*/*;q=0.8"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "identity"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/terminal-assets/assets/index-Cj-QE5oW.css"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "font"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "font",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708748.096,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708749.927,
+          "responseStart": 1793542708754.268,
+          "responseEnd": 1793542708756.061
+        }
+      },
+      "timestamp": 1793542708757,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/manrope-latin-wght-normal-DHIcAJRg.woff2",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "font/woff2"
+            }
+          },
+          {
+            "name": "accept-ranges",
+            "value": {
+              "type": "string",
+              "value": "bytes"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "24836"
+            }
+          },
+          {
+            "name": "last-modified",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:17:59 GMT"
+            }
+          },
+          {
+            "name": "etag",
+            "value": {
+              "type": "string",
+              "value": "\"1816f70a5d12e504d95ceeb100b3b02e\""
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "font/woff2",
+        "bytesReceived": 25140,
+        "headersSize": 304,
+        "bodySize": 24836,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "9-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/StrategyTerminal-uD5YxPg9.css",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 440,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "text/css,*/*;q=0.1"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "style"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=2"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "style",
+        "initiatorType": "link",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708792.774,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708795.039,
+          "responseStart": 1793542708801.802,
+          "responseEnd": 1793542708804.793
+        }
+      },
+      "timestamp": 1793542708811,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/StrategyTerminal-uD5YxPg9.css",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "text/css; charset=utf-8"
+            }
+          },
+          {
+            "name": "accept-ranges",
+            "value": {
+              "type": "string",
+              "value": "bytes"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "20531"
+            }
+          },
+          {
+            "name": "last-modified",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:17:59 GMT"
+            }
+          },
+          {
+            "name": "etag",
+            "value": {
+              "type": "string",
+              "value": "\"e64c7ef29b68dcd1577af7a1861516ea\""
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "text/css;charset=utf-8",
+        "bytesReceived": 20848,
+        "headersSize": 317,
+        "bodySize": 20531,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "8-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/StrategyTerminal-DrE9qNKS.js",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 425,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "script"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=1"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "script",
+        "initiatorType": "link",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708792.692,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708794.751,
+          "responseStart": 1793542708805.384,
+          "responseEnd": 1793542708823.985
+        }
+      },
+      "timestamp": 1793542708827,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/StrategyTerminal-DrE9qNKS.js",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "text/javascript; charset=utf-8"
+            }
+          },
+          {
+            "name": "accept-ranges",
+            "value": {
+              "type": "string",
+              "value": "bytes"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "32968"
+            }
+          },
+          {
+            "name": "last-modified",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:17:59 GMT"
+            }
+          },
+          {
+            "name": "etag",
+            "value": {
+              "type": "string",
+              "value": "\"dbc3939a44b0a9e22135e1e1cff902dc\""
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "text/javascript;charset=utf-8",
+        "bytesReceived": 33292,
+        "headersSize": 324,
+        "bodySize": 32968,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "10-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/instruments",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 391,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708797.116,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542708798.092,
+          "dnsStart": 1793542708798.092,
+          "dnsEnd": 1793542708798.987,
+          "connectStart": 1793542708799.049,
+          "connectEnd": 1793542708799.145,
+          "tlsStart": 0,
+          "tlsEnd": 1793542708799.145,
+          "requestStart": 1793542708804.894,
+          "responseStart": 1793542708825.471,
+          "responseEnd": 1793542708826.763
+        }
+      },
+      "timestamp": 1793542708830,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/instruments",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "11020"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 11220,
+        "headersSize": 200,
+        "bodySize": 11020,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "12-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/status",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 386,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708797.437,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542708799.994,
+          "dnsStart": 1793542708799.994,
+          "dnsEnd": 1793542708800.578,
+          "connectStart": 1793542708805.162,
+          "connectEnd": 1793542708805.205,
+          "tlsStart": 0,
+          "tlsEnd": 1793542708805.205,
+          "requestStart": 1793542708805.267,
+          "responseStart": 1793542708828.659,
+          "responseEnd": 1793542708830.427
+        }
+      },
+      "timestamp": 1793542708836,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/status",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "1405"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 1604,
+        "headersSize": 199,
+        "bodySize": 1405,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "11-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/watchlist",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 389,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708797.368,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542708799.078,
+          "dnsStart": 1793542708799.078,
+          "dnsEnd": 1793542708799.742,
+          "connectStart": 1793542708805.054,
+          "connectEnd": 1793542708805.209,
+          "tlsStart": 0,
+          "tlsEnd": 1793542708805.209,
+          "requestStart": 1793542708805.319,
+          "responseStart": 1793542708836.557,
+          "responseEnd": 1793542708838.562
+        }
+      },
+      "timestamp": 1793542708839,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/watchlist",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "2"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 198,
+        "headersSize": 196,
+        "bodySize": 2,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "13-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/account?mode=SYNTHETIC_STREAM",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 409,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708799.792,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708809.764,
+          "responseStart": 1793542708843.832,
+          "responseEnd": 1793542708844.069
+        }
+      },
+      "timestamp": 1793542708845,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/account?mode=SYNTHETIC_STREAM",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "325"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 523,
+        "headersSize": 198,
+        "bodySize": 325,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "14-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/activity?mode=SYNTHETIC_STREAM",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 410,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708799.877,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542708802.451,
+          "dnsStart": 1793542708802.451,
+          "dnsEnd": 1793542708803.524,
+          "connectStart": 1793542708809.9,
+          "connectEnd": 1793542708809.997,
+          "tlsStart": 0,
+          "tlsEnd": 1793542708809.997,
+          "requestStart": 1793542708810.062,
+          "responseStart": 1793542708853.539,
+          "responseEnd": 1793542708853.869
+        }
+      },
+      "timestamp": 1793542708855,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/activity?mode=SYNTHETIC_STREAM",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "56"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 253,
+        "headersSize": 197,
+        "bodySize": 56,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "17-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/stream-history/RELIANCE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 403,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708800.778,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708830.547,
+          "responseStart": 1793542708860.871,
+          "responseEnd": 1793542708864.097
+        }
+      },
+      "timestamp": 1793542708866,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/stream-history/RELIANCE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "96"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 293,
+        "headersSize": 197,
+        "bodySize": 96,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "20-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/strategy/status",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 395,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708800.966,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708854,
+          "responseStart": 1793542708861.738,
+          "responseEnd": 1793542708864.408
+        }
+      },
+      "timestamp": 1793542708868,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/strategy/status",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "642"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 840,
+        "headersSize": 198,
+        "bodySize": 642,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "15-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/history/RELIANCE?limit=1733",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 407,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708800.618,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708824.049,
+          "responseStart": 1793542708918.524,
+          "responseEnd": 1793542708919.399
+        }
+      },
+      "timestamp": 1793542708920,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/history/RELIANCE?limit=1733",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "251387"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 251588,
+        "headersSize": 201,
+        "bodySize": 251387,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "18-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/research/covariance",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 399,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708800.837,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708838.656,
+          "responseStart": 1793542708931.773,
+          "responseEnd": 1793542708933.9
+        }
+      },
+      "timestamp": 1793542708935,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/research/covariance",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "5047"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 5246,
+        "headersSize": 199,
+        "bodySize": 5047,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "16-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/research/forecasts?symbol=RELIANCE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 414,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708800.708,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708826.841,
+          "responseStart": 1793542708941.973,
+          "responseEnd": 1793542708943.847
+        }
+      },
+      "timestamp": 1793542708945,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/research/forecasts?symbol=RELIANCE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "3826"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 4025,
+        "headersSize": 199,
+        "bodySize": 3826,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "19-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/research/hmm",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 392,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708800.901,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708844.133,
+          "responseStart": 1793542708981.277,
+          "responseEnd": 1793542708981.832
+        }
+      },
+      "timestamp": 1793542708983,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/research/hmm",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "191028"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 191229,
+        "headersSize": 201,
+        "bodySize": 191028,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "21-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/strategy/preview?method=minimum_variance",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 420,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708801.026,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708864.331,
+          "responseStart": 1793542708993.098,
+          "responseEnd": 1793542708993.389
+        }
+      },
+      "timestamp": 1793542708994,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/strategy/preview?method=minimum_variance",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "4950"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 5149,
+        "headersSize": 199,
+        "bodySize": 4950,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "22-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/strategy-terminal",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 397,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542708847.727,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542708864.496,
+          "responseStart": 1793542709009.731,
+          "responseEnd": 1793542709009.967
+        }
+      },
+      "timestamp": 1793542709011,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/strategy-terminal",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "69722"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 69922,
+        "headersSize": 200,
+        "bodySize": 69722,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "26-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/favicon.ico",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 453,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "image"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "no-cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=6"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "image",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542709012.883,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542709014.08,
+          "responseStart": 1793542709018.058,
+          "responseEnd": 1793542709018.268
+        }
+      },
+      "timestamp": 1793542709019,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/favicon.ico",
+        "protocol": "http/1.1",
+        "status": 404,
+        "statusText": "Not Found",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "30"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 234,
+        "headersSize": 204,
+        "bodySize": 30,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "2-618ebaab-6c7c-4de0-b671-e0e28664044d",
+        "url": "data:font/woff2;base64,d09GMgABAAAAAAScAAsAAAAACfAAAARNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAhBIRCAqGMIRJATYCJAMsCxgABCAFhF4HaBsuCMgehXEsLOlXaXd7sgbPQ172fjLwdhYFM92mABaiTuRVdO5/mx9I5UJiJom3phLRQw/TSF2M/vo25+pNyWkNws81NrUDAAf0QOdfcf7nmPEyBPZtCbbZEDuosskKZG922ZhBenh05qcSXktf6s3Oy9dAkWsyDzMoM5QTKcwKNjFayUPSREGFhUMrdE8MJsH052qGcYNO3pbEaYIBoDTItIKGAqhDdKHRD0kkKg6QGSCWEfueTNr3P6OvYaIbDH/8ULEAbjQtUt+hT/qmX/SH/twwMLDqN4jxzXjy4PHtltSA6lINqkpRd7N7onVBP20y7YBWyDIHFEBjqKBFMmECfQcTZtD3MmEB/SATVtCPM2ED/TQTdtCfS0/pEsN4ySin3r8q8xHE+0D0XMg8gJi4YrNpNv3qetXuDyeo6OBNZrq5gi7ouC1zcmB2Fd+FewIhcUIfszpF1hzXhrmMCwxaznRyZjig6Y2W7+bBn2DL8fJu/2oHbWc6X80+LUTXcVzv8O3IOy4qKVyFw/DHaMtfzNQEi5gbFT/EDpiofbpkYq2dQui6WcpfxrVBEJ/KxbLA4ZroZoVx+iE+QeTIiI7oKuoUIk/a1ekEOoNFjozm0suYYUelq13/88K1c3PTH9O9Q0d5LZbu7+J2aT7XP23KyQs+34WTU7r8d/k0l6dLl98Dn+/BSUZc7U0mm7FqhSMO9EHV/j5FB4qYX4aXNaKwz/4RRfAWsW8xGW+hvr8PTAf6IP9mRpkDwwv7QFz9HRuOeGWfd8rkyYsWTVy4vpG/pgVNWzBx0aTeIgeq58XFVfZXVduwuOq51a77aT0XLVw4v1PBFjRsQzO+tVeVp3KIwqfKbd6sdjzGvFSuPMquGpMT29lkrhwbE5uz6cGHhIETB06oUk+6tHLJgfnu/3nVnJzYxiXNjQNjYqsu+vCgYKDla5uUOzTNDZg46eCBd3d3gSk9Kz/bFiv8hvOzCT5eqyjBGerT+EiG/JGqwbC+UQ6Bv9bmKGWMj8Yn+fPVRJxKBGqTFXQyM9DhHSlvEHmLVxyYjY/Fdd3hACfLyP3VVZLvVR7B0pxSsGIBqHhwT5sSMOMkRG0BJhpsWMkEO24KwE0pqp3tIYTWCIjJjuBiGNTKTj8JoBLKAn4TmPFnj9oywZwFGx4egp1g3oObeLHdwUO2pFcYTITZCa2c1GQbNg6RCsu9bpikThhAWnLaBi3LM8+5VbMU6rUn30owOC83ULcfBlClb5BBre46BinaWRal85SUvlCbUx1Nbyj2HWCxBTkEgWScQKzsTioJW0IanAYRZqET4mZLSKU2JABII9np01lQ7lOt3srtM1KAeqgQPhYJSMCZJRuAukRZB1CF35gB1MJBr4ilIPZchNyIlDkpRt+3s96cz9K8XKQvCdZfcqWxgtLoXZ2AoKAyVSRRxSRmsYjVOriP089q3z6gdMjE5KI7kzumWzpnAwAAAA==",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 0,
+        "headers": [],
+        "cookies": [],
+        "destination": "font",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542709048,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542709048,
+          "dnsStart": 1793542709048,
+          "dnsEnd": 1793542709048,
+          "connectStart": 1793542709048,
+          "connectEnd": 1793542709048,
+          "tlsStart": 1793542709048,
+          "tlsEnd": 1793542709048,
+          "requestStart": 1793542709048,
+          "responseStart": 1793542709048,
+          "responseEnd": 1793542709048
+        }
+      },
+      "timestamp": 1793542709056,
+      "userContext": "default",
+      "response": {
+        "url": "data:font/woff2;base64,d09GMgABAAAAAAScAAsAAAAACfAAAARNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAhBIRCAqGMIRJATYCJAMsCxgABCAFhF4HaBsuCMgehXEsLOlXaXd7sgbPQ172fjLwdhYFM92mABaiTuRVdO5/mx9I5UJiJom3phLRQw/TSF2M/vo25+pNyWkNws81NrUDAAf0QOdfcf7nmPEyBPZtCbbZEDuosskKZG922ZhBenh05qcSXktf6s3Oy9dAkWsyDzMoM5QTKcwKNjFayUPSREGFhUMrdE8MJsH052qGcYNO3pbEaYIBoDTItIKGAqhDdKHRD0kkKg6QGSCWEfueTNr3P6OvYaIbDH/8ULEAbjQtUt+hT/qmX/SH/twwMLDqN4jxzXjy4PHtltSA6lINqkpRd7N7onVBP20y7YBWyDIHFEBjqKBFMmECfQcTZtD3MmEB/SATVtCPM2ED/TQTdtCfS0/pEsN4ySin3r8q8xHE+0D0XMg8gJi4YrNpNv3qetXuDyeo6OBNZrq5gi7ouC1zcmB2Fd+FewIhcUIfszpF1hzXhrmMCwxaznRyZjig6Y2W7+bBn2DL8fJu/2oHbWc6X80+LUTXcVzv8O3IOy4qKVyFw/DHaMtfzNQEi5gbFT/EDpiofbpkYq2dQui6WcpfxrVBEJ/KxbLA4ZroZoVx+iE+QeTIiI7oKuoUIk/a1ekEOoNFjozm0suYYUelq13/88K1c3PTH9O9Q0d5LZbu7+J2aT7XP23KyQs+34WTU7r8d/k0l6dLl98Dn+/BSUZc7U0mm7FqhSMO9EHV/j5FB4qYX4aXNaKwz/4RRfAWsW8xGW+hvr8PTAf6IP9mRpkDwwv7QFz9HRuOeGWfd8rkyYsWTVy4vpG/pgVNWzBx0aTeIgeq58XFVfZXVduwuOq51a77aT0XLVw4v1PBFjRsQzO+tVeVp3KIwqfKbd6sdjzGvFSuPMquGpMT29lkrhwbE5uz6cGHhIETB06oUk+6tHLJgfnu/3nVnJzYxiXNjQNjYqsu+vCgYKDla5uUOzTNDZg46eCBd3d3gSk9Kz/bFiv8hvOzCT5eqyjBGerT+EiG/JGqwbC+UQ6Bv9bmKGWMj8Yn+fPVRJxKBGqTFXQyM9DhHSlvEHmLVxyYjY/Fdd3hACfLyP3VVZLvVR7B0pxSsGIBqHhwT5sSMOMkRG0BJhpsWMkEO24KwE0pqp3tIYTWCIjJjuBiGNTKTj8JoBLKAn4TmPFnj9oywZwFGx4egp1g3oObeLHdwUO2pFcYTITZCa2c1GQbNg6RCsu9bpikThhAWnLaBi3LM8+5VbMU6rUn30owOC83ULcfBlClb5BBre46BinaWRal85SUvlCbUx1Nbyj2HWCxBTkEgWScQKzsTioJW0IanAYRZqET4mZLSKU2JABII9np01lQ7lOt3srtM1KAeqgQPhYJSMCZJRuAukRZB1CF35gB1MJBr4ilIPZchNyIlDkpRt+3s96cz9K8XKQvCdZfcqWxgtLoXZ2AoKAyVSRRxSRmsYjVOriP089q3z6gdMjE5KI7kzumWzpnAwAAAA==",
+        "protocol": "data",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "font/woff2"
+            }
+          }
+        ],
+        "mimeType": "font/woff2",
+        "bytesReceived": 0,
+        "headersSize": 0,
+        "bodySize": 0,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "28-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 498,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "application/font-woff2;q=1.0,application/font-woff;q=0.9,*/*;q=0.8"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "identity"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/terminal-assets/assets/index-Cj-QE5oW.css"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "font"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "font",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542709062.658,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542709064.338,
+          "responseStart": 1793542709069.495,
+          "responseEnd": 1793542709071.108
+        }
+      },
+      "timestamp": 1793542709072,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/terminal-assets/assets/manrope-latin-ext-wght-normal-Ch3YOpNY.woff2",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:28 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "font/woff2"
+            }
+          },
+          {
+            "name": "accept-ranges",
+            "value": {
+              "type": "string",
+              "value": "bytes"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "15120"
+            }
+          },
+          {
+            "name": "last-modified",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:17:59 GMT"
+            }
+          },
+          {
+            "name": "etag",
+            "value": {
+              "type": "string",
+              "value": "\"f47662551d21b2f696c05141872107e2\""
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "font/woff2",
+        "bytesReceived": 15424,
+        "headersSize": 304,
+        "bodySize": 15120,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "85-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/paper-strategy-bridge",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 401,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542712141.097,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542712143.352,
+          "responseStart": 1793542712151.279,
+          "responseEnd": 1793542712151.347
+        }
+      },
+      "timestamp": 1793542712153,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/paper-strategy-bridge",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:31 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "9006"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 9205,
+        "headersSize": 199,
+        "bodySize": 9006,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "86-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/paper-strategy-bridge/preview",
+        "method": "POST",
+        "bodySize": 123,
+        "headersSize": 509,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "X-B0-Local",
+            "value": {
+              "type": "string",
+              "value": "1"
+            }
+          },
+          {
+            "name": "Content-Length",
+            "value": {
+              "type": "string",
+              "value": "123"
+            }
+          },
+          {
+            "name": "Origin",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542712154.801,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542712156.399,
+          "responseStart": 1793542712167.597,
+          "responseEnd": 1793542712167.777
+        }
+      },
+      "timestamp": 1793542712169,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/paper-strategy-bridge/preview",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:31 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "8894"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "access-control-allow-origin",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 9145,
+        "headersSize": 251,
+        "bodySize": 8894,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "91-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/account?mode=HISTORICAL_RESEARCH",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 412,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542728692.886,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542728693.686,
+          "dnsStart": 1793542728693.686,
+          "dnsEnd": 1793542728694.999,
+          "connectStart": 1793542728698.409,
+          "connectEnd": 1793542728698.469,
+          "tlsStart": 0,
+          "tlsEnd": 1793542728698.469,
+          "requestStart": 1793542728698.524,
+          "responseStart": 1793542728709.764,
+          "responseEnd": 1793542728710.048
+        }
+      },
+      "timestamp": 1793542728712,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/account?mode=HISTORICAL_RESEARCH",
+        "protocol": "http/1.1",
+        "status": 409,
+        "statusText": "Conflict",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "88"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 291,
+        "headersSize": 203,
+        "bodySize": 88,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "92-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/activity?mode=HISTORICAL_RESEARCH",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 413,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542728692.989,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542728695.081,
+          "dnsStart": 1793542728695.081,
+          "dnsEnd": 1793542728695.828,
+          "connectStart": 1793542728698.559,
+          "connectEnd": 1793542728698.596,
+          "tlsStart": 0,
+          "tlsEnd": 1793542728698.596,
+          "requestStart": 1793542728698.641,
+          "responseStart": 1793542728711.448,
+          "responseEnd": 1793542728711.79
+        }
+      },
+      "timestamp": 1793542728714,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/activity?mode=HISTORICAL_RESEARCH",
+        "protocol": "http/1.1",
+        "status": 409,
+        "statusText": "Conflict",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "88"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 291,
+        "headersSize": 203,
+        "bodySize": 88,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "95-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/stream-history/RELIANCE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 403,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542728693.515,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542728697.426,
+          "dnsStart": 1793542728697.426,
+          "dnsEnd": 1793542728698.199,
+          "connectStart": 1793542728698.218,
+          "connectEnd": 1793542728698.271,
+          "tlsStart": 0,
+          "tlsEnd": 1793542728698.271,
+          "requestStart": 1793542728698.329,
+          "responseStart": 1793542728713.835,
+          "responseEnd": 1793542728714.024
+        }
+      },
+      "timestamp": 1793542728718,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/stream-history/RELIANCE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "96"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 293,
+        "headersSize": 197,
+        "bodySize": 96,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "93-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/history/RELIANCE?limit=1733",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 407,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542728693.352,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542728694.977,
+          "dnsStart": 1793542728694.977,
+          "dnsEnd": 1793542728695.015,
+          "connectStart": 1793542728695.068,
+          "connectEnd": 1793542728695.147,
+          "tlsStart": 0,
+          "tlsEnd": 1793542728695.147,
+          "requestStart": 1793542728696.631,
+          "responseStart": 1793542728733.271,
+          "responseEnd": 1793542728733.816
+        }
+      },
+      "timestamp": 1793542728736,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/history/RELIANCE?limit=1733",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "251387"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 251588,
+        "headersSize": 201,
+        "bodySize": 251387,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "94-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/research/forecasts?symbol=RELIANCE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 414,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=4"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542728693.443,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542728696.646,
+          "dnsStart": 1793542728696.646,
+          "dnsEnd": 1793542728697.359,
+          "connectStart": 1793542728697.36,
+          "connectEnd": 1793542728697.422,
+          "tlsStart": 0,
+          "tlsEnd": 1793542728697.422,
+          "requestStart": 1793542728697.474,
+          "responseStart": 1793542728744.418,
+          "responseEnd": 1793542728744.623
+        }
+      },
+      "timestamp": 1793542728746,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/research/forecasts?symbol=RELIANCE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "3826"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 4025,
+        "headersSize": 199,
+        "bodySize": 3826,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "102-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/stream",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 537,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Version",
+            "value": {
+              "type": "string",
+              "value": "13"
+            }
+          },
+          {
+            "name": "Origin",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Extensions",
+            "value": {
+              "type": "string",
+              "value": "permessage-deflate"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Key",
+            "value": {
+              "type": "string",
+              "value": "ucHN1eYi0HJR2txdjBUdnQ=="
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "Upgrade"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "websocket"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Pragma",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Cache-Control",
+            "value": {
+              "type": "string",
+              "value": "no-cache"
+            }
+          },
+          {
+            "name": "Upgrade",
+            "value": {
+              "type": "string",
+              "value": "websocket"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": null,
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542729181.101,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1793542729181.297,
+          "dnsStart": 1793542729181.297,
+          "dnsEnd": 1793542729181.792,
+          "connectStart": 1793542729181.91,
+          "connectEnd": 1793542729181.985,
+          "tlsStart": 0,
+          "tlsEnd": 1793542729181.985,
+          "requestStart": 1793542729182.051,
+          "responseStart": 1793542729187.042,
+          "responseEnd": 1793542729187.088
+        }
+      },
+      "timestamp": 1793542729189,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/stream",
+        "protocol": "http/1.1",
+        "status": 101,
+        "statusText": "Switching Protocols",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "Upgrade",
+            "value": {
+              "type": "string",
+              "value": "websocket"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "Upgrade"
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Accept",
+            "value": {
+              "type": "string",
+              "value": "gpxtMx6KRmiHu+rgcofHkFRWXY0="
+            }
+          },
+          {
+            "name": "Sec-WebSocket-Extensions",
+            "value": {
+              "type": "string",
+              "value": "permessage-deflate; server_max_window_bits=12"
+            }
+          },
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          }
+        ],
+        "mimeType": "text/plain",
+        "bytesReceived": 256,
+        "headersSize": 256,
+        "bodySize": 0,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "101-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/stream-history/RELIANCE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 397,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/portfolio"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542729179.805,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542729181.011,
+          "responseStart": 1793542729205.618,
+          "responseEnd": 1793542729206.799
+        }
+      },
+      "timestamp": 1793542729208,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/stream-history/RELIANCE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "96"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 293,
+        "headersSize": 197,
+        "bodySize": 96,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "98-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/activity?mode=AUTHORIZED_LIVE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 403,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/portfolio"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542729175.841,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542729181.059,
+          "responseStart": 1793542729214.765,
+          "responseEnd": 1793542729215.871
+        }
+      },
+      "timestamp": 1793542729217,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/activity?mode=AUTHORIZED_LIVE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "2102"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 2301,
+        "headersSize": 199,
+        "bodySize": 2102,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "97-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/account?mode=AUTHORIZED_LIVE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 402,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/portfolio"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542729174.518,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542729180.006,
+          "responseStart": 1793542729215.439,
+          "responseEnd": 1793542729215.931
+        }
+      },
+      "timestamp": 1793542729219,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/account?mode=AUTHORIZED_LIVE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "518"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 716,
+        "headersSize": 198,
+        "bodySize": 518,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "99-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/history/RELIANCE?limit=1733",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 401,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/portfolio"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542729176.968,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542729177.881,
+          "responseStart": 1793542729222.462,
+          "responseEnd": 1793542729223.477
+        }
+      },
+      "timestamp": 1793542729225,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/history/RELIANCE?limit=1733",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "251387"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 251588,
+        "headersSize": 201,
+        "bodySize": 251387,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "100-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v1/research/forecasts?symbol=RELIANCE",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 408,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/portfolio"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542729177.042,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542729179.429,
+          "responseStart": 1793542729229.323,
+          "responseEnd": 1793542729229.491
+        }
+      },
+      "timestamp": 1793542729230,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v1/research/forecasts?symbol=RELIANCE",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:48 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "3826"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 4025,
+        "headersSize": 199,
+        "bodySize": 3826,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  },
+  {
+    "type": "event",
+    "method": "network.responseCompleted",
+    "params": {
+      "context": "40f4a4e6-e45a-41bd-a154-4bc06f77d725",
+      "isBlocked": false,
+      "navigation": null,
+      "redirectCount": 0,
+      "request": {
+        "request": "103-b17f3e4c-aee3-4795-ba69-e89a81e3939f",
+        "url": "http://127.0.0.1:8000/api/v2/strategy-terminal",
+        "method": "GET",
+        "bodySize": 0,
+        "headersSize": 397,
+        "headers": [
+          {
+            "name": "Host",
+            "value": {
+              "type": "string",
+              "value": "127.0.0.1:8000"
+            }
+          },
+          {
+            "name": "User-Agent",
+            "value": {
+              "type": "string",
+              "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0"
+            }
+          },
+          {
+            "name": "Accept",
+            "value": {
+              "type": "string",
+              "value": "*/*"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "value": {
+              "type": "string",
+              "value": "en-US,en;q=0.9"
+            }
+          },
+          {
+            "name": "Accept-Encoding",
+            "value": {
+              "type": "string",
+              "value": "gzip, deflate, br, zstd"
+            }
+          },
+          {
+            "name": "Referer",
+            "value": {
+              "type": "string",
+              "value": "http://127.0.0.1:8000/live-strategies"
+            }
+          },
+          {
+            "name": "Connection",
+            "value": {
+              "type": "string",
+              "value": "keep-alive"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Dest",
+            "value": {
+              "type": "string",
+              "value": "empty"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Mode",
+            "value": {
+              "type": "string",
+              "value": "cors"
+            }
+          },
+          {
+            "name": "Sec-Fetch-Site",
+            "value": {
+              "type": "string",
+              "value": "same-origin"
+            }
+          },
+          {
+            "name": "Priority",
+            "value": {
+              "type": "string",
+              "value": "u=0"
+            }
+          }
+        ],
+        "cookies": [],
+        "destination": "",
+        "initiatorType": "fetch",
+        "timings": {
+          "timeOrigin": 0,
+          "requestTime": 1793542730535.754,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0,
+          "dnsStart": 0,
+          "dnsEnd": 0,
+          "connectStart": 0,
+          "connectEnd": 0,
+          "tlsStart": 0,
+          "tlsEnd": 0,
+          "requestStart": 1793542730536.985,
+          "responseStart": 1793542730554.858,
+          "responseEnd": 1793542730554.994
+        }
+      },
+      "timestamp": 1793542730556,
+      "userContext": "default",
+      "response": {
+        "url": "http://127.0.0.1:8000/api/v2/strategy-terminal",
+        "protocol": "http/1.1",
+        "status": 200,
+        "statusText": "OK",
+        "fromCache": false,
+        "headers": [
+          {
+            "name": "date",
+            "value": {
+              "type": "string",
+              "value": "Sun, 01 Nov 2026 14:18:49 GMT"
+            }
+          },
+          {
+            "name": "server",
+            "value": {
+              "type": "string",
+              "value": "uvicorn"
+            }
+          },
+          {
+            "name": "content-length",
+            "value": {
+              "type": "string",
+              "value": "69722"
+            }
+          },
+          {
+            "name": "content-type",
+            "value": {
+              "type": "string",
+              "value": "application/json"
+            }
+          },
+          {
+            "name": "vary",
+            "value": {
+              "type": "string",
+              "value": "Origin"
+            }
+          },
+          {
+            "name": "cache-control",
+            "value": {
+              "type": "string",
+              "value": "no-store"
+            }
+          },
+          {
+            "name": "x-content-type-options",
+            "value": {
+              "type": "string",
+              "value": "nosniff"
+            }
+          }
+        ],
+        "mimeType": "application/json",
+        "bytesReceived": 69922,
+        "headersSize": 200,
+        "bodySize": 69722,
+        "content": {
+          "size": 0
+        }
+      }
+    }
+  }
+]

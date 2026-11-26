@@ -1,0 +1,47 @@
+[
+  {
+    "fold": 2021,
+    "model": "ridge",
+    "params": 100,
+    "calibration_used_for_selection": false
+  },
+  {
+    "fold": 2021,
+    "model": "xgb",
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 200
+    },
+    "calibration_used_for_selection": false
+  },
+  {
+    "fold": 2022,
+    "model": "ridge",
+    "params": 100,
+    "calibration_used_for_selection": false
+  },
+  {
+    "fold": 2022,
+    "model": "xgb",
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 200
+    },
+    "calibration_used_for_selection": false
+  },
+  {
+    "fold": 2023,
+    "model": "ridge",
+    "params": 100,
+    "calibration_used_for_selection": false
+  },
+  {
+    "fold": 2023,
+    "model": "xgb",
+    "params": {
+      "max_depth": 3,
+      "n_estimators": 200
+    },
+    "calibration_used_for_selection": false
+  }
+]

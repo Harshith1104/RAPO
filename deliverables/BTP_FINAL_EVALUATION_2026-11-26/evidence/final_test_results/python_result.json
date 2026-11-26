@@ -1,0 +1,312 @@
+{
+  "groups": {
+    "application": {
+      "counts": {
+        "passed": 327
+      },
+      "exit": 0,
+      "xml_sha256": "cd9b5bd7631c3932f07483f026fb612a9f410a71ac6d06be6de3f323aa9dc67f"
+    },
+    "recorder": {
+      "counts": {
+        "passed": 15
+      },
+      "exit": 0,
+      "xml_sha256": "cc664931849a9ed756850ba80ec7ce093c4cc21e65fffc14a9f77295ff2d71b6"
+    },
+    "b494_replay": {
+      "counts": {
+        "passed": 5
+      },
+      "exit": 0,
+      "xml_sha256": "b087ee862f5c463a7c10096261183a4373ea3b4121a9dd5de521324c2ea5ac2f"
+    },
+    "b496_replay": {
+      "counts": {
+        "passed": 7
+      },
+      "exit": 0,
+      "xml_sha256": "141ea4ec0af198cbd4db41c39eafefb1f9d5847bb7b2a3713c32e51680adc963"
+    },
+    "legacy": {
+      "counts": {
+        "xfail": 7
+      },
+      "exit": 0,
+      "xml_sha256": "cfba5697b5ac68c95b7d862a1f08bccd6dc2ccd8e2a6d3e71120f000eaf90dd6"
+    }
+  },
+  "active_passed": 354,
+  "archive_expected_failures": [
+    {
+      "node": "tests/test_safety_b493_legacy.py::test_F01_legacy_rejected_outcome_must_not_score",
+      "status": "XFAIL",
+      "reason": "B492-F01 sealed outcome drops provenance blocker",
+      "implementation": "research/monthly_b491 (legacy revision, B492 findings)",
+      "affects_evaluation_app": false,
+      "current_or_retained_counterpart": "Older source-provenance rejection is checked by repaired finality and outcome guards."
+    },
+    {
+      "node": "tests/test_safety_b493_legacy.py::test_F02_legacy_historical_action_correction_must_invalidate",
+      "status": "XFAIL",
+      "reason": "B492-F02 raw-identical action correction not propagated",
+      "implementation": "research/monthly_b491 (legacy revision, B492 findings)",
+      "affects_evaluation_app": false,
+      "current_or_retained_counterpart": "The current B4.9.6 correction replay checks that a known action survives missing evidence."
+    },
+    {
+      "node": "tests/test_safety_b493_legacy.py::test_F03_legacy_requires_deadline",
+      "status": "XFAIL",
+      "reason": "B492-F03 actual December1 calendar lacks five-session deadline",
+      "implementation": "research/monthly_b491 (legacy revision, B492 findings)",
+      "affects_evaluation_app": false,
+      "current_or_retained_counterpart": "Candidate 7's retained F03 calendar test exercises the required deadline field. Candidate 9 uses the preserved dependency binding."
+    },
+    {
+      "node": "tests/test_safety_b493_legacy.py::test_F04_legacy_abstention_must_be_durable",
+      "status": "XFAIL",
+      "reason": "B492-F04 abstention is stdout only",
+      "implementation": "research/monthly_b491 (legacy revision, B492 findings)",
+      "affects_evaluation_app": false,
+      "current_or_retained_counterpart": "The current B4.9.4 durable rejection and B4.9.6 intent acknowledgement replays pass."
+    },
+    {
+      "node": "tests/test_safety_b493_legacy.py::test_F05_legacy_empty_cap_count",
+      "status": "XFAIL",
+      "reason": "B492-F05 empty experiment has no cap accounting",
+      "implementation": "research/monthly_b491 (legacy revision, B492 findings)",
+      "affects_evaluation_app": false,
+      "current_or_retained_counterpart": "Candidate 7's retained F05/F06 scheduled-slot tests cover the cap. Candidate 9 inherits that implementation path."
+    },
+    {
+      "node": "tests/test_safety_b493_legacy.py::test_F06_legacy_terminal_must_survive_source_loss",
+      "status": "XFAIL",
+      "reason": "B492-F06 terminal sample recalculates and can reopen",
+      "implementation": "research/monthly_b491 (legacy revision, B492 findings)",
+      "affects_evaluation_app": false,
+      "current_or_retained_counterpart": "Candidate 9 independently exercised terminal correction and immutable receipt prefix behavior."
+    },
+    {
+      "node": "tests/test_safety_b493_legacy.py::test_F07_legacy_dependency_closure",
+      "status": "XFAIL",
+      "reason": "B492-F07 normalizer absent from runtime pins",
+      "implementation": "research/monthly_b491 (legacy revision, B492 findings)",
+      "affects_evaluation_app": false,
+      "current_or_retained_counterpart": "Candidate 9's fresh dependency-change adversary passed. Its sealed processing pins bind the normalizer."
+    }
+  ],
+  "original_19_failures": [
+    {
+      "historical_node": "tests/test_adversarial_b494.py::test_F01_final_source_review_cannot_predate_the_source_session",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 5,
+      "original_implementation": "research/safety_b493/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b494_replay.py::test_F01_final_source_review_cannot_predate_the_source_session",
+      "current_xml": "b494_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b494.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 5,
+      "original_implementation": "research/safety_b493/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b494_replay.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[other_asset_source]",
+      "current_xml": "b494_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b494.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 5,
+      "original_implementation": "research/safety_b493/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b494_replay.py::test_F02_known_correction_cannot_be_suppressed_by_missing_dependency[same_asset_source]",
+      "current_xml": "b494_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b494.py::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 5,
+      "original_implementation": "research/safety_b493/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b494_replay.py::test_F04_source_rejection_just_before_commit_must_leave_durable_reason",
+      "current_xml": "b494_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b494.py::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 5,
+      "original_implementation": "research/safety_b493/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b494_replay.py::test_F06_cap_must_freeze_an_invalidated_prediction_without_an_outcome",
+      "current_xml": "b494_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b496.py::test_F01_review_must_follow_all_consumed_observations[prediction]",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 6,
+      "original_implementation": "research/safety_b495/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b496_replay.py::test_F01_review_must_follow_all_consumed_observations[prediction]",
+      "current_xml": "b496_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b496.py::test_F01_review_must_follow_all_consumed_observations[outcome]",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 6,
+      "original_implementation": "research/safety_b495/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b496_replay.py::test_F01_review_must_follow_all_consumed_observations[outcome]",
+      "current_xml": "b496_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b496.py::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 6,
+      "original_implementation": "research/safety_b495/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b496_replay.py::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]",
+      "current_xml": "b496_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b496.py::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 6,
+      "original_implementation": "research/safety_b495/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b496_replay.py::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current",
+      "current_xml": "b496_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b496.py::test_F04_intent_ack_loss_must_not_claim_intent_absent",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 6,
+      "original_implementation": "research/safety_b495/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b496_replay.py::test_F04_intent_ack_loss_must_not_claim_intent_absent",
+      "current_xml": "b496_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_adversarial_b496.py::test_F04_namespace_initialization_race_is_explicitly_unresolved",
+      "original_xml": "python-corrected.xml",
+      "classification": "OLDER_RECORDER_COUNTEREXAMPLE",
+      "outcome": "UNCHANGED_ASSERTION_PASS_ON_CANDIDATE_9",
+      "original_candidate": 6,
+      "original_implementation": "research/safety_b495/adapter.py",
+      "current_node": "deliverables/BTP_FINAL_EVALUATION_2026-11-26/evidence/python/test_candidate9_b496_replay.py::test_F04_namespace_initialization_race_is_explicitly_unresolved",
+      "current_xml": "b496_replay.xml"
+    },
+    {
+      "historical_node": "tests/test_manual_evidence_b48.py::test_real_intake_no_silent_inference_or_protected_rewrite",
+      "original_xml": "python-corrected.xml",
+      "classification": "HISTORICAL_SNAPSHOT_SCOPE",
+      "outcome": "EARLIER_BYTES_RECONSTRUCTED",
+      "current_bytes_match_november24": true,
+      "baseline": "outputs/b4_8/manual_intake_v2/before.json",
+      "bound_file": "paper_trading/frontend/src/QuantTerminal.tsx",
+      "expected_sha256": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "current_sha256": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "baseline_clock": "2026-10-24T09:56:19.753545+00:00",
+      "baseline_clock_kind": "manifest",
+      "verified_archive": "outputs/rama_live_terminal_redesign/v1/original_sources/paper_trading/frontend/src/QuantTerminal.tsx"
+    },
+    {
+      "historical_node": "tests/test_monthly_b491.py::test_real_source_dry_run_and_global_preservation",
+      "original_xml": "python-corrected.xml",
+      "classification": "HISTORICAL_SNAPSHOT_SCOPE",
+      "outcome": "EARLIER_BYTES_RECONSTRUCTED",
+      "current_bytes_match_november24": true,
+      "baseline": "outputs/b4_9_1/v1/before.json",
+      "bound_file": "paper_trading/frontend/src/QuantTerminal.tsx",
+      "expected_sha256": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "current_sha256": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "baseline_clock": "2026-10-24T12:47:48.442157+00:00",
+      "baseline_clock_kind": "manifest",
+      "verified_archive": "outputs/rama_live_terminal_redesign/v1/original_sources/paper_trading/frontend/src/QuantTerminal.tsx"
+    },
+    {
+      "historical_node": "tests/test_protocol_b49.py::test_preservation_and_genuine_recorder_off",
+      "original_xml": "python-corrected.xml",
+      "classification": "HISTORICAL_SNAPSHOT_SCOPE",
+      "outcome": "EARLIER_BYTES_RECONSTRUCTED",
+      "current_bytes_match_november24": true,
+      "baseline": "outputs/b4_9/v1/before.json",
+      "bound_file": "paper_trading/frontend/src/QuantTerminal.tsx",
+      "expected_sha256": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "current_sha256": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "baseline_clock": "2026-10-24T12:00:01.827466+00:00",
+      "baseline_clock_kind": "manifest",
+      "verified_archive": "outputs/rama_live_terminal_redesign/v1/original_sources/paper_trading/frontend/src/QuantTerminal.tsx"
+    },
+    {
+      "historical_node": "tests/test_provenance_closure_b48_v3.py::test_no_source_review_or_preview_mutated_prior_seals_or_accounts",
+      "original_xml": "python-corrected.xml",
+      "classification": "HISTORICAL_SNAPSHOT_SCOPE",
+      "outcome": "EARLIER_BYTES_RECONSTRUCTED",
+      "current_bytes_match_november24": true,
+      "baseline": "outputs/b4_8/provenance_closure_v3/before.json",
+      "bound_file": "paper_trading/frontend/src/QuantTerminal.tsx",
+      "expected_sha256": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "current_sha256": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "baseline_clock": "2026-10-24T10:54:30.739303+00:00",
+      "baseline_clock_kind": "manifest",
+      "verified_archive": "outputs/rama_live_terminal_redesign/v1/original_sources/paper_trading/frontend/src/QuantTerminal.tsx"
+    },
+    {
+      "historical_node": "tests/test_rama_x_ax1.py::test_all_protected_research_models_accounts_and_ledger_preserved",
+      "original_xml": "python-corrected.xml",
+      "classification": "HISTORICAL_SNAPSHOT_SCOPE",
+      "outcome": "EARLIER_BYTES_RECONSTRUCTED",
+      "current_bytes_match_november24": true,
+      "baseline": "outputs/rama_x_ax1/v1/before.json",
+      "bound_file": "paper_trading/frontend/src/QuantTerminal.tsx",
+      "expected_sha256": "d26a86a1a6ca7c2f3553136399737581ae4d6c9d35709d5ca8a4201d51b8af22",
+      "current_sha256": "086125a147abdb9472e13935783142e1ff3ffc557f5ce92b8d9983a1799bf0ad",
+      "baseline_clock": "2026-10-27T07:43:54.902045+00:00",
+      "baseline_clock_kind": "manifest",
+      "verified_archive": "outputs/rama_live_terminal_redesign/v1/original_sources/paper_trading/frontend/src/QuantTerminal.tsx"
+    },
+    {
+      "historical_node": "paper_trading/tests/test_b0.py::test_every_pre_b0_file_preserved",
+      "original_xml": "backend.xml",
+      "classification": "HISTORICAL_SNAPSHOT_SCOPE",
+      "outcome": "ORIGINAL_PRE_B0_BYTES_NOT_FOUND",
+      "current_bytes_match_november24": true,
+      "baseline": "outputs/b0/v1/protected_before.json",
+      "bound_file": ".gitignore",
+      "expected_sha256": "3f67a50b515f2faaafd57ea96f30c2370a41c65a4656d4c35b6ec4b079128411",
+      "current_sha256": "60a7d47387e4bb3418cd9d1882aa2705d70e2cabf560993a6bf054ea63ebb355",
+      "baseline_clock": "2026-10-22T15:02:44.613012+05:30",
+      "baseline_clock_kind": "filesystem metadata",
+      "verified_archive": null
+    },
+    {
+      "historical_node": "research/rama_live_completion/v1/test_completion.py::test_real_account_projection_and_sources_stay_isolated",
+      "original_xml": "backend.xml",
+      "classification": "FIXTURE_INPUT_CORRECTED",
+      "outcome": "PASS_WITH_ORIGINAL_ASSERTIONS",
+      "current_node": "research/rama_live_completion/v1/test_completion.py::test_real_account_projection_and_sources_stay_isolated",
+      "current_xml": "application.xml",
+      "fixture_detail": "Actual master capture instant injected into sealed assertion body. Separate real-clock replay checks expiry."
+    },
+    {
+      "historical_node": "research/rama_live_terminal_redesign/v1/test_api.py::test_eligible_fixture_valuation_uses_exact_paise_and_expires",
+      "original_xml": "backend.xml",
+      "classification": "FIXTURE_INPUT_CORRECTED",
+      "outcome": "PASS_WITH_ORIGINAL_ASSERTIONS",
+      "current_node": "research/rama_live_terminal_redesign/v1/test_api.py::test_eligible_fixture_valuation_uses_exact_paise_and_expires",
+      "current_xml": "application.xml",
+      "fixture_detail": "Instrument key and quote ID populated. Separate guard tests remove each field to verify rejection."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x/run.py", line 117, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x/run.py", line 46, in main
+    sm,_,_=forecast_variants(strict,sy.to_numpy(),c.to_numpy(),p,h,e,cal,penalty);variants['S_strict_windows']=sm['X4']
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x/model.py", line 72, in forecast_variants
+    rel=fit_reliability(c,hazard,entropy,fixed,y,train,penalty)
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x/model.py", line 62, in fit_reliability
+    design=np.column_stack([intercept,*hz]);coef=ridge(design[valid],logloss[valid],penalty)
+                                                 ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/rama_x/model.py", line 45, in ridge
+    if good.sum()<126:raise ValueError('insufficient completed training pairs')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: insufficient completed training pairs

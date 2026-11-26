@@ -1,0 +1,8 @@
+{
+  "schema_version": "recovery-price-import-receipt-v1",
+  "scope": "Exact imported price panel/source manifest only; whole audit package sealed separately",
+  "output_sha256": {
+    "exchange_reference_panel.parquet": "9ed2e39793c63fb5c727396fe59ec22ea0683a1c1b588d4d7fb322e405a26c55",
+    "source_manifest.json": "9b51e2a23f46842a4449143c1d11faf1765f3f9175aecc1de218da53da23a255"
+  }
+}

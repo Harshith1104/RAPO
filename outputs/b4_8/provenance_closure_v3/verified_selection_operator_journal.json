@@ -1,0 +1,73 @@
+[
+  {
+    "observed_at": "2026-10-24T10:59:12.922192+00:00",
+    "operation": "navigate",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:14.616490+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:14.685654+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:14.719213+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:30.775905+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:30.784342+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:40.871200+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:40.912260+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:49.201492+00:00",
+    "operation": "click",
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:49.207879+00:00",
+    "operation": "click",
+    "status": "RuntimeError"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:49.212147+00:00",
+    "operation": "click",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:49.255015+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:59.471351+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-24T10:59:59.475106+00:00",
+    "operation": "read",
+    "status": "OBSERVED"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "test_database": "paper_trading/runtime/acceptance-v2/account.sqlite3",
+  "checks": [
+    {
+      "check": "backend_health",
+      "status": "PASS",
+      "port": 8001
+    },
+    {
+      "check": "frontend_http_and_api_proxy",
+      "status": "PASS",
+      "frontend_port": 5173,
+      "instruments": 40,
+      "browser_interactive_verified": false
+    },
+    {
+      "check": "cors_allowlisted_origins_only",
+      "status": "PASS"
+    },
+    {
+      "check": "buy_fees_and_idempotency",
+      "status": "PASS",
+      "quote_paise": 361609,
+      "fee_paise": 3617,
+      "cash_after_buy": 96380293
+    },
+    {
+      "check": "partial_sell_and_demo_pnl",
+      "status": "PASS",
+      "account": {
+        "initialized": true,
+        "epoch": 1,
+        "initial_paise": 100000000,
+        "cash_paise": 97825302,
+        "reserved_paise": 0,
+        "available_paise": 97825302,
+        "fee_bps": 10,
+        "positions": [
+          {
+            "symbol": "RELIANCE",
+            "quantity": 6,
+            "cost_paise": 2169654,
+            "mark_paise": 361614,
+            "market_value_paise": 2169684,
+            "unrealized_paise": 30,
+            "mark_status": "FRESH_SYNTHETIC"
+          }
+        ],
+        "valuation_paise": 99994986,
+        "realized_net_fees_paise": -5044,
+        "unrealized_paise": 30,
+        "total_pnl_paise": -5014,
+        "label": "SYNTHETIC_DEMONSTRATION_PNL_NOT_STRATEGY_PERFORMANCE"
+      },
+      "sell": {
+        "id": "b34d5687-9512-4ae0-bd24-ddad5fed0c3e",
+        "epoch": 1,
+        "idempotency_key": "b0-acceptance-sell-0001",
+        "symbol": "RELIANCE",
+        "side": "SELL",
+        "quantity": 4,
+        "quote_id": "f504d261-464a-47d7-989c-ddbfc3ec61f7",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 361614,
+        "fee_paise": 1447,
+        "gross_realized_paise": 20,
+        "created_at": "2026-10-22T09:51:49.057806+00:00",
+        "filled_at": "2026-10-22T09:51:49.057806+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      }
+    },
+    {
+      "check": "hash_bound_research_and_nonexecuting_preview",
+      "status": "PASS",
+      "version": "A3.5C/v2"
+    },
+    {
+      "check": "actual_backend_process_restart_persistence",
+      "status": "PASS"
+    },
+    {
+      "check": "insufficient_funds_and_real_time_stale_rejections",
+      "status": "PASS"
+    },
+    {
+      "check": "integer_ledger_and_reservation_invariants",
+      "status": "PASS"
+    }
+  ]
+}

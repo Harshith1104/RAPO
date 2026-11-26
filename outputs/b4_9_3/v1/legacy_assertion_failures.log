@@ -1,0 +1,106 @@
+FFFFFFF                                                                  [100%]
+=================================== FAILURES ===================================
+_______________ test_F01_legacy_rejected_outcome_must_not_score ________________
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-5/test_F01_legacy_rejected_outco0')
+
+    @pytest.mark.xfail(strict=True,reason='B492-F01 sealed outcome drops provenance blocker')
+    def test_F01_legacy_rejected_outcome_must_not_score(tmp_path):
+        a,p,c,t,b,pred,out=legacy_pair(tmp_path)
+        changed_review(out,lambda r:[row.update(origin_verified=False) for row in r['rows']])
+        result=a.outcome(pred['record_hash'],c,out)
+>       assert result['payload']['metrics'] is None
+E       AssertionError: assert {'ridge': -0.1731283422459893, 'momentum': -0.8509358288770055, 'delta_ic': 0.6778074866310162, 'n': 33} is None
+
+tests/test_safety_b493_legacy.py:37: AssertionError
+_________ test_F02_legacy_historical_action_correction_must_invalidate _________
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-5/test_F02_legacy_historical_act0')
+
+    @pytest.mark.xfail(strict=True,reason='B492-F02 raw-identical action correction not propagated')
+    def test_F02_legacy_historical_action_correction_must_invalidate(tmp_path):
+        a,p,c,t,b,pred,out=legacy_pair(tmp_path)
+        changed_review(out,lambda r:r['rows'][0]['actions']['events'].append(dict(event_type='Dividend',ex_date='2026-09-01')))
+>       assert a.outcome(pred['record_hash'],c,out)['payload']['input_revision_invalidated']
+E       assert False
+
+tests/test_safety_b493_legacy.py:44: AssertionError
+______________________ test_F03_legacy_requires_deadline _______________________
+
+    @pytest.mark.xfail(strict=True,reason='B492-F03 actual December1 calendar lacks five-session deadline')
+    def test_F03_legacy_requires_deadline():
+        c=closed_calendar();_,_,h=decision_window(c,'2026-12-01')
+        dates=[r['date'] for r in c['sessions']]
+>       assert dates.index(h[-1]['date'])+5<len(dates)
+E       AssertionError: assert (244 + 5) < 247
+E        +  where 244 = <built-in method index of list object at 0x7fb0ae1626c0>('2026-12-29')
+E        +    where <built-in method index of list object at 0x7fb0ae1626c0> = ['2026-01-01', '2026-01-02', '2026-01-05', '2026-01-06', '2026-01-07', '2026-01-08', ...].index
+E        +  and   247 = len(['2026-01-01', '2026-01-02', '2026-01-05', '2026-01-06', '2026-01-07', '2026-01-08', ...])
+
+tests/test_safety_b493_legacy.py:51: AssertionError
+__________________ test_F04_legacy_abstention_must_be_durable __________________
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-5/test_F04_legacy_abstention_mus0')
+
+    @pytest.mark.xfail(strict=True,reason='B492-F04 abstention is stdout only')
+    def test_F04_legacy_abstention_must_be_durable(tmp_path):
+        p,c,t,b=fixture(tmp_path/'input',14);a=approved_adapter(tmp_path/'op',p=p,clock=t)
+        assert a.record(c,b,'2026-11-02')['status']=='ABSTAIN'
+>       assert any('ABSTENTION' in e['kind'] for e in a._events())
+E       assert False
+E        +  where False = any(<generator object test_F04_legacy_abstention_must_be_durable.<locals>.<genexpr> at 0x7fb102e56dc0>)
+
+tests/test_safety_b493_legacy.py:58: AssertionError
+_______________________ test_F05_legacy_empty_cap_count ________________________
+
+    @pytest.mark.xfail(strict=True,reason='B492-F05 empty experiment has no cap accounting')
+    def test_F05_legacy_empty_cap_count():
+        p=current_protocol();r=evaluate([],p,sha(p),now='2042-01-01T00:00:00Z',namespace='SYNTHETIC_QA')
+>       assert r['scheduled_month_slots']==180
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'scheduled_month_slots'
+
+tests/test_safety_b493_legacy.py:64: KeyError
+______________ test_F06_legacy_terminal_must_survive_source_loss _______________
+
+tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-5/test_F06_legacy_terminal_must_0')
+
+    @pytest.mark.xfail(strict=True,reason='B492-F06 terminal sample recalculates and can reopen')
+    def test_F06_legacy_terminal_must_survive_source_loss(tmp_path):
+        a,p,c,t,b,pred,out=legacy_pair(tmp_path);o=a.outcome(pred['record_hash'],c,out);events=[]
+        for i,m in enumerate(pd.period_range('2030-01',periods=126,freq='M')):
+            pe=copy.deepcopy(pred);pe['record_hash']='SYNTHETIC_'+str(i);q=pe['payload']
+            q['signal_session']=str(m.start_time.date());q['approved_first_signal']='2030-01-01'
+            q['outcome_sessions']=[str(x.date()) for x in pd.bdate_range(m.start_time,periods=20)]
+            oe=copy.deepcopy(o);oe['payload']['prediction_hash']=pe['record_hash'];oe['payload']['outcome_endpoint']=q['outcome_sessions'][-1]
+            oe['payload']['metrics']=dict(ridge=.05+i*.0001,momentum=.01,delta_ic=.04+i*.0001,n=33)
+            events += [pe,oe]
+        first=evaluate(events,p,sha(p),now='2040-06-01T00:00:00Z',namespace='SYNTHETIC_QA');assert first['matched_months']==126
+        b.unlink()  # isolated temporary source only; never an archived file
+        second=evaluate(events,p,sha(p),now='2040-06-01T00:00:00Z',namespace='SYNTHETIC_QA')
+>       assert second['matched_months']==126
+E       assert 0 == 126
+
+tests/test_safety_b493_legacy.py:80: AssertionError
+______________________ test_F07_legacy_dependency_closure ______________________
+
+    @pytest.mark.xfail(strict=True,reason='B492-F07 normalizer absent from runtime pins')
+    def test_F07_legacy_dependency_closure():
+        p=current_protocol();pins=p['processing']['code_hashes']|p['processing']['base_code_hashes']
+>       assert str(Path('research/prospective_b45/data.py').resolve()) in pins
+E       AssertionError: assert '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py' in {'/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/monthly_b491/calendar.py': '9a686e7030f9f18404ccd5947fb...BTP_Eval_NEW/research/monthly_b491/commit.py': '20cc098c79c5e30414ebdd88a8932b3c230fe1b4641523c7113c8cf936e2a22a', ...}
+E        +  where '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py' = str(PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py'))
+E        +    where PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/prospective_b45/data.py') = resolve()
+E        +      where resolve = PosixPath('research/prospective_b45/data.py').resolve
+E        +        where PosixPath('research/prospective_b45/data.py') = Path('research/prospective_b45/data.py')
+
+tests/test_safety_b493_legacy.py:86: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_safety_b493_legacy.py::test_F01_legacy_rejected_outcome_must_not_score
+FAILED tests/test_safety_b493_legacy.py::test_F02_legacy_historical_action_correction_must_invalidate
+FAILED tests/test_safety_b493_legacy.py::test_F03_legacy_requires_deadline - ...
+FAILED tests/test_safety_b493_legacy.py::test_F04_legacy_abstention_must_be_durable
+FAILED tests/test_safety_b493_legacy.py::test_F05_legacy_empty_cap_count - Ke...
+FAILED tests/test_safety_b493_legacy.py::test_F06_legacy_terminal_must_survive_source_loss
+FAILED tests/test_safety_b493_legacy.py::test_F07_legacy_dependency_closure
+7 failed in 8.94s

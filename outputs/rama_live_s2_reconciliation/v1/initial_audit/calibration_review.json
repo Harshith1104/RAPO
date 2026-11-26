@@ -1,0 +1,176 @@
+{
+  "status": "BLOCKED_CURRENT_RISK_COHORT_AND_HDFCBANK_BASIS",
+  "frozen_candidate_exists": true,
+  "application_requires_new_fit": false,
+  "application_requires_current_future_labels": false,
+  "time_expiry_inferred_from_2023": false,
+  "archived_fold": 2023,
+  "model": "ridge",
+  "artifact_file": "outputs/b4_3/v2/calibration.json",
+  "artifact_sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+  "candidate": {
+    "slope_20": 0.0005129248351150667,
+    "residual_sd_20": 0.0678742266585428,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2023,
+    "model": "ridge",
+    "calibration_dates": 162,
+    "prediction_error_rank_sd": 0.2881928432015318,
+    "training_end": "2020-11-13",
+    "calibration_end": "2022-12-30"
+  },
+  "exact_transform": "pct=rank(score,pct=True)-0.5; mu=clip(pct*slope_20/20,-0.002,0.002)",
+  "slope_training": "dot(cs,centered_future_return20)/(dot(cs,cs)+100), then multiply by0.1",
+  "score_centering": "Rank percentiles on the exact S2 risk-eligible stock pool, not raw Ridge scores",
+  "target_centering": "Held-out20-session stock price return minus same-date calibration cross-sectional mean",
+  "active_not_absolute_return": true,
+  "units": "daily_decimal_active_price_return",
+  "horizon_input": 20,
+  "horizon_output": 1,
+  "conversion": "Existing first-order /20, not compounded wealth or cash-inclusive total return",
+  "archived_scope": "Held-out2022 calibration for the frozen2023 outer-fold Ridge; no evaluation labels needed at inference",
+  "current_rank_model_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "current_cohort": [
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HDFCBANK",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "INFY",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI"
+  ],
+  "current_mu": null,
+  "current_compatibility_binding": null,
+  "missing_review": "No existing deployment/scoped review binds this archived mean map to the2026 B48 event-screened source/label basis and current risk-eligible cohort. Rank-only input admission did not qualify expected-return magnitudes.",
+  "required_review_fields": [
+    "exact Ridge file/artifact hash",
+    "calibration file and selected Ridge-row hash",
+    "supported current source/label basis",
+    "supported cohort and risk-pool reranking rule",
+    "20-session active-price-return target and daily /20 convention",
+    "shrinkage and cap retained",
+    "nonfuture training/calibration endpoints and actual availability",
+    "explicit read-only mean-map compatibility conclusion"
+  ],
+  "scope_note": "Mathematical deployability is established; current mean admission is not inferred from numerical computability or an invented expiry date.",
+  "current_long_source_basis_conflicts": [
+    {
+      "symbol": "HDFCBANK",
+      "session": "2024-05-02",
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "provider": {
+        "open": 761.0,
+        "high": 768.5,
+        "low": 760.2,
+        "close": 766.1,
+        "volume": 33475006
+      },
+      "official": {
+        "open": 1522.0,
+        "high": 1537.0,
+        "low": 1520.35,
+        "close": 1532.25,
+        "volume": 16737503.0
+      },
+      "price_ratio": 2.0000652656311186,
+      "volume_ratio": 2.0,
+      "action_context": "HDFCBANK1:1 bonus26August2025; split/bonus-style price/quantity adjustment is explanatory, not an admitted raw-unit inversion",
+      "silent_correction": false,
+      "whole_long_window_admitted": false
+    }
+  ],
+  "current_risk_pool": [],
+  "compatibility_assessment": "Frozen model/feature and horizon contracts match; long-source raw-unit and full action-mask conventions fail admission. Same15 risk cohort is numerically available but not source-qualified. Mathematical applicability does not resolve current magnitude/selection transport.",
+  "no_expiry_inferred_from_fold_year": true,
+  "no_future_current_labels_required": true,
+  "no_retraining_performed": true,
+  "exact_model_values_match_frozen": true,
+  "feature_order": [
+    "ret1",
+    "ret5",
+    "momentum20",
+    "logsum60",
+    "vol20",
+    "vol60",
+    "downside20",
+    "beta60",
+    "relative20",
+    "momentum_rank",
+    "volatility_rank",
+    "market20",
+    "market_vol20",
+    "breadth",
+    "dispersion"
+  ],
+  "frozen_feature_order": null,
+  "feature_dimensions": 15,
+  "scaling_dimensions": 15,
+  "median_imputation_dimensions": 15,
+  "new_fit_required": false,
+  "qualified_risk_symbols": [
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "INFY",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI"
+  ],
+  "actual_qualified_risk_pool_size": 14,
+  "passed_components": [
+    "same saved model values/hash",
+    "15feature formula/order and preprocessing dimensions",
+    "same20-session daily active-price-return map",
+    "nonfuture chronological training/calibration endpoints"
+  ],
+  "unresolved_components": [
+    "HDFCBANK long price/quantity basis",
+    "required15-stock risk pool has only14 source-qualified members",
+    "magnitude/selection applicability to the resulting admitted current pool"
+  ],
+  "selected_artifact_refs": [
+    {
+      "path": "outputs/b4_3/v2/calibration.json",
+      "sha256": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475"
+    },
+    {
+      "path": "outputs/b4_3/v2/models/ridge_2023.json",
+      "sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1"
+    },
+    {
+      "path": "outputs/b4_3/v2/walk_forward_splits.csv",
+      "sha256": "c6487759d39baac10b199b11651ff1315e607b2e9d0b7ba9264c8d23aeed8f30"
+    },
+    {
+      "path": "research/rama_rank/core.py",
+      "sha256": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745"
+    },
+    {
+      "path": "research/rama_rank/run.py",
+      "sha256": "06c184ffb2bacfac9ce1143339098bb454841f882e855299cc3b54206a18bcfa"
+    }
+  ]
+}

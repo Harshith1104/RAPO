@@ -1,0 +1,148 @@
+[
+  {
+    "filename": "SE Disclosure of Record Date BB.pdf",
+    "source_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/disclosures-_-exchange-intimations/2026-2027/se-disclosure-of-record-date-bb.pdf",
+    "attempts": 1,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:57:38.508678+00:00",
+    "http_status": 200,
+    "received_sha256": "53878c5f0d4c012cd41266e324f26a703d8a23ec0abba8966f917d0c1613f578",
+    "received_bytes": 178621,
+    "matches_original": true,
+    "status": "INDEPENDENT_EXACT_BYTE_MATCH",
+    "checked_at": "2026-10-24T09:57:39.804804+00:00"
+  },
+  {
+    "filename": "SE with LoF.pdf",
+    "source_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/newspaper-publications/fy2026-27/se-with-lof.pdf",
+    "attempts": 1,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:57:39.804926+00:00",
+    "http_status": 200,
+    "received_sha256": "367405aca3461930ebaad1ae7306cec0953ff9654808ba21bfbaf99726398b8e",
+    "received_bytes": 1743032,
+    "matches_original": true,
+    "status": "INDEPENDENT_EXACT_BYTE_MATCH",
+    "checked_at": "2026-10-24T09:57:42.996237+00:00"
+  },
+  {
+    "filename": "Newspaper Publication  Completion of dispatch of Letter of Offer.pdf",
+    "source_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/newspaper-publications/fy2026-27/newspaper-publication--completion-of-dispatch-of-letter-of-offer.pdf",
+    "attempts": 1,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:57:42.996558+00:00",
+    "http_status": 200,
+    "received_sha256": "0cf61eb1a73c0e766ea650e418cf1364cd49f061fe349099c392d8a0393296b7",
+    "received_bytes": 9826061,
+    "matches_original": true,
+    "status": "INDEPENDENT_EXACT_BYTE_MATCH",
+    "checked_at": "2026-10-24T09:57:44.834907+00:00"
+  },
+  {
+    "filename": "Newspaper Advertisement - Post Buyback.pdf",
+    "source_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/newspaper-publications/fy2026-27/newspaper-advertisement---post-buyback.pdf",
+    "attempts": 1,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:57:44.835445+00:00",
+    "http_status": 200,
+    "received_sha256": "b6c2e0f901c1420da054d8b951308435bcdea4d0995bdc13d062daf3477be52e",
+    "received_bytes": 4819078,
+    "matches_original": true,
+    "status": "INDEPENDENT_EXACT_BYTE_MATCH",
+    "checked_at": "2026-10-24T09:57:46.375384+00:00"
+  },
+  {
+    "filename": "BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+    "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260116_F_0000.csv.zip",
+    "attempts": 1,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:57:46.375743+00:00",
+    "status": "UNAVAILABLE_TIMEOUT_OR_BOUNDED_TRANSFER",
+    "checked_at": "2026-10-24T09:57:57.324932+00:00"
+  },
+  {
+    "filename": "BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+    "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261019_F_0000.csv.zip",
+    "attempts": 1,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:57:57.325365+00:00",
+    "status": "UNAVAILABLE_TIMEOUT_OR_BOUNDED_TRANSFER",
+    "checked_at": "2026-10-24T09:58:08.250447+00:00"
+  },
+  {
+    "filename": "BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+    "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip",
+    "attempts": 0,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:58:08.250770+00:00",
+    "status": "NOT_RETRIED_AFTER_TWO_NSE_TRANSFER_FAILURES",
+    "checked_at": "2026-10-24T09:58:08.250802+00:00"
+  },
+  {
+    "filename": "NSE_CM_security_16012026.csv.gz",
+    "source_url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_16012026.csv.gz",
+    "attempts": 0,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:58:08.250920+00:00",
+    "status": "NOT_RETRIED_AFTER_TWO_NSE_TRANSFER_FAILURES",
+    "checked_at": "2026-10-24T09:58:08.250937+00:00"
+  },
+  {
+    "filename": "NSE_CM_security_19102026.csv.gz",
+    "source_url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_19102026.csv.gz",
+    "attempts": 0,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:58:08.250995+00:00",
+    "status": "NOT_RETRIED_AFTER_TWO_NSE_TRANSFER_FAILURES",
+    "checked_at": "2026-10-24T09:58:08.251009+00:00"
+  },
+  {
+    "filename": "NSE_CM_security_23102026.csv.gz",
+    "source_url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_23102026.csv.gz",
+    "attempts": 0,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:58:08.251055+00:00",
+    "status": "NOT_RETRIED_AFTER_TWO_NSE_TRANSFER_FAILURES",
+    "checked_at": "2026-10-24T09:58:08.251068+00:00"
+  },
+  {
+    "filename": "EQUITY_L.csv",
+    "source_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+    "attempts": 0,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:58:08.251118+00:00",
+    "status": "NOT_RETRIED_AFTER_TWO_NSE_TRANSFER_FAILURES",
+    "checked_at": "2026-10-24T09:58:08.251133+00:00"
+  },
+  {
+    "filename": "symbolchange.csv",
+    "source_url": "https://nsearchives.nseindia.com/content/equities/symbolchange.csv",
+    "attempts": 0,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:58:08.251209+00:00",
+    "status": "NOT_RETRIED_AFTER_TWO_NSE_TRANSFER_FAILURES",
+    "checked_at": "2026-10-24T09:58:08.251222+00:00"
+  },
+  {
+    "filename": "namechange.csv",
+    "source_url": "https://nsearchives.nseindia.com/content/equities/namechange.csv",
+    "attempts": 0,
+    "original_download_time": null,
+    "request_type": "ORDINARY_PUBLIC_SOURCE_AUTHENTICITY_CHECK_NOT_NEW_PANEL",
+    "started_at": "2026-10-24T09:58:08.251264+00:00",
+    "status": "NOT_RETRIED_AFTER_TWO_NSE_TRANSFER_FAILURES",
+    "checked_at": "2026-10-24T09:58:08.251276+00:00"
+  }
+]

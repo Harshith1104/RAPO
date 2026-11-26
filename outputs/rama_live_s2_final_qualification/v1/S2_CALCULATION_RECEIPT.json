@@ -1,0 +1,21 @@
+{
+  "schema": "FIRST_CURRENT_S2_SHADOW_CALCULATION_V1",
+  "sealed_at": "2026-10-31T08:02:19.039949+00:00",
+  "actual_computation_start": "2026-10-31T08:02:19.013760+00:00",
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "sha256": {
+    "outputs/rama_live_s2_final_qualification/v1/CURRENT_S2_CALCULATION.json": "d6a6b81028bd82b2b4211156b50dce29a3226f59bdf58f42d8db254488e60cb3",
+    "outputs/rama_live_s2_final_qualification/v1/CURRENT_S2_PORTFOLIO.csv": "af5d73421b0741f324bac194293a7691d77ab7851934155980135befb423af4c",
+    "outputs/rama_live_s2_final_qualification/v1/FINAL_QUALIFIED_RETURNS.csv": "17f7172c0114992ed172c93ac68de6aa7e9be1210c03fb8fc891a285fd335d78",
+    "outputs/rama_live_s2_final_qualification/v1/final_admission.json": "70629825e674dd835f3ca67dc987d43fb84bf9f4f37cffd322f9390d0fa17aa4",
+    "outputs/rama_live_s2_final_qualification/v1/frozen_calibration_admission.json": "65707b3ec169710728caeae69ab7ac367afe4a731813c1038657c59b5d318c3b",
+    "outputs/rama_live_s2_final_qualification/v1/input_manifest.json": "fd0cfb45b544e23612997e328811343fcd3f372aaf58efb06fb93177159ece7e",
+    "outputs/rama_live_s2_final_qualification/v1/calculation_started.json": "de549631fd2d9328ae4791765c67da6290a0fd8c482ac55eafccc2a37601c151"
+  },
+  "current_estimator_calls": 1,
+  "current_optimizer_calls": 1,
+  "new_Ridge_inference": 0,
+  "orders": 0,
+  "committed_to_genuine_ledger": false
+}

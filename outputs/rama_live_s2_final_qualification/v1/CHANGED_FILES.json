@@ -1,0 +1,22 @@
+{
+  "added_source_files": [
+    "research/rama_live_s2_final_qualification/v1/core.py",
+    "research/rama_live_s2_final_qualification/v1/audit.py",
+    "research/rama_live_s2_final_qualification/v1/test_final.py",
+    "research/rama_live_s2_final_qualification/v1/preserve.py",
+    "research/rama_live_s2_final_qualification/v1/calculate.py",
+    "research/rama_live_s2_final_qualification/v1/test_saved_result.py",
+    "research/rama_live_s2_final_qualification/v1/finalize.py"
+  ],
+  "existing_files_modified": [],
+  "added_source_sha256": {
+    "research/rama_live_s2_final_qualification/v1/core.py": "71112f38450ec69febfa35432c9ae4d173a76d258ffeebbcdba5f60b39db9354",
+    "research/rama_live_s2_final_qualification/v1/audit.py": "3c2cf6b1d9b33ac749de9e892b0623f63a4020678565f4ac783a5435eb4af9d8",
+    "research/rama_live_s2_final_qualification/v1/test_final.py": "abdfd9a8a4a9d5049cf2c88a82e368650f6dc0385ecd2ea136d2343f1c3d8ede",
+    "research/rama_live_s2_final_qualification/v1/preserve.py": "9c10b29618dd095643c926ad31e29103784777a6714b06692f42f265077ead6c",
+    "research/rama_live_s2_final_qualification/v1/calculate.py": "139ccb51da3758a992f2ae4626b9e70d0ae2e7397f0c053431578b7107b85439",
+    "research/rama_live_s2_final_qualification/v1/test_saved_result.py": "1dd6a245caa24ffa649468aa43fa7fa24ece12e986a8aea08aa5ffa7e08afced",
+    "research/rama_live_s2_final_qualification/v1/finalize.py": "1d8cf6cf4bd0a8f63896cad8636641d8ef9ea9d0709665a0353b692fd20a882d"
+  },
+  "output_namespace": "outputs/rama_live_s2_final_qualification/v1"
+}

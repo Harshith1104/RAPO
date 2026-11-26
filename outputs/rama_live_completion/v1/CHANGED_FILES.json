@@ -1,0 +1,45 @@
+{
+  "amended": [
+    "paper_trading/strategy_terminal_api.py",
+    "paper_trading/frontend/src/ui/StrategyTerminal.tsx",
+    "paper_trading/frontend/src/ui/strategy-terminal.css",
+    "paper_trading/frontend/src/ui/AppShell.tsx"
+  ],
+  "added": [
+    "research/rama_live_completion/v1/test_completion.py",
+    "research/rama_live_completion/v1/serve_validation.py",
+    "research/rama_live_completion/v1/finalize.py",
+    "research/rama_live_completion/v1/evidence.py",
+    "research/rama_live_completion/v1/browser.py",
+    "research/rama_live_completion/v1/acquire.py",
+    "paper_trading/strategy_completion.py",
+    "paper_trading/strategy_quote_check.py",
+    "paper_trading/strategy_completion_api.py",
+    "paper_trading/rama_x_deployment.py",
+    "paper_trading/frontend/tests/strategyCompletion.test.mjs"
+  ],
+  "before_sha256": {
+    "paper_trading/strategy_terminal_api.py": "d96c50ac3181d892ff1da24f7cf9798daf1ffe3d2548d0e3cd39e2a349dc5206",
+    "paper_trading/frontend/src/ui/StrategyTerminal.tsx": "4be3cceca59ba5b9fffb3d04b7212e0b1af61d776f713dd50096d4c1be91311d",
+    "paper_trading/frontend/src/ui/strategy-terminal.css": "8106c817c0af769da46ed76e6e95a1a6601344defb9c6cf1a5f9e06df0481fb1",
+    "paper_trading/frontend/src/ui/AppShell.tsx": "59ed7c3c2779825ef7f74994193e99637f74d0a99210f37f60e1b2b64006f83d"
+  },
+  "after_sha256": {
+    "paper_trading/strategy_terminal_api.py": "3b0aaba038f3d308e1f4c5bdf5ec4549b50be0829d3d9bb9ea96ac729d038337",
+    "paper_trading/frontend/src/ui/StrategyTerminal.tsx": "6ee42d1321d9aff4318cad537c44f2dd1aa49defa431a1898d4bd5b4dd2e0961",
+    "paper_trading/frontend/src/ui/strategy-terminal.css": "7527e647b88d731efe7a319d715f2b6026834bf58b061f5e12eb4b1d72aa7b28",
+    "paper_trading/frontend/src/ui/AppShell.tsx": "9bc47ec2ef7e5306ae4f78cf86eacb97051be596ac9528f6f66625ad4324215b",
+    "research/rama_live_completion/v1/test_completion.py": "f531d667d680f32f86db67fb1db6a746ed4b182aa8086568d8f0fc202a2af7dd",
+    "research/rama_live_completion/v1/serve_validation.py": "4d92e85e6498ab4f36310bd82fa270fd76e9bb4a206e970dee2c4f1233ac402b",
+    "research/rama_live_completion/v1/finalize.py": "960bcd1bfc47fb24ca0d3856578920e45f9ae9d0613ae90c2319153e509f3948",
+    "research/rama_live_completion/v1/evidence.py": "392c68a9099438a4f48c2416d059a5ebabe78de7965e9f44e072890baecedd74",
+    "research/rama_live_completion/v1/browser.py": "3058be25f1a182ed73eba30923a31a2024d8c888ecf2aff9f1553cb0976c536b",
+    "research/rama_live_completion/v1/acquire.py": "9d38544f2bbf47926c89593859f5335c9921bf9f32727206be74999cb6fcb22c",
+    "paper_trading/strategy_completion.py": "0c5c44206ffcd63a7f27513bba0a703c16c24fc9c0859a5df3ce41f54ba8b27d",
+    "paper_trading/strategy_quote_check.py": "a96231fc1aa074236a9f8a753c078d17bbadd7da5457a443253efc457436f4d2",
+    "paper_trading/strategy_completion_api.py": "ccb89052c0754cd1287fbb03a85a33710aa698142950f4d5929c9ed3c8e80675",
+    "paper_trading/rama_x_deployment.py": "c27622eb515f3a404d0051c372fbcd9a1e81ac174612d8e70907f1d6f95ec4d8",
+    "paper_trading/frontend/tests/strategyCompletion.test.mjs": "f7864ad1657c1c0de393eef3dd3011be8be02b713dfb64c8c3fd030cef06d8e1"
+  },
+  "underlying_account_order_and_research_model_code_modified": false
+}

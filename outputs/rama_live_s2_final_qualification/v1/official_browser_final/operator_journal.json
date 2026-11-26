@@ -1,0 +1,237 @@
+[
+  {
+    "observed_at": "2026-10-31T07:54:42.435364+00:00",
+    "request": {
+      "op": "navigate",
+      "url": "https://www.nseindia.com/report-detail/eq_security"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:54:48.984023+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({url:location.href,title:document.title,body:document.body.innerText.slice(-2100),controls:[...document.querySelectorAll('input,select')].filter(e=>e.getClientRects().length).map(e=>({html:e.outerHTML.slice(0,600),value:e.value}))})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:54:53.473444+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('#hsa-symbol');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:54:53.536886+00:00",
+    "request": {
+      "op": "press",
+      "keys": [
+        "H",
+        "D",
+        "F",
+        "C",
+        "B",
+        "A",
+        "N",
+        "K"
+      ]
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:00.001367+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('[role=\"option\"],.tt-suggestion')].filter(e=>e.getClientRects().length).map(e=>({text:e.innerText,html:e.outerHTML.slice(0,500)})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:08.322591+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.tt-suggestion')].find(e=>e.getClientRects().length&&e.innerText.includes('HDFCBANK'));e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:08.369928+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('#hsa_Series_filter');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:08.430420+00:00",
+    "request": {
+      "op": "press",
+      "keys": [
+        "e",
+        "q",
+        "\ue007"
+      ]
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:08.471653+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({series:document.querySelector('#hsa_Series_filter').value,custom:[...document.querySelectorAll('a[data-val=\"Custom\"]')].map(e=>e.outerHTML),body:document.body.innerText.slice(-2500)})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:13.042519+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('a[data-val=\"Custom\"]')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:13.090570+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('input,button')].filter(e=>e.getClientRects().length&&(/date|from|to|go/i.test(e.outerHTML))).map(e=>({html:e.outerHTML.slice(0,500),value:e.value})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:19.971463+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=document.querySelector('#pbc-startDate');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:20.007164+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"period\"]');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:20.027708+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"]>div:first-child');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:20.047244+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('[data-role=\"navigator\"]>div:first-child');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:20.066242+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...([...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length)).querySelectorAll('td div')].find(e=>e.textContent==='May');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:20.091401+00:00",
+    "request": {
+      "op": "click",
+      "expression": "(()=>{const e=[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"2\"][month=\"4\"][year=\"2024\"] div');e.scrollIntoView({block:'center',behavior:'instant'});return e;})()"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:25.398978+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#pbc-endDate')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:25.449232+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('.gj-picker')].find(e=>e.getClientRects().length).querySelector('td[day=\"30\"][month=\"9\"][year=\"2026\"] div')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:25.475003+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify([...document.querySelectorAll('#pbc-startDate,#pbc-endDate,#hsa-symbol,#hsa_Series_filter')].map(e=>({id:e.id,value:e.value})))"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:25.476649+00:00",
+    "request": {
+      "op": "click",
+      "expression": "[...document.querySelectorAll('button[type=\"submit\"]')].find(e=>e.getClientRects().length&&e.textContent.trim()==='GO')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:30.175071+00:00",
+    "request": {
+      "op": "snapshot",
+      "name": "hdf_official_history_query"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:30.247758+00:00",
+    "request": {
+      "op": "read",
+      "expression": "JSON.stringify({text:document.body.innerText.slice(700,4600),downloads:[...document.querySelectorAll('a')].filter(e=>e.getClientRects().length&&/Download/.test(e.innerText)).map(e=>({text:e.innerText,html:e.outerHTML.slice(0,900)})),rowcount:[...document.querySelectorAll('table')].map(e=>({id:e.id,rows:e.querySelectorAll('tbody tr').length}))})"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:39.480580+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#downloadcsvSecuritywisearchive')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:55:46.389651+00:00",
+    "request": {
+      "op": "files"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:56:17.313763+00:00",
+    "request": {
+      "op": "snapshot",
+      "name": "hdf_official_history_download_context"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:56:17.377027+00:00",
+    "request": {
+      "op": "click",
+      "expression": "document.querySelector('#downloadcsvSecuritywisearchive')"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "observed_at": "2026-10-31T07:56:51.694008+00:00",
+    "request": {
+      "op": "files"
+    },
+    "status": "OBSERVED"
+  }
+]

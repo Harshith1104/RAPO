@@ -1,0 +1,73 @@
+{
+  "schema_version": "B48_MANUAL_BUYBACK_RECONCILIATION_V2",
+  "symbol": "BAJAJ-AUTO",
+  "issuer": "Bajaj Auto Limited",
+  "isin": "INE917I01010",
+  "announcement_board_date": "2026-05-06",
+  "shareholder_approval_date": "2026-06-18",
+  "public_announcement_document_date": "2026-06-19",
+  "public_announcement_publication": "2026-06-22",
+  "standalone_public_announcement_file_present": false,
+  "announcement_dates_source": "Cross-references in authenticated supplied Letter of Offer; not a separately downloaded public announcement",
+  "record_date": "2026-06-24",
+  "ex_date": "2026-06-24",
+  "ex_date_source": "Sealed B4.8 official NSE action-table extraction; additionally same date in unbound local CSV. NOT inferred from record-date PDF.",
+  "maximum_shares": 4694000,
+  "offer_price_inr": 12000,
+  "face_value_inr": 10,
+  "maximum_consideration_inr_excluding_transaction_costs": 56328000000,
+  "method": "PROPORTIONATE_TENDER_OFFER",
+  "opens": "2026-07-01",
+  "closes": "2026-07-07",
+  "settlement_reported": "2026-07-14",
+  "actual_shares_bought_back_reported": 4694000,
+  "valid_bid_count_reported": 423045,
+  "valid_shares_tendered_reported": 22136834,
+  "newspaper_advertisement_date": "2026-07-15",
+  "newspaper_publication_date": "2026-07-16",
+  "completion_scope": "Post-advertisement reports buyback acceptance/settlement; extinguishment dates July21/23 are scheduled in that document, NOT independently established completed extinguishment",
+  "entitlement_ratios": {
+    "reserved_small_shareholders": "17 for every 61 on record date",
+    "other_eligible_shareholders": "17 for every 525 on record date"
+  },
+  "participation_scope": "Holder-specific entitlement/acceptance subject to tender terms; no personal participation, guaranteed acceptance or proceeds inferred",
+  "isin_page": "Supplied LoF section6.3; actual source document contains INE917I01010",
+  "source_files": [
+    {
+      "filename": "SE Disclosure of Record Date BB.pdf",
+      "sha256": "53878c5f0d4c012cd41266e324f26a703d8a23ec0abba8966f917d0c1613f578",
+      "official_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/disclosures-_-exchange-intimations/2026-2027/se-disclosure-of-record-date-bb.pdf",
+      "independent_current_byte_match": true
+    },
+    {
+      "filename": "SE with LoF.pdf",
+      "sha256": "367405aca3461930ebaad1ae7306cec0953ff9654808ba21bfbaf99726398b8e",
+      "official_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/newspaper-publications/fy2026-27/se-with-lof.pdf",
+      "independent_current_byte_match": true
+    },
+    {
+      "filename": "Newspaper Publication  Completion of dispatch of Letter of Offer.pdf",
+      "sha256": "0cf61eb1a73c0e766ea650e418cf1364cd49f061fe349099c392d8a0393296b7",
+      "official_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/newspaper-publications/fy2026-27/newspaper-publication--completion-of-dispatch-of-letter-of-offer.pdf",
+      "independent_current_byte_match": true
+    },
+    {
+      "filename": "Newspaper Advertisement - Post Buyback.pdf",
+      "sha256": "b6c2e0f901c1420da054d8b951308435bcdea4d0995bdc13d062daf3477be52e",
+      "official_url": "https://www.bajajauto.com/-/media/images/bajajauto/media-kit/press-release/disclosures/newspaper-publications/fy2026-27/newspaper-advertisement---post-buyback.pdf",
+      "independent_current_byte_match": true
+    }
+  ],
+  "visual_review": "Post Buyback PDF page5 rendered and inspected because newspaper custom-font extraction is unreliable; page image retained",
+  "event_mask_sessions": [
+    "2026-06-24",
+    "2026-06-25"
+  ],
+  "original_mask_semantics_preserved": true,
+  "original_B48_provider_omission_retained": true,
+  "model_training_changed": false,
+  "own_shareholder_participation_assumed": false,
+  "buyback_cash_added": false,
+  "price_rescaled": false,
+  "pnl": null
+}

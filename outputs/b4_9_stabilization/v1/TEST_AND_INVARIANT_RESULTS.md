@@ -1,0 +1,7 @@
+# RAMA-Rank — Actual focused and safe regression evidence
+
+Published candidate7focused suite: **63passed,0failed,0xfail,0ordinary skips**. Exact original sixcounterexamples all pass after repair;the preserved candidate6path remains vulnerable. F03complete20+5calendar/special/year-boundaries,F05slots179/180/181and missed/invalid opportunities,F06transactional terminal retry/correction/first126prefix,and F07new/transitive byte tampering remain enforced. Separate QAOFF,initialization,real-thread/process contention,rollback,partial/conflicting stores,ACKloss and readback failure probes execute in temporary paths.
+
+Broader safe-suite/root verification results are bound verbatim in `coordinator_validation.json`and final JSON;they must be read alongside focused results. Preserved vulnerable failures and archival/account mismatches are disclosed separately,not changed to passing. No account order test or real recorder was authorized. Synthetic event arithmetic is not genuine prospective evidence or a model research result.
+
+Intermediate engineering logs remain. Attempt1was run while the author made further source edits,so runtime pins correctly rejected changed source;an obsolete F07test adapter also targeted an unused old helper. Attempt2then exposed harness-only copy-parent/path-expression mistakes. These were corrected in the new test harness,without weakening the underlying invariants or old tests. Later attempts and final published binding establish the actual repaired result. No discarded failing result is presented as a pass.

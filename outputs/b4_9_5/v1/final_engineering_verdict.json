@@ -1,0 +1,45 @@
+{
+  "schema_version": "B495_ENGINEERING_VERDICT_V1",
+  "recorded_at": "2026-10-27T06:23:11.916473+00:00",
+  "findings": {
+    "F01": "FIXED",
+    "F02": "FIXED",
+    "F04": "FIXED",
+    "F06": "FIXED",
+    "F03": "REGRESSION VERIFIED",
+    "F05": "REGRESSION VERIFIED",
+    "F07": "REGRESSION VERIFIED"
+  },
+  "engineering": "TARGETED_REMEDIATION_TESTED",
+  "safety_acceptance": "PENDING_INDEPENDENT_RE_AUDIT",
+  "protocol_approval": "NOT_GRANTED",
+  "recorder": "OFF",
+  "paused": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "prospective_operation": "BLOCKED",
+  "revision4": "UNAPPROVED_UNCHANGED",
+  "revision5": "INACTIVE_UNREGISTERED_UNCHANGED",
+  "revision6": "INACTIVE_UNREGISTERED_REQUIRES_NEW_REGISTRATION_AND_APPROVAL",
+  "next_step": "B4.9.6 independent adversarial re-audit;not started",
+  "focused": {
+    "passed": 56,
+    "failed": 0,
+    "expected_failures": 0,
+    "ordinary_skips": 0
+  },
+  "full_python": {
+    "passed": 1148,
+    "failed": 10,
+    "expected_failures": 7,
+    "ordinary_skips": 0
+  },
+  "cpp": {
+    "passed": 5,
+    "failed": 0
+  },
+  "prior_artifacts_and_runtime_unchanged": true,
+  "no_trading": true,
+  "no_fit": true,
+  "no_provider_requests": true
+}

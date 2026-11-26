@@ -1,0 +1,43 @@
+{
+  "schema_version": "RAMA_RANK_CANDIDATE8_INDEPENDENT_ACCEPTANCE_V1",
+  "decision": "FAIL",
+  "scope": "Candidate8 direct evaluation snapshot/read semantics, selected independent interleavings, bound frozen methodology and verified retained regression evidence; no live deployment, power-loss durability or source-authenticity certification",
+  "finding_ids": [
+    "C8-ACCEPT-01"
+  ],
+  "independent_tests": {
+    "passed": 8,
+    "failed": 1,
+    "errors": 0,
+    "xfail": 0,
+    "skipped": 0
+  },
+  "repeat": {
+    "passed": 0,
+    "failed": 1,
+    "errors": 0,
+    "xfail": 0,
+    "skipped": 0
+  },
+  "original7_race": {
+    "passed": 0,
+    "failed": 1,
+    "errors": 0,
+    "xfail": 0,
+    "skipped": 0
+  },
+  "original8_race": "PASS_UNCHANGED_ASSERTIONS",
+  "six_original_B496_counterexamples": "VERIFIED_6_PASS_FROM_SEALED_BOUND_EXECUTION",
+  "protocol_hash": "fe26cb5dd0e3d52e735455ee6f02c99b758cc98a96ea4c6b6a7e624383e5e219",
+  "processing_hash": "6c977cefd8d6651901eb795fbe0a0f26c11057457305f2b43faa4f213485b976",
+  "registered": false,
+  "approved": false,
+  "activated": false,
+  "recorder": "OFF_PAUSED",
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "production_implementation_unchanged": true,
+  "no_fix_implemented": true,
+  "no_new_review_or_remediation_cycle_launched": true,
+  "minimum_correction": "Read configuration once as bytes; parse and hash the same buffer. Bind effective controls and namespace/start scope to that captured version. Compare post-calculation control bytes against that same hash and reject/retry on mismatch. Apply the same single-buffer rule to other parsed-and-hashed documents used as snapshot dependencies. Preserve the frozen model/protocol and exact interleaving regression."
+}

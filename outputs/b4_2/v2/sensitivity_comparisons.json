@@ -1,0 +1,38 @@
+[
+  {
+    "model": "S_extra_session_delay",
+    "paired_dates": 717,
+    "delta_mse": {
+      "n": 717,
+      "mean": 1.861726689203652e-07,
+      "low": -4.991494856752351e-07,
+      "high": 7.397260378603477e-07,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "selected": false
+  },
+  {
+    "model": "S_strict_windows",
+    "paired_dates": 124,
+    "delta_mse": {
+      "n": 124,
+      "mean": 2.2932694907245086e-06,
+      "low": -1.4251730457367935e-05,
+      "high": 1.698688433448628e-05,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "selected": false
+  },
+  {
+    "model": "S_three_state",
+    "paired_dates": 720,
+    "delta_mse": {
+      "n": 720,
+      "mean": -1.2454048290550004e-10,
+      "low": -6.353153713252305e-10,
+      "high": 3.241434803826244e-10,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "selected": false
+  }
+]

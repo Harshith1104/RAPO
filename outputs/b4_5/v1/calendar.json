@@ -1,0 +1,129 @@
+{
+  "version": "NSE_CM_OCT2026_BOUNDED_V1",
+  "source": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+  "scope": "October2026 regular-session schedule only; Oct2/20 holidays; append exceptional closure/session notices before extending",
+  "sessions": [
+    {
+      "session_date": "2026-10-01",
+      "start": "2026-10-01T09:15:00+05:30",
+      "end": "2026-10-01T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-05",
+      "start": "2026-10-05T09:15:00+05:30",
+      "end": "2026-10-05T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-06",
+      "start": "2026-10-06T09:15:00+05:30",
+      "end": "2026-10-06T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-07",
+      "start": "2026-10-07T09:15:00+05:30",
+      "end": "2026-10-07T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-08",
+      "start": "2026-10-08T09:15:00+05:30",
+      "end": "2026-10-08T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-09",
+      "start": "2026-10-09T09:15:00+05:30",
+      "end": "2026-10-09T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-12",
+      "start": "2026-10-12T09:15:00+05:30",
+      "end": "2026-10-12T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-13",
+      "start": "2026-10-13T09:15:00+05:30",
+      "end": "2026-10-13T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-14",
+      "start": "2026-10-14T09:15:00+05:30",
+      "end": "2026-10-14T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-15",
+      "start": "2026-10-15T09:15:00+05:30",
+      "end": "2026-10-15T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-16",
+      "start": "2026-10-16T09:15:00+05:30",
+      "end": "2026-10-16T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-19",
+      "start": "2026-10-19T09:15:00+05:30",
+      "end": "2026-10-19T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-21",
+      "start": "2026-10-21T09:15:00+05:30",
+      "end": "2026-10-21T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-22",
+      "start": "2026-10-22T09:15:00+05:30",
+      "end": "2026-10-22T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-23",
+      "start": "2026-10-23T09:15:00+05:30",
+      "end": "2026-10-23T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-26",
+      "start": "2026-10-26T09:15:00+05:30",
+      "end": "2026-10-26T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-27",
+      "start": "2026-10-27T09:15:00+05:30",
+      "end": "2026-10-27T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-28",
+      "start": "2026-10-28T09:15:00+05:30",
+      "end": "2026-10-28T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-29",
+      "start": "2026-10-29T09:15:00+05:30",
+      "end": "2026-10-29T15:30:00+05:30",
+      "type": "REGULAR"
+    },
+    {
+      "session_date": "2026-10-30",
+      "start": "2026-10-30T09:15:00+05:30",
+      "end": "2026-10-30T15:30:00+05:30",
+      "type": "REGULAR"
+    }
+  ],
+  "independently_observed_publication_at": null,
+  "calendar_complete_outside_scope": false
+}

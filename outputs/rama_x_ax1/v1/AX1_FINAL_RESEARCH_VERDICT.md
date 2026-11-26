@@ -1,0 +1,11 @@
+# AX1 — INCONCLUSIVE;required data blocks market experiments
+
+**Decision: INCONCLUSIVE / BLOCKED_REQUIRED_DATA.** No new predictive or economic advantage is established. No candidate is promoted. This is a completed bounded data audit, archival reproduction and tested research-component delivery, not successful completion of the proposed historical alpha experiment.
+
+Measured real-data work:69000 raw OHLCVrows; 67336 screened lower-trust returns; 1733 canonical sessions; 320 missing quote/volume records across 8 sessions; 51804 structural volume windows; 10/10 official sample volume/identity matches. Old Ridge/XGBoost mean ICs reproduce exactly. Qualified AX1PITprice/volume/sector observations:0/0/0. Models fit on historical data:0; executed market configurations:0; new forecasts:0; OOSdates:0; primary/paired IC, CI, p-values andnet-cost sensitivity:null. No best candidate can be selected. Unit synthetic fits are numerical tests only.
+
+The existing retrospective exploratory capability is not revoked or upgraded. It does not supply the missing historical availability, basis/action/identity scope or dated sectors required for these new feature experiments. Official sample agreement alone cannot qualify thousands of rolling windows. The source-vintage gap is separate from B49's approval failure.
+
+**One highest-value AX2 experiment:**after a source-qualified fixed 16 pilot is actually available, test the already-declared volume-only block against matched B2 with the same 20-session target, training algorithm, dates and uncertainty procedure. This isolates one obtainable information block while C1/C2 remain blocked by dated sectors. It is conditional, not automatically launched. `AX1_REQUIRED_DATA_AND_NEXT_EXPERIMENT.md`and the exact symbol/date grid give the missing evidence. There is no reason to spend a new HMMor nonlinear search budget before that gate passes.
+
+RAMA-Rank unchanged, recorder OFF/paused, B4.9.6FAILand five blockers preserved, candidate 6 unregistered/unapproved, genuine 0/0. Protected 5543/5543 and runtime 130/130 unchanged; 181 research tests passed. No automatic model promotion, protocol approval, prospective activation or account trading. Stop after AX1.

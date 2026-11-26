@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE019A01038/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:05:58.235280+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "JSWSTEEL",
+  "instrument_key": "NSE_EQ|INE019A01038",
+  "kind": "daily",
+  "snapshot": 2,
+  "file": "outputs/b4_8/v1/private/4a0ccc93f4c87cc4bc2ba1a17f7396cdca8402f10e46dcc3c777e0dc0c238083.json",
+  "sha256": "4a0ccc93f4c87cc4bc2ba1a17f7396cdca8402f10e46dcc3c777e0dc0c238083",
+  "started_at": "2026-10-24T08:05:58.117569+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

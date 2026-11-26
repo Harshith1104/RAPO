@@ -1,0 +1,13 @@
+{
+  "id": "data_dictionary",
+  "source_url": "https://archives.nseindia.com/content/press/Data_details_CM.pdf",
+  "title": "NSE historical CM data specification, pages 0\u20131",
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "retrieval_method": "web.run HTTPS official/issuer text inspection",
+  "status": "WEB_TEXT_INSPECTED",
+  "observation": "Bhavcopy defines official closing price and traded quantity as number of shares. Separate masters describe symbol, series and ISIN. This general specification does not certify the provider panel transformation or original release versions.",
+  "scope": "Official schema, older layout examples; not full 2017\u20132023 vintage proof",
+  "original_response_bytes_saved": false,
+  "capture_kind": "STRUCTURED_PARAPHRASE_NOT_ORIGINAL_SOURCE_BYTES",
+  "qualifies_historical_OHLCV": false
+}

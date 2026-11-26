@@ -1,0 +1,13 @@
+.rank-research{display:grid;gap:24px;margin-bottom:32px;scroll-margin-top:160px;min-width:0}
+.rank-research .q-panel{min-width:0}.rank-research p{max-width:78ch;line-height:1.6}
+.rank-research h3{font-size:19px;margin:0 0 12px}.rank-research details{margin-top:16px}
+.rank-research summary{cursor:pointer;min-height:44px;padding:10px 0;line-height:1.5}
+.rank-research a{color:var(--mq-accent);overflow-wrap:anywhere}.rank-research .q-table{max-width:100%;overflow-x:auto}
+.rank-research th,.rank-research td{font-size:13px;font-variant-numeric:tabular-nums}
+.rank-research caption{text-align:left;padding:12px 0;line-height:1.5;color:var(--mq-text)}
+.rank-controls{display:flex;flex-wrap:wrap;gap:16px}.rank-research label{display:grid;gap:8px;min-width:0;max-width:100%}
+.rank-research select{min-height:44px;max-width:100%;font:inherit;color:var(--mq-text);background:var(--mq-surface);border:1px solid var(--mq-line);padding:8px;border-radius:8px}
+.rank-research :focus-visible{outline:2px solid var(--mq-accent);outline-offset:3px}
+.rank-weights{display:grid;gap:12px;margin:20px 0}.rank-weights>div{display:grid;grid-template-columns:minmax(100px,1fr) 2fr auto;gap:12px;align-items:center}
+.rank-weights meter{width:100%}
+@media(max-width:767px){.rank-research{gap:16px}.rank-research .mq-section-header{flex-wrap:wrap}.rank-research p{font-size:14px}.rank-controls>*{width:100%}.rank-weights>div{grid-template-columns:minmax(80px,1fr) 1fr auto;gap:8px}}

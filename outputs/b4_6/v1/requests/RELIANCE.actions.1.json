@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE002A01018/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:34.308920+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "RELIANCE",
+  "instrument_key": "NSE_EQ|INE002A01018",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:33.804462+00:00",
+  "sha256": "65f915126d15e933fd56db0c05f59afbaa5bbc90b6175d3dd65ae4b83b55065a",
+  "file": "private/65f915126d15e933fd56db0c05f59afbaa5bbc90b6175d3dd65ae4b83b55065a.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

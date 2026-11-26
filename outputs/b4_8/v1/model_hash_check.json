@@ -1,0 +1,44 @@
+{
+  "schema_version": "B48_FROZEN_MODEL_CHECK_V1",
+  "checked_at": "2026-10-24T08:22:05.530810+00:00",
+  "original_model_file": "outputs/b4_3/v2/models/ridge_2023.json",
+  "original_model_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "artifact_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "coefficient_and_preprocessing_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "old_frozen_code_matches": {
+    "research/prospective_b45/ledger.py": true,
+    "research/prospective_b45/data.py": true,
+    "research/prospective_b45/service.py": true,
+    "research/prospective_b45/evaluation.py": true,
+    "research/prospective_b45/operator.py": true,
+    "research/rama_rank/core.py": true
+  },
+  "new_draft_code_matches": {
+    "research/qualification_b48/audit.py": true,
+    "research/qualification_b48/core.py": true
+  },
+  "feature_order": [
+    "ret1",
+    "ret5",
+    "momentum20",
+    "logsum60",
+    "vol20",
+    "vol60",
+    "downside20",
+    "beta60",
+    "relative20",
+    "momentum_rank",
+    "volatility_rank",
+    "market20",
+    "market_vol20",
+    "breadth",
+    "dispersion"
+  ],
+  "training_start": "2017-07-21",
+  "training_cutoff": "2020-11-13",
+  "minimum_history": 126,
+  "minimum_stocks": 15,
+  "real_model_inference": false,
+  "no_fit": true,
+  "no_retune": true
+}

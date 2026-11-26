@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "outputs/rama_live_completion/v1/actual_provider_verification.json": "8d0cfb8f7908e69d2ea009ec4569b49fb5575f5594e946cf6f170b1ef1fea431",
+    "outputs/rama_live_completion/v1/hmm_resolution.json": "c9ca2fca520493caf39caac60c8f7d6245752681d5626a10f56eb5dd2c5ceb98",
+    "outputs/rama_live_completion/v1/rama_x_resolution.json": "009cf7c47094be860e100d0f5371e2a9c7e5c199f599ccebf938a30cbe98e703",
+    "outputs/rama_live_completion/v1/rama_x_metric_validation.json": "d3db9ff144104256dca7d36f66a0ffe02062cea72d8449c970c19bd20db74136",
+    "outputs/rama_live_completion/v1/x4_recovered_components.json": "b0071fc9e50c8130d8af643c1936b8223b744ff7fc5724ef2cfc7a795221e243",
+    "outputs/rama_live_completion/v1/hmm_source_capability_sample.json": "e15a7c91e0276e30359655f95f973a743e81de94e9a6bde066adf1d84190370c",
+    "outputs/rama_live_completion/v1/HMM_30_STOCK_ELIGIBILITY.csv": "adedee30f0441934d9e8a7196bb8f8d801367dea837e87d37e332341899f3b09",
+    "outputs/rama_live_completion/v1/HMM_UNRESOLVED_STOCK_DATES.csv": "fcd2e5030a2c89ec465e8c81edba0a7d6851983a9659f9f75af1de539f01b301",
+    "outputs/rama_live_completion/v1/HMM_DATE_DEFICITS.csv": "1af1d2d5d87934a603c71e055fc368fd734d90a63fedd2a2bbf61bbfd4928a86"
+  }
+}

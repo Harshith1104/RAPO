@@ -1,0 +1,30 @@
+{
+  "original_path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/CMTR76941.pdf",
+  "original_filename": "CMTR76941.pdf",
+  "sha256": "ce94ee1c54d98eccdf3c30fa0673ae2b6a49ea4ed4a72fb83d826f4359f71d58",
+  "size_bytes": 161272,
+  "pdf_integrity": "PDFINFO_AND_TWO_PAGE_TEXT_PARSE_PASSED",
+  "organization": "National Stock Exchange of India Limited",
+  "segment": "CAPITAL MARKET SEGMENT",
+  "identifier": "NSE/CMTR/76941",
+  "circular_reference": "149/2026",
+  "publication_date": "2026-10-19",
+  "session_date": "2026-11-08",
+  "source_url": "https://nsearchives.nseindia.com/content/circulars/CMTR76941.pdf",
+  "verification_time": "2026-10-24T12:47:48.450994+00:00",
+  "original_download_time": null,
+  "filesystem_mtime_not_download": 1792845663704800325,
+  "filesystem_ctime_not_download": 1792845665967045856,
+  "embedded_pdf_creation_not_download": "2026-10-19T15:14:09+05:30",
+  "local_content_verified": true,
+  "independent_byte_authentication": false,
+  "official_web_extraction": "Primary official PDF web extraction independently agrees with local reference,date,segment and table;not itself an exact-byte proof",
+  "independent_attempt": {
+    "url": "https://nsearchives.nseindia.com/content/circulars/CMTR76941.pdf",
+    "started_at": "2026-10-24T12:47:48.451012+00:00",
+    "attempts": 1,
+    "original_download_time": null,
+    "status": "DIRECT_TIMEOUT_OR_UNAVAILABLE_NO_RETRY",
+    "finished_at": "2026-10-24T12:47:58.713340+00:00"
+  }
+}

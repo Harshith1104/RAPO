@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "protected_files_unchanged": 758,
+  "output_sha256": {
+    "coverage.json": "a0105ec8d5e2bd2b5b2ef3a6eba1705c6269d6f2819fa33706acc497aaf09e61",
+    "python_tests.log": "6f789f2f4212ac157cc347f5e8168e2c89195a26e11f26bd5a53fe73dfc99c2f",
+    "vendor_reference_diagnostics.parquet": "a2513e874cd8d77cb6e72c4b76d97e2fc1c3a41eb5028164d07f8cbac22f9927",
+    "cpp_tests.log": "c27eff613c34691dd3b8a9716a6cc9505c8195dec8a670eabb49826b1fd245be",
+    "vendor_reference_comparisons.json": "6b4f53fb46dcfdccbbece031732db8c4003ab59b3a7a597b3693c0de9436ec5f",
+    "cpp_build.log": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+    "source_manifest.json": "2cb562ccdd8bdbfb6c7bdfba3f45cd51283c793f074ba3ef84899c935d7735a2",
+    "missing_session_archives.csv": "6692e484223d72ae860ddc41a326c20beeeb53c68740b7ac0b5cb4d320e56001",
+    "verified_analytical_returns_EMPTY.parquet": "36188ed5193841deebe2ee6d8e5b352d4283e850a642c26730d85e505bc17c31",
+    "protected_inventory.json": "37f4e20fcbf22f22e0ad9adc412f07c79ca4c88296519abbd70a117a2a901295",
+    "test_results.json": "b3353837d302def30829e2e8176309441d872ba07dd6da0f59d243a7fe911f0c",
+    "validation_receipt.json": "75ef2315b7e35fee8aa7b745bae28638b898a3e57ebe13514f428e02d0cac5bc",
+    "import_journal.json": "fa17913c7f41fddc4225d3d31180ebdd22fefba5651b732c38f4a37a1ed5eb5f",
+    "acquisition_plan.json": "93963004f795c6db5b2e39873c08a4b2fbae303ac2ca507014a455e1817d5974",
+    "exchange_reference_panel.parquet": "7016052cc427d9077ef0ada98607ff2748483baa472f63cb4812bd3aaf54026d",
+    "verified_price_catalogue.csv": "d291bbfa1861edc8ca8fe57473c2443ce9682a9a0d0a3b39e78582e9cbef8b09"
+  },
+  "report_sha256": {
+    "A3_4_STAGE2_5D_ACQUISITION_PLAN.md": "4fbe944c0463101fc34893128536d123eb63d09e3eb94bf62e83ff5229293bab",
+    "A3_4_STAGE2_5D_VERIFIED_PRICE_CATALOGUE.csv": "d291bbfa1861edc8ca8fe57473c2443ce9682a9a0d0a3b39e78582e9cbef8b09",
+    "A3_4_STAGE2_5D_TEST_REPORT.md": "2e93fa56d9caab43b3e11386bc2676c66af52ba569241999ff52d40a6683b194",
+    "A3_4_STAGE2_5D_GATE_DECISION.md": "b1db6cc822419f49a68bfdf0f3a75c710dcfc70fcc05438f1e704fc8bccf3e86",
+    "A3_4_STAGE2_5D_RECOVERY_REPORT.md": "79c5f50c2c05e61e543b499c32a432a758a740379a05308d1093bf1ad5bf59c4",
+    "A3_4_STAGE2_5D_COVERAGE_REPORT.md": "00f4098450e266c8fc3dd1f6c13b4c16715d4e6bfa5c35e513c62b8427deffda",
+    "A3_4_STAGE2_5D_CORPORATE_ACTION_AUDIT.md": "805c11677571b159e37c3ffe7784b6bf1c1e0278d15eceb6920ceac10b6477e5"
+  },
+  "gate": "PARTIAL_REFERENCE_ONLY_EXECUTION_BLOCKED"
+}

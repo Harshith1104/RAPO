@@ -1,0 +1,18 @@
+{
+  "rows": 50,
+  "crossed_or_locked_rows": 8,
+  "invalid_level_order_rows": 8,
+  "negative_quantity_rows": 0,
+  "duplicate_timestamps": 0,
+  "monotonic_timestamps": true,
+  "session_dates": [
+    "2026-08-03"
+  ],
+  "last_trade_timestamp_older_than_quote_day": 7,
+  "median_sample_gap_seconds": 0.753,
+  "max_sample_gap_seconds": 6297.017,
+  "quote_replay_qualified": false,
+  "mbo": false,
+  "complete_trade_prints": false,
+  "explanation": "sparse publisher demonstration with auction/stale/crossed quote anomalies; not evidence of continuous usable order book or a qualified live feed"
+}

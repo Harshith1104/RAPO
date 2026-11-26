@@ -1,0 +1,252 @@
+{
+  "schema_version": "B2_5_BROWSER_ACCEPTANCE_V1",
+  "checks": [
+    {
+      "check": "health_local_proxy_and_restricted_cors",
+      "status": "PASS",
+      "broker": false
+    },
+    {
+      "check": "actual_provider_ticks_visible",
+      "status": "PASS",
+      "observations": [
+        {
+          "price": "\u20b91,173.00",
+          "time": "23 Oct, 13:03:12"
+        },
+        {
+          "price": "\u20b91,173.00",
+          "time": "23 Oct, 13:03:12"
+        },
+        {
+          "price": "\u20b91,173.00",
+          "time": "23 Oct, 13:03:12"
+        },
+        {
+          "price": "\u20b91,172.90",
+          "time": "23 Oct, 13:03:14"
+        },
+        {
+          "price": "\u20b91,172.90",
+          "time": "23 Oct, 13:03:14"
+        },
+        {
+          "price": "\u20b91,172.90",
+          "time": "23 Oct, 13:03:14"
+        },
+        {
+          "price": "\u20b91,172.70",
+          "time": "23 Oct, 13:03:17"
+        },
+        {
+          "price": "\u20b91,172.70",
+          "time": "23 Oct, 13:03:17"
+        }
+      ],
+      "provider": {
+        "provider": "Upstox V3 LTPC",
+        "status": "CONNECTED",
+        "configured": true,
+        "market_state": "MARKET_OPEN",
+        "last_message": 1792740801916,
+        "instruments": 5,
+        "dropped": 14,
+        "reconnects": 0,
+        "gaps": 0,
+        "permissions": "Private localhost display and virtual ledger only; no public redistribution; optional bounded audit recording off by default",
+        "real_order_endpoints": false,
+        "live_connection_verified": true,
+        "error": null,
+        "authentication_verified": true,
+        "socket_verified": true,
+        "decoded_messages": 42,
+        "observations": 79,
+        "price_changes": 46,
+        "optional_audit_enabled": false,
+        "audit_max_rows": 2000,
+        "audit_retention_hours": 24,
+        "pilot_symbols": [
+          "HDFCBANK",
+          "ICICIBANK",
+          "INFY",
+          "RELIANCE",
+          "TCS"
+        ],
+        "cas_status": null,
+        "preopen_status": null
+      }
+    },
+    {
+      "check": "chart_survives_quote_ticks",
+      "status": "PASS",
+      "raf_samples": 182,
+      "median_ms": 16.43999999999869,
+      "p95_ms": 17.299999999999272,
+      "max_ms": 17.38000000000102,
+      "longtask_api_supported": false
+    },
+    {
+      "check": "desktop_browser_buy5",
+      "status": "PASS",
+      "order": {
+        "id": "e4578856-c8a0-4c43-97f6-d8e2005b5f5e",
+        "epoch": 1,
+        "idempotency_key": "0f91807d-33dc-4d69-a62c-bc14f2890919",
+        "fingerprint": "929746c45e252622be742fa71c2717fa204c5e8b2a3b9a4ec78c6a60b35c222d",
+        "symbol": "RELIANCE",
+        "side": "BUY",
+        "quantity": 5,
+        "quote_id": "c945fb78-e3a1-41fb-8742-3fb146f415f1",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 117300,
+        "fee_paise": 587,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-23T07:33:25.719535+00:00",
+        "filled_at": "2026-10-23T07:33:25.719535+00:00",
+        "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+        "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+      },
+      "cash_paise": 99412913
+    },
+    {
+      "check": "desktop_browser_sell2",
+      "status": "PASS",
+      "order": {
+        "id": "19fa1469-718f-4f1c-9caf-8a021befde21",
+        "epoch": 1,
+        "idempotency_key": "39ce2919-becd-44b8-b75a-1917d8fc7d0c",
+        "fingerprint": "bcfe707d03029b85f783cb3dce0752b1cf5724b1fbbc0875aabe38b811e6e94a",
+        "symbol": "RELIANCE",
+        "side": "SELL",
+        "quantity": 2,
+        "quote_id": "c945fb78-e3a1-41fb-8742-3fb146f415f1",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 117300,
+        "fee_paise": 235,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-23T07:33:26.708531+00:00",
+        "filled_at": "2026-10-23T07:33:26.708531+00:00",
+        "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+        "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+      },
+      "cash_paise": 99647278,
+      "remaining": 3
+    },
+    {
+      "check": "search_watchlist_timeframes_and_chart_controls",
+      "status": "PASS"
+    },
+    {
+      "check": "stored_research_negative_gates_and_no_order_conversion",
+      "status": "PASS"
+    },
+    {
+      "check": "mobile_browser_buy_sell",
+      "status": "PASS",
+      "buy": {
+        "id": "416228fe-c960-4f2b-80de-488bd4304040",
+        "epoch": 1,
+        "idempotency_key": "50533af8-1586-419e-a9db-cebb3084e8df",
+        "fingerprint": "11f09040be60d876d1d31ae90483240c7070b750af366ed795d0dc3419791c0f",
+        "symbol": "RELIANCE",
+        "side": "BUY",
+        "quantity": 1,
+        "quote_id": "300cece2-64ce-44b7-8b53-7f7630588cff",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 117290,
+        "fee_paise": 118,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-23T07:33:32.906273+00:00",
+        "filled_at": "2026-10-23T07:33:32.906273+00:00",
+        "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+        "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+      },
+      "sell": {
+        "id": "7ea43db5-7ec2-4161-91a4-04c183afd9e8",
+        "epoch": 1,
+        "idempotency_key": "189d8989-43f9-46b5-8e7c-d04831dfd781",
+        "fingerprint": "cf4b368fd9e814f6474c74a77a8b4cc4771d93ea7f1970f81713b814d6c987f6",
+        "symbol": "RELIANCE",
+        "side": "SELL",
+        "quantity": 1,
+        "quote_id": "300cece2-64ce-44b7-8b53-7f7630588cff",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 117290,
+        "fee_paise": 118,
+        "gross_realized_paise": -7,
+        "created_at": "2026-10-23T07:33:33.899632+00:00",
+        "filled_at": "2026-10-23T07:33:33.899632+00:00",
+        "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+        "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+      },
+      "cash_paise": 99647042
+    },
+    {
+      "check": "native_dialog_focus_trap_escape_and_restoration",
+      "status": "PASS"
+    },
+    {
+      "check": "disconnect_and_quote_expiry_block_review",
+      "status": "PASS"
+    },
+    {
+      "check": "restart_persists_cash_positions_and_full_ledger",
+      "status": "PASS"
+    },
+    {
+      "check": "console_network_no_credentials_or_upstream_browser_requests",
+      "status": "PASS",
+      "unexpected_errors": 0,
+      "expected_restart_navigation_messages": 5
+    },
+    {
+      "check": "os_reduced_motion_actual_mobile_buy_sell_and_account_isolation",
+      "status": "PASS",
+      "matches": true,
+      "buy": {
+        "id": "664495ef-2620-4e3f-bf2f-0ddfff6b6a6d",
+        "epoch": 1,
+        "idempotency_key": "8bc7c582-5beb-407c-b99b-e2f6745a8ca0",
+        "fingerprint": "2af1969ae05ef2c703d22ecfc1358bad26fdc95533728f109a058457c923ec18",
+        "symbol": "RELIANCE",
+        "side": "BUY",
+        "quantity": 1,
+        "quote_id": "ff1590fe-dd06-4989-ad81-77f506d29263",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280127,
+        "fee_paise": 281,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-23T07:34:14.098108+00:00",
+        "filled_at": "2026-10-23T07:34:14.098108+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      },
+      "sell": {
+        "id": "645777a2-7d4f-4934-a1a3-43dc89003a01",
+        "epoch": 1,
+        "idempotency_key": "fa4a5197-44e2-4f93-a09b-f1dc1d6caec3",
+        "fingerprint": "61a752635360be1bb47109358bdf3cb0047a2aa5ca1c78b494a2e3f98807024a",
+        "symbol": "RELIANCE",
+        "side": "SELL",
+        "quantity": 1,
+        "quote_id": "ff1590fe-dd06-4989-ad81-77f506d29263",
+        "status": "FILLED",
+        "reason": null,
+        "price_paise": 280127,
+        "fee_paise": 281,
+        "gross_realized_paise": 0,
+        "created_at": "2026-10-23T07:34:14.903261+00:00",
+        "filled_at": "2026-10-23T07:34:14.903261+00:00",
+        "source_type": "DEMO_SYNTHETIC",
+        "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+      }
+    }
+  ],
+  "real_broker_orders": false,
+  "database": "paper_trading/runtime/b2_5-browser-v6.sqlite3"
+}

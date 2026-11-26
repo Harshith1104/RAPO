@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Real Firefox GET evidence, historical date selection and ranking control via trusted pointer/keyboard",
+    "Responsive dark/light research and no allocation-to-order mutation",
+    "Browser BUY5/SELL2/mobile SELL1; exact paise/fees, balanced journal, holdings and authorized-account isolation",
+    "Expired/disconnected quotes still block browser order review"
+  ],
+  "source": "DEMO_SYNTHETIC for trade regression only",
+  "broker_orders": false,
+  "initial_cash_paise": 100000000,
+  "cash_after_desktop": 98746555,
+  "intentional_disconnect": true,
+  "console_error_events": 5,
+  "cors_untrusted_blocked": true,
+  "cors_local_5174_allowed": true
+}

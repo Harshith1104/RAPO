@@ -1,0 +1,60 @@
+{
+  "errors": [
+    {
+      "type": "javascript",
+      "level": "error",
+      "source": {
+        "realm": "aa8462ad-7c75-4caa-8346-7f7153e95fe0",
+        "context": "42ae0400-153a-4270-9fd6-052adac2918e",
+        "userContext": "default"
+      },
+      "text": "Firefox can\u2019t establish a connection to the server at ws://127.0.0.1:5174/api/v2/stream.",
+      "timestamp": 1792747444971
+    },
+    {
+      "type": "javascript",
+      "level": "error",
+      "source": {
+        "realm": "aa8462ad-7c75-4caa-8346-7f7153e95fe0",
+        "context": "42ae0400-153a-4270-9fd6-052adac2918e",
+        "userContext": "default"
+      },
+      "text": "Firefox can\u2019t establish a connection to the server at ws://127.0.0.1:5174/api/v2/stream.",
+      "timestamp": 1792747446992
+    },
+    {
+      "type": "javascript",
+      "level": "error",
+      "source": {
+        "realm": "aa8462ad-7c75-4caa-8346-7f7153e95fe0",
+        "context": "42ae0400-153a-4270-9fd6-052adac2918e",
+        "userContext": "default"
+      },
+      "text": "Firefox can\u2019t establish a connection to the server at ws://127.0.0.1:5174/api/v2/stream.",
+      "timestamp": 1792747451015
+    },
+    {
+      "type": "javascript",
+      "level": "error",
+      "source": {
+        "realm": "aa8462ad-7c75-4caa-8346-7f7153e95fe0",
+        "context": "42ae0400-153a-4270-9fd6-052adac2918e",
+        "userContext": "default"
+      },
+      "text": "Firefox can\u2019t establish a connection to the server at ws://127.0.0.1:5174/api/v2/stream.",
+      "timestamp": 1792747459032
+    },
+    {
+      "type": "javascript",
+      "level": "error",
+      "source": {
+        "realm": "aa8462ad-7c75-4caa-8346-7f7153e95fe0",
+        "context": "42ae0400-153a-4270-9fd6-052adac2918e",
+        "userContext": "default"
+      },
+      "text": "Firefox can\u2019t establish a connection to the server at ws://127.0.0.1:5174/api/v2/stream.",
+      "timestamp": 1792747474052
+    }
+  ],
+  "unexpected": []
+}

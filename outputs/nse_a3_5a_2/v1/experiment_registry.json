@@ -1,0 +1,117 @@
+{
+  "schema_version": "a352-trials-v1",
+  "status": "COMPLETED",
+  "protocol_sha256": "0da60e5610889f41544229d6baa32775354e1341636a92e4810a8e1e84f92eb1",
+  "capability": "VENDOR_QUALIFIED_EXPLORATORY_RETURN",
+  "label": "PROVISIONAL_VENDOR_HISTORICAL_PREDICTIVE_RESEARCH_NOT_INDEPENDENTLY_VERIFIED",
+  "trials": [
+    {
+      "model": "historical_mean",
+      "fold": 2021,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "pooled_shrinkage",
+      "fold": 2021,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_reversal3",
+      "fold": 2021,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_lowvol63",
+      "fold": 2021,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_volmom126",
+      "fold": 2021,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_residual_reversal3_NEGATIVE_CONTROL",
+      "fold": 2021,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "robust_combination",
+      "fold": 2021,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "historical_mean",
+      "fold": 2022,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "pooled_shrinkage",
+      "fold": 2022,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_reversal3",
+      "fold": 2022,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_lowvol63",
+      "fold": 2022,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_volmom126",
+      "fold": 2022,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_residual_reversal3_NEGATIVE_CONTROL",
+      "fold": 2022,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "robust_combination",
+      "fold": 2022,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "historical_mean",
+      "fold": 2023,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "pooled_shrinkage",
+      "fold": 2023,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_reversal3",
+      "fold": 2023,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_lowvol63",
+      "fold": 2023,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_volmom126",
+      "fold": 2023,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "signal_residual_reversal3_NEGATIVE_CONTROL",
+      "fold": 2023,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    },
+    {
+      "model": "robust_combination",
+      "fold": 2023,
+      "status": "COMPLETED_PROVISIONAL_VENDOR_ONLY"
+    }
+  ],
+  "hyperparameter_selection": "NONE",
+  "paired_tests": 12,
+  "independent_return_certification": false
+}

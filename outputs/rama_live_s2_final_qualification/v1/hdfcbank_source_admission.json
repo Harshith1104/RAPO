@@ -1,0 +1,147 @@
+{
+  "status": "QUALIFIED_DIRECT_OFFICIAL_RAW_HISTORY",
+  "qualified_closes": 621,
+  "qualified_returns": 607,
+  "rejected_returns": 14,
+  "source_start": "2024-05-02",
+  "source_end": "2026-10-30",
+  "isin": "INE040A01034",
+  "instrument_key": "NSE_EQ|INE040A01034",
+  "independent_raw_anchor_exact": true,
+  "stable_repeat": true,
+  "repeat_gap_seconds": 65.304357,
+  "actual_observations": [
+    "2026-10-31T07:55:46.389651+00:00",
+    "2026-10-31T07:56:51.694008+00:00"
+  ],
+  "source_refs": [
+    {
+      "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+      "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+    },
+    {
+      "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+      "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+    },
+    {
+      "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+      "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+    },
+    {
+      "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+      "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+    },
+    {
+      "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+      "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+      "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+      "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+      "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+      "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+    },
+    {
+      "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+      "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+    },
+    {
+      "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+      "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/private/4c0ad26343e03b73ef51639659661f02d326a7d1be4ae93527e51a614cf18257.json",
+      "sha256": "4c0ad26343e03b73ef51639659661f02d326a7d1be4ae93527e51a614cf18257"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/private/66685bd8d7d6d986fea9b10985b0d490e654a9e015f237c684289263c86bd503.json",
+      "sha256": "66685bd8d7d6d986fea9b10985b0d490e654a9e015f237c684289263c86bd503"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part1.1.json",
+      "sha256": "1f3cb54f20eb767b686230b6678bee3792d5e7d4e3b221d9d717750527cfa1f7"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part1.2.json",
+      "sha256": "7505d466e30d382c5fe02a785fed359e646ecbfe93231e335e830ac01c108f8a"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part2.1.json",
+      "sha256": "3022727d128688f84f564e4921a0d65d3e99b1b6638927f1f095d7d62553e497"
+    },
+    {
+      "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part2.2.json",
+      "sha256": "67cdb19227981019a2ca0c26327f7fbaaa4572824c2dc080d3db982547fabd09"
+    },
+    {
+      "path": "outputs/rama_live_s2_final_qualification/v1/official_browser_final/downloads/02-05-2024-TO-30-10-2026-HDFCBANK-EQ-N.csv",
+      "sha256": "5dbb9473c0846061141032bdbfee4630e0ace0543d15f6042cc00dbb649cd906"
+    },
+    {
+      "path": "outputs/rama_live_s2_final_qualification/v1/official_browser_final/downloads/02-05-2024-TO-30-10-2026-HDFCBANK-EQ-N(1).csv",
+      "sha256": "5dbb9473c0846061141032bdbfee4630e0ace0543d15f6042cc00dbb649cd906"
+    },
+    {
+      "path": "outputs/rama_live_s2_final_qualification/v1/official_browser_final/operator_journal.json",
+      "sha256": "ce588ba9a2f0abcc470d4f08256ebb4ee6d60dabb4fb1e165a836475dfe3baad"
+    },
+    {
+      "path": "outputs/rama_live_s2_final_qualification/v1/official_browser_final/hdf_official_history_query.json",
+      "sha256": "a935d0adc204b2d8ec3333932b3498e644ffb61a7c028c1928c04f9a8042bb11"
+    },
+    {
+      "path": "outputs/rama_live_s2_final_qualification/v1/official_browser_final/hdf_official_history_download_context.json",
+      "sha256": "368e0ad715cb18f5197d81fbcdd1d7699388c28db84b5dbfe65345817e885257"
+    },
+    {
+      "path": "outputs/rama_x_exploratory_b2_v1/v1/evidence/HDFCBANK_2025_BONUS_CURRENT_ISSUER.pdf",
+      "sha256": "62674bb7d8f4b9f09eba645df14c6793f66114743fd8f48f73d1fca348b1fe94"
+    },
+    {
+      "path": "outputs/rama_x_exploratory_b2_v1/v1/hdfcbank_bonus_verification.json",
+      "sha256": "100c1e2de8cca8882d6f44ea915adde24fc0855f805c062b0be790f562f9a45c"
+    },
+    {
+      "path": "outputs/b4_3/v2/action_sources/hdfcbank_2025.pdf",
+      "sha256": "b631523697e47ee5a7482dbd4dc3718717047d25c02747ba259592b720020c25"
+    }
+  ],
+  "conversion_applied": false,
+  "provider_exact_adjustment_formula_qualified": false,
+  "price_basis": "OFFICIAL_RAW_CLOSE_PRICE_RETURN",
+  "pre_bonus_rows": 329,
+  "pre_bonus_provider_differences": 329,
+  "post_bonus_exact_OHLCV_rows": 292,
+  "previously_qualified_overlap_rows": 195,
+  "actions": [
+    "2024-05-10",
+    "2025-06-27",
+    "2025-07-25",
+    "2025-08-26",
+    "2026-06-19"
+  ],
+  "transitions": [
+    {
+      "effective_date": "2025-08-26",
+      "type": "BONUS_1_FOR_1",
+      "isin_before": "INE040A01034",
+      "isin_after": "INE040A01034",
+      "share_multiplier": 2
+    }
+  ],
+  "unexplained_quality_triggers": 0,
+  "original_publication_times": null,
+  "scoped_identity_from_bound_evidence_not_CSV": true,
+  "no_return_spans_unit_change": true,
+  "old_source_values_overwritten": false
+}

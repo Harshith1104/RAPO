@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE002A01018",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33_v4/input/RELIANCE.SYNTHETIC.json",
+  "payload_sha256": "1ef305fbcb6830b79735e9ec0f94d7c4cd9c7e16db0c2950b266bd6665493ae4",
+  "retrieved_at": "2026-10-30T17:00:06+05:30"
+}

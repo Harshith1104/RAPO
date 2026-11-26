@@ -1,0 +1,7 @@
+{
+  "scope": "Read-only diagnostic of the already-mutated QA fixture; no production config or store involved",
+  "configuration": "/tmp/c8_acceptance_independent_v1/test_configuration_read_and_di0/QA_ONLY_CONFIG.json",
+  "fresh_reader_rejected": true,
+  "reason": "EVALUATION_SNAPSHOT_UNAVAILABLE_RETRY:ValueError:INITIAL_PROCESSING_BINDING_CONFLICT",
+  "retry_required": true
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "check": "forty_official_keys_to_protobuf_ledger_browser_traces",
+    "result": "PASS",
+    "count": 40,
+    "exceptions": []
+  },
+  {
+    "check": "real_browser_price_change_observations",
+    "result": "PASS",
+    "observations": {
+      "RELIANCE": {
+        "prices": [
+          "\u20b91,187.10",
+          "\u20b91,187.10",
+          "\u20b91,187.10",
+          "\u20b91,187.00",
+          "\u20b91,187.00",
+          "\u20b91,187.00",
+          "\u20b91,186.70",
+          "\u20b91,186.70",
+          "\u20b91,186.70",
+          "\u20b91,187.20",
+          "\u20b91,187.20",
+          "\u20b91,187.20"
+        ],
+        "changed": true
+      },
+      "ADANIPORTS": {
+        "prices": [
+          "\u20b91,706.10",
+          "\u20b91,706.10",
+          "\u20b91,706.10",
+          "\u20b91,706.10",
+          "\u20b91,706.10",
+          "\u20b91,706.10",
+          "\u20b91,706.00",
+          "\u20b91,706.00",
+          "\u20b91,706.00",
+          "\u20b91,705.80",
+          "\u20b91,705.80",
+          "\u20b91,705.80"
+        ],
+        "changed": true
+      }
+    }
+  },
+  {
+    "check": "stock_routes_preserve_one_upstream_subscription",
+    "result": "PASS",
+    "generation": "a36953ad18a84fdf8e7cea7a96f04a59",
+    "subscriptions_sent": 1,
+    "reconnects": 0
+  },
+  {
+    "check": "ui_RELIANCE_BUY_5",
+    "result": "PASS",
+    "order": {
+      "id": "083c2432-0b47-4d41-b28a-9f9a5e5f5778",
+      "epoch": 1,
+      "idempotency_key": "217760d5-c803-4c8b-a51c-c7db652f4b15",
+      "fingerprint": "54d8be51bef5e1feab9be833a954b21a781f28f43dbed2bbbb6c2dac440148ae",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "quantity": 5,
+      "quote_id": "b9b55976-fb55-46a5-b768-6ff9fd0b8ef8",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 118680,
+      "fee_paise": 594,
+      "gross_realized_paise": 0,
+      "created_at": "2026-10-23T08:48:10.038232+00:00",
+      "filled_at": "2026-10-23T08:48:10.038232+00:00",
+      "source_type": "LIVE_OR_DELAYED_AUTHORIZED",
+      "fill_assumption": "Authorized Upstox LTPC approximate paper fill; no bid/ask, spread, queue, liquidity or actual exchange execution claim"
+    },
+    "cash_paise": 99406006
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "status": "PASS_WITH_AUTHORIZED_SOURCE_AMENDMENTS",
+  "entry_files": 7526,
+  "unchanged": 7522,
+  "authorized_amendments": [
+    "paper_trading/frontend/src/ui/AppShell.tsx",
+    "paper_trading/frontend/src/ui/StrategyTerminal.tsx",
+    "paper_trading/frontend/src/ui/strategy-terminal.css",
+    "paper_trading/strategy_terminal_api.py"
+  ],
+  "original_sources_archived": true,
+  "original_runtime_files": 130,
+  "runtime_unchanged": true,
+  "preexisting_vs_previous_seal": [],
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "predictions": 0,
+    "outcomes": 0,
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    }
+  },
+  "recorder": "OFF_PAUSED",
+  "candidate9": "INACTIVE",
+  "approvals_unchanged": true,
+  "frozen_Ridge_hash": "60575d38a59b9146f96250800518c58138e07c2ab3c904a11396a8c7f976ece4",
+  "frozen_models_and_S1_S2_targets_unchanged": true,
+  "credential_values_exposed": false,
+  "credentials_modified": false,
+  "secure_loader_used_for_explicit_acquisition": true,
+  "genuine_writes": 0,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "virtual_orders": 0,
+  "brokerage_orders": 0,
+  "model_fits": 0,
+  "current_HMM_calls": 0,
+  "current_X4_calls": 0,
+  "new_Ridge_calls": 0,
+  "new_S2_or_S3_solves": 0,
+  "archived_X4_filter_replays": 1,
+  "unattended_collection": false,
+  "execution_enabled": false
+}

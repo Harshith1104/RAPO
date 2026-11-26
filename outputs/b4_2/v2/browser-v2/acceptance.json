@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "RAMA-X real data, sorting, responsive dark/light, no order conversion",
+    "Desktop BUY5 SELL2, mobile SELL1, exact cash/fees/balanced journal and account isolation",
+    "Disconnected reference beyond thirty seconds blocks review"
+  ],
+  "broker_orders": false,
+  "source": "DEMO_SYNTHETIC for order regression only; not research history",
+  "synthetic_cash_after_desktop": 98746555
+}

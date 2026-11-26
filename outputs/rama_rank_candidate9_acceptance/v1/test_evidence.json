@@ -1,0 +1,277 @@
+{
+  "candidate7_original": [
+    {
+      "name": "test_original_C7_race",
+      "state": "failed",
+      "witnesses": [
+        {
+          "snapshot_head": "71b598b8dea24566eb68b813abb2e9fdeb33e53534755cae3af00ba822b81592",
+          "committed_head": "3df56eb0e6c7dc96f5871e927d22550a376200e853b4b8e28ef0a88315ee74e5",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": 0.9390243902439026,
+          "returned_as_of_head": null,
+          "returned_view": null,
+          "next_read_mean_delta_ic": null
+        }
+      ]
+    }
+  ],
+  "candidate8_original_and_repair": [
+    {
+      "name": "test_original_C7_race",
+      "state": "passed",
+      "witnesses": [
+        {
+          "snapshot_head": "d3a4ffe0ef2f72f4503461e47c4e0e6b8ae5a46ae99118d31bb99f1cbc29a90d",
+          "committed_head": "35c743b456aa6aae783f9ceee0b26cee03dd7b0b785f7eecf6bfadf8dc02ec94",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": null,
+          "returned_as_of_head": "d3a4ffe0ef2f72f4503461e47c4e0e6b8ae5a46ae99118d31bb99f1cbc29a90d",
+          "returned_view": "STALE_OR_INVALID_REQUIRES_RETRY",
+          "next_read_mean_delta_ic": null
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_original_C8_case",
+      "state": "failed",
+      "witnesses": [
+        {
+          "rejected": false,
+          "calculation_first_signal": "2026-11-02",
+          "hashed_file_first_signal": "2026-12-01",
+          "old_control_hash": "250cda61fc62b372d9fe38efaaada0d139c44726d5bb9115172185b3c1b18e92",
+          "new_control_hash": "826912a882a1531ede3000d8ecf702dcbd170dea5c20676aeb1f04c6baff9363",
+          "receipt_control_hash": "826912a882a1531ede3000d8ecf702dcbd170dea5c20676aeb1f04c6baff9363",
+          "view": "HISTORICAL_AS_OF_LEDGER_HEAD",
+          "retry_required": false,
+          "IC": 0.9390243902439026,
+          "receipt_verifier_accepted": true,
+          "reasons": [],
+          "ledger_head_unchanged": true
+        }
+      ]
+    }
+  ],
+  "candidate9_independent": [
+    {
+      "name": "test_original_C7_race",
+      "state": "passed",
+      "witnesses": [
+        {
+          "snapshot_head": "813d0f8a9b77515a54f106d9b1dbad18ab105e11e92deae992922408c6c30337",
+          "committed_head": "95d47b663ea8488977d0e8324a6dd26fc2f899744c7969db2e8e09a03dd5acf7",
+          "invalidation_committed": true,
+          "returned_mean_delta_ic": null,
+          "returned_as_of_head": "813d0f8a9b77515a54f106d9b1dbad18ab105e11e92deae992922408c6c30337",
+          "returned_view": "STALE_OR_INVALID_REQUIRES_RETRY",
+          "next_read_mean_delta_ic": null
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_original_C8_case",
+      "state": "passed",
+      "witnesses": [
+        {
+          "rejected": false,
+          "calculation_first_signal": "2026-11-02",
+          "hashed_file_first_signal": "2026-12-01",
+          "old_control_hash": "e236edeff9c85e7c63de0b11e026be47b7b9625ade5d140c5568370e04d44c77",
+          "new_control_hash": "165da481837d76c06fc3899bfd2aaaac2ed61559fabc86cc3385fcdcdd84d4be",
+          "receipt_control_hash": "e236edeff9c85e7c63de0b11e026be47b7b9625ade5d140c5568370e04d44c77",
+          "view": "STALE_OR_INVALID_REQUIRES_RETRY",
+          "retry_required": true,
+          "IC": null,
+          "receipt_verifier_accepted": true,
+          "reasons": [
+            "INPUT_DEPENDENCIES_CHANGED_DURING_CALCULATION",
+            "INPUT_EVIDENCE_INVALID_OR_UNAVAILABLE_AT_VALIDATION"
+          ],
+          "ledger_head_unchanged": true
+        }
+      ]
+    },
+    {
+      "name": "test_affected_source_check_correction",
+      "state": "passed",
+      "witnesses": [
+        {
+          "snapshot_head": "79f890c6cf263e151abad366c0ece2e3758b410869cccfab509251b8d4461aab",
+          "validated_head": "23ebd6de00a5ebacecdc1e2af65b83fca1d1be5107a279fd3b36b861c84b2367",
+          "state": "REQUIRES_RETRY"
+        }
+      ]
+    },
+    {
+      "name": "test_affected_terminal_snapshot",
+      "state": "passed",
+      "witnesses": [
+        {
+          "terminal_hash": "ddeffc108786f54b4c01017e95f1c0a08d27e8e0bd5441d8a0457f09f594bcbc",
+          "frozen_sample_unchanged": true
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_one_buffer_capture_and_effective_controls",
+      "state": "passed",
+      "witnesses": [
+        {
+          "candidate": 9,
+          "capture_paths": [
+            "/tmp/rama_candidate9_independent_candidate9_independent/test_handoff_one_buffer_captur0/QA_ONLY_CONFIG.json",
+            "/tmp/rama_candidate9_independent_candidate9_independent/test_handoff_one_buffer_captur0/INACTIVE_CANDIDATE_COPY.json"
+          ],
+          "snapshot_id": "9e4b2df909cba2789397b122a7c223f4c9f78346860eac580bdec799cb60825f",
+          "live_validation_calls": 1
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_atomic_byte_replacement_before_parse[operator]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "kind": "operator",
+          "hook_fired": true,
+          "captured_sha256": "fcf4ff134f636b9f70c921b1b8caf8e1fb261b9e05dac501293557737720d32e",
+          "live_sha256": "373bd37ff325b235e93d9d70ca9894f698ba33b9bde02d09e43f89fb2520bc4e",
+          "metrics_suppressed": true,
+          "retry_after_restore": true
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_atomic_byte_replacement_before_parse[protocol]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "kind": "protocol",
+          "hook_fired": true,
+          "captured_sha256": "d1679c026d27735471bc2de774b046a6364fb849eb0c8d9c08ae7ec2c0bbbed8",
+          "live_sha256": "25e8ffc66e901085e02ddc6bf8b2027db63e4ecb4bac2ade5eb4acc731947dd6",
+          "metrics_suppressed": true,
+          "retry_after_restore": true
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_equal_timestamp_equal_size_replacement",
+      "state": "passed",
+      "witnesses": [
+        {
+          "same_size": true,
+          "same_mtime": true,
+          "changed_bytes": true,
+          "ledger_unchanged": true,
+          "metrics_suppressed": true
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_inconsistent_receipt_proofs[effective_controls]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "fault": "effective_controls",
+          "recomputed_outer_hashes": true,
+          "rejected": true
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_inconsistent_receipt_proofs[captured_bytes]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "fault": "captured_bytes",
+          "recomputed_outer_hashes": true,
+          "rejected": true
+        }
+      ]
+    },
+    {
+      "name": "test_handoff_inconsistent_receipt_proofs[configuration_hash]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "fault": "configuration_hash",
+          "recomputed_outer_hashes": true,
+          "rejected": true
+        }
+      ]
+    },
+    {
+      "name": "test_independent_live_dependency_change_without_ledger_advance[source_bytes]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "fault": "source_bytes",
+          "ledger_unchanged": true,
+          "stale_reasons": [
+            "INPUT_DEPENDENCIES_CHANGED_DURING_CALCULATION",
+            "INPUT_EVIDENCE_INVALID_OR_UNAVAILABLE_AT_VALIDATION"
+          ],
+          "restored_retry_idempotent": true
+        }
+      ]
+    },
+    {
+      "name": "test_independent_live_dependency_change_without_ledger_advance[missing_source]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "fault": "missing_source",
+          "ledger_unchanged": true,
+          "stale_reasons": [
+            "INPUT_DEPENDENCIES_CHANGED_DURING_CALCULATION",
+            "INPUT_EVIDENCE_INVALID_OR_UNAVAILABLE_AT_VALIDATION"
+          ],
+          "restored_retry_idempotent": true
+        }
+      ]
+    },
+    {
+      "name": "test_independent_live_dependency_change_without_ledger_advance[return_probe_error]",
+      "state": "passed",
+      "witnesses": [
+        {
+          "fault": "return_probe_error",
+          "ledger_unchanged": true,
+          "stale_reasons": [
+            "VALIDATION_UNAVAILABLE_RETRY"
+          ],
+          "restored_retry_idempotent": true
+        }
+      ]
+    },
+    {
+      "name": "test_independent_prefix_and_cross_field_corruption",
+      "state": "passed",
+      "witnesses": [
+        {
+          "truncated_prefix_rejected": true,
+          "resealed_head_mismatch_rejected": true
+        }
+      ]
+    }
+  ],
+  "handoff_cases": 8,
+  "additional_targeted_cases": 7,
+  "new_candidate9_passed": 15,
+  "new_candidate9_failed": 0,
+  "historical_negative_controls_reproduced": 2,
+  "developer15_not_counted_as_independent": true,
+  "original_assertion_files": [
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py"
+  ],
+  "independent_source_sha256": "15b6b4eaecb96a665ee19cb7e5b97881e02a3595f9f937d9a9bece5f9c5a7c8e",
+  "old_assertion_source_sha256": {
+    "outputs/rama_rank_acceptance/v1/test_independent_acceptance.py": "5cd77d69cf51278d311bb1c322d90e6b488bf7f9f032db7bf0fc8edf01f2fd6a",
+    "outputs/rama_rank_candidate8_acceptance/v1/test_independent.py": "9d9b1596a06d1a1c0a195e477b29596d457100e72b3483883be5c67b5fc3f7a9"
+  },
+  "no_xfail_or_test_rewrite": true,
+  "old_82_tests_reused_not_pooled": true
+}

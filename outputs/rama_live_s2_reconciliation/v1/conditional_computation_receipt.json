@@ -1,0 +1,41 @@
+{
+  "status": "BLOCKED",
+  "failed_gates": [
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "eligible_for_recorded_session": true,
+  "decision_at": "2026-10-31T07:43:45.093441+00:00",
+  "weights": null,
+  "covariance": null,
+  "current_optimizer_calls": 0,
+  "current_estimator_calls": 0,
+  "rank_sha256": "53eb937e12dcd917d2a8576394d6ae6c495c12b61d629daf0bfbbd9932f7ba0a",
+  "gates": {
+    "A": {
+      "status": "PASS"
+    },
+    "B": {
+      "status": "BLOCKED",
+      "reason": "HDFCBANK_CASH_HISTORY_ADJUSTMENT_CONTRACT_UNVERIFIED"
+    },
+    "C": {
+      "status": "BLOCKED",
+      "supported": 14
+    },
+    "D": {
+      "status": "BLOCKED",
+      "per_asset_required": 600,
+      "common_required": 126,
+      "risk_pool_size": 14
+    },
+    "E": {
+      "status": "BLOCKED",
+      "reason": "BLOCKED_CURRENT_RISK_COHORT_AND_HDFCBANK_BASIS"
+    }
+  },
+  "new_Ridge_inference_calls": 0,
+  "orders": 0
+}

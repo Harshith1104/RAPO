@@ -1,0 +1,42 @@
+{
+  "recorded_at_utc": "2026-10-30T17:29:39.496120+00:00",
+  "protected_files": 6485,
+  "matched": 6485,
+  "mismatches": [],
+  "runtime_files": 130,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    },
+    "predictions": 0,
+    "outcomes": 0
+  },
+  "recorder": "OFF_PAUSED",
+  "candidate_protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "processing_hash": "a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed",
+  "frozen_Ridge_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "env_metadata_unchanged": true,
+  "credential_contents_read_or_hashed": false,
+  "prior_demo_seal_sha256": "654f77cd68e06743faa0824993baae2c770910e3d970e6da24350d5a86ba28ef",
+  "registration_executed": false,
+  "approval_granted": false,
+  "source_collection": false,
+  "scheduling": false,
+  "trading": false,
+  "new_HMM_fits": 0,
+  "new_Ridge_fits": 0,
+  "note": "Preserves this mission starting state and all earlier sealed artifact bytes;pre-existing mapping/cache/distribution limitations remain as previously documented"
+}

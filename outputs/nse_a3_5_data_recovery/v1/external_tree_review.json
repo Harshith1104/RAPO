@@ -1,0 +1,1070 @@
+{
+  "hf_revision": "759c40cd31d2d78d77082581f94b260b898adbcc",
+  "hf_last_modified": "2026-10-21T20:05:42.000Z",
+  "parquet_count": 86,
+  "parquet_total_bytes": 1154830749,
+  "files": [
+    {
+      "type": "file",
+      "oid": "74b68feb887fa842aab044f162b113c00ffefde5",
+      "size": 65875,
+      "lfs": {
+        "oid": "3a888bd927ade6a89c38ec75af6371094c4d9bb792ec045102a9a140203cdd08",
+        "size": 65875,
+        "pointerSize": 130
+      },
+      "xetHash": "04e9bc3117808b1635115b15f0b5f046a3488dd214e639a0a6b73a71fd2dd911",
+      "path": "actions/bse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "bfb4307254a19e43caf0365ff42ef3876ac7d2a4",
+      "size": 64860,
+      "lfs": {
+        "oid": "4e6b75bf3ec045eb00042047ec5059026b80cad19c9998744c61f63a7e5a1902",
+        "size": 64860,
+        "pointerSize": 130
+      },
+      "xetHash": "2b840ba18edeae9678ac9715d116f4c47d87398896ef1830448810c66e6f3659",
+      "path": "actions/bse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a95735a3690adea3e5d74683251d81e729570fb4",
+      "size": 57732,
+      "lfs": {
+        "oid": "61aedbb9fafb5044357f35dea48d19ea400b88b716c2b941ea1737a3befa99d2",
+        "size": 57732,
+        "pointerSize": 130
+      },
+      "xetHash": "9fbb18f420e7e4a6abd2d70eca466aaf5b9514b0767658c5f3bf4354935e9b9c",
+      "path": "actions/bse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "fe6cfee4b08e6ccc85a6137da7368bb47b13565c",
+      "size": 47335,
+      "lfs": {
+        "oid": "65f16982e4c0ebac7d45507fc697a66fe0eb114eb6a5f6c254305faf51b88cfd",
+        "size": 47335,
+        "pointerSize": 130
+      },
+      "xetHash": "f5fcf5756fb3d77df446c7ff00b110773582704870de782885f59f823f92517c",
+      "path": "actions/nse_2010.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c79528bd2832dee80ad0f8eabf8bab3d3b14811a",
+      "size": 48486,
+      "lfs": {
+        "oid": "2831e2243612901b9240eb1b8b3fd9463cad32a8c58783340373fe479a54bf2d",
+        "size": 48486,
+        "pointerSize": 130
+      },
+      "xetHash": "8eb13504a2e94c172c79c6e30ffcc2c91bdc77998b69c797a6dddff805674b3a",
+      "path": "actions/nse_2011.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8503d5c6e2a4ae236deb51ea51050ac37d0bddd9",
+      "size": 49675,
+      "lfs": {
+        "oid": "784551ebe429eb730a121ed1f4d232f4977a2eaf87ceae3e91ecf6b7d574a22b",
+        "size": 49675,
+        "pointerSize": 130
+      },
+      "xetHash": "425e5ef6fc7dc787912e1f759428a3aeee565efc7c4e312d51eee805279a4ee1",
+      "path": "actions/nse_2012.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c47f11177b284e37945de6dd3f9b8f8a3b39bb54",
+      "size": 52483,
+      "lfs": {
+        "oid": "c4f1af5db5154f82c09f3469ba9ef536373c9ec9d00e4661d82f325d15199d32",
+        "size": 52483,
+        "pointerSize": 130
+      },
+      "xetHash": "d9764a9bb873ecdb8c599f704bdc4b45de3ea3491695e8db2fcc394122b915dc",
+      "path": "actions/nse_2013.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c8b0848aac0b242de746934666ea1b57395d6b0e",
+      "size": 52736,
+      "lfs": {
+        "oid": "506e43dfe4518f432037de8e186aaaf9df853d1555a8c0c516a3c5b0b335b70b",
+        "size": 52736,
+        "pointerSize": 130
+      },
+      "xetHash": "64c4da84c2e1a11c0d038e3d32bcc159748d9df0f53928c2fe0485e9775565ba",
+      "path": "actions/nse_2014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5689fc3ee499570d6e190a382d9e37f878ebc613",
+      "size": 50409,
+      "lfs": {
+        "oid": "30b1f7a909f447549c85bfb29b631a3c94e9a768facdaf1aa1f6cd47f8fa62db",
+        "size": 50409,
+        "pointerSize": 130
+      },
+      "xetHash": "b9d96b43903a800f5b3da7b2a3a8bd4657503af07b4797e82853b05ffd10bca6",
+      "path": "actions/nse_2015.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "48d53d64fe92584b264979c3ed0822ad3cb11e08",
+      "size": 58515,
+      "lfs": {
+        "oid": "6c357e33bb43be40083c53eb26b45d3659e1a6d3b0c5054240e354cb2ea92587",
+        "size": 58515,
+        "pointerSize": 130
+      },
+      "xetHash": "2369e9716ca8634e72802d2170b31986337c0aec0b0ed5b066346de543106c87",
+      "path": "actions/nse_2016.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "ae2fc07c54df85fc1b00dda651b20d34b938c014",
+      "size": 51653,
+      "lfs": {
+        "oid": "c1e1488a354a5166589057ba7ed1dc7f229f64a30902ec969f32597511d1b6b0",
+        "size": 51653,
+        "pointerSize": 130
+      },
+      "xetHash": "336a713efb7d6613649191c8f4bfe771abec0b9f508eb80c6c91b578a5a406e2",
+      "path": "actions/nse_2017.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "99a0107202c70787b81ee5892111ec1fc00f9d1a",
+      "size": 51795,
+      "lfs": {
+        "oid": "9953b3b5319da9d99f92353012842db57c6316513d742d7dad718c84d5ab3161",
+        "size": 51795,
+        "pointerSize": 130
+      },
+      "xetHash": "4c623ae4a38d22f504855845a2e51c363479b361325fb2fc41468464a107de9a",
+      "path": "actions/nse_2018.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "22cf0ee901e1c68700b6f4af372528306d5797ad",
+      "size": 50508,
+      "lfs": {
+        "oid": "c152467c3c267273b7e405d045ac510f1ac73c3ed4197877a4d316013f7c1545",
+        "size": 50508,
+        "pointerSize": 130
+      },
+      "xetHash": "336f634b8dfb95a15123b51549c63628eaf8a82fbfa5936ec35f176e718c9bb0",
+      "path": "actions/nse_2019.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b9e80023b9c2638ea985ab0b5640d0052369e91c",
+      "size": 53843,
+      "lfs": {
+        "oid": "941dafa70805984c7461e3d1d9211251a62877071368bc1703282d7f0df0c668",
+        "size": 53843,
+        "pointerSize": 130
+      },
+      "xetHash": "5da4ec8b82488e452c6d4eecdfe9c772283bc01addd6d1385838f26398233342",
+      "path": "actions/nse_2020.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6fd161533cbc955dcd9e986eb4c4d361f72f0a8c",
+      "size": 59464,
+      "lfs": {
+        "oid": "6c7d443b92ebedeed037cd6f23007db914dcb97ab174abd8643cd75b01ac49f7",
+        "size": 59464,
+        "pointerSize": 130
+      },
+      "xetHash": "41b588accbfa5f606d55c764e84ca4fc29dcc9dd7e9a24d6e797fabeab0f837b",
+      "path": "actions/nse_2021.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "759cda723a824b808759425d4920b69494d62081",
+      "size": 63275,
+      "lfs": {
+        "oid": "a431230a1ec09dae175a74d620b9ce9837f31cab31249d9e5779b54ce8b89678",
+        "size": 63275,
+        "pointerSize": 130
+      },
+      "xetHash": "78d75b76943621404b22285adc2bcf51fd2305fe783d85cb8f2a13205ef61639",
+      "path": "actions/nse_2022.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "1af8e8856800f90ed4036fa926486a670c80c834",
+      "size": 65949,
+      "lfs": {
+        "oid": "e264caec99b439ec11a3a55833f00e6a10fcaa7fbc9dca5a1776b8b1860840c9",
+        "size": 65949,
+        "pointerSize": 130
+      },
+      "xetHash": "96edf58b61b301dbf21099d62b59f8589dfea948e17176914231e66936cc69ce",
+      "path": "actions/nse_2023.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "24f13a89032de4660a54f52371ccec19d40b4f98",
+      "size": 69584,
+      "lfs": {
+        "oid": "1615049f7710cc96ee4d33c4aa33ed22313f5243bc937a5f06d3c5f498330e36",
+        "size": 69584,
+        "pointerSize": 130
+      },
+      "xetHash": "9cafb692a62f2f0d824397479ca077f30862c31403471c52bf8868cfbba5716b",
+      "path": "actions/nse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a02f0e452d2edd6dd9f168a8faea5e365962915d",
+      "size": 54224,
+      "lfs": {
+        "oid": "35eb82aec9f83998425901344a6fa511172240bdcb94cd02add5ae77c0459048",
+        "size": 54224,
+        "pointerSize": 130
+      },
+      "xetHash": "0812b76db5aa7c370f6e9e1e5e409c1f40cc4bde76aa74047ea7d59a98dfe6f6",
+      "path": "actions/nse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "d8a64cd7c3010a43996932c4bb382ee241582b2d",
+      "size": 52441,
+      "lfs": {
+        "oid": "08d24124ea486ebdf55286c72f2a34865ca384be27a781bccb1d3481d64e497a",
+        "size": 52441,
+        "pointerSize": 130
+      },
+      "xetHash": "c3d4743fa60fd505e9c13fb86405654ffe67deec08e069ca0adf197441836fd2",
+      "path": "actions/nse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6c4a54ab5ae39ae2776c62ba89f6b8f71b9df637",
+      "size": 7127537,
+      "lfs": {
+        "oid": "ddc7167c6d18107a3ff65b15661372b2680fe7acfb8b8bf4b73f6205fcbf46f6",
+        "size": 7127537,
+        "pointerSize": 132
+      },
+      "xetHash": "5a9c53ba595dedf48aa68ff1b36db7361ace7281c0760a0c676b2caa80ae0da3",
+      "path": "bse/year=2024/bse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2f1ecc74ad1cd3af91c6f4fef1e2961925d33549",
+      "size": 14941338,
+      "lfs": {
+        "oid": "bbbf7a5398a1a859551d90bbdfe000079d2cfb7a2c8bcfba6f561c644d244094",
+        "size": 14941338,
+        "pointerSize": 133
+      },
+      "xetHash": "c67e6996a5a37cccbb048e7bcca3ce94481c37e5fb69666b553aa3c807c75efb",
+      "path": "bse/year=2025/bse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "59ed613b1462752468036b59a8c201e35624a06e",
+      "size": 12702159,
+      "lfs": {
+        "oid": "e9165197f065336a3520b2d67f28c1b04905c62d5835ab14a7400dddc1714810",
+        "size": 12702159,
+        "pointerSize": 133
+      },
+      "xetHash": "e53b97127dfd5a4f7b0e1a0f5ed4a23c35ae7f9d340a879d111c2cf3c5a9e6be",
+      "path": "bse/year=2026/bse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e84604a0ae1d489f78f167b003cae7e7d205f652",
+      "size": 11976507,
+      "lfs": {
+        "oid": "0f5235d8d48955445496d8ffa6fe5c5f7d9c5fec8138accedb5e8feb2a0acde9",
+        "size": 11976507,
+        "pointerSize": 133
+      },
+      "xetHash": "943d7fce87ada294d7739d7e7c0c315df8142836f5fbd8ae6a1d70b9ca41bb01",
+      "path": "metrics/bse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "858d89f8fcf72bc6c502ad559bbb4c7ac8ddb47d",
+      "size": 39616914,
+      "lfs": {
+        "oid": "59ac97cb98379d15942654e6659568339849c147d7f9fdeb0cdb548de5509eb5",
+        "size": 39616914,
+        "pointerSize": 133
+      },
+      "xetHash": "cde16e8b0ef0bfb9c092f524b9e02a77387041c425a5804e666314af0b1bce3b",
+      "path": "metrics/bse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6791fbc267a8d4307c1f84dd93e505ea75344d9a",
+      "size": 37786638,
+      "lfs": {
+        "oid": "b3136ece868766023c115c1abdbe23074d21b8320b126de28aca18ada25a917d",
+        "size": 37786638,
+        "pointerSize": 133
+      },
+      "xetHash": "0e8ab8870b25d3b1d586dfab38cfe8d2be3f41a38b9d54c649c44edecf2c6cfd",
+      "path": "metrics/bse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3e8e15994e8f4b37d32cd4fb72b91f47bcb905e0",
+      "size": 272744,
+      "lfs": {
+        "oid": "5ccb269a29ddfb8d4a88efb6082bb75191b7a7c3a25ca5a4d8e57f29aceb72ab",
+        "size": 272744,
+        "pointerSize": 131
+      },
+      "xetHash": "196f5d2fd6ed231f1502ef1ba97faebb59f62f6be36f3e7401b34e1a9b0dcdeb",
+      "path": "metrics/bse_latest.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "18e58827a77acb6976e006ee6de93c7e751a939f",
+      "size": 17653646,
+      "lfs": {
+        "oid": "510b22ead498b8e152d6dd4016db2bd919798b58c25c0d652de4b3cdf6631ced",
+        "size": 17653646,
+        "pointerSize": 133
+      },
+      "xetHash": "405becfe3e4e879bdbf749bee45655028cb4fa35900a7839b1bf420ede359309",
+      "path": "metrics/nse_2010.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c91e792be2ff0bceb9dca04d1d4ed5270729874e",
+      "size": 27443459,
+      "lfs": {
+        "oid": "289df6f755d4b4963043f7ea4edb313dd9e49b68601ba4d12f820961bd136e1d",
+        "size": 27443459,
+        "pointerSize": 133
+      },
+      "xetHash": "b7054574cf3a9c752518f78919cc44e5d51e61956bd4c09e16a7e4d90fffe95e",
+      "path": "metrics/nse_2011.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e1ddae41438a385230a5dfe840abbb69bef4d5e8",
+      "size": 27695297,
+      "lfs": {
+        "oid": "aec18a48f9ddcfb23998de744791978a4927eb8fb606d37540254dea3565458d",
+        "size": 27695297,
+        "pointerSize": 133
+      },
+      "xetHash": "860890f3b71bf4414c904c0f9e66e85f7b553eb02f4c477a208ba024e1b455e6",
+      "path": "metrics/nse_2012.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a5e7ba0ab06d0afc27811d667fec99b6b2712b0d",
+      "size": 26058192,
+      "lfs": {
+        "oid": "2e5114262388f43bdaddaba742e7598c0da0e69ce419d3a8499ba11a45beb98c",
+        "size": 26058192,
+        "pointerSize": 133
+      },
+      "xetHash": "f005b0ac1c6d634d9af02f41efc3a0e3d8f92251794d9e0aa4cb8c5fe8e87d56",
+      "path": "metrics/nse_2013.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "20df4d562d9ee280fca6afd1eb3866613052f740",
+      "size": 27741861,
+      "lfs": {
+        "oid": "5e7d46f05cfca66bba683eb86c7dfad1c627f3db24d34ec1be86b8d3a8ab1883",
+        "size": 27741861,
+        "pointerSize": 133
+      },
+      "xetHash": "c6ef2508b5c3658802a0c0649e66ecca41e5b277074ea1f4103ead7b1503a631",
+      "path": "metrics/nse_2014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7b7dedac97c2044965aaed266ad3ee2bf7b59428",
+      "size": 28396258,
+      "lfs": {
+        "oid": "17c415b9a3d223a65ead6ff6daeac47599749e824f5da6d764f903f5c8cd5f7c",
+        "size": 28396258,
+        "pointerSize": 133
+      },
+      "xetHash": "3df6852b280a3390f3fa6ef07ee657ce4a4c84bdb44e400f3d4676d74278c9de",
+      "path": "metrics/nse_2015.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "d07f1428a209b2dd164d70e3ddae552ad1e49d59",
+      "size": 29448653,
+      "lfs": {
+        "oid": "eec443c71bd566c5f0b81806ce11fb0a8075faa75a98d87accdb683d129f48b2",
+        "size": 29448653,
+        "pointerSize": 133
+      },
+      "xetHash": "54f3d2060e790a3c8730b6b0b4e2ae97ff3f01ed33779a836e4d2ebb51a6d514",
+      "path": "metrics/nse_2016.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2cda33e6dc4b393b46a9a015f67625ab2866d057",
+      "size": 31072615,
+      "lfs": {
+        "oid": "65718f9ee30020571b0f2d389fda4b25bda10641379723c1ca7cd0fdbd33f6ac",
+        "size": 31072615,
+        "pointerSize": 133
+      },
+      "xetHash": "ef2e773e8d34247997b2c011cc9103f1fb3ffb8cef7b1496f1ee293c2ecf69b4",
+      "path": "metrics/nse_2017.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3b2cc2938655aaf9479056b28cafad30f9457473",
+      "size": 32117907,
+      "lfs": {
+        "oid": "1def20a9cd7c6ebbfef81556b633342e3ee16c961afca3b4150d055a38444577",
+        "size": 32117907,
+        "pointerSize": 133
+      },
+      "xetHash": "127ad5bf6a0f9eb71bb58eab901f540139ea83ef26ac6092789d9c55ef962444",
+      "path": "metrics/nse_2018.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c2ae48fe8814c5fa3946d1357a8a3a21205d4aa9",
+      "size": 31291298,
+      "lfs": {
+        "oid": "b740cec185de805764f26e9cbd647f1319ba8858ff97538ce43227bc1b6790ee",
+        "size": 31291298,
+        "pointerSize": 133
+      },
+      "xetHash": "3f3e62ac208a752477d5d38cf933c8da69dacef23654663c83fd4f6f9973f2ed",
+      "path": "metrics/nse_2019.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "d850a44fa9db5306255f769cd1a9314596651ba8",
+      "size": 32170354,
+      "lfs": {
+        "oid": "3d8be31a8c74daafc3e5b3b7a668644b1497ce99a5189b5d09538ed47fe7aae5",
+        "size": 32170354,
+        "pointerSize": 133
+      },
+      "xetHash": "a32dd58eca3a40b0a46fcf028928d06df651afe079e7fc8bb4aa08e6c70b7f1f",
+      "path": "metrics/nse_2020.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f8276adddf5df906659cf7fc429e6a831ade6449",
+      "size": 35019328,
+      "lfs": {
+        "oid": "77aa612efec841e73628904565c9a25abd0fe8efe3fed276bfaf7c9796673635",
+        "size": 35019328,
+        "pointerSize": 133
+      },
+      "xetHash": "ecf7c94630ed50772531dd89255e0e0bac1d1144c5a1d433a36bda5a73a55d18",
+      "path": "metrics/nse_2021.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7f87494eb843a7837b06595e3f13cd1502722256",
+      "size": 38335215,
+      "lfs": {
+        "oid": "ddf2334608a6c5ed41aa313dbdd4719759c1109038e0336c13ca8b331cf596bb",
+        "size": 38335215,
+        "pointerSize": 133
+      },
+      "xetHash": "d5acbdfa87a8d170ac25c1b857af4fca86a84a8ff8d663f3057e562f30b79748",
+      "path": "metrics/nse_2022.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e4d20ad4ef2185fa80f08bf982858d21ea8321f6",
+      "size": 40471716,
+      "lfs": {
+        "oid": "87bf233060857afd2310a32c39cb0330ca52c32b8af3af4392bbf3f61422b4c9",
+        "size": 40471716,
+        "pointerSize": 133
+      },
+      "xetHash": "3b1c0aff09a99e62770f3a4e7e6539fb0bac1aa754cfbca40f135d77b44b1042",
+      "path": "metrics/nse_2023.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2fdef62a2c8cf66cc4d32080ded0e7d701e8474a",
+      "size": 45562105,
+      "lfs": {
+        "oid": "6b911754824d1506021ce871725b92250777e6d28bb879929b472f1ca22eeea2",
+        "size": 45562105,
+        "pointerSize": 133
+      },
+      "xetHash": "4248c1330f633948eb1bfce158725110dae0771b669b34d965a34be1100c5291",
+      "path": "metrics/nse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "1c34305c6b0f66b64e6e5bb42e5e894706618ec0",
+      "size": 49971321,
+      "lfs": {
+        "oid": "a21d354d0082a36dbc1cb4a1bfd046de6198611d2af2e81c977500b71e8b87f6",
+        "size": 49971321,
+        "pointerSize": 133
+      },
+      "xetHash": "77d6b718036e30b564c393306b77dc7fa13c363486ed9b8df323a1b25876d384",
+      "path": "metrics/nse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5e249ed8d51d943078cb7f80279eff8178d730fb",
+      "size": 42634625,
+      "lfs": {
+        "oid": "f2961f2fe3f2fc48606e9dd5c1161d096dd42bd7fdd87d2a16a700d76a3af7b9",
+        "size": 42634625,
+        "pointerSize": 133
+      },
+      "xetHash": "868d376ae5d78c3ef50747ed9f77a47fd99af8843a6d0d680ca4dc21065ab5d4",
+      "path": "metrics/nse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2d4fcd291bc6b3451e792f513dc183c2dc3bf776",
+      "size": 303950,
+      "lfs": {
+        "oid": "ba783867cf42cf78a968c81e3561e6dc91c80452436f4d695c26a7fa7b73796b",
+        "size": 303950,
+        "pointerSize": 131
+      },
+      "xetHash": "8bd86d4e926413a9257875dcdec60b0f0693ea287b4634b7485fb79873355704",
+      "path": "metrics/nse_latest.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "ca4d2d082b574500014a18f9df02281f4f35821b",
+      "size": 8326831,
+      "lfs": {
+        "oid": "b6bb4a565c4678bb6ebefb58b18759c8c6ed71b8ba32168ca760c80bc6b494d5",
+        "size": 8326831,
+        "pointerSize": 132
+      },
+      "xetHash": "bdc4abe8434f6bfbb2c56b525c2f647c658b7bcc62f1d617c17cece71d1de16b",
+      "path": "nse/year=2010/nse_2010.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "ad091082c6545aeb607eeaf66185873b413212a7",
+      "size": 8863408,
+      "lfs": {
+        "oid": "f4279a920f36261a47ea4e77dad309c58b0ec013111f2efe616a938ca31542bb",
+        "size": 8863408,
+        "pointerSize": 132
+      },
+      "xetHash": "2a8abc2fcb69eb92a0b61c599338fdeafd752fb65b8c99a89a1f8a50a412af48",
+      "path": "nse/year=2011/nse_2011.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "44ab4e1999d113eff10fa43b4c25a6d7ec97a92a",
+      "size": 9292191,
+      "lfs": {
+        "oid": "bb0f53b37badc28682b4d9bdedd2bea5649671e08a552ff73fd7e4ee4fae742e",
+        "size": 9292191,
+        "pointerSize": 132
+      },
+      "xetHash": "693cdb21430413ec2dfb78b1acb75662d7ab9e328aedf66b16be91e5f7e6e54e",
+      "path": "nse/year=2012/nse_2012.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "20b72a15f7f4284fecfce494e5d08c0ac0ba4d85",
+      "size": 8616120,
+      "lfs": {
+        "oid": "e14e8aaa2a9df80eef42834c796d4bd023eac45ddf7e43ea36176b817f9343f2",
+        "size": 8616120,
+        "pointerSize": 132
+      },
+      "xetHash": "801fee412a78d33fd329966e988ae5b5c28b8123fba15f1fe479c11b6aeea739",
+      "path": "nse/year=2013/nse_2013.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5dd339c44fe0fc2bc6e51c5eaed47d29767ac607",
+      "size": 9385630,
+      "lfs": {
+        "oid": "03a737cee156d728b9ef3e0cbbbbc28a8ccdaf105c64c27e8c4c72037b65e8fa",
+        "size": 9385630,
+        "pointerSize": 132
+      },
+      "xetHash": "6c96127728f3f8dfc73a047e89847af665e9f140d47d33c46c00ed2159ad9665",
+      "path": "nse/year=2014/nse_2014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "0d3d0b4e6cd6ea15c29cac8e1966bbff43939143",
+      "size": 9596960,
+      "lfs": {
+        "oid": "52fdb32a2ba52615e37db5d3d65dbef2919077be7438cf73d5a5940cbcef837a",
+        "size": 9596960,
+        "pointerSize": 132
+      },
+      "xetHash": "baf0c3c0c60d943cbdc7dc977f4a36cfa267fae75b0b3f43ad0b5e206f14fd2b",
+      "path": "nse/year=2015/nse_2015.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "02642c29c107885ce8be99865529e3f3ed8d235b",
+      "size": 10050376,
+      "lfs": {
+        "oid": "5e9d3afbd37fbf70a96e84a59d41b05271345ef5ae48b94b727909941eaba5c7",
+        "size": 10050376,
+        "pointerSize": 133
+      },
+      "xetHash": "0928baa016dccad1b97c32a583ec130e3aad2fdb8380acae4c9a0cba1d21e5db",
+      "path": "nse/year=2016/nse_2016.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "dba7502deb68b3cbc27fccf4d663528649a08992",
+      "size": 10249171,
+      "lfs": {
+        "oid": "2f8f620f4087ca92085e2bf2e07761654e009b5f34c985dfdef6367bad7b0c59",
+        "size": 10249171,
+        "pointerSize": 133
+      },
+      "xetHash": "6683e9fc4e9c35be0a8a1caedf7de4732b3568d165c2b19c14a05d4abdf5f3a1",
+      "path": "nse/year=2017/nse_2017.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "ba1c0d32841b28eaa68d1164c3a3d666cc066ffc",
+      "size": 10845690,
+      "lfs": {
+        "oid": "5107b627a08681514aa2597a7798e756f27daf849960cb5ae4bae44c257c5f66",
+        "size": 10845690,
+        "pointerSize": 133
+      },
+      "xetHash": "a079a2d1cd485df6b88304bd62ce527c3d80132be05a0d5b0c30dce6ca902938",
+      "path": "nse/year=2018/nse_2018.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7ca6cf79a877a529c05ed9fd1a1557c90d4fe330",
+      "size": 10551046,
+      "lfs": {
+        "oid": "0f650f62021d4e95e1728b665c42940d3de58cae7f9d9c9cff85141ed96fcf29",
+        "size": 10551046,
+        "pointerSize": 133
+      },
+      "xetHash": "7e13fa19c47582b10edb4e08b0907855a73944c5437eb9a2a2457d731a9c04b3",
+      "path": "nse/year=2019/nse_2019.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "abf96297a8feea800e2f7b1c81fa34eb18426ace",
+      "size": 11266451,
+      "lfs": {
+        "oid": "082b50730767c7c316fccb3d849d0d2b29a1864fe0769307be7baaa3bd30397d",
+        "size": 11266451,
+        "pointerSize": 133
+      },
+      "xetHash": "70fea8a7c7fea0b66f71e4aa41cade14cb728cb9cbeaddaa6ab250bc3b2e5151",
+      "path": "nse/year=2020/nse_2020.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3235b262ed78d8fd8dc04b8842ccb5e0c8773884",
+      "size": 11771642,
+      "lfs": {
+        "oid": "3f5be5d8f684cd531786ebf95aa078642842572e17d83240073b45d79372b18d",
+        "size": 11771642,
+        "pointerSize": 133
+      },
+      "xetHash": "fdd211d00597c9cc431fa4fea33b3a6b425349428bf584ea524aa05911cda0df",
+      "path": "nse/year=2021/nse_2021.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2686cd24df44b6508919e40ef5b45c34b11f934a",
+      "size": 12803942,
+      "lfs": {
+        "oid": "23c40086ca1936f86957708c092b4a3ca777735522030060f20770925b6f143e",
+        "size": 12803942,
+        "pointerSize": 133
+      },
+      "xetHash": "a475bcdfa38f0ca11c70bb2d9fe8893e3205a419842aca96879534b622edaf09",
+      "path": "nse/year=2022/nse_2022.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "cbea428255889973bb4dc4b622c4618004ab3f1f",
+      "size": 13504094,
+      "lfs": {
+        "oid": "b83d4a68ea1a8a8e5a277fccb5802c2535371c903a7dbc88bf6f0054c2f5e887",
+        "size": 13504094,
+        "pointerSize": 133
+      },
+      "xetHash": "7c6e829071e3e902a2bc4aec19f8786af723080327af27ecff0a61a6acef1f56",
+      "path": "nse/year=2023/nse_2023.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c895ed2783e43cf3fde519ba137f0ad721e58b78",
+      "size": 15671699,
+      "lfs": {
+        "oid": "a09cd025b558eb833fb87d1ae11ebdf44f1822e67c67d09bc0463d50566eea4c",
+        "size": 15671699,
+        "pointerSize": 133
+      },
+      "xetHash": "c702605886cc3438e8898efd73afe447df436c9170a7c4d21bdd2ac253bd4187",
+      "path": "nse/year=2024/nse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "0a56711876f458db0a6a4a4fed18c0608e6e06f9",
+      "size": 17152026,
+      "lfs": {
+        "oid": "d755f1ce1431dafaf2fc53880fcc09582dfb27b93bc9e88c2a4ad8589173cc94",
+        "size": 17152026,
+        "pointerSize": 133
+      },
+      "xetHash": "2d85a1ccead1b5bd2eea6e86115ed809c5f16bbe24db99e60d6e6d08dfb70657",
+      "path": "nse/year=2025/nse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2e9fec7df3fd2d81484e8e40e20b85cd3cadd836",
+      "size": 15048840,
+      "lfs": {
+        "oid": "ea66b8302bedb83ad97b7ae3df245360bc8a853950689bee0c6b89355f827c63",
+        "size": 15048840,
+        "pointerSize": 133
+      },
+      "xetHash": "8352c0e171d66afe4b4d2ea14af22c80115dcff895b28272d803efb2b39011e6",
+      "path": "nse/year=2026/nse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2295644d1228d7a1ff2215a33e2e994f21ce3a27",
+      "size": 8625610,
+      "lfs": {
+        "oid": "68da5f6ff4dfa1be1e2caa0bf5ad05c23ab333db4de9b492c9cf9d2fa76114a9",
+        "size": 8625610,
+        "pointerSize": 132
+      },
+      "xetHash": "7a06d1360710543b52ee0eb44202db4c674745491b911a5d4cebfa5846688b8a",
+      "path": "prices_adjusted/bse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "37509a9ff2f3d08e66cb157f6ee2c4410e199e20",
+      "size": 17970655,
+      "lfs": {
+        "oid": "2560efdd41142aef3719c1e5c61545aacf627c8d1eedc92d557274bcce733394",
+        "size": 17970655,
+        "pointerSize": 133
+      },
+      "xetHash": "1e32167afd2289633fdda9522419a8de25cb4d752557974f7f73ff2199747d5f",
+      "path": "prices_adjusted/bse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "bf4d301ed972c311f54f51133be6d32dd3ed7537",
+      "size": 14881582,
+      "lfs": {
+        "oid": "baf01196e1b765da8e9cefee0074cc74aa93dce4c25ca60899ca9cc56018d349",
+        "size": 14881582,
+        "pointerSize": 133
+      },
+      "xetHash": "072e701992344fa38d6a5752e95170228eb79dddbb8802b15dd4ab6c0eb5ee47",
+      "path": "prices_adjusted/bse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "db6e307af125f23904a7e9a368d83e57fb2a4892",
+      "size": 10026375,
+      "lfs": {
+        "oid": "f7eeeef290c7845f4a81702e7f1f141de067c528b7be5f029131c139d97bc113",
+        "size": 10026375,
+        "pointerSize": 133
+      },
+      "xetHash": "f3572f1f6979dbdcd695a24684a42700e7bd6753cfb3421d7a7815fce9741b6d",
+      "path": "prices_adjusted/nse_2010.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "52c5252d5ed62b8ff83bb370b4a7a46ca1f29e8d",
+      "size": 10846013,
+      "lfs": {
+        "oid": "22b5b2818747ec1ba3461e95e362c4d04646a80bc5b3b3025012e2f1d17e88d3",
+        "size": 10846013,
+        "pointerSize": 133
+      },
+      "xetHash": "0806f1e3e45c834b46a63c40e09e399fba6b7f3c41fe49cbce342f0cc0c95edb",
+      "path": "prices_adjusted/nse_2011.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "019a9b3d879067f4c6a6f9fb2e07a6b9d11902bf",
+      "size": 11183318,
+      "lfs": {
+        "oid": "68131846eb5b362348fdfdceb3f3643a0d6e5f87ee745203aee139ae575971dc",
+        "size": 11183318,
+        "pointerSize": 133
+      },
+      "xetHash": "fd9b90c59cb97615f9a49b5802ddc207fded13c9df1382ab87197b192078688b",
+      "path": "prices_adjusted/nse_2012.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "0da861faa3bf90ee89e74261f090508f3e7d1d04",
+      "size": 10416409,
+      "lfs": {
+        "oid": "295e9330527be7f22033b4b6b366047d579675a86e7884144d233439e6a67de6",
+        "size": 10416409,
+        "pointerSize": 133
+      },
+      "xetHash": "e2ca9e98afd02cec97b31b173d729c8a7b884b9e60de0633f3e8aab2fc06b72b",
+      "path": "prices_adjusted/nse_2013.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "21a22125ebd5d3b9126948404dc47b9a4abe4e6b",
+      "size": 11282704,
+      "lfs": {
+        "oid": "bf3d6063b4fd39313c2c523f963cdfe0938a0f31bc2483718a7a3d3f97801be2",
+        "size": 11282704,
+        "pointerSize": 133
+      },
+      "xetHash": "896b9ccca3c870dfa3123d1e02fc65972beb989b5a19c40ffa35346b06083aa5",
+      "path": "prices_adjusted/nse_2014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7b172d11a226d6375cfa5304d7c67222f43f7862",
+      "size": 11526132,
+      "lfs": {
+        "oid": "b053e56c02f8c86ee1e036c2a37fb95e40c0911f4624a441c624ac52a296bc52",
+        "size": 11526132,
+        "pointerSize": 133
+      },
+      "xetHash": "e24593005b8c7361bd39f023bab121c71e3e06a417d967eea79f3bb631eebaa1",
+      "path": "prices_adjusted/nse_2015.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "4e914b27170a0d9ad2807dd28e84f1151a8dfed4",
+      "size": 11711774,
+      "lfs": {
+        "oid": "2c38199f5219e1627a7bafe588054bdf3f615dcc4bede8710facb09baa42ea0d",
+        "size": 11711774,
+        "pointerSize": 133
+      },
+      "xetHash": "dc08b67a938ddcf445582c918ecd615fec5b9924df9ed6bb98d8887ca3da9dbd",
+      "path": "prices_adjusted/nse_2016.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8d5877111b6f3d7b541e142bc4a453f0c173ba4e",
+      "size": 12243430,
+      "lfs": {
+        "oid": "7d039bb18925ce827b09ad98b7fbc5732303399ec90c6a7fdd8e211288da8486",
+        "size": 12243430,
+        "pointerSize": 133
+      },
+      "xetHash": "075eaf48190c124625743da989e7cf30ef3817bd38d0a5ddc1dd4baa798add9b",
+      "path": "prices_adjusted/nse_2017.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "dc56ed0273874a9223317c080da8a950b3d4b117",
+      "size": 12706846,
+      "lfs": {
+        "oid": "b2cb72f84d11a930c548780e5ec42bbc079c826b42b43560cbabe963ba08c3e1",
+        "size": 12706846,
+        "pointerSize": 133
+      },
+      "xetHash": "e645c9cb9b8044912644ff287008a9883d7402a47cdd0802a7ebd03d74b2961d",
+      "path": "prices_adjusted/nse_2018.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "361e0364e18619c7b0fdb560a283cdda424c651d",
+      "size": 12731632,
+      "lfs": {
+        "oid": "f2ab1e487b30eaa05e385995e92a79e12361726ebfd8e0c057c2dd36d7ef72d7",
+        "size": 12731632,
+        "pointerSize": 133
+      },
+      "xetHash": "120565766b0e8fd913cbaecdbda0eb0ada852cafbf164715a7db207087840185",
+      "path": "prices_adjusted/nse_2019.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b10f03f1fedc813590354e6788203d662fbcdca5",
+      "size": 13031577,
+      "lfs": {
+        "oid": "37e924e9b20d0b0c62ab55665a311c3fddde8e95df74e14360ae593d90f4374a",
+        "size": 13031577,
+        "pointerSize": 133
+      },
+      "xetHash": "12ab1c931d7d4cbc5c449f7a05e700f6fac7f0f4a950962027ee44e2f0f878bd",
+      "path": "prices_adjusted/nse_2020.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2b7da411005776b8616bfdf75316abf929471225",
+      "size": 14233931,
+      "lfs": {
+        "oid": "8628ac9a457eb334cb4601d70fe58df186be3f44d52d502bc5d65b2d032c7f4d",
+        "size": 14233931,
+        "pointerSize": 133
+      },
+      "xetHash": "54eaa887fc41cb360079451705638d36c21ec889719f2f38ac68b48ff788e2f2",
+      "path": "prices_adjusted/nse_2021.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "0031e1420004a04a11bf772aeca6bdadef26cbce",
+      "size": 15447146,
+      "lfs": {
+        "oid": "a8adb99b716faea2392f4ed2ceac021650ac1b8f659a2236090fc8572b72657e",
+        "size": 15447146,
+        "pointerSize": 133
+      },
+      "xetHash": "ceddc24d039e1fcd3f8d8ea35759a834eb5d52f077edc4b334b2e1c8ecc890f5",
+      "path": "prices_adjusted/nse_2022.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "77a2d09a7d007c68eaa0575ec01ac14c41af658b",
+      "size": 16225182,
+      "lfs": {
+        "oid": "85cde409cb1016e4250e00c86b8ccd2d1af9fa42f839eee11b7223be7635e405",
+        "size": 16225182,
+        "pointerSize": 133
+      },
+      "xetHash": "469de4103dc8cbfe0974f8219285b1f95267b3cf6985e48a986ffbb600d2d9fc",
+      "path": "prices_adjusted/nse_2023.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "995f694ccad01615214d0c9d781346c514a76830",
+      "size": 18684726,
+      "lfs": {
+        "oid": "6daf49fad68bf046c635ea6315ebf2ff00e760f0159cead3c0612d32b6c24280",
+        "size": 18684726,
+        "pointerSize": 133
+      },
+      "xetHash": "519711f2d2522b046e3a5000bf5d13e7ec4dcf4a44910c678572225ff90aae95",
+      "path": "prices_adjusted/nse_2024.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "09fa635e0286b80ad209b97f1d0b26cb4be3c3de",
+      "size": 20357484,
+      "lfs": {
+        "oid": "bc857196604a043bbc2b4407d9ab7f013b9f18b15ad50d5246e0a0b522ecc4c4",
+        "size": 20357484,
+        "pointerSize": 133
+      },
+      "xetHash": "c215913c76e676fb40d5f3d79140fa6ae91879354767bb9056317e73b74dd92e",
+      "path": "prices_adjusted/nse_2025.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2379f32250acbd87f3bddd54b8529ac8c18163c8",
+      "size": 17463100,
+      "lfs": {
+        "oid": "4f658ebec8d42e7c4e4a504911c78b96a98bd11c1f93cb253dd42fd7296608ca",
+        "size": 17463100,
+        "pointerSize": 133
+      },
+      "xetHash": "f497237d603fd502a3258c6eae95ee1854b416ec40dbe0d2be96629de22b1ac7",
+      "path": "prices_adjusted/nse_2026.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "1e941aa969a0b8bf989c05aa162f32e3d590cebb",
+      "size": 39939,
+      "lfs": {
+        "oid": "8c8bcaf80122ccba7702cca3ea032eb35528861d0254dbbfe4c5ed94758620c8",
+        "size": 39939,
+        "pointerSize": 130
+      },
+      "xetHash": "438872106ebc6700e569a233fae570714ac28b458c34ffb7858934b7135573d6",
+      "path": "symbol_history/bse.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5e2bc55998e1a0c3db67fdaa69e2a3a0d9460c68",
+      "size": 73268,
+      "lfs": {
+        "oid": "04045614d4936751cffb1f2f4d6bbf7ac8abf1dbfcf6440ccb18894b8637f6cd",
+        "size": 73268,
+        "pointerSize": 130
+      },
+      "xetHash": "fee688f2e99ca3b4f061ff0bba22e48ce1faf2c53fddfce2cc9c01a88679edc5",
+      "path": "symbol_history/nse.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "732d0ec85bbcb11110ab5eed47f6457751299640",
+      "size": 150261,
+      "lfs": {
+        "oid": "eda5077612c6d09702b6896de42756f1550f679e10e3336c0f5742efb6dd4520",
+        "size": 150261,
+        "pointerSize": 131
+      },
+      "xetHash": "3f38218f5a46d478eaf2a50ae5d01d07041989972d3b24dd8d7ec5fff9af9e76",
+      "path": "universe/bse_liquid.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e1c7c927fbc6fdac5d0f39e3744329777c7c42a6",
+      "size": 1043059,
+      "lfs": {
+        "oid": "c0f208464a7b5beecca267931e73d953a503bc90d25ba9412b06779f6f02874e",
+        "size": 1043059,
+        "pointerSize": 132
+      },
+      "xetHash": "be26e66b40ac8cc73535953d0992976d24da72039fb6619fb49a34ab682ea7ca",
+      "path": "universe/nse_liquid.parquet"
+    }
+  ],
+  "row_coverage_verified": false,
+  "market_data_downloaded": false,
+  "caveat": "tree filenames and publisher metadata are not actual row coverage or legal authorization",
+  "tej_code": {
+    "tree_revision": "52e5c90ceef979d35e23047df1bece6ce670381c",
+    "tree_truncated": false,
+    "pushed_at": "2026-10-14T03:56:32Z",
+    "files": 68,
+    "csv_files": 2,
+    "licence_label": "MIT",
+    "actual_data_rows_inspected": 0
+  },
+  "shabbir": {
+    "tree_revision": "0ad28e991e25881491f1e0b17a50c749ffbea435",
+    "tree_truncated": false,
+    "pushed_at": "2021-06-13T19:19:28Z",
+    "files": 2372,
+    "csv_files": 2369,
+    "licence_label": "GPL-3.0",
+    "actual_data_rows_inspected": 0
+  },
+  "tickbytes": {
+    "tree_revision": "b40ec9787656e0aa25b465c09df588ca8b242ff6",
+    "tree_truncated": false,
+    "pushed_at": "2026-08-12T15:47:14Z",
+    "files": 66,
+    "csv_files": 54,
+    "licence_label": "MIT",
+    "actual_data_rows_inspected": 0
+  }
+}

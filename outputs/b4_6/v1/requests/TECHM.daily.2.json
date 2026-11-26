@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE669C01036/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:50.127033+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "TECHM",
+  "instrument_key": "NSE_EQ|INE669C01036",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:01:50.002373+00:00",
+  "sha256": "ad3cd766cbcb9465c219b4f63cd50d7c9d6a81714d4c4ec5e7d72ea96317b3db",
+  "file": "private/ad3cd766cbcb9465c219b4f63cd50d7c9d6a81714d4c4ec5e7d72ea96317b3db.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

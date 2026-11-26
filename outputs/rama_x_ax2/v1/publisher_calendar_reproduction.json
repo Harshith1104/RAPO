@@ -1,0 +1,43 @@
+{
+  "scope": "REPRODUCTION_OF_ARCHIVED_PUBLISHER_CALENDAR_FUNCTION_ON_CURRENT_INSTALLED_LIBRARY_NOT_PROOF_OF_ORIGINAL_ETL_JOB",
+  "archived_source": "outputs/nse_a3_5_data_recovery/v1/source_evidence/tej_code_pipeline_holidays.py.txt",
+  "source_sha256": "4117a0b46619c895bc0235db15a9c424829dcac6aac1ba56126ac13888186c07",
+  "calendar": "XBOM",
+  "installed_version": "4.13.2",
+  "cases": [
+    {
+      "session": "2017-10-19",
+      "is_session": false
+    },
+    {
+      "session": "2018-11-07",
+      "is_session": false
+    },
+    {
+      "session": "2019-10-27",
+      "is_session": false
+    },
+    {
+      "session": "2020-02-01",
+      "is_session": false
+    },
+    {
+      "session": "2020-11-14",
+      "is_session": false
+    },
+    {
+      "session": "2021-11-04",
+      "is_session": false
+    },
+    {
+      "session": "2022-10-24",
+      "is_session": false
+    },
+    {
+      "session": "2023-11-12",
+      "is_session": false
+    }
+  ],
+  "result": "All8missingdaysareexcludedbythepublishercalendarhelperascurrentlyreproduced;supportedupstreamcalendar-filterhypothesis",
+  "limitation": "Originalpipelinejoblogs/runtimeversionnotavailable;payloadabsencealonecannotprovewhichfetch/ingestionstageomittedthem;retainexistingliveV2sessions"
+}

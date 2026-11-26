@@ -1,0 +1,1444 @@
+{
+  "schema_version": "a35a1-return-bridge-v1",
+  "review_date": "2026-10-22",
+  "pilot_sessions": 16,
+  "potential_adjacent_pairs": 15,
+  "potential_five_stock_observations": 75,
+  "existing_pilot_sessions": 1,
+  "missing_pilot_archives": 15,
+  "authentic_adjacent_pairs_present": 0,
+  "verified_price_return_count": 0,
+  "verified_total_return_count": 0,
+  "status": "BLOCKED_EVIDENCE_MISSING",
+  "original_sources": [
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm16JAN2023bhav.csv.zip",
+      "sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "session": "2023-01-16",
+      "inspection": {
+        "zip_crc": "PASS",
+        "internal_filename": "cm16JAN2023bhav.csv",
+        "csv_headers": [
+          "SYMBOL",
+          "SERIES",
+          "OPEN",
+          "HIGH",
+          "LOW",
+          "CLOSE",
+          "LAST",
+          "PREVCLOSE",
+          "TOTTRDQTY",
+          "TOTTRDVAL",
+          "TIMESTAMP",
+          "TOTALTRADES",
+          "ISIN",
+          ""
+        ],
+        "trailing_empty_column": true,
+        "row_count": 2390,
+        "quote_count": 5,
+        "record_layout": "one CSV header, comma separated rows; final empty field retained; legacy TIMESTAMP date and EQ series checked"
+      },
+      "origin_scope": "user-identified official NSE file, prior pinned hash; independent download timestamp not asserted",
+      "source_reference": "A3_4_STAGE2_5C_CERTIFICATION_MANIFEST.json"
+    },
+    {
+      "path": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/cm15JUN2023bhav.csv.zip",
+      "sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "session": "2023-06-15",
+      "inspection": {
+        "zip_crc": "PASS",
+        "internal_filename": "cm15JUN2023bhav.csv",
+        "csv_headers": [
+          "SYMBOL",
+          "SERIES",
+          "OPEN",
+          "HIGH",
+          "LOW",
+          "CLOSE",
+          "LAST",
+          "PREVCLOSE",
+          "TOTTRDQTY",
+          "TOTTRDVAL",
+          "TIMESTAMP",
+          "TOTALTRADES",
+          "ISIN",
+          ""
+        ],
+        "trailing_empty_column": true,
+        "row_count": 2436,
+        "quote_count": 5,
+        "record_layout": "one CSV header, comma separated rows; final empty field retained; legacy TIMESTAMP date and EQ series checked"
+      },
+      "origin_scope": "user-identified official NSE file, prior pinned hash; independent download timestamp not asserted",
+      "source_reference": "A3_4_STAGE2_5C_CERTIFICATION_MANIFEST.json"
+    }
+  ],
+  "observations": [
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-09",
+      "previous_trading_session": "2023-06-08",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-08",
+        "2023-06-09"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-09",
+      "previous_trading_session": "2023-06-08",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-08",
+        "2023-06-09"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-09",
+      "previous_trading_session": "2023-06-08",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-08",
+        "2023-06-09"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-09",
+      "previous_trading_session": "2023-06-08",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-08",
+        "2023-06-09"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-09",
+      "previous_trading_session": "2023-06-08",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-08",
+        "2023-06-09"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-12",
+      "previous_trading_session": "2023-06-09",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-09",
+        "2023-06-12"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-12",
+      "previous_trading_session": "2023-06-09",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-09",
+        "2023-06-12"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-12",
+      "previous_trading_session": "2023-06-09",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-09",
+        "2023-06-12"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-12",
+      "previous_trading_session": "2023-06-09",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-09",
+        "2023-06-12"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-12",
+      "previous_trading_session": "2023-06-09",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-09",
+        "2023-06-12"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-13",
+      "previous_trading_session": "2023-06-12",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-12",
+        "2023-06-13"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-13",
+      "previous_trading_session": "2023-06-12",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-12",
+        "2023-06-13"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-13",
+      "previous_trading_session": "2023-06-12",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-12",
+        "2023-06-13"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-13",
+      "previous_trading_session": "2023-06-12",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-12",
+        "2023-06-13"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-13",
+      "previous_trading_session": "2023-06-12",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-12",
+        "2023-06-13"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-14",
+      "previous_trading_session": "2023-06-13",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-13",
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-14",
+      "previous_trading_session": "2023-06-13",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-13",
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-14",
+      "previous_trading_session": "2023-06-13",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-13",
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-14",
+      "previous_trading_session": "2023-06-13",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-13",
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-14",
+      "previous_trading_session": "2023-06-13",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-13",
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-15",
+      "previous_trading_session": "2023-06-14",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-15",
+      "previous_trading_session": "2023-06-14",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-15",
+      "previous_trading_session": "2023-06-14",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-15",
+      "previous_trading_session": "2023-06-14",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-15",
+      "previous_trading_session": "2023-06-14",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-14"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-16",
+      "previous_trading_session": "2023-06-15",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-16",
+      "previous_trading_session": "2023-06-15",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-16",
+      "previous_trading_session": "2023-06-15",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-16",
+      "previous_trading_session": "2023-06-15",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-16",
+      "previous_trading_session": "2023-06-15",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [
+        "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4"
+      ],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-19",
+      "previous_trading_session": "2023-06-16",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16",
+        "2023-06-19"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-19",
+      "previous_trading_session": "2023-06-16",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16",
+        "2023-06-19"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-19",
+      "previous_trading_session": "2023-06-16",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16",
+        "2023-06-19"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-19",
+      "previous_trading_session": "2023-06-16",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16",
+        "2023-06-19"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-19",
+      "previous_trading_session": "2023-06-16",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-16",
+        "2023-06-19"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-20",
+      "previous_trading_session": "2023-06-19",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-19",
+        "2023-06-20"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-20",
+      "previous_trading_session": "2023-06-19",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-19",
+        "2023-06-20"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-20",
+      "previous_trading_session": "2023-06-19",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-19",
+        "2023-06-20"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-20",
+      "previous_trading_session": "2023-06-19",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-19",
+        "2023-06-20"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-20",
+      "previous_trading_session": "2023-06-19",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-19",
+        "2023-06-20"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-21",
+      "previous_trading_session": "2023-06-20",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-20",
+        "2023-06-21"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-21",
+      "previous_trading_session": "2023-06-20",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-20",
+        "2023-06-21"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-21",
+      "previous_trading_session": "2023-06-20",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-20",
+        "2023-06-21"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-21",
+      "previous_trading_session": "2023-06-20",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-20",
+        "2023-06-21"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-21",
+      "previous_trading_session": "2023-06-20",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-20",
+        "2023-06-21"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-22",
+      "previous_trading_session": "2023-06-21",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-21",
+        "2023-06-22"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-22",
+      "previous_trading_session": "2023-06-21",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-21",
+        "2023-06-22"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-22",
+      "previous_trading_session": "2023-06-21",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-21",
+        "2023-06-22"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-22",
+      "previous_trading_session": "2023-06-21",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-21",
+        "2023-06-22"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-22",
+      "previous_trading_session": "2023-06-21",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-21",
+        "2023-06-22"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-23",
+      "previous_trading_session": "2023-06-22",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-22",
+        "2023-06-23"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-23",
+      "previous_trading_session": "2023-06-22",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-22",
+        "2023-06-23"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-23",
+      "previous_trading_session": "2023-06-22",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-22",
+        "2023-06-23"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-23",
+      "previous_trading_session": "2023-06-22",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-22",
+        "2023-06-23"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-23",
+      "previous_trading_session": "2023-06-22",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-22",
+        "2023-06-23"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-26",
+      "previous_trading_session": "2023-06-23",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-23",
+        "2023-06-26"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-26",
+      "previous_trading_session": "2023-06-23",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-23",
+        "2023-06-26"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-26",
+      "previous_trading_session": "2023-06-23",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-23",
+        "2023-06-26"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-26",
+      "previous_trading_session": "2023-06-23",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-23",
+        "2023-06-26"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-26",
+      "previous_trading_session": "2023-06-23",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-23",
+        "2023-06-26"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-27",
+      "previous_trading_session": "2023-06-26",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-26",
+        "2023-06-27"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-27",
+      "previous_trading_session": "2023-06-26",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-26",
+        "2023-06-27"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-27",
+      "previous_trading_session": "2023-06-26",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-26",
+        "2023-06-27"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-27",
+      "previous_trading_session": "2023-06-26",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-26",
+        "2023-06-27"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-27",
+      "previous_trading_session": "2023-06-26",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-26",
+        "2023-06-27"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-28",
+      "previous_trading_session": "2023-06-27",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-27",
+        "2023-06-28"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-28",
+      "previous_trading_session": "2023-06-27",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-27",
+        "2023-06-28"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-28",
+      "previous_trading_session": "2023-06-27",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-27",
+        "2023-06-28"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-28",
+      "previous_trading_session": "2023-06-27",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-27",
+        "2023-06-28"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-28",
+      "previous_trading_session": "2023-06-27",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-27",
+        "2023-06-28"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "RELIANCE",
+      "date": "2023-06-30",
+      "previous_trading_session": "2023-06-28",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-28",
+        "2023-06-30"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "date": "2023-06-30",
+      "previous_trading_session": "2023-06-28",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-28",
+        "2023-06-30"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-30",
+      "previous_trading_session": "2023-06-28",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-28",
+        "2023-06-30"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-30",
+      "previous_trading_session": "2023-06-28",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-28",
+        "2023-06-30"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-30",
+      "previous_trading_session": "2023-06-28",
+      "status": "UNVERIFIED",
+      "capabilities": [],
+      "split_bonus_adjusted_price_return": null,
+      "dividend_entitlement_total_return": null,
+      "missing_endpoint_sessions": [
+        "2023-06-28",
+        "2023-06-30"
+      ],
+      "action_review_status": "MISSING_COMPLETE_INDEPENDENT_EVENT_IDENTITY_COVERAGE",
+      "reason": "no authentic adjacent pair and complete action coverage; PREVCLOSE not substituted for a second independently read close",
+      "source_hashes_available": [],
+      "audit_status": "BLOCKED_NO_NUMERIC_RETURN_COMPUTED",
+      "publication_availability_convention": "not before next canonical session close; actual historical vintage unverified"
+    }
+  ],
+  "historical_forecasting": "NOT_RUN_INSUFFICIENT_VERIFIED_SAMPLE",
+  "old_gate_logic_changed": false,
+  "network_quote_requests": 0,
+  "holiday_reference": "https://nsearchives.nseindia.com/content/circulars/CMPT57296.pdf",
+  "holiday_scope": "NSE Clearing circular cross-refers CMTR57285; revised 29-Jun-2023 holiday, 28-Jun trading retained"
+}

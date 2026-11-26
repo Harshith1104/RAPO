@@ -1,0 +1,11 @@
+requirement,strict_AX2,exploratory,evidence,availability_class,limitation
+Current original-source archive origin,CONTENT_PROVENANCE_PASS,PASS,archive_refetch_receipt.json: all8 HTTP200 hashes match,CURRENT_OBSERVATION_2026_ONLY,Not an original2017-2023 publication-version proof
+Original historical availability,BLOCKED,ASSUMPTION_DISCLOSED,No contemporaneous release/version receipts,UNKNOWN_ORIGINAL_VINTAGE,Zero confirmed historical-version observations
+Supported historical conservative bound,BLOCKED,NOT_CLAIMED,"NSE snapshot specification is dated2024, after this panel",NO_SUPPORTED_BOUND_FOR_THESE_BYTES,Generic end-of-day generation does not bind historical ZIP revision
+Lag scenarios,INSUFFICIENT,PASS_AS_SCENARIO,Frozen d-2 primary; d-1/d-5 sensitivities,ASSUMED_LAG_NOT_PROVEN_BOUND,Longer lag does not remove later-revision contamination
+Exact content/session/universe grid,CONTENT_PASS,PASS,27728 unique16x1733 EQ rows;8 special sessions retained,SOURCE_CONTENT,Fixed16 survivor selection; not historical investibility
+Raw share/price unit integrity,CONTINUITY_SCOPE_BLOCKED,PASS_WITH_CENSORING,OHLC/quantity/turnover and ISIN checks; no predecessor mismatches; structural boundaries excluded,RETROSPECTIVE_QC,No complete original unit/vintage guarantee
+Corporate-action completeness,BLOCKED,LIMITATION_ACCEPTED_IN_SEPARATE_PROTOCOL,150 positive retrospective events; full absence not certified,PARTIAL_POSITIVE_FACTS,No complete-action or total-return claim
+Effective identity chronology,FULL_SCOPE_BLOCKED,PASS_LOCAL_CONTENT_AND_BOUNDARY_SCREEN,All gap IDs match adjacent source IDs;5 known transitions;63 action-ID conflicts retained,RETROSPECTIVE_DATED_FACTS,Action IDs not treated as historical security masters
+Historical release/completion/corrections,BLOCKED,LIMITATION_DISCLOSED,Raw data are a retrospective snapshot; currentNSE matches retained,UNKNOWN_HISTORICAL_REVISION_SCOPE,No true PIT reconstruction claimed
+Training/evaluation coverage,NOT_QUALIFIED,PASS,Primary254/474/726 train dates;248/248/227 eval dates,ELIGIBLE_RETROSPECTIVE_SAMPLE,All-actions sensitivity fails112 training dates in2021; no fit

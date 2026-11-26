@@ -1,0 +1,35 @@
+{
+  "python": {
+    "tests": 41,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "analysis_cases": 27,
+  "API_cases": 14,
+  "Node_passed": 93,
+  "Node_failed": 0,
+  "Node_existing": 90,
+  "Node_new": 3,
+  "browser_assertions_passed": 15,
+  "browser_failed": 0,
+  "typescript": "PASS",
+  "production_build": "PASS",
+  "deterministic_rerun": "PASS",
+  "decisive_XML": {
+    "file": "tests_final.xml",
+    "sha256": "21db7b85f7cd23ba496d0e9a10c47e869be4ecbf296bee465d88b9758cc7017c"
+  },
+  "browser_receipt_sha256": "7e49af53aec828d76a52a84647ce30dba524bf55a160b8970695c9390eb5641c",
+  "no_counts_pooled_across_repeats": true,
+  "prior_demo_tests_retained_not_relabelled": true,
+  "development_receipts_retained": [
+    "analysis_tests.xml",
+    "analysis_tests_final.xml",
+    "tests_complete.xml",
+    "browser_initial_attempt.log"
+  ],
+  "market_model_fits": 0,
+  "new_trading_signals": 0,
+  "API_evaluation_mode": "READ_ONLY_SEALED_JSON_AND_CHART_FILES"
+}

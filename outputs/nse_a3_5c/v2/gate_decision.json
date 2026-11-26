@@ -1,0 +1,18 @@
+{
+  "schema_version": "a35c-gates-v2",
+  "label": "EXPLORATORY_ANALYTICAL_ALLOCATIONS_NOT_EXECUTED_TRADES",
+  "A": "CONDITIONAL_EXPLORATORY_LAG_ONLY; exact historical publication/vintage remains unverified",
+  "A_independently_verified_PIT": false,
+  "B": "PASS_ALL_EMITTED_TARGETS_VALID; fail-closed invalid/infeasible input policy",
+  "C": "PASS_SIX_MATCHED_BASELINE_CASES; no claim of full-distribution validation",
+  "D": "NOT_PASSED_FOR_ROBUST_MVO_PROMOTION; preserve simpler risk baseline",
+  "E": "SELECTED_EXPLORATORY_NON_HMM_BASELINE",
+  "selected": "minimum_variance",
+  "robust_candidates_passing": [],
+  "failed_solver_attempts": 0,
+  "maximum_constraint_violation": 4.518607710224387e-14,
+  "HMM": "NOT_JUSTIFIED_FOR_ACTIVATION; prior incremental-value gate still failed",
+  "execution_and_PnL": "BLOCKED_UNCHANGED",
+  "strict_return_certification": "UNCHANGED_ZERO_INDEPENDENT_RETURNS",
+  "scope": "small fixed development-case stability study, not alpha/holdout validation or permission to trade"
+}

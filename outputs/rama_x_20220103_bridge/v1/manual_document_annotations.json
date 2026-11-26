@@ -1,0 +1,30 @@
+{
+  "method": "Visual review of rendered original PDF pages; annotations are derived, not original source bytes",
+  "ocr_limitation": "tesseract installed but English traineddata absent; stderr retained; no language/package installation",
+  "dates_visually_verified": {
+    "CML50827": "2021-12-30",
+    "CML50803": "2021-12-29",
+    "CML50811": "2021-12-29",
+    "CML50806": "2021-12-29",
+    "SURV50843": "2021-12-30",
+    "SURV50857": "2021-12-31"
+  },
+  "raw_date_typo_preserved": {
+    "source": "CML50827",
+    "document_date": "2021-12-30",
+    "raw_effective_text": "January 03, 2021",
+    "normalized_effective_date": null
+  },
+  "all_annotation_source_hashes_in": "complete_raw_evidence_manifest.json",
+  "render_hashes": {
+    "outputs/rama_x_20220103_bridge/v1/ocr/CML50803-1.png": "403d437ae958ea59cc9bfcad282905ee4d215c88426c1514ea40f5721d04ac82",
+    "outputs/rama_x_20220103_bridge/v1/ocr/CML50806-1.png": "1b567299919ac4e45dbd59a50bfbfa2201c5825c34b214f6371333473a1c61fc",
+    "outputs/rama_x_20220103_bridge/v1/ocr/CML50811-1.png": "1f23a471bf8e59e4e784e48a49c0e249cc54ce82669af88b86896aef66a9a855",
+    "outputs/rama_x_20220103_bridge/v1/ocr/CML50827-1.png": "b1a1c6afe80f709a09436948d706950f91c17948b1c1a739ba59761f91bf2a81",
+    "outputs/rama_x_20220103_bridge/v1/ocr/SURV50843-1.png": "003bff05fc399b066b9ff80f4aea4a2ba5ebad0ffad73930519dc390efafb118",
+    "outputs/rama_x_20220103_bridge/v1/ocr/SURV50843-2.png": "8bf7e6f24318340b04eec7bc36d1617130df07e8eefd61382882b43406ea7053",
+    "outputs/rama_x_20220103_bridge/v1/ocr/SURV50857-1.png": "8d788924e546c4350cd91117300e11a720cd53da2c1937b9b2599d812942e6ee",
+    "outputs/rama_x_20220103_bridge/v1/ocr/SURV50857-2.png": "f53e2608408c72307f90a32ed7f95103f4cec404f201d13904d700494c124737"
+  },
+  "artifact_dates_do_not_establish_historical_version_availability": true
+}

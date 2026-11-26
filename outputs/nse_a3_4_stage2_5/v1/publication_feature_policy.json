@@ -1,0 +1,82 @@
+{
+  "schema_version": "conservative-session-availability-v1",
+  "features": [
+    {
+      "feature": "equity_daily_OHLC",
+      "observation": "NSE cash daily report; exact historical final publication unverified",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "equity_daily_volume",
+      "observation": "NSE daily traded volume; vendor split/bonus units unverified",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "NIFTY50_close",
+      "observation": "price-index closing level; vendor historical release/revision clock unverified",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "INDIA_VIX_close",
+      "observation": "annualized percent implied volatility; daily file time unverified",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "corporate_action_notice",
+      "observation": "requires announcement publication vintage; ex-date/record-date alone insufficient",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "rolling_returns_momentum_reversal",
+      "observation": "derived from latest admitted equity inputs",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "rolling_volatility_downside_drawdown",
+      "observation": "derived from latest admitted market/equity returns",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "beta_residual_returns",
+      "observation": "market and equity inputs plus past-only fit",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "liquidity_volume_traded_proxy",
+      "observation": "vendor close times volume is proxy, not official turnover; share units unverified",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "market_breadth_cross_section",
+      "observation": "max availability over all constituents; membership vintage/survivorship unresolved",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "market_momentum_vix_change",
+      "observation": "latest admitted NIFTY/VIX input availability",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    },
+    {
+      "feature": "HMM_probabilities",
+      "observation": "latest admitted features AND model fit completion; no new fit here",
+      "permitted_availability": "next canonical session CLOSE, or later documented publication/ingestion; derived latest dependency wins",
+      "historical_exact_publication": "UNVERIFIED"
+    }
+  ],
+  "decision_clock": "after decision-session close",
+  "execution_earliest": "strictly later admitted session; independent quote/eligibility gate still required",
+  "precise_publication_times_invented": false,
+  "historical_revision_vintages_verified": false,
+  "archived_strategy_behavior_changed": false
+}

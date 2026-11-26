@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "outputs/rama_live_cutoff_extension/v1/completion_receipt.json": "9bbe77fc0a5f9c59ac4c78e1573b8e3429e4b632ecc8a202b265b051c209ccc7",
+    "outputs/rama_live_cutoff_extension/v1/current_ridge_result.json": "53eb937e12dcd917d2a8576394d6ae6c495c12b61d629daf0bfbbd9932f7ba0a",
+    "outputs/rama_live_cutoff_extension/v1/top10_shadow_target.json": "64eca086c32e5d640f86b990ee49b263991e530f1cbacbd297394a9852ed0b47",
+    "outputs/b4_3/v2/calibration.json": "70cdd360cb11e2e5545507b603f6ca034ce322fee0abb9b73ca9f59b12dd6475",
+    "outputs/b4_3/v2/walk_forward_splits.csv": "c6487759d39baac10b199b11651ff1315e607b2e9d0b7ba9264c8d23aeed8f30",
+    "research/rama_rank/core.py": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745",
+    "research/rama_rank/run.py": "06c184ffb2bacfac9ce1143339098bb454841f882e855299cc3b54206a18bcfa",
+    "research/rama_rank/risk.py": "3d80f0078e605a981ec65389cd97a475dd543befd549f467f65a754d4bf08efc",
+    "research/btp_strategy_demo/v1/core.py": "66e4599456c20cd8a6c9f21bf79a38ecbbdd763323922df68d1210d51e6bed05",
+    "research/nse_direct_a35/numerics.py": "dbc9be4cbff53831ea22d2596bdb65b46b0eeb6928ef444e5ce94e0106c21b1f",
+    "research/nse_mvo_stability/optimizer.py": "032018ae83db7371e63d015ab81c0c20cda2e779d473335842dd5c0d96d4e8c4",
+    "outputs/b4_3/v2/hmm_diagnostics.json": "55ddfd8410bb8c2f4fd6ffc1be5df0aac75f921866f39bc9735aa4243d75a430"
+  }
+}

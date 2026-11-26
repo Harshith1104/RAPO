@@ -1,0 +1,1450 @@
+{
+  "schema_version": "AX2_ACQUISITION_ACCOUNTING_ADDENDUM_V1",
+  "basis_sha256": {
+    "minimal_acquisition_manifest.json": "b6ca33fc5370a691a15eccd693b14948a29ec17b6da09a2e2dfadb70da9a27e7",
+    "pilot_gap_manifest.csv": "9442aaaae0a4ab7dbc600d61217bf0ccb163792c4fbf68dd2964c4d1429ceca8",
+    "recovered_content_ONLY.parquet": "9f030d86d705368bde25af64b861c771d4ff47ddac65018c20bfc760ac0ff6f6",
+    "experiment_specification.json": "6ae0a1266ca06d0355424934bdc2cc6d9f4647323ff0bef8417a6fcbc89b449c"
+  },
+  "pilot": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI",
+    "TATASTEEL"
+  ],
+  "total_original_gap_requests": 128,
+  "locally_recovered_content": 12,
+  "remaining_missing_payloads": 116,
+  "historical_qualified_rows": 0,
+  "recovered_content": [
+    {
+      "symbol": "INFY",
+      "session": "2019-10-27",
+      "source_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2019-10-27",
+      "source_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "session": "2020-02-01",
+      "source_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2020-02-01",
+      "source_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "session": "2020-11-14",
+      "source_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2020-11-14",
+      "source_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "session": "2021-11-04",
+      "source_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2021-11-04",
+      "source_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "session": "2022-10-24",
+      "source_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2022-10-24",
+      "source_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "session": "2023-11-12",
+      "source_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2023-11-12",
+      "source_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4",
+      "historical_availability_supported": false,
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    }
+  ],
+  "missing_content": [
+    {
+      "symbol": "INFY",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2017-10-19",
+      "expected_archive": "cm19OCT2017bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2018-11-07",
+      "expected_archive": "cm07NOV2018bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2019-10-27",
+      "expected_archive": "cm27OCT2019bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2020-02-01",
+      "expected_archive": "cm01FEB2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2020-11-14",
+      "expected_archive": "cm14NOV2020bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2021-11-04",
+      "expected_archive": "cm04NOV2021bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2022-10-24",
+      "expected_archive": "cm24OCT2022bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "session": "2023-11-12",
+      "expected_archive": "cm12NOV2023bhav.csv.zip",
+      "required_fields": "OHLCV,session-final evidence,source historical availability/revision binding,exact-session identity/unit compatibility",
+      "outstanding_evidence": [
+        "Historical source availability/version or revision binding",
+        "Exact-session identity and price/volume unit compatibility",
+        "Supported completion and defined action scope"
+      ]
+    }
+  ],
+  "source_observation_times": "Actual retained 2026 timestamps; never backdated to 2017\u20132023",
+  "accepted_availability": "Actual historical observation OR documented conservative upper bound supported by historical source version and revision evidence",
+  "gate": "BLOCKED_BY_EXACT_DATA_REQUIREMENTS",
+  "B2_trained": false,
+  "V1_trained": false,
+  "new_downloads": 0,
+  "research_specification_unchanged": true
+}

@@ -1,0 +1,25 @@
+...............F........................................................ [ 47%]
+........................................................................ [ 95%]
+.......                                                                  [100%]
+=================================== FAILURES ===================================
+____________ test_whole_share_fee_and_actual_distance_fixture_only _____________
+
+    def test_whole_share_fee_and_actual_distance_fixture_only():
+        from paper_trading.engine import fee
+        t=bindings()['strategies']['S1'];prices={s:observation(s,price_paise=10000) for s in t['weights']}
+        # Near target, with one 1% whole-share rebalance and a fee-safe cash surplus.
+        a=dict(initialized=True,holdings={s:89 if w else 0 for s,w in t['weights'].items()},cash_paise=1100000,reserved_paise=0,fee_bps=10)
+        r=safe_preview(t,prices,a,STATUS,AT)
+>       assert r['diagnostics'] and r['diagnostics']['target_distance']==pytest.approx(.01)
+E       assert (None)
+
+research/rama_live_completion/v1/test_completion.py:72: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED research/rama_live_completion/v1/test_completion.py::test_whole_share_fee_and_actual_distance_fixture_only
+1 failed, 150 passed, 1 warning in 5.28s

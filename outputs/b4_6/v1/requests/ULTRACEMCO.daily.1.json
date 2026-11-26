@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE481G01011/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:54.407195+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ULTRACEMCO",
+  "instrument_key": "NSE_EQ|INE481G01011",
+  "kind": "daily",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:53.909469+00:00",
+  "sha256": "f89e94da1a6d21300bc876a31a27183c622b7d3eadc792d601785b2d829f27e6",
+  "file": "private/f89e94da1a6d21300bc876a31a27183c622b7d3eadc792d601785b2d829f27e6.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

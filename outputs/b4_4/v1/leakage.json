@@ -1,0 +1,43 @@
+{
+  "label_product_max_error": 1.057313958607864e-15,
+  "endpoint_mismatches": 0,
+  "feature_prefix_max_error": 0.0,
+  "model_reproduction": [
+    {
+      "fold": 2021,
+      "training_preprocessing_error": 0.0,
+      "ridge_prediction_error": 0.0,
+      "xgb_prediction_error": 0.0
+    },
+    {
+      "fold": 2022,
+      "training_preprocessing_error": 0.0,
+      "ridge_prediction_error": 0.0,
+      "xgb_prediction_error": 0.0
+    },
+    {
+      "fold": 2023,
+      "training_preprocessing_error": 0.0,
+      "ridge_prediction_error": 0.0,
+      "xgb_prediction_error": 0.0
+    }
+  ],
+  "time_attacks": [
+    {
+      "shift_days": 0,
+      "status": "REJECTED_UNAVAILABLE"
+    },
+    {
+      "shift_days": 1,
+      "status": "REJECTED_UNAVAILABLE"
+    },
+    {
+      "shift_days": -1,
+      "status": "ADMITTED_PAST"
+    }
+  ],
+  "complete_historical_vintage_verified": false,
+  "survivor_universe": true,
+  "retrospective_quality_mask": true,
+  "conclusion": "date arithmetic reproduces, historical publication and universe information remain unverified"
+}

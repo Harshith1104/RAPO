@@ -1,0 +1,77 @@
+{
+  "recorded_at_utc": "2026-10-30T05:26:30.682856+00:00",
+  "cases": [
+    {
+      "case": "synthetic_proofs_cannot_authorize_genuine_branch",
+      "allowed": false,
+      "reason": "UNREGISTERED_B493_CANDIDATE_REAL_WRITES_FORBIDDEN",
+      "exception": "PermissionError",
+      "synthetic_namespace": "SYNTHETIC_QA",
+      "recorder_constructor_called": false,
+      "ledger_created": false,
+      "flag_branch_only": "qa=False is not a real-recorder instance"
+    },
+    {
+      "case": "scratch_QA_proofs_pass_base_checks",
+      "allowed": true,
+      "reason": null,
+      "proof_source_count": 2,
+      "synthetic_namespace": "SYNTHETIC_QA",
+      "recorder_constructor_called": false,
+      "ledger_created": false,
+      "flag_branch_only": "QA proof check only"
+    },
+    {
+      "case": "OFF_denies_before_inactive_guard",
+      "allowed": false,
+      "reason": "RECORDER_OFF_OR_PAUSED",
+      "exception": "PermissionError",
+      "synthetic_namespace": "SYNTHETIC_QA",
+      "recorder_constructor_called": false,
+      "ledger_created": false,
+      "flag_branch_only": "qa=False is not a real-recorder instance"
+    },
+    {
+      "case": "scope_mismatch_denies",
+      "allowed": false,
+      "reason": "APPROVAL_SCOPE_MISMATCH",
+      "exception": "PermissionError",
+      "synthetic_namespace": "SYNTHETIC_QA",
+      "recorder_constructor_called": false,
+      "ledger_created": false,
+      "flag_branch_only": "qa=False is not a real-recorder instance"
+    },
+    {
+      "case": "expired_denies",
+      "allowed": false,
+      "reason": "ACTIVATION_EXPIRED_OR_UNSAFE_MODE",
+      "exception": "PermissionError",
+      "synthetic_namespace": "SYNTHETIC_QA",
+      "recorder_constructor_called": false,
+      "ledger_created": false,
+      "flag_branch_only": "qa=False is not a real-recorder instance"
+    },
+    {
+      "case": "start_mismatch_denies",
+      "allowed": false,
+      "reason": "EXPERIMENT_START_MUST_MATCH_ACTIVATION_SCOPE",
+      "exception": "PermissionError",
+      "synthetic_namespace": "SYNTHETIC_QA",
+      "recorder_constructor_called": false,
+      "ledger_created": false,
+      "flag_branch_only": "qa=False is not a real-recorder instance"
+    }
+  ],
+  "concurrent_denials": 12,
+  "classification": "DELIBERATE_AUTHORIZATION_BARRIER",
+  "technical_defect_identified": false,
+  "repair_implemented": false,
+  "accepted_candidate_changed": false,
+  "proof_base_stubbed": false,
+  "settings_only_synthetic": true,
+  "constructors": 0,
+  "record_calls": 0,
+  "write_calls": 0,
+  "ledger_creation_calls": 0,
+  "conclusion": "DELIBERATELY_BLOCKED_BY_AUTHORIZATION"
+}

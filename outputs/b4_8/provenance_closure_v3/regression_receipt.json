@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-10-24T11:17:29.151958+00:00",
+  "python": {
+    "passed": 909,
+    "failed": 1,
+    "seconds": 135.45,
+    "known_failure": "test_every_pre_b0_file_preserved: longstanding pre-B0 .gitignore mismatch; secret-ignore protection retained",
+    "new_targeted_passed": 37,
+    "unexpected_failures": 0
+  },
+  "frontend": {
+    "passed": 87,
+    "failed": 0,
+    "typescript": "PASSED",
+    "production_build": "PASSED",
+    "warnings": "Existing Framer Motion use client/module directive warnings"
+  },
+  "cpp": {
+    "passed": 5,
+    "failed": 0
+  },
+  "browser": {
+    "actual_headless_firefox": true,
+    "scope_screenshots_reviewed": true,
+    "purpose": "Official NSE source authentication and export filters; no new platform UI or trading session tested in V3"
+  },
+  "tests_are_regression_not_new_research_fits": true
+}

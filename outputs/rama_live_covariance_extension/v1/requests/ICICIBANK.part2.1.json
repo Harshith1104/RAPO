@@ -1,0 +1,23 @@
+{
+  "symbol": "ICICIBANK",
+  "instrument_key": "NSE_EQ|INE090A01021",
+  "kind": "daily",
+  "part": 2,
+  "snapshot": 1,
+  "start": "2025-01-16",
+  "end": "2026-01-16",
+  "started_at": "2026-10-31T07:12:26.970056+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2026-01-16/2025-01-16",
+  "retrieved_at": "2026-10-31T07:12:27.438462+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_covariance_extension/v1/private/44d64f9237229b2dc21112ee073c6d1fa25d3965ae48c5630f610916faa410ea.json",
+  "sha256": "44d64f9237229b2dc21112ee073c6d1fa25d3965ae48c5630f610916faa410ea",
+  "status": "RECEIVED_NOT_ADMITTED",
+  "rows": 249,
+  "earliest": "2025-01-16",
+  "latest": "2026-01-16",
+  "bytes": 17195
+}

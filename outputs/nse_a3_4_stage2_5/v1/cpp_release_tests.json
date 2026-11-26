@@ -1,0 +1,7 @@
+{
+  "name": "cpp_release_tests",
+  "command": "ctest --test-dir hft_engine/build-release --output-on-failure",
+  "exit_code": 0,
+  "summary": "100% tests passed out of 5",
+  "executed_at_utc": "2026-10-21T09:44:15.901442+00:00"
+}

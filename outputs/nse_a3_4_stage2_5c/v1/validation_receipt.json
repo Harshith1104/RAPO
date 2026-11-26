@@ -1,0 +1,50 @@
+{
+  "tests": [
+    {
+      "name": "python_tests",
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "270 passed, 30 warnings in 60.26s (0:01:00)"
+      ]
+    },
+    {
+      "name": "cpp_release_build",
+      "command": [
+        "cmake",
+        "--build",
+        "hft_engine/build-release",
+        "-j2"
+      ],
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "name": "cpp_release_tests",
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "100% tests passed out of 5"
+      ]
+    }
+  ],
+  "protected_files_unchanged": 733,
+  "code_sha256": {
+    "research/nse_price_stage25c/__init__.py": "97f24469ad4c6eac90d6e0cc074ef019c0742999762fc4ac1980f6d3d04d846d",
+    "research/nse_price_stage25c/reporting.py": "cce923ee25bc7315ba3eef60bc770c295429fc87e795e111559a5b0990d03bae",
+    "research/nse_price_stage25c/verification.py": "12830ce23ec8de67e63e9e80ad865e7ff48ffe36616abe5af0d0303188630b2b",
+    "research/nse_price_stage25c/evidence.json": "8b40221342150542bdc478af9753a78fd64e54c8e2f1626e33cc471083f46ae6",
+    "research/nse_price_stage25c/tests/test_verification.py": "5aef3b95723a6f963b9dafddb4385ead1783255398b7e619c3f2d6749bb9dc40"
+  },
+  "runner_sha256": "96499fd158ab10293aae45cbe0410e862d6ac87d13abbabd02710c2da8d17389"
+}

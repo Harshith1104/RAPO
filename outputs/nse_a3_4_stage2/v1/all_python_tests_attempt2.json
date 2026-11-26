@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "exit_code": 0,
+  "executed_at_utc": "2026-10-20T19:38:35.724967+00:00"
+}

@@ -1,0 +1,3 @@
+model,strategy,fill_id,order_id,side,price_paise,quantity,liquidity,evidence,execution_time_micros,historical_trade_id,fee_paise
+optimistic_upper_bound,fixed_spread,1,14000000,buy,10000,1,maker,optimistic_touch_assumption,1712713515199798,2024041000000937,0
+optimistic_upper_bound,inventory_aware,1,15000000,buy,10000,1,maker,optimistic_touch_assumption,1712713515199798,2024041000000937,0

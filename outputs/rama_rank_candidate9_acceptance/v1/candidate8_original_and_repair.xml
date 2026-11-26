@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="12.910" timestamp="2026-10-30T09:44:54.593465+05:30" hostname="hxax"><testcase classname="research.candidate9_independent_acceptance.v1.test_acceptance" name="test_original_C7_race" file="outputs/rama_rank_acceptance/v1/test_independent_acceptance.py" line="92" time="6.573"><properties><property name="independent_witness" value="{&quot;snapshot_head&quot;: &quot;d3a4ffe0ef2f72f4503461e47c4e0e6b8ae5a46ae99118d31bb99f1cbc29a90d&quot;, &quot;committed_head&quot;: &quot;35c743b456aa6aae783f9ceee0b26cee03dd7b0b785f7eecf6bfadf8dc02ec94&quot;, &quot;invalidation_committed&quot;: true, &quot;returned_mean_delta_ic&quot;: null, &quot;returned_as_of_head&quot;: &quot;d3a4ffe0ef2f72f4503461e47c4e0e6b8ae5a46ae99118d31bb99f1cbc29a90d&quot;, &quot;returned_view&quot;: &quot;STALE_OR_INVALID_REQUIRES_RETRY&quot;, &quot;next_read_mean_delta_ic&quot;: null}" /></properties></testcase><testcase classname="research.candidate9_independent_acceptance.v1.test_acceptance" name="test_handoff_original_C8_case" file="outputs/rama_rank_candidate8_acceptance/v1/test_independent.py" line="96" time="4.384"><properties><property name="acceptance_witness" value="{&quot;rejected&quot;: false, &quot;calculation_first_signal&quot;: &quot;2026-11-02&quot;, &quot;hashed_file_first_signal&quot;: &quot;2026-12-01&quot;, &quot;old_control_hash&quot;: &quot;250cda61fc62b372d9fe38efaaada0d139c44726d5bb9115172185b3c1b18e92&quot;, &quot;new_control_hash&quot;: &quot;826912a882a1531ede3000d8ecf702dcbd170dea5c20676aeb1f04c6baff9363&quot;, &quot;receipt_control_hash&quot;: &quot;826912a882a1531ede3000d8ecf702dcbd170dea5c20676aeb1f04c6baff9363&quot;, &quot;view&quot;: &quot;HISTORICAL_AS_OF_LEDGER_HEAD&quot;, &quot;retry_required&quot;: false, &quot;IC&quot;: 0.9390243902439026, &quot;receipt_verifier_accepted&quot;: true, &quot;reasons&quot;: [], &quot;ledger_head_unchanged&quot;: true}" /></properties><failure message="AssertionError: Receipt calls the snapshot consistent but binds new config bytes while calculation used old parsed controls">lab = namespace(a=&lt;research.safety_snapshot.adapter.SafetyRecorder object at 0x7f083144f9d0&gt;, cal={'version': 'B491_NSE_2026...ue}}, root=PosixPath('/tmp/rama_candidate9_independent_candidate8_original_and_repair/test_handoff_original_C8_case0'))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f08314bcb00&gt;
+request = &lt;FixtureRequest for &lt;Function test_handoff_original_C8_case&gt;&gt;
+
+    def test_configuration_read_and_digest_must_describe_same_version(lab,monkeypatch,request):
+        """Race BEFORE snapshot capture: parsed config and separately read digest."""
+        import research.safety_snapshot.adapter as adapter_module
+        mature(lab);events=lab.a._events();saved=lab.a.path.read_bytes();parsed_old=json.loads(saved)
+        replacement=copy.deepcopy(parsed_old)
+        replacement['first_signal']='2026-12-01'  # conflicts with the bound existing namespace/start
+        new_bytes=json.dumps(replacement).encode();read=adapter_module.read;fired=[False]
+        def changed_after_parse(path):
+            value=read(path)
+            if Path(path)==lab.a.path and not fired[0]:
+                fired[0]=True;lab.a.path.write_bytes(new_bytes)
+            return value
+        monkeypatch.setattr(adapter_module,'read',changed_after_parse)
+        try:
+            result=lab.a.evaluate(lab.cal)
+        except (ValueError,RuntimeError):
+            # A typed rejection/retry is an acceptable fail-closed outcome.
+            note(request,rejected=True,old_hash=bytehash(saved),new_hash=bytehash(new_bytes));return
+        finally:
+            monkeypatch.setattr(adapter_module,'read',read)
+        observed_used_config=copy.deepcopy(lab.a.config)
+        assert fired[0] and observed_used_config['first_signal']==parsed_old['first_signal']
+        actual_control=json.loads(lab.a.path.read_bytes())
+        assert actual_control['first_signal']!=observed_used_config['first_signal']
+        assert lab.a._events()==events
+        valid=verify_receipt(result,events)
+        note(request,rejected=False,calculation_first_signal=observed_used_config['first_signal'],
+             hashed_file_first_signal=actual_control['first_signal'],old_control_hash=bytehash(saved),new_control_hash=bytehash(new_bytes),
+             receipt_control_hash=result['evaluation_snapshot']['configuration_hash'],view=result['view'],
+             retry_required=result['retry_required'],IC=result['mean_delta_ic'],receipt_verifier_accepted=valid,
+             reasons=result['evaluation_validation']['reasons'],ledger_head_unchanged=True)
+&gt;       assert result['retry_required'] or result['evaluation_snapshot']['configuration_hash']==bytehash(saved), \
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            'Receipt calls the snapshot consistent but binds new config bytes while calculation used old parsed controls'
+E       AssertionError: Receipt calls the snapshot consistent but binds new config bytes while calculation used old parsed controls
+
+outputs/rama_rank_candidate8_acceptance/v1/test_independent.py:128: AssertionError</failure></testcase></testsuite></testsuites>

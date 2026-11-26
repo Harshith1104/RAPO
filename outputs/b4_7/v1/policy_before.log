@@ -1,0 +1,13 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______ test_ordinary_dividend_does_not_reject_entire_verified_raw_window _______
+
+    def test_ordinary_dividend_does_not_reject_entire_verified_raw_window():
+        reasons=scoped_reasons(Chain(),'NSE_EQ|INE040A01034','2026-04-01','2026-10-22','2026-10-23T17:00:00Z')
+>       assert 'ACTION_INTERVAL_EXCLUDED' not in reasons
+E       AssertionError: assert 'ACTION_INTERVAL_EXCLUDED' not in ['ACTION_INTERVAL_EXCLUDED']
+
+tests/test_dividend_b47.py:11: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_dividend_b47.py::test_ordinary_dividend_does_not_reject_entire_verified_raw_window
+1 failed in 0.09s

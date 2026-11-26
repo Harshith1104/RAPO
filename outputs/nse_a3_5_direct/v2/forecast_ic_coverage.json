@@ -1,0 +1,8 @@
+{
+  "defined_rank_ic_dates": {
+    "historical_mean": 34,
+    "pooled_shrinkage": 4,
+    "signal_reversal3": 34
+  },
+  "warning": "pooled shrinkage often collapses to one common forecast; undefined cross-sectional IC is not zero and is not comparable to 35-date IC means"
+}

@@ -1,0 +1,419 @@
+{
+  "status": "PASS",
+  "protected_files": 6405,
+  "matched": 6405,
+  "mismatches": [],
+  "runtime_files": 130,
+  "ledger": {
+    "events": 47,
+    "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+    "types": {
+      "CALENDAR": 1,
+      "MODE": 3,
+      "FREEZE": 3,
+      "SOURCE": 7,
+      "IDENTITY": 2,
+      "ACTIONS": 2,
+      "BAR": 28,
+      "ABSTAIN": 1
+    },
+    "mode": {
+      "mode": "OFF",
+      "reason": "new experiment requires explicit opt-in"
+    },
+    "predictions": 0,
+    "outcomes": 0
+  },
+  "model_sha256": "e4e785284479ef8774b148ab28450286f63fe098a9bbc35e3af38fddb2b8adc1",
+  "candidate_protocol_hash": "02ee3bb29a44dbb4c0b7e7c80872221cb7fa4abed8a3c379a4d2bc8749d674b4",
+  "processing_hash": "a6c03cde490b5cf0ef9a6d19279d621ca72817c795930cb15539ba9555b979ed",
+  "recorder": "OFF_PAUSED",
+  "registration": "UNCHANGED_INACTIVE",
+  "approvals": false,
+  "credentials_contents_read_or_hashed": false,
+  "credential_metadata_unchanged": true,
+  "operational_bytes_changed": 0,
+  "preexisting_prior_handoff_drift": [
+    {
+      "file": "outputs/b3_1/v1/mapping/current.json",
+      "expected_sha256": "d274f835e5020445c8b20a08506c720036cf6f948d80089e6d4f420dd3153412",
+      "current_sha256": "e2f93143ca9e6d0bcd33b56f4c04f03ddd6e61470ae34c203629f49e50b2e55d"
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/lightweight-charts.js",
+      "expected_sha256": "7060a6bcb6f64010beea2a6251fcde86dc983118b747348e093e865be464c2b6",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/lightweight-charts.js.map",
+      "expected_sha256": "f3d8f6b2059d4cf0c8223df87613d181d5aa95a9d4b4c7886ae0dea82cc52264",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/motion_react.js",
+      "expected_sha256": "de39ac529d57e4e194c8bd039fd45ccf997e705868329b6a83a7ed1d912f7c5e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/motion_react.js.map",
+      "expected_sha256": "003d388b66a99d4269f8c67af2fcb0b1af1f8725e7941143bfa19d45459bcb8e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/package.json",
+      "expected_sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react-D57lpOvP.js",
+      "expected_sha256": "5a8d2fd084a8ddb0c94594516e11654c1ba30d48524af4105343c2a1f5226035",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react-D57lpOvP.js.map",
+      "expected_sha256": "7b75f6cb3a08722cd8c114570dd9c5f15ada29a4aa229f6416e208edf54ec440",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react-dom-CAgWe78a.js",
+      "expected_sha256": "d4559b2ffee5577197dc290e37e977b5b1eec77a5ec0ab5330ad54564f816a05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react-dom-CAgWe78a.js.map",
+      "expected_sha256": "309873ddc91abafa44bc7b6a5820cf8c4a4268248c847393efaa78b87024e5ea",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react-dom.js",
+      "expected_sha256": "bb4f86793ec6f71cbfba36783a6ffa9d828080cc89b7c7f56b8eff1e5f522914",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react-dom_client.js",
+      "expected_sha256": "55702a9583a433961eac31f60fe0a36959c85cef1af5b268bc5eb2a5d9f0ef42",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react-dom_client.js.map",
+      "expected_sha256": "7b3e3d010780b9b177486968448d011cfb86de3ac54211040ed737debd0a5bac",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react.js",
+      "expected_sha256": "0edab84174ae7d054b18eedff7d459b9bcaf09b75d7e8b9a706ac232359e5860",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react_jsx-dev-runtime.js",
+      "expected_sha256": "3267b72b02221ff69eb4cf2fb963d0530ad79b27bc8f359bd7cb90d21187ef80",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_3e7b83b3/react_jsx-dev-runtime.js.map",
+      "expected_sha256": "a8028fecd570a9d86860779addcbe04d81d5d7a4b403927e988cc6f0332d6d05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/lightweight-charts.js",
+      "expected_sha256": "7060a6bcb6f64010beea2a6251fcde86dc983118b747348e093e865be464c2b6",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/lightweight-charts.js.map",
+      "expected_sha256": "f3d8f6b2059d4cf0c8223df87613d181d5aa95a9d4b4c7886ae0dea82cc52264",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/motion_react.js",
+      "expected_sha256": "de39ac529d57e4e194c8bd039fd45ccf997e705868329b6a83a7ed1d912f7c5e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/motion_react.js.map",
+      "expected_sha256": "003d388b66a99d4269f8c67af2fcb0b1af1f8725e7941143bfa19d45459bcb8e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/package.json",
+      "expected_sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react-D57lpOvP.js",
+      "expected_sha256": "5a8d2fd084a8ddb0c94594516e11654c1ba30d48524af4105343c2a1f5226035",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react-D57lpOvP.js.map",
+      "expected_sha256": "7b75f6cb3a08722cd8c114570dd9c5f15ada29a4aa229f6416e208edf54ec440",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react-dom-CAgWe78a.js",
+      "expected_sha256": "d4559b2ffee5577197dc290e37e977b5b1eec77a5ec0ab5330ad54564f816a05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react-dom-CAgWe78a.js.map",
+      "expected_sha256": "309873ddc91abafa44bc7b6a5820cf8c4a4268248c847393efaa78b87024e5ea",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react-dom.js",
+      "expected_sha256": "bb4f86793ec6f71cbfba36783a6ffa9d828080cc89b7c7f56b8eff1e5f522914",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react-dom_client.js",
+      "expected_sha256": "55702a9583a433961eac31f60fe0a36959c85cef1af5b268bc5eb2a5d9f0ef42",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react-dom_client.js.map",
+      "expected_sha256": "7b3e3d010780b9b177486968448d011cfb86de3ac54211040ed737debd0a5bac",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react.js",
+      "expected_sha256": "0edab84174ae7d054b18eedff7d459b9bcaf09b75d7e8b9a706ac232359e5860",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react_jsx-dev-runtime.js",
+      "expected_sha256": "3267b72b02221ff69eb4cf2fb963d0530ad79b27bc8f359bd7cb90d21187ef80",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_775bf969/react_jsx-dev-runtime.js.map",
+      "expected_sha256": "a8028fecd570a9d86860779addcbe04d81d5d7a4b403927e988cc6f0332d6d05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/lightweight-charts.js",
+      "expected_sha256": "7060a6bcb6f64010beea2a6251fcde86dc983118b747348e093e865be464c2b6",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/lightweight-charts.js.map",
+      "expected_sha256": "f3d8f6b2059d4cf0c8223df87613d181d5aa95a9d4b4c7886ae0dea82cc52264",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/motion_react.js",
+      "expected_sha256": "de39ac529d57e4e194c8bd039fd45ccf997e705868329b6a83a7ed1d912f7c5e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/motion_react.js.map",
+      "expected_sha256": "003d388b66a99d4269f8c67af2fcb0b1af1f8725e7941143bfa19d45459bcb8e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/package.json",
+      "expected_sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react-D57lpOvP.js",
+      "expected_sha256": "5a8d2fd084a8ddb0c94594516e11654c1ba30d48524af4105343c2a1f5226035",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react-D57lpOvP.js.map",
+      "expected_sha256": "7b75f6cb3a08722cd8c114570dd9c5f15ada29a4aa229f6416e208edf54ec440",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react-dom-CAgWe78a.js",
+      "expected_sha256": "d4559b2ffee5577197dc290e37e977b5b1eec77a5ec0ab5330ad54564f816a05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react-dom-CAgWe78a.js.map",
+      "expected_sha256": "309873ddc91abafa44bc7b6a5820cf8c4a4268248c847393efaa78b87024e5ea",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react-dom.js",
+      "expected_sha256": "bb4f86793ec6f71cbfba36783a6ffa9d828080cc89b7c7f56b8eff1e5f522914",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react-dom_client.js",
+      "expected_sha256": "55702a9583a433961eac31f60fe0a36959c85cef1af5b268bc5eb2a5d9f0ef42",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react-dom_client.js.map",
+      "expected_sha256": "7b3e3d010780b9b177486968448d011cfb86de3ac54211040ed737debd0a5bac",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react.js",
+      "expected_sha256": "0edab84174ae7d054b18eedff7d459b9bcaf09b75d7e8b9a706ac232359e5860",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react_jsx-dev-runtime.js",
+      "expected_sha256": "3267b72b02221ff69eb4cf2fb963d0530ad79b27bc8f359bd7cb90d21187ef80",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_b835baf8/react_jsx-dev-runtime.js.map",
+      "expected_sha256": "a8028fecd570a9d86860779addcbe04d81d5d7a4b403927e988cc6f0332d6d05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/lightweight-charts.js",
+      "expected_sha256": "7060a6bcb6f64010beea2a6251fcde86dc983118b747348e093e865be464c2b6",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/lightweight-charts.js.map",
+      "expected_sha256": "f3d8f6b2059d4cf0c8223df87613d181d5aa95a9d4b4c7886ae0dea82cc52264",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/motion_react.js",
+      "expected_sha256": "de39ac529d57e4e194c8bd039fd45ccf997e705868329b6a83a7ed1d912f7c5e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/motion_react.js.map",
+      "expected_sha256": "003d388b66a99d4269f8c67af2fcb0b1af1f8725e7941143bfa19d45459bcb8e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/package.json",
+      "expected_sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react-D57lpOvP.js",
+      "expected_sha256": "5a8d2fd084a8ddb0c94594516e11654c1ba30d48524af4105343c2a1f5226035",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react-D57lpOvP.js.map",
+      "expected_sha256": "7b75f6cb3a08722cd8c114570dd9c5f15ada29a4aa229f6416e208edf54ec440",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react-dom-CAgWe78a.js",
+      "expected_sha256": "d4559b2ffee5577197dc290e37e977b5b1eec77a5ec0ab5330ad54564f816a05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react-dom-CAgWe78a.js.map",
+      "expected_sha256": "309873ddc91abafa44bc7b6a5820cf8c4a4268248c847393efaa78b87024e5ea",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react-dom.js",
+      "expected_sha256": "bb4f86793ec6f71cbfba36783a6ffa9d828080cc89b7c7f56b8eff1e5f522914",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react-dom_client.js",
+      "expected_sha256": "55702a9583a433961eac31f60fe0a36959c85cef1af5b268bc5eb2a5d9f0ef42",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react-dom_client.js.map",
+      "expected_sha256": "7b3e3d010780b9b177486968448d011cfb86de3ac54211040ed737debd0a5bac",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react.js",
+      "expected_sha256": "0edab84174ae7d054b18eedff7d459b9bcaf09b75d7e8b9a706ac232359e5860",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react_jsx-dev-runtime.js",
+      "expected_sha256": "3267b72b02221ff69eb4cf2fb963d0530ad79b27bc8f359bd7cb90d21187ef80",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_d70eb27d/react_jsx-dev-runtime.js.map",
+      "expected_sha256": "a8028fecd570a9d86860779addcbe04d81d5d7a4b403927e988cc6f0332d6d05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/lightweight-charts.js",
+      "expected_sha256": "7060a6bcb6f64010beea2a6251fcde86dc983118b747348e093e865be464c2b6",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/lightweight-charts.js.map",
+      "expected_sha256": "f3d8f6b2059d4cf0c8223df87613d181d5aa95a9d4b4c7886ae0dea82cc52264",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/motion_react.js",
+      "expected_sha256": "de39ac529d57e4e194c8bd039fd45ccf997e705868329b6a83a7ed1d912f7c5e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/motion_react.js.map",
+      "expected_sha256": "003d388b66a99d4269f8c67af2fcb0b1af1f8725e7941143bfa19d45459bcb8e",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/package.json",
+      "expected_sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react-D57lpOvP.js",
+      "expected_sha256": "5a8d2fd084a8ddb0c94594516e11654c1ba30d48524af4105343c2a1f5226035",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react-D57lpOvP.js.map",
+      "expected_sha256": "7b75f6cb3a08722cd8c114570dd9c5f15ada29a4aa229f6416e208edf54ec440",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react-dom-CAgWe78a.js",
+      "expected_sha256": "d4559b2ffee5577197dc290e37e977b5b1eec77a5ec0ab5330ad54564f816a05",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react-dom-CAgWe78a.js.map",
+      "expected_sha256": "309873ddc91abafa44bc7b6a5820cf8c4a4268248c847393efaa78b87024e5ea",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react-dom.js",
+      "expected_sha256": "bb4f86793ec6f71cbfba36783a6ffa9d828080cc89b7c7f56b8eff1e5f522914",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react-dom_client.js",
+      "expected_sha256": "55702a9583a433961eac31f60fe0a36959c85cef1af5b268bc5eb2a5d9f0ef42",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react-dom_client.js.map",
+      "expected_sha256": "7b3e3d010780b9b177486968448d011cfb86de3ac54211040ed737debd0a5bac",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react.js",
+      "expected_sha256": "0edab84174ae7d054b18eedff7d459b9bcaf09b75d7e8b9a706ac232359e5860",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react_jsx-dev-runtime.js",
+      "expected_sha256": "3267b72b02221ff69eb4cf2fb963d0530ad79b27bc8f359bd7cb90d21187ef80",
+      "current_sha256": null
+    },
+    {
+      "file": "paper_trading/frontend/node_modules/.vite/deps_temp_e853bb90/react_jsx-dev-runtime.js.map",
+      "expected_sha256": "a8028fecd570a9d86860779addcbe04d81d5d7a4b403927e988cc6f0332d6d05",
+      "current_sha256": null
+    }
+  ],
+  "preexisting_drift_not_repaired": true
+}

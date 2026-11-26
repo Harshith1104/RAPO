@@ -1,0 +1,26 @@
+{
+  "new_tests": {
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "prior_shadow_regressions": {
+    "tests": 58,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "total_passed": 94,
+  "total_failed": 0,
+  "source": "Focused Python/API tests; no full repository/frontend/browser/C++ suite rerun",
+  "positive_inference_cases": "Synthetic fixtures only, never reported as real signals",
+  "no_current_real_model_inference": true,
+  "no_new_fits": true,
+  "actual_acquisition_not_mocked": true,
+  "earlier_development_failures_retained": true,
+  "earlier_runs_not_pooled": true,
+  "prior_legacy_gitignore_failure_not_retested_or_repaired": true,
+  "deterministic_identical_fixture_inputs": true,
+  "blocked_real_path_model_function_prohibited": true
+}

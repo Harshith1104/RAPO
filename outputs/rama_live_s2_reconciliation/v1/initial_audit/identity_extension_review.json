@@ -1,0 +1,2048 @@
+[
+  {
+    "symbol": "ASIANPAINT",
+    "isin": "INE021A01026",
+    "instrument_key": "NSE_EQ|INE021A01026",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:12.857072+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-06-11",
+      "2024-11-19",
+      "2025-06-10",
+      "2025-11-18",
+      "2026-06-23"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "236",
+      "TckrSymb": "ASIANPAINT",
+      "SctySrs": "EQ",
+      "ISIN": "INE021A01026",
+      "ParVal": "100",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140512"
+    },
+    "anchor2026": {
+      "TckrSymb": "ASIANPAINT",
+      "SctySrs": "EQ",
+      "ISIN": "INE021A01026",
+      "FinInstrmId": "236",
+      "ParVal": "100",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 607,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/22f712653c51fab05f93547c572f663e826acfc693c5b6ae292cc5d2e5be56ed.json",
+        "sha256": "22f712653c51fab05f93547c572f663e826acfc693c5b6ae292cc5d2e5be56ed"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/43a5d1ec3db249fb53b8f5aecd66410824bddd81730708ebf14c2f6d5440ebd4.json",
+        "sha256": "43a5d1ec3db249fb53b8f5aecd66410824bddd81730708ebf14c2f6d5440ebd4"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part1.1.json",
+        "sha256": "19b22ae0569175d682d3379b718b4e23604b36e6b0aae5832ea54acad9516b72"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part1.2.json",
+        "sha256": "428ccc3534314d82c6b702e0d7a944e0ba80476731fcfe9cb818de22871418a4"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part2.1.json",
+        "sha256": "a7737ff90b502c4e6651518d67df44121f33959c869e0858cf07ab71c52f293c"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ASIANPAINT.part2.2.json",
+        "sha256": "0758989a69ac2e3708b248ab8e53ee75d6e6f70f9990edb0159b710473db52d8"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "isin": "INE917I01010",
+    "instrument_key": "NSE_EQ|INE917I01010",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:13.168285+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-06-14",
+      "2025-06-20",
+      "2026-05-29",
+      "2026-06-24"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "16669",
+      "TckrSymb": "BAJAJ-AUTO",
+      "SctySrs": "EQ",
+      "ISIN": "INE917I01010",
+      "ParVal": "1000",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140514"
+    },
+    "anchor2026": {
+      "TckrSymb": "BAJAJ-AUTO",
+      "SctySrs": "EQ",
+      "ISIN": "INE917I01010",
+      "FinInstrmId": "16669",
+      "ParVal": "1000",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 609,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/2d7dde06bfaf3071e4a826116b1e35ec5493ddb0eb745e4370747e50e816dfa8.json",
+        "sha256": "2d7dde06bfaf3071e4a826116b1e35ec5493ddb0eb745e4370747e50e816dfa8"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/e434d41922cfcbdc0bd1b2e0e8773e6f5605eba114f0ba9063f89e8679121e71.json",
+        "sha256": "e434d41922cfcbdc0bd1b2e0e8773e6f5605eba114f0ba9063f89e8679121e71"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part1.1.json",
+        "sha256": "c45de8ca51a4a421212e595324be24dfd6a4ced91c1ee393f8f673735a342a00"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part1.2.json",
+        "sha256": "770b96aa3a7a6aae1bfd971818f7d0ebd1f0249bfd30754c4ad5ed6b673df8bd"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part2.1.json",
+        "sha256": "318072f32879c8682b7204ab088ac4eea72d984812f69177109415dbc76439c4"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BAJAJ-AUTO.part2.2.json",
+        "sha256": "59efe4a349087e41a1afa72014b661ecb1e444ad5eec16c1613d7b997b9f6400"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "isin": "INE216A01030",
+    "instrument_key": "NSE_EQ|INE216A01030",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:13.454635+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-05",
+      "2025-08-04",
+      "2026-07-31"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "547",
+      "TckrSymb": "BRITANNIA",
+      "SctySrs": "EQ",
+      "ISIN": "INE216A01030",
+      "ParVal": "100",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140512"
+    },
+    "anchor2026": {
+      "TckrSymb": "BRITANNIA",
+      "SctySrs": "EQ",
+      "ISIN": "INE216A01030",
+      "FinInstrmId": "547",
+      "ParVal": "100",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/2a1f07d4a0a3737215b593e272a6f381ddce23de76ddb3c8debb718da50b0180.json",
+        "sha256": "2a1f07d4a0a3737215b593e272a6f381ddce23de76ddb3c8debb718da50b0180"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/d139399f870c2bb81d99f1c92a1fa33c3ed6b8dd1b123b639523d87d146d768d.json",
+        "sha256": "d139399f870c2bb81d99f1c92a1fa33c3ed6b8dd1b123b639523d87d146d768d"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part1.1.json",
+        "sha256": "5671f10008d66e07489615cdc9e0d393c578dc4e4a80ce97f379462a68b203e7"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part1.2.json",
+        "sha256": "dcb2523288c4dbe05b2b36db529f582adabcab83107b7e852936535e27a9c2cc"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part2.1.json",
+        "sha256": "7c8888a9e719acb917629b4c146c0c2feecd5a1aab53fea5f045ca798cbad69d"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/BRITANNIA.part2.2.json",
+        "sha256": "928e808937af5e0cb769efa61030a2538e4583961817302ae0875704eaeae5de"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "CIPLA",
+    "isin": "INE059A01026",
+    "instrument_key": "NSE_EQ|INE059A01026",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:13.816367+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-02",
+      "2025-06-27",
+      "2026-06-05"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "694",
+      "TckrSymb": "CIPLA",
+      "SctySrs": "EQ",
+      "ISIN": "INE059A01026",
+      "ParVal": "200",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140512"
+    },
+    "anchor2026": {
+      "TckrSymb": "CIPLA",
+      "SctySrs": "EQ",
+      "ISIN": "INE059A01026",
+      "FinInstrmId": "694",
+      "ParVal": "200",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/ea8cee7eac62172c67d7452582709382ef5457d0839255b7c9f14311fe7f6481.json",
+        "sha256": "ea8cee7eac62172c67d7452582709382ef5457d0839255b7c9f14311fe7f6481"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/f73afa73706d2f75ddaf7b43bffd2eda7c23f314d25ccd44c6073ea6b4e8bfda.json",
+        "sha256": "f73afa73706d2f75ddaf7b43bffd2eda7c23f314d25ccd44c6073ea6b4e8bfda"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part1.1.json",
+        "sha256": "35323306d339bff745d58fd8b387cabbc5b501e79a05421a9262acc10b12937b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part1.2.json",
+        "sha256": "d9c062ab076d1e1aac08bd3271a85a0d28ab6a8994eef2f004e912426cea2e4a"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part2.1.json",
+        "sha256": "5efdb110bcdd6a41f181443a1c0081c78733d881b20cbe84c288c0eeb73c6049"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/CIPLA.part2.2.json",
+        "sha256": "d7e4ba8ac383aeddc1085212fba2c47e52281597ca46d3b4f27cf773c9dff03d"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "isin": "INE361B01024",
+    "instrument_key": "NSE_EQ|INE361B01024",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:14.131266+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-02",
+      "2025-07-25",
+      "2026-07-24"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "10940",
+      "TckrSymb": "DIVISLAB",
+      "SctySrs": "EQ",
+      "ISIN": "INE361B01024",
+      "ParVal": "200",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140513"
+    },
+    "anchor2026": {
+      "TckrSymb": "DIVISLAB",
+      "SctySrs": "EQ",
+      "ISIN": "INE361B01024",
+      "FinInstrmId": "10940",
+      "ParVal": "200",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/0b12547a0590ba567d8efff2e2aff2a3e3e31d9d69353d2d49b0b5cf6152d257.json",
+        "sha256": "0b12547a0590ba567d8efff2e2aff2a3e3e31d9d69353d2d49b0b5cf6152d257"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/291faa6d9af4252d720a47eb0cea255b3a452f67a8d8066c52fc4c6c57572157.json",
+        "sha256": "291faa6d9af4252d720a47eb0cea255b3a452f67a8d8066c52fc4c6c57572157"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part1.1.json",
+        "sha256": "fff8b5c3f8a493e9bfaba8e75b3db6ed19a7fa2db5d5c0dc79e25df0fd6dc160"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part1.2.json",
+        "sha256": "390b833919f883a9afec5b710ab14f10f883c332f18ccf8a6cb746ad07127591"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part2.1.json",
+        "sha256": "ba553a39aaded73609562c689fd8ddf3042e21c295ae897a6b7ad86bbd150238"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/DIVISLAB.part2.2.json",
+        "sha256": "ab4150c728c405a2ea87e307a48dd87b6cfab3c35643c4efbdc45f9e6f02d763"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "isin": "INE066A01021",
+    "instrument_key": "NSE_EQ|INE066A01021",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:14.455169+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-07",
+      "2025-08-01",
+      "2026-07-31"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "910",
+      "TckrSymb": "EICHERMOT",
+      "SctySrs": "EQ",
+      "ISIN": "INE066A01021",
+      "ParVal": "100",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399139913"
+    },
+    "anchor2026": {
+      "TckrSymb": "EICHERMOT",
+      "SctySrs": "EQ",
+      "ISIN": "INE066A01021",
+      "FinInstrmId": "910",
+      "ParVal": "100",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/77a19f6553628fcbcd3ebbbe745ac6b21f63d579b84ac600d443d67d0cdf2bd9.json",
+        "sha256": "77a19f6553628fcbcd3ebbbe745ac6b21f63d579b84ac600d443d67d0cdf2bd9"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/fd9b42a5e30dd8abd37f5546a43cba629c4646b4aeb0f03f54961631fe06f2d9.json",
+        "sha256": "fd9b42a5e30dd8abd37f5546a43cba629c4646b4aeb0f03f54961631fe06f2d9"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part1.1.json",
+        "sha256": "e538631b55bc4eb1c4ae13ea5d84705e4ca9a7f0a9283035b959fa07fb42e9e8"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part1.2.json",
+        "sha256": "a34ff5680bc6ddb5f8cd6cd8bc3f090e98e2f45334c99b231177a610ce10c5bc"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part2.1.json",
+        "sha256": "5e2962b84975a7ca30303569ca600ace7aa48740ccdc84334ef25a196e94b258"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/EICHERMOT.part2.2.json",
+        "sha256": "a42a172edbf411e0d3d2f5688f9f40a50a5fd9ea451521f42ae4b83cfb8e94f7"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "GRASIM",
+    "isin": "INE047A01021",
+    "instrument_key": "NSE_EQ|INE047A01021",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:14.835972+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-06",
+      "2025-08-12",
+      "2026-08-07"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "1232",
+      "TckrSymb": "GRASIM",
+      "SctySrs": "EQ",
+      "ISIN": "INE047A01021",
+      "ParVal": "200",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399139913"
+    },
+    "anchor2026": {
+      "TckrSymb": "GRASIM",
+      "SctySrs": "EQ",
+      "ISIN": "INE047A01021",
+      "FinInstrmId": "1232",
+      "ParVal": "200",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/300531a966e57e9153f1a474c81375caa49c3ad1b0efa7747162ebcfbe2a9be2.json",
+        "sha256": "300531a966e57e9153f1a474c81375caa49c3ad1b0efa7747162ebcfbe2a9be2"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/3803ee3358d9d16daad21c5c17383053a47a315219e100372257c6bcbca67a3d.json",
+        "sha256": "3803ee3358d9d16daad21c5c17383053a47a315219e100372257c6bcbca67a3d"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part1.1.json",
+        "sha256": "690e7f9ab92da07763118ceb493cfc7fb8700c414173006a8ef3ca2d23454a31"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part1.2.json",
+        "sha256": "573269dd1f316c987a65f09cb7c6c4b6ac42495559343a10ebe94b77583902be"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part2.1.json",
+        "sha256": "82330423adf6399dd77d2e678c6dd9dad6f50eea10fdaabc2a6a00907a8c19e5"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/GRASIM.part2.2.json",
+        "sha256": "4561e4c86ad21546b85b4d14086fd1de4d69c2a31b2ea7fe9a4128678b6f40f8"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "isin": "INE040A01034",
+    "instrument_key": "NSE_EQ|INE040A01034",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2026-01-16",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:15.166340+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": false,
+      "independent_ohlc_anchors_agree": false,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": false,
+      "price_basis_supported": false,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-05-10",
+      "2025-06-27",
+      "2025-07-25",
+      "2025-08-26",
+      "2026-06-19"
+    ],
+    "structural_events": [
+      {
+        "symbol": "HDFCBANK",
+        "series": "EQ",
+        "issuer": "HDFC Bank Limited",
+        "event_type": "OTHER_REVIEW_REQUIRED",
+        "ex_date": "2025-08-26",
+        "record_date": "2025-08-27",
+        "announcement_date": null,
+        "amount": null,
+        "purpose": "Bonus 1:1",
+        "line": 3538,
+        "terms_source": "AUTHENTICATED_NORMAL_NSE_QUERY_RECONCILED_NEW_EXPORT"
+      }
+    ],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "1333",
+      "TckrSymb": "HDFCBANK",
+      "SctySrs": "EQ",
+      "ISIN": "INE040A01034",
+      "ParVal": "100",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399139913"
+    },
+    "anchor2026": {
+      "TckrSymb": "HDFCBANK",
+      "SctySrs": "EQ",
+      "ISIN": "INE040A01034",
+      "FinInstrmId": "1333",
+      "ParVal": "100",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": false,
+    "valid_qualified_returns": 191,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/4c0ad26343e03b73ef51639659661f02d326a7d1be4ae93527e51a614cf18257.json",
+        "sha256": "4c0ad26343e03b73ef51639659661f02d326a7d1be4ae93527e51a614cf18257"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/66685bd8d7d6d986fea9b10985b0d490e654a9e015f237c684289263c86bd503.json",
+        "sha256": "66685bd8d7d6d986fea9b10985b0d490e654a9e015f237c684289263c86bd503"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part1.1.json",
+        "sha256": "1f3cb54f20eb767b686230b6678bee3792d5e7d4e3b221d9d717750527cfa1f7"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part1.2.json",
+        "sha256": "7505d466e30d382c5fe02a785fed359e646ecbfe93231e335e830ac01c108f8a"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part2.1.json",
+        "sha256": "3022727d128688f84f564e4921a0d65d3e99b1b6638927f1f095d7d62553e497"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HDFCBANK.part2.2.json",
+        "sha256": "67cdb19227981019a2ca0c26327f7fbaaa4572824c2dc080d3db982547fabd09"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "HINDALCO",
+    "isin": "INE038A01020",
+    "instrument_key": "NSE_EQ|INE038A01020",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:15.489488+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-09",
+      "2025-08-08",
+      "2026-07-10"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "1363",
+      "TckrSymb": "HINDALCO",
+      "SctySrs": "EQ",
+      "ISIN": "INE038A01020",
+      "ParVal": "100",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399139913"
+    },
+    "anchor2026": {
+      "TckrSymb": "HINDALCO",
+      "SctySrs": "EQ",
+      "ISIN": "INE038A01020",
+      "FinInstrmId": "1363",
+      "ParVal": "100",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/5890b0015f3d053314266964fc430372350726149e30ced6b9cff07ca63ab91c.json",
+        "sha256": "5890b0015f3d053314266964fc430372350726149e30ced6b9cff07ca63ab91c"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/8271b7b710b2b312d43e3ae4473ea621ef90d698bc93f9f3c67d21a3dab3f384.json",
+        "sha256": "8271b7b710b2b312d43e3ae4473ea621ef90d698bc93f9f3c67d21a3dab3f384"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part1.1.json",
+        "sha256": "493d1a27d578c6999bf1073386c08a2c2980324d9f23b163d3556b36a29174b7"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part1.2.json",
+        "sha256": "21564cb6685c5ee8a1b664e14a276b5f10dafb3417629af870e4f264d16689e1"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part2.1.json",
+        "sha256": "22e46a645a31d7869bde01cfd03314a681f73cd6ea4fad19b97fabfa118ae004"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/HINDALCO.part2.2.json",
+        "sha256": "4925a0facae27990c379bf18b250302d6d6c397cb9bbe878aaf8d274992f41d8"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "isin": "INE090A01021",
+    "instrument_key": "NSE_EQ|INE090A01021",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:15.871236+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-12",
+      "2025-08-12",
+      "2026-08-03"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "4963",
+      "TckrSymb": "ICICIBANK",
+      "SctySrs": "EQ",
+      "ISIN": "INE090A01021",
+      "ParVal": "200",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399139913"
+    },
+    "anchor2026": {
+      "TckrSymb": "ICICIBANK",
+      "SctySrs": "EQ",
+      "ISIN": "INE090A01021",
+      "FinInstrmId": "4963",
+      "ParVal": "200",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/19359e09bc08dadd2bc6ac14c927c11ff62383166113cb5e0e502f5329be6025.json",
+        "sha256": "19359e09bc08dadd2bc6ac14c927c11ff62383166113cb5e0e502f5329be6025"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/44d64f9237229b2dc21112ee073c6d1fa25d3965ae48c5630f610916faa410ea.json",
+        "sha256": "44d64f9237229b2dc21112ee073c6d1fa25d3965ae48c5630f610916faa410ea"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part1.1.json",
+        "sha256": "14aa9dfa9642b333a9ffcfeabec841eb400caf292546b0383817aece572e77e2"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part1.2.json",
+        "sha256": "f95f31fc0a534b5bf21f3729e0f696a6bdd9ebed2a51e8de9dddbd939547c78b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part2.1.json",
+        "sha256": "7d233ee8ba56b9dcecfb67c7ffffc92e71d9b0be7618829972d01fc83df923fd"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/ICICIBANK.part2.2.json",
+        "sha256": "2c2a1d9ee1ec8ef378fa8549f234991d9334c5e48d7d0c3968b3a39ffdf027ca"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "isin": "INE095A01012",
+    "instrument_key": "NSE_EQ|INE095A01012",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:16.193114+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-06-28",
+      "2026-06-25"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "5258",
+      "TckrSymb": "INDUSINDBK",
+      "SctySrs": "EQ",
+      "ISIN": "INE095A01012",
+      "ParVal": "1000",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140512"
+    },
+    "anchor2026": {
+      "TckrSymb": "INDUSINDBK",
+      "SctySrs": "EQ",
+      "ISIN": "INE095A01012",
+      "FinInstrmId": "5258",
+      "ParVal": "1000",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 613,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/41d088850d325e19f33c7ab3e74edea8e5f77dea3eaab36a22dd71a31b993143.json",
+        "sha256": "41d088850d325e19f33c7ab3e74edea8e5f77dea3eaab36a22dd71a31b993143"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/ad1ec3c857055b2d389b35bc4cf8d131e60f0139aa67fe4db6d535684e09a2d7.json",
+        "sha256": "ad1ec3c857055b2d389b35bc4cf8d131e60f0139aa67fe4db6d535684e09a2d7"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part1.1.json",
+        "sha256": "c0e3f4cb6efa8f59d388c36a66d72ee1e5893eaba7a8f3f5e587e1bd0480c424"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part1.2.json",
+        "sha256": "6d48966e465041cef775408989608c24280596dff70c1856b93455bec4409b89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part2.1.json",
+        "sha256": "384687d433a74e92bf49a80642318ef7f56dd73f1ac630034f8f5b604601dc39"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INDUSINDBK.part2.2.json",
+        "sha256": "2394c3a381cdc586c63b1d12c549abe95586cd4d0d8cffed9e5abc03d0e66ef2"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "INFY",
+    "isin": "INE009A01021",
+    "instrument_key": "NSE_EQ|INE009A01021",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:16.645588+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-05-31",
+      "2024-10-29",
+      "2025-05-30",
+      "2025-10-27",
+      "2025-11-14",
+      "2026-06-10"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "1594",
+      "TckrSymb": "INFY",
+      "SctySrs": "EQ",
+      "ISIN": "INE009A01021",
+      "ParVal": "500",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140512"
+    },
+    "anchor2026": {
+      "TckrSymb": "INFY",
+      "SctySrs": "EQ",
+      "ISIN": "INE009A01021",
+      "FinInstrmId": "1594",
+      "ParVal": "500",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 605,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/1a7d4394bdc5fd7cbf7c6270e7c9fcdbf3131326a5193a78019680eceec830ce.json",
+        "sha256": "1a7d4394bdc5fd7cbf7c6270e7c9fcdbf3131326a5193a78019680eceec830ce"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/351adb41dcc653ddc6ee7e79e3a6a5ad5349097264834e348fc162b1b8ac685a.json",
+        "sha256": "351adb41dcc653ddc6ee7e79e3a6a5ad5349097264834e348fc162b1b8ac685a"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INFY.part1.1.json",
+        "sha256": "429bcd4e9a86ff3fc3572cf93a52f3f6702f680baeb9d88a6a2fa04f1742ddf3"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INFY.part1.2.json",
+        "sha256": "f52eca07c81af147a51bd62521f8ca8eaef0c2df7d07ba5e04a22b4c97258bf5"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INFY.part2.1.json",
+        "sha256": "50475d15463ffe8e2a7922e6eff041bd9f99c17c6b419cd58a522ffaf8e9b75a"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/INFY.part2.2.json",
+        "sha256": "cc6da99d8d08be157f14577c14d36848ed90ddf47a7710aeb71d73f49dce671d"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "isin": "INE019A01038",
+    "instrument_key": "NSE_EQ|INE019A01038",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:17.023623+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-07-09",
+      "2025-07-08",
+      "2026-07-07"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "11723",
+      "TckrSymb": "JSWSTEEL",
+      "SctySrs": "EQ",
+      "ISIN": "INE019A01038",
+      "ParVal": "100",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399140513"
+    },
+    "anchor2026": {
+      "TckrSymb": "JSWSTEEL",
+      "SctySrs": "EQ",
+      "ISIN": "INE019A01038",
+      "FinInstrmId": "11723",
+      "ParVal": "100",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/07ab4562f3de7822084c990e8b4420aeb8201aca86482c42b81ebd58da51ddba.json",
+        "sha256": "07ab4562f3de7822084c990e8b4420aeb8201aca86482c42b81ebd58da51ddba"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/87cade75c66c01568cfa83a3bd957d4c7c32aa08f3b784cb3dd40d38eb1f8169.json",
+        "sha256": "87cade75c66c01568cfa83a3bd957d4c7c32aa08f3b784cb3dd40d38eb1f8169"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part1.1.json",
+        "sha256": "6303118120a760e891462f841597d948dd27e30bae7da2c45a62c4cbb192d330"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part1.2.json",
+        "sha256": "79a0a0cc9b8f22c2a9b2df6de95779b81da9ee160672491f8330045ee7ff7f70"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part2.1.json",
+        "sha256": "683055d3842f0e1f8640ef6e5100dd26b920f1c85f0de07d85008876cdb7af8b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/JSWSTEEL.part2.2.json",
+        "sha256": "0adef2f34a2a86b01bccc881e906ec5e7f4a0e9b46d673c4ebcd7823f72cb433"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "LT",
+    "isin": "INE018A01030",
+    "instrument_key": "NSE_EQ|INE018A01030",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:17.349193+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-06-20",
+      "2025-06-03",
+      "2026-05-22"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "11483",
+      "TckrSymb": "LT",
+      "SctySrs": "EQ",
+      "ISIN": "INE018A01030",
+      "ParVal": "200",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399139913"
+    },
+    "anchor2026": {
+      "TckrSymb": "LT",
+      "SctySrs": "EQ",
+      "ISIN": "INE018A01030",
+      "FinInstrmId": "11483",
+      "ParVal": "200",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/4299523cab1aadf856a3427657e19fb0e08694045ffcac9f7e22882e822d1d7d.json",
+        "sha256": "4299523cab1aadf856a3427657e19fb0e08694045ffcac9f7e22882e822d1d7d"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/90bf74591b4fea07b18c899327529f27cefe89af981668c36333ca6c63ef0b95.json",
+        "sha256": "90bf74591b4fea07b18c899327529f27cefe89af981668c36333ca6c63ef0b95"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/LT.part1.1.json",
+        "sha256": "9ec8ceb2f53625e0bef74ecd267678cbd61772c0c6c97d58dc5f52158aa87932"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/LT.part1.2.json",
+        "sha256": "d84952e8f30c5e58d3ac558955c5625de32423b61b5592eeb3e596bb0908803f"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/LT.part2.1.json",
+        "sha256": "de5c4e5c7170b966df448f970f1af4a15a631a689d148609b814e65859edae4d"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/LT.part2.2.json",
+        "sha256": "293176d9b282cf4faf2c18297ecbc498da345b5f6f6c8b576a4b1f06702350b0"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  },
+  {
+    "symbol": "MARUTI",
+    "isin": "INE585B01010",
+    "instrument_key": "NSE_EQ|INE585B01010",
+    "series": "EQ",
+    "requested_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "qualified_interval": [
+      "2024-05-02",
+      "2026-10-30"
+    ],
+    "information_cutoff": "2026-10-30",
+    "actual_review_at": "2026-10-31T07:42:17.690780+00:00",
+    "facts": {
+      "sources_authenticated": true,
+      "master_identity_coherent": true,
+      "current_list_identity_coherent": true,
+      "stable_security_id_and_face_value": true,
+      "no_unresolved_identity_change": true,
+      "action_scope_supported": true,
+      "no_unresolved_structural_event": true,
+      "independent_ohlc_anchors_agree": true,
+      "frozen_basis_is_unadjusted_screened": true,
+      "all_consumed_bars_same_instrument": true,
+      "provider_observations_hash_bound": true,
+      "no_unexplained_integrity_trigger": true,
+      "all_known_events_retained": true
+    },
+    "conclusion": {
+      "identity_supported": true,
+      "price_basis_supported": true,
+      "scope": "CURRENT_WINDOW_PROSPECTIVE_RESEARCH_INPUT_ONLY",
+      "historical_execution_certificate": false,
+      "verified_analytical_return_certificate": false
+    },
+    "effective_action_dates": [
+      "2024-08-02",
+      "2025-08-01",
+      "2026-08-07"
+    ],
+    "structural_events": [],
+    "dated_identity_changes": [],
+    "anchor2024": {
+      "FinInstrmId": "10999",
+      "TckrSymb": "MARUTI",
+      "SctySrs": "EQ",
+      "ISIN": "INE585B01010",
+      "ParVal": "500",
+      "NewBrdLotQty": "1",
+      "UpdDt": "1399139913"
+    },
+    "anchor2026": {
+      "TckrSymb": "MARUTI",
+      "SctySrs": "EQ",
+      "ISIN": "INE585B01010",
+      "FinInstrmId": "10999",
+      "ParVal": "500",
+      "NewBrdLotQty": "1"
+    },
+    "full_window_supported": true,
+    "valid_qualified_returns": 611,
+    "source_refs": [
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/downloads/CF-CA-equities-01-05-2024-to-15-01-2026.csv",
+        "sha256": "82617d56bfe6257bb6174c01b9a057829148ca3bf193bd7ed3325666c4e41ba5"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_first_page.json",
+        "sha256": "0369624e2cd2ffbf742d121b1cefeac1b47c95a8cd13e3e0c7904effa6d7771c"
+      },
+      {
+        "path": "outputs/rama_live_s2_reconciliation/v1/official_browser_final/action_range_last_page.json",
+        "sha256": "d42f6db174c198b6a25aa0748f305015d4fcd1eea3420063286b63497c2dff7b"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/symbolchange.csv",
+        "sha256": "b080e538a5c3c8b5cc1fd048768b2b660c880cc38b3c2bafc7c0f1b2f983566e"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/independent_copies/browser/namechange.csv",
+        "sha256": "e793ea1fe0c815d5dad1efd95c6ccd6aa1d54a9923cd15b1d2918b3435a100b0"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_source_receipts.json",
+        "sha256": "1a611c40485422fbcb31d6ae555fc756fc27b4bb8affa1c197573a879ca75373"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/calendar_review_v2.json",
+        "sha256": "5f8cf2022160632078661fa2612d3d4cd7a4b69c1b06ab7f939344d6a3c0d704"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024.zip",
+        "sha256": "35dbdd86308dcfa5bb58e3cdff8e4414de5f9cd825f8462560c808051c0db96b"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/official_browser_final/downloads/Reports-Archives-Multiple-02052024(1).zip",
+        "sha256": "0c8e77d646d27cc23e2529594e3af0d1470ad7194051ebfba3179f9672536923"
+      },
+      {
+        "path": "outputs/b4_8/provenance_closure_v3/interval_price_identity_review.json",
+        "sha256": "45c08f487873f84e74e233f58f65ba5adda635e24fb61c7cb3c0a07497553f91"
+      },
+      {
+        "path": "outputs/rama_live_cutoff_extension/v1/scope_extension_review.json",
+        "sha256": "b5a0fae2b06c919df49b6c73caf602011eb75c68b9d8f8572d32e0c4793b2e89"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/9f7c39d7f0d7bc8ba824c480e09349d67967294dca970dfe3447d5fd7a0a3896.json",
+        "sha256": "9f7c39d7f0d7bc8ba824c480e09349d67967294dca970dfe3447d5fd7a0a3896"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/private/be9a1dc095521e6329f26e8753cee61ba419d40695eaf24daf3c28e23a4fa9da.json",
+        "sha256": "be9a1dc095521e6329f26e8753cee61ba419d40695eaf24daf3c28e23a4fa9da"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part1.1.json",
+        "sha256": "c3a44cb29b914d4c468a450cfffc814b18e2e2d5adee7b9afad99092891ece46"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part1.2.json",
+        "sha256": "5e695eb0b99b4ac247892e9d4fe2c5c397369cf375d832deafde3d4f895bb15f"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part2.1.json",
+        "sha256": "af7472fc2011a7bb2b409a037db8e240410859aae0fcfc4d54df209c30033d2c"
+      },
+      {
+        "path": "outputs/rama_live_covariance_extension/v1/requests/MARUTI.part2.2.json",
+        "sha256": "d6f2fb26a1d9e37316396690509a95028fad6b6a9eef83a1f76622c14d1d005f"
+      }
+    ],
+    "limitation": "Same pre-existing composite prospective-input standard; not every historical daily raw price independently certified, strict historical publication or executable-return certification"
+  }
+]

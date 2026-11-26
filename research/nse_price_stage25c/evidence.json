@@ -1,0 +1,14 @@
+{
+  "schema_version": "stage25c-action-evidence-v1",
+  "review_date": "2026-10-22",
+  "method": "Read official NSE circulars and issuer disclosures with web tools; no bhavcopy network retrieval",
+  "sources": [
+    {"id":"HDFC_BONUS_NSE", "url":"https://nsearchives.nseindia.com/content/circulars/FAOP69840.pdf", "document_date":"2025-08-25", "finding":"NSE F&O circular identifies HDFCBANK 1:1 bonus, factor 2, F&O ex/effective date 26-Aug-2025. Supports adjustment mechanism, not a cash-quote or complete vendor transformation chain."},
+    {"id":"HDFC_BONUS_ISSUER", "url":"https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/about-us/stakeholders-information/disclosures/other-stock-exchange-disclosure/18/28aug2025-se-disclosure-allotment.pdf", "document_date":"2025-08-28", "finding":"Issuer confirms actual 1:1 bonus allotment on 28-Aug-2025 for record date 27-Aug-2025. Record/allotment date is not identical to NSE F&O effective date; do not substitute one for another."},
+    {"id":"RIL_BONUS", "url":"https://nsearchives.nseindia.com/content/circulars/FAOP64621.pdf", "document_date":"2024-10-18", "finding":"NSE circular: underlying RELIANCE bonus 1:1, factor 2, ex/effective 28-Oct-2024. Explains one half of a backward adjustment but not the observed residual scaling."},
+    {"id":"RIL_DEMERGER", "url":"https://www.nseindia.com/static/resources/nse-corporate-adjustment-for-reliance-Industries-Ltd-in-nifty-indices", "finding":"Official NSE communication specifies special pre-open session for RELIANCE on 20-Jul-2023 for financial-services demerger. No complete vendor numerical demerger factor independently certified."},
+    {"id":"TCS_JAN_DIVIDEND", "url":"https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/corporate-actions/2022-23/financial-results-for-quarter-ended-dec-31-2022-recommendation-interim-dividend.pdf", "document_date":"2023-01-09", "finding":"Issuer declares regular 8 plus special 67 INR, record date 17-Jan-2023, scheduled payment 3-Feb-2023. Supports total declared 75; record date alone is not independent ex-date evidence."},
+    {"id":"TCS_JUNE_DIVIDEND", "url":"https://www.tcs.com/investor-relations/stock-information", "finding":"Issuer dividend table records FY2022-23 final dividend 24 INR, record 15-Jun-2023, actual payment 3-Jul-2023. Does not certify every vendor adjusted-close factor."}
+  ],
+  "limits":"Event evidence is not authority to reverse-adjust source prices, generate reinvestment returns, or claim point-in-time publication clocks. No old vendor data corrected."
+}

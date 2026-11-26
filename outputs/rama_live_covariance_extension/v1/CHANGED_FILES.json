@@ -1,0 +1,22 @@
+{
+  "added_source_files": [
+    "research/rama_live_covariance_extension/v1/core.py",
+    "research/rama_live_covariance_extension/v1/acquire.py",
+    "research/rama_live_covariance_extension/v1/official_sources.py",
+    "research/rama_live_covariance_extension/v1/audit.py",
+    "research/rama_live_covariance_extension/v1/test_extension.py",
+    "research/rama_live_covariance_extension/v1/preserve.py",
+    "research/rama_live_covariance_extension/v1/finalize.py"
+  ],
+  "existing_files_modified": [],
+  "added_source_sha256": {
+    "research/rama_live_covariance_extension/v1/core.py": "bfc21ff9f9126db355c1cca7374493dd0466e888b8cd583af5359b3fc8f1112e",
+    "research/rama_live_covariance_extension/v1/acquire.py": "faa3a6fd7084abc5e40e67f6527d481269b73ee462d0cc2ad1d0b027d619a6c8",
+    "research/rama_live_covariance_extension/v1/official_sources.py": "b9a065f6d39a408ebc936f76aea4884f909b54309ae9aa5e543ffb203fcdf5a5",
+    "research/rama_live_covariance_extension/v1/audit.py": "78e65218c9dadaa41a15b0f79fef54d3c7c41c7c531ab05fefa59648765ceae5",
+    "research/rama_live_covariance_extension/v1/test_extension.py": "7c17ada499e666e5742a2fdc1633feb1ec3cbcdc83c2fb344872c1558bd0af1a",
+    "research/rama_live_covariance_extension/v1/preserve.py": "20b76586ed2a79f63ace332441790dba60f1c2ebef18f2f9ec382581ea2b543e",
+    "research/rama_live_covariance_extension/v1/finalize.py": "d51aa6de38bf047ff01bb0d23f01ba5d2c0ec94285d8a5c90bd8bb4c1c111c94"
+  },
+  "output_namespace": "outputs/rama_live_covariance_extension/v1"
+}

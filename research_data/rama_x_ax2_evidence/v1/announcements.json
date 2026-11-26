@@ -1,0 +1,13 @@
+{
+  "id": "announcements",
+  "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+  "title": "NSE listed-company announcements",
+  "accessed_at": "2026-10-28T08:50:06.506238+00:00",
+  "retrieval_method": "web.run HTTPS official/issuer text inspection",
+  "status": "WEB_TEXT_INSPECTED",
+  "observation": "The public interface exposes exchange broadcast date/time and custom date searches. Exact historical filing bytes and their revision/dissemination records still have to be acquired.",
+  "scope": "Verified timestamp-bearing acquisition route; no historical filing coverage claimed",
+  "original_response_bytes_saved": false,
+  "capture_kind": "STRUCTURED_PARAPHRASE_NOT_ORIGINAL_SOURCE_BYTES",
+  "qualifies_historical_OHLCV": false
+}

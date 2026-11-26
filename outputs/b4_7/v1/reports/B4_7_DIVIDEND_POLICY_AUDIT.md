@@ -1,0 +1,13 @@
+# B4.7 — dividend policy audit
+
+**Confirmed over-rejection, not permission to infer.** The original `DataChain.scoped()` rejects every action in a required window via `ACTION_INTERVAL_EXCLUDED`. All40 candidates have actual dividends. Missing amounts or missing parsed ex-dates are **not** the cause here: both counts are0 in the relevant records. Separate identity, coverage, source-basis, frozen-universe and current-cutoff failures remain.
+
+The producer `research/nse_direct_a35/data.py::screen_symbol` computes close/previous-close−1 and masks the ex-date plus the following return, including dividends. `research/rama_rank/core.py::inputs` requires126 nonmissing returns in189 slots plus valid latest return, full20 momentum and sufficiently populated60-session volatility, then shifts once. It does not require126 action-clean consecutive returns or190 action-free closes. The earlier whole-window/consecutive interpretation was a qualification/reporting defect, not a discovered forecasting error. The sealed B4.5 wrapper also explicitly froze that more conservative action policy: it remains untouched; this correction is a new **read-only qualification version**, not silent recorder-protocol migration.
+
+The independent raw-price example100→95 with ordinary cash dividend5 yields −5% price return and0% simplified gross entitlement-inclusive return. Missing dividend amount does not prevent the former when prices, identity, ex-date and interval coverage are supported; it blocks the latter. Special dividends, splits, rights, bonuses, mergers and demergers are never repaired with this shortcut. No dividend cash was added to real inputs.
+
+`B47_EVENT_LOCAL_V1` removes the blanket ordinary-dividend window rejection only for explicitly supported raw-basis/action/identity evidence, while retaining event-local training masks. Complex/unknown actions and incomplete coverage still block. It is not connected to a write-capable recorder. [Minimal old-rule failure](outputs/b4_7/v1/policy_before.log) executed:1 failure. The corrected rule and44 other cases subsequently passed. No old test was weakened.
+
+**Executed result:**40 histories pass126 valid observations in189;34 finite vectors at old cutoff;0 fully qualified. Under unchanged independent gates no genuine prediction or outcome was created. Old reports/decisions remain hash-identical. Statistical promotion thresholds, fitted models, coefficients and all old source receipts are unchanged.
+
+Evidence: [policy](research/dividend_b47/policy.py), [audit](research/dividend_b47/audit.py), [tests](tests/test_dividend_b47.py), [funnel](outputs/b4_7/v1/funnel.json).

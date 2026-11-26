@@ -1,0 +1,88 @@
+{
+  "recorded_at": "2026-10-31T07:17:09.223848+00:00",
+  "provider": {
+    "access": "Existing authenticated read-only private account API; explicit user authorization for exact15 cohort",
+    "daily_availability_start": "2000-01",
+    "documented_daily_max_range": "one decade",
+    "local_adapter_max_range_days": 365,
+    "request_bounds": {
+      "recorded_at": "2026-10-31T07:12:23.852786+00:00",
+      "cohort": [
+        "INFY",
+        "HDFCBANK",
+        "ASIANPAINT",
+        "BAJAJ-AUTO",
+        "BRITANNIA",
+        "CIPLA",
+        "DIVISLAB",
+        "EICHERMOT",
+        "GRASIM",
+        "HINDALCO",
+        "ICICIBANK",
+        "INDUSINDBK",
+        "JSWSTEEL",
+        "LT",
+        "MARUTI"
+      ],
+      "pilot": "ICICIBANK",
+      "start": "2024-05-01",
+      "end": "2026-01-16",
+      "ranges": [
+        [
+          "2024-05-01",
+          "2025-01-16"
+        ],
+        [
+          "2025-01-16",
+          "2026-01-16"
+        ]
+      ],
+      "max_logical_requests": 60,
+      "max_physical_attempts": 120,
+      "per_request_bytes": 4000000,
+      "transport_retry_bound": 2,
+      "delay_seconds_at_least": 0.5,
+      "repeat_separation_seconds": 2,
+      "private_local_read_only": true,
+      "source_scope": "Existing authenticated historical-candle V3 only",
+      "permission_basis": "Explicit user mission + existing account access + documented daily-history API; no redistribution or scraping rights inferred",
+      "official_documentation": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+      "rate_limits": "https://upstox.com/developer/api-documentation/rate-limiting/",
+      "range_basis": "Local candidate calendar suggests427 closes before/including the Jan16 anchor; combined with195 accepted closes gives621 raw slots before action/quality exclusions. This bounds the missing409/411-return search; no existing2026 history is refetched beyond one boundary anchor.",
+      "data_not_admitted_on_receipt": true,
+      "source_publication_at": null,
+      "stop_on": [
+        "AUTHENTICATION_REJECTED",
+        "ACCESS_DENIED",
+        "RATE_LIMITED_STOP",
+        "PROVIDER_UNAVAILABLE",
+        "RESPONSE_VALIDATION_FAILED",
+        "SOURCE_CONFLICT"
+      ],
+      "new_actions_requests": 0,
+      "new_master_requests": 0,
+      "orders": 0
+    },
+    "rate_limit_url": "https://upstox.com/developer/api-documentation/rate-limiting/",
+    "documentation_url": "https://upstox.com/developer/api-documentation/v3/get-historical-candle-data/",
+    "corporate_actions_url": "https://upstox.com/developer/api-documentation/get-corporate-actions/",
+    "corporate_action_range_or_completeness_guarantee_documented": false,
+    "adjustment_policy_contract_documented": false
+  },
+  "official": {
+    "scope": "Normal explicitly operated NSE page controls;1 bounded action CSV and at most2 anchor archives; no bulk price scraping, no headers/cookie/proxy identity changes",
+    "automated_bulk_collection_authorized": false
+  },
+  "local_vendor": {
+    "reused_for_inventory_only": true,
+    "missing_qualifications": [
+      "independent historical identity continuity",
+      "corporate-action coverage",
+      "adjustment and volume unit basis",
+      "stable observations/version and available-at binding"
+    ]
+  },
+  "publication": "All original publication/revision times unknown; actual retrieval/verification times retained; a currently retrieved historical series is not historical PIT evidence",
+  "redistribution_rights_inferred": false,
+  "provider_permissions_modified": false
+}

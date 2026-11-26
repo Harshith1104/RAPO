@@ -1,0 +1,3946 @@
+[
+  {
+    "receipt": {
+      "kind": "daily",
+      "snapshot": 1,
+      "symbol": "ICICIBANK",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "started_at": "2026-10-31T05:52:57.975356+00:00",
+      "source_published_at": null,
+      "provider": "Upstox",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2026-10-30/2026-01-16",
+      "retrieved_at": "2026-10-31T05:52:58.172346+00:00",
+      "http_status": 200,
+      "attempts": 1,
+      "file": "outputs/rama_live_signal_qualification/v1/private/6264c2e402e23004d004199036616c73528092f7f5cdbf8dff13e23534f97c6f.json",
+      "sha256": "6264c2e402e23004d004199036616c73528092f7f5cdbf8dff13e23534f97c6f",
+      "status": "RECEIVED_VALIDATED_ENVELOPE",
+      "rows": 195,
+      "latest_session": "2026-10-30"
+    },
+    "bars": [
+      {
+        "session_date": "2026-10-30",
+        "provider_candle_timestamp": "2026-10-30T00:00:00+05:30",
+        "open": 1390.0,
+        "high": 1404.9,
+        "low": 1383.3,
+        "close": 1398.0,
+        "volume": 10523907,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-29",
+        "provider_candle_timestamp": "2026-10-29T00:00:00+05:30",
+        "open": 1374.0,
+        "high": 1389.0,
+        "low": 1367.5,
+        "close": 1386.6,
+        "volume": 11553461,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-28",
+        "provider_candle_timestamp": "2026-10-28T00:00:00+05:30",
+        "open": 1379.5,
+        "high": 1381.9,
+        "low": 1361.4,
+        "close": 1377.6,
+        "volume": 9519327,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-27",
+        "provider_candle_timestamp": "2026-10-27T00:00:00+05:30",
+        "open": 1400.9,
+        "high": 1400.9,
+        "low": 1377.6,
+        "close": 1386.9,
+        "volume": 16183741,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-26",
+        "provider_candle_timestamp": "2026-10-26T00:00:00+05:30",
+        "open": 1394.2,
+        "high": 1403.9,
+        "low": 1378.7,
+        "close": 1403.0,
+        "volume": 7936076,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-23",
+        "provider_candle_timestamp": "2026-10-23T00:00:00+05:30",
+        "open": 1404.5,
+        "high": 1404.5,
+        "low": 1377.9,
+        "close": 1394.2,
+        "volume": 11573221,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-22",
+        "provider_candle_timestamp": "2026-10-22T00:00:00+05:30",
+        "open": 1379.0,
+        "high": 1400.0,
+        "low": 1375.1,
+        "close": 1398.5,
+        "volume": 16108318,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-21",
+        "provider_candle_timestamp": "2026-10-21T00:00:00+05:30",
+        "open": 1406.0,
+        "high": 1409.7,
+        "low": 1383.0,
+        "close": 1385.0,
+        "volume": 17537734,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-19",
+        "provider_candle_timestamp": "2026-10-19T00:00:00+05:30",
+        "open": 1405.0,
+        "high": 1411.8,
+        "low": 1377.9,
+        "close": 1381.0,
+        "volume": 25149396,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-16",
+        "provider_candle_timestamp": "2026-10-16T00:00:00+05:30",
+        "open": 1395.0,
+        "high": 1398.8,
+        "low": 1380.0,
+        "close": 1397.0,
+        "volume": 14925887,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-15",
+        "provider_candle_timestamp": "2026-10-15T00:00:00+05:30",
+        "open": 1342.1,
+        "high": 1389.4,
+        "low": 1342.1,
+        "close": 1389.4,
+        "volume": 17551899,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-14",
+        "provider_candle_timestamp": "2026-10-14T00:00:00+05:30",
+        "open": 1356.2,
+        "high": 1361.2,
+        "low": 1338.6,
+        "close": 1338.6,
+        "volume": 8253235,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-13",
+        "provider_candle_timestamp": "2026-10-13T00:00:00+05:30",
+        "open": 1339.0,
+        "high": 1364.6,
+        "low": 1329.4,
+        "close": 1360.2,
+        "volume": 5765182,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-12",
+        "provider_candle_timestamp": "2026-10-12T00:00:00+05:30",
+        "open": 1352.8,
+        "high": 1357.9,
+        "low": 1334.5,
+        "close": 1340.0,
+        "volume": 8605258,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-09",
+        "provider_candle_timestamp": "2026-10-09T00:00:00+05:30",
+        "open": 1355.4,
+        "high": 1359.4,
+        "low": 1342.3,
+        "close": 1355.0,
+        "volume": 5507667,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-08",
+        "provider_candle_timestamp": "2026-10-08T00:00:00+05:30",
+        "open": 1350.0,
+        "high": 1360.8,
+        "low": 1340.0,
+        "close": 1349.0,
+        "volume": 11277755,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-07",
+        "provider_candle_timestamp": "2026-10-07T00:00:00+05:30",
+        "open": 1343.0,
+        "high": 1360.0,
+        "low": 1329.9,
+        "close": 1357.5,
+        "volume": 14774121,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-06",
+        "provider_candle_timestamp": "2026-10-06T00:00:00+05:30",
+        "open": 1330.1,
+        "high": 1343.5,
+        "low": 1327.9,
+        "close": 1342.8,
+        "volume": 12201451,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-05",
+        "provider_candle_timestamp": "2026-10-05T00:00:00+05:30",
+        "open": 1311.0,
+        "high": 1334.7,
+        "low": 1303.7,
+        "close": 1332.0,
+        "volume": 13223493,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-01",
+        "provider_candle_timestamp": "2026-10-01T00:00:00+05:30",
+        "open": 1316.0,
+        "high": 1329.9,
+        "low": 1308.4,
+        "close": 1310.6,
+        "volume": 13163495,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-30",
+        "provider_candle_timestamp": "2026-09-30T00:00:00+05:30",
+        "open": 1295.3,
+        "high": 1337.0,
+        "low": 1295.3,
+        "close": 1321.7,
+        "volume": 14095232,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-29",
+        "provider_candle_timestamp": "2026-09-29T00:00:00+05:30",
+        "open": 1295.7,
+        "high": 1304.8,
+        "low": 1291.0,
+        "close": 1292.2,
+        "volume": 14811396,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-28",
+        "provider_candle_timestamp": "2026-09-28T00:00:00+05:30",
+        "open": 1321.1,
+        "high": 1323.8,
+        "low": 1300.0,
+        "close": 1302.0,
+        "volume": 6327946,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-25",
+        "provider_candle_timestamp": "2026-09-25T00:00:00+05:30",
+        "open": 1332.9,
+        "high": 1340.8,
+        "low": 1312.0,
+        "close": 1326.8,
+        "volume": 10841310,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-24",
+        "provider_candle_timestamp": "2026-09-24T00:00:00+05:30",
+        "open": 1333.1,
+        "high": 1347.8,
+        "low": 1330.1,
+        "close": 1334.5,
+        "volume": 8653920,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-23",
+        "provider_candle_timestamp": "2026-09-23T00:00:00+05:30",
+        "open": 1339.9,
+        "high": 1344.5,
+        "low": 1333.5,
+        "close": 1340.0,
+        "volume": 4758314,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-22",
+        "provider_candle_timestamp": "2026-09-22T00:00:00+05:30",
+        "open": 1343.0,
+        "high": 1347.2,
+        "low": 1333.8,
+        "close": 1339.6,
+        "volume": 6433249,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-21",
+        "provider_candle_timestamp": "2026-09-21T00:00:00+05:30",
+        "open": 1347.8,
+        "high": 1352.0,
+        "low": 1340.4,
+        "close": 1345.0,
+        "volume": 5705598,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-18",
+        "provider_candle_timestamp": "2026-09-18T00:00:00+05:30",
+        "open": 1351.9,
+        "high": 1359.8,
+        "low": 1338.9,
+        "close": 1338.9,
+        "volume": 7509409,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-17",
+        "provider_candle_timestamp": "2026-09-17T00:00:00+05:30",
+        "open": 1352.0,
+        "high": 1363.0,
+        "low": 1347.6,
+        "close": 1347.6,
+        "volume": 7867524,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-16",
+        "provider_candle_timestamp": "2026-09-16T00:00:00+05:30",
+        "open": 1359.0,
+        "high": 1361.4,
+        "low": 1348.0,
+        "close": 1358.8,
+        "volume": 9625762,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-15",
+        "provider_candle_timestamp": "2026-09-15T00:00:00+05:30",
+        "open": 1379.3,
+        "high": 1390.0,
+        "low": 1350.4,
+        "close": 1350.4,
+        "volume": 10133488,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-11",
+        "provider_candle_timestamp": "2026-09-11T00:00:00+05:30",
+        "open": 1371.6,
+        "high": 1389.0,
+        "low": 1367.6,
+        "close": 1379.3,
+        "volume": 7064417,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-10",
+        "provider_candle_timestamp": "2026-09-10T00:00:00+05:30",
+        "open": 1385.9,
+        "high": 1393.0,
+        "low": 1373.9,
+        "close": 1384.5,
+        "volume": 10580641,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-09",
+        "provider_candle_timestamp": "2026-09-09T00:00:00+05:30",
+        "open": 1395.9,
+        "high": 1402.5,
+        "low": 1385.5,
+        "close": 1389.1,
+        "volume": 14229080,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-08",
+        "provider_candle_timestamp": "2026-09-08T00:00:00+05:30",
+        "open": 1424.0,
+        "high": 1424.9,
+        "low": 1396.3,
+        "close": 1399.4,
+        "volume": 12123411,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-07",
+        "provider_candle_timestamp": "2026-09-07T00:00:00+05:30",
+        "open": 1428.0,
+        "high": 1434.4,
+        "low": 1422.6,
+        "close": 1427.5,
+        "volume": 8035111,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-04",
+        "provider_candle_timestamp": "2026-09-04T00:00:00+05:30",
+        "open": 1432.1,
+        "high": 1438.3,
+        "low": 1421.4,
+        "close": 1423.2,
+        "volume": 6693889,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-03",
+        "provider_candle_timestamp": "2026-09-03T00:00:00+05:30",
+        "open": 1438.3,
+        "high": 1452.0,
+        "low": 1430.0,
+        "close": 1430.0,
+        "volume": 10503351,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-02",
+        "provider_candle_timestamp": "2026-09-02T00:00:00+05:30",
+        "open": 1425.1,
+        "high": 1436.0,
+        "low": 1420.7,
+        "close": 1426.5,
+        "volume": 8515824,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-01",
+        "provider_candle_timestamp": "2026-09-01T00:00:00+05:30",
+        "open": 1442.9,
+        "high": 1446.7,
+        "low": 1422.8,
+        "close": 1438.0,
+        "volume": 10627608,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-31",
+        "provider_candle_timestamp": "2026-08-31T00:00:00+05:30",
+        "open": 1422.8,
+        "high": 1454.0,
+        "low": 1419.0,
+        "close": 1454.0,
+        "volume": 15331697,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-28",
+        "provider_candle_timestamp": "2026-08-28T00:00:00+05:30",
+        "open": 1435.0,
+        "high": 1439.8,
+        "low": 1418.9,
+        "close": 1422.8,
+        "volume": 8625738,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-27",
+        "provider_candle_timestamp": "2026-08-27T00:00:00+05:30",
+        "open": 1445.0,
+        "high": 1453.8,
+        "low": 1433.1,
+        "close": 1443.0,
+        "volume": 11539716,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-26",
+        "provider_candle_timestamp": "2026-08-26T00:00:00+05:30",
+        "open": 1423.1,
+        "high": 1446.0,
+        "low": 1423.1,
+        "close": 1430.0,
+        "volume": 4177066,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-25",
+        "provider_candle_timestamp": "2026-08-25T00:00:00+05:30",
+        "open": 1408.0,
+        "high": 1424.9,
+        "low": 1408.0,
+        "close": 1422.7,
+        "volume": 7983249,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-24",
+        "provider_candle_timestamp": "2026-08-24T00:00:00+05:30",
+        "open": 1420.5,
+        "high": 1425.5,
+        "low": 1408.7,
+        "close": 1415.0,
+        "volume": 5307113,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-21",
+        "provider_candle_timestamp": "2026-08-21T00:00:00+05:30",
+        "open": 1417.0,
+        "high": 1420.0,
+        "low": 1411.2,
+        "close": 1420.0,
+        "volume": 4565280,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-20",
+        "provider_candle_timestamp": "2026-08-20T00:00:00+05:30",
+        "open": 1407.8,
+        "high": 1413.0,
+        "low": 1403.3,
+        "close": 1411.9,
+        "volume": 8425049,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-19",
+        "provider_candle_timestamp": "2026-08-19T00:00:00+05:30",
+        "open": 1412.0,
+        "high": 1416.0,
+        "low": 1391.5,
+        "close": 1402.0,
+        "volume": 10304210,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-18",
+        "provider_candle_timestamp": "2026-08-18T00:00:00+05:30",
+        "open": 1410.0,
+        "high": 1416.6,
+        "low": 1406.3,
+        "close": 1412.0,
+        "volume": 8345198,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-17",
+        "provider_candle_timestamp": "2026-08-17T00:00:00+05:30",
+        "open": 1418.0,
+        "high": 1423.6,
+        "low": 1407.0,
+        "close": 1415.3,
+        "volume": 5605603,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-14",
+        "provider_candle_timestamp": "2026-08-14T00:00:00+05:30",
+        "open": 1403.0,
+        "high": 1417.8,
+        "low": 1401.0,
+        "close": 1417.0,
+        "volume": 6097934,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-13",
+        "provider_candle_timestamp": "2026-08-13T00:00:00+05:30",
+        "open": 1429.0,
+        "high": 1429.0,
+        "low": 1406.4,
+        "close": 1406.8,
+        "volume": 11408206,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-12",
+        "provider_candle_timestamp": "2026-08-12T00:00:00+05:30",
+        "open": 1429.4,
+        "high": 1435.0,
+        "low": 1418.6,
+        "close": 1431.7,
+        "volume": 8201733,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-11",
+        "provider_candle_timestamp": "2026-08-11T00:00:00+05:30",
+        "open": 1432.1,
+        "high": 1434.0,
+        "low": 1412.2,
+        "close": 1429.6,
+        "volume": 10471914,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-10",
+        "provider_candle_timestamp": "2026-08-10T00:00:00+05:30",
+        "open": 1428.1,
+        "high": 1441.9,
+        "low": 1415.5,
+        "close": 1431.8,
+        "volume": 12749354,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-07",
+        "provider_candle_timestamp": "2026-08-07T00:00:00+05:30",
+        "open": 1451.0,
+        "high": 1455.0,
+        "low": 1418.2,
+        "close": 1421.0,
+        "volume": 14395789,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-06",
+        "provider_candle_timestamp": "2026-08-06T00:00:00+05:30",
+        "open": 1460.0,
+        "high": 1460.0,
+        "low": 1448.3,
+        "close": 1457.5,
+        "volume": 14954726,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-05",
+        "provider_candle_timestamp": "2026-08-05T00:00:00+05:30",
+        "open": 1454.6,
+        "high": 1454.6,
+        "low": 1431.2,
+        "close": 1450.1,
+        "volume": 11723296,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-04",
+        "provider_candle_timestamp": "2026-08-04T00:00:00+05:30",
+        "open": 1452.0,
+        "high": 1454.6,
+        "low": 1430.8,
+        "close": 1454.6,
+        "volume": 11458963,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-03",
+        "provider_candle_timestamp": "2026-08-03T00:00:00+05:30",
+        "open": 1442.0,
+        "high": 1460.0,
+        "low": 1433.0,
+        "close": 1460.0,
+        "volume": 7706747,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-31",
+        "provider_candle_timestamp": "2026-07-31T00:00:00+05:30",
+        "open": 1434.3,
+        "high": 1441.9,
+        "low": 1431.4,
+        "close": 1435.4,
+        "volume": 8752440,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-30",
+        "provider_candle_timestamp": "2026-07-30T00:00:00+05:30",
+        "open": 1431.1,
+        "high": 1442.2,
+        "low": 1422.6,
+        "close": 1433.9,
+        "volume": 14141173,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-29",
+        "provider_candle_timestamp": "2026-07-29T00:00:00+05:30",
+        "open": 1442.5,
+        "high": 1448.5,
+        "low": 1428.5,
+        "close": 1437.9,
+        "volume": 10856166,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-28",
+        "provider_candle_timestamp": "2026-07-28T00:00:00+05:30",
+        "open": 1442.3,
+        "high": 1445.9,
+        "low": 1417.6,
+        "close": 1430.8,
+        "volume": 19486209,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-27",
+        "provider_candle_timestamp": "2026-07-27T00:00:00+05:30",
+        "open": 1435.7,
+        "high": 1449.0,
+        "low": 1428.8,
+        "close": 1445.7,
+        "volume": 10608300,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-24",
+        "provider_candle_timestamp": "2026-07-24T00:00:00+05:30",
+        "open": 1428.0,
+        "high": 1440.0,
+        "low": 1415.4,
+        "close": 1432.9,
+        "volume": 10870914,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-23",
+        "provider_candle_timestamp": "2026-07-23T00:00:00+05:30",
+        "open": 1432.5,
+        "high": 1446.0,
+        "low": 1426.6,
+        "close": 1434.6,
+        "volume": 12409328,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-22",
+        "provider_candle_timestamp": "2026-07-22T00:00:00+05:30",
+        "open": 1466.4,
+        "high": 1466.4,
+        "low": 1438.4,
+        "close": 1440.7,
+        "volume": 8345136,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-21",
+        "provider_candle_timestamp": "2026-07-21T00:00:00+05:30",
+        "open": 1470.0,
+        "high": 1473.9,
+        "low": 1456.6,
+        "close": 1463.1,
+        "volume": 18269907,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-20",
+        "provider_candle_timestamp": "2026-07-20T00:00:00+05:30",
+        "open": 1444.5,
+        "high": 1480.0,
+        "low": 1439.5,
+        "close": 1460.2,
+        "volume": 22236415,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-17",
+        "provider_candle_timestamp": "2026-07-17T00:00:00+05:30",
+        "open": 1422.1,
+        "high": 1455.1,
+        "low": 1419.7,
+        "close": 1444.3,
+        "volume": 11112550,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-16",
+        "provider_candle_timestamp": "2026-07-16T00:00:00+05:30",
+        "open": 1420.1,
+        "high": 1423.7,
+        "low": 1406.2,
+        "close": 1418.2,
+        "volume": 10165264,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-15",
+        "provider_candle_timestamp": "2026-07-15T00:00:00+05:30",
+        "open": 1412.9,
+        "high": 1428.0,
+        "low": 1409.2,
+        "close": 1416.2,
+        "volume": 12961648,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-14",
+        "provider_candle_timestamp": "2026-07-14T00:00:00+05:30",
+        "open": 1400.0,
+        "high": 1411.8,
+        "low": 1392.0,
+        "close": 1407.7,
+        "volume": 14133017,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-13",
+        "provider_candle_timestamp": "2026-07-13T00:00:00+05:30",
+        "open": 1393.5,
+        "high": 1413.0,
+        "low": 1386.3,
+        "close": 1409.5,
+        "volume": 10091437,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-10",
+        "provider_candle_timestamp": "2026-07-10T00:00:00+05:30",
+        "open": 1389.7,
+        "high": 1408.2,
+        "low": 1389.6,
+        "close": 1401.2,
+        "volume": 6409645,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-09",
+        "provider_candle_timestamp": "2026-07-09T00:00:00+05:30",
+        "open": 1382.9,
+        "high": 1403.6,
+        "low": 1377.3,
+        "close": 1380.7,
+        "volume": 13948838,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-08",
+        "provider_candle_timestamp": "2026-07-08T00:00:00+05:30",
+        "open": 1410.3,
+        "high": 1418.3,
+        "low": 1375.9,
+        "close": 1380.6,
+        "volume": 10573142,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-07",
+        "provider_candle_timestamp": "2026-07-07T00:00:00+05:30",
+        "open": 1431.6,
+        "high": 1433.0,
+        "low": 1410.0,
+        "close": 1414.7,
+        "volume": 15664178,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-06",
+        "provider_candle_timestamp": "2026-07-06T00:00:00+05:30",
+        "open": 1412.0,
+        "high": 1431.6,
+        "low": 1411.6,
+        "close": 1426.9,
+        "volume": 12306949,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-03",
+        "provider_candle_timestamp": "2026-07-03T00:00:00+05:30",
+        "open": 1414.0,
+        "high": 1420.0,
+        "low": 1405.9,
+        "close": 1411.4,
+        "volume": 12901785,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-02",
+        "provider_candle_timestamp": "2026-07-02T00:00:00+05:30",
+        "open": 1381.9,
+        "high": 1405.0,
+        "low": 1376.8,
+        "close": 1400.0,
+        "volume": 15779429,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-01",
+        "provider_candle_timestamp": "2026-07-01T00:00:00+05:30",
+        "open": 1371.4,
+        "high": 1385.1,
+        "low": 1367.7,
+        "close": 1379.8,
+        "volume": 11948034,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-30",
+        "provider_candle_timestamp": "2026-06-30T00:00:00+05:30",
+        "open": 1402.0,
+        "high": 1402.0,
+        "low": 1366.1,
+        "close": 1375.2,
+        "volume": 18398057,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-29",
+        "provider_candle_timestamp": "2026-06-29T00:00:00+05:30",
+        "open": 1390.0,
+        "high": 1402.0,
+        "low": 1383.2,
+        "close": 1387.6,
+        "volume": 13249405,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-25",
+        "provider_candle_timestamp": "2026-06-25T00:00:00+05:30",
+        "open": 1381.9,
+        "high": 1404.0,
+        "low": 1380.1,
+        "close": 1387.5,
+        "volume": 17173209,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-24",
+        "provider_candle_timestamp": "2026-06-24T00:00:00+05:30",
+        "open": 1340.6,
+        "high": 1377.6,
+        "low": 1340.6,
+        "close": 1373.6,
+        "volume": 16440708,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-23",
+        "provider_candle_timestamp": "2026-06-23T00:00:00+05:30",
+        "open": 1358.0,
+        "high": 1369.1,
+        "low": 1331.5,
+        "close": 1338.3,
+        "volume": 11884879,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-22",
+        "provider_candle_timestamp": "2026-06-22T00:00:00+05:30",
+        "open": 1353.0,
+        "high": 1362.7,
+        "low": 1348.4,
+        "close": 1352.4,
+        "volume": 4814845,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-19",
+        "provider_candle_timestamp": "2026-06-19T00:00:00+05:30",
+        "open": 1340.5,
+        "high": 1352.3,
+        "low": 1332.0,
+        "close": 1346.5,
+        "volume": 9057322,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-18",
+        "provider_candle_timestamp": "2026-06-18T00:00:00+05:30",
+        "open": 1333.6,
+        "high": 1346.9,
+        "low": 1331.4,
+        "close": 1342.3,
+        "volume": 13467985,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-17",
+        "provider_candle_timestamp": "2026-06-17T00:00:00+05:30",
+        "open": 1342.0,
+        "high": 1346.0,
+        "low": 1333.4,
+        "close": 1336.8,
+        "volume": 8026424,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-16",
+        "provider_candle_timestamp": "2026-06-16T00:00:00+05:30",
+        "open": 1331.9,
+        "high": 1337.3,
+        "low": 1326.3,
+        "close": 1334.3,
+        "volume": 13069159,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-15",
+        "provider_candle_timestamp": "2026-06-15T00:00:00+05:30",
+        "open": 1354.6,
+        "high": 1362.7,
+        "low": 1325.3,
+        "close": 1327.6,
+        "volume": 16172921,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-12",
+        "provider_candle_timestamp": "2026-06-12T00:00:00+05:30",
+        "open": 1330.0,
+        "high": 1344.3,
+        "low": 1318.7,
+        "close": 1340.8,
+        "volume": 18339846,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-11",
+        "provider_candle_timestamp": "2026-06-11T00:00:00+05:30",
+        "open": 1286.5,
+        "high": 1333.0,
+        "low": 1286.5,
+        "close": 1317.0,
+        "volume": 35919374,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-10",
+        "provider_candle_timestamp": "2026-06-10T00:00:00+05:30",
+        "open": 1271.3,
+        "high": 1306.0,
+        "low": 1271.3,
+        "close": 1293.3,
+        "volume": 25951584,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-09",
+        "provider_candle_timestamp": "2026-06-09T00:00:00+05:30",
+        "open": 1255.0,
+        "high": 1279.9,
+        "low": 1252.7,
+        "close": 1275.0,
+        "volume": 22368579,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-08",
+        "provider_candle_timestamp": "2026-06-08T00:00:00+05:30",
+        "open": 1246.4,
+        "high": 1254.0,
+        "low": 1243.1,
+        "close": 1250.2,
+        "volume": 10714196,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-05",
+        "provider_candle_timestamp": "2026-06-05T00:00:00+05:30",
+        "open": 1257.0,
+        "high": 1265.0,
+        "low": 1250.0,
+        "close": 1262.1,
+        "volume": 10166393,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-04",
+        "provider_candle_timestamp": "2026-06-04T00:00:00+05:30",
+        "open": 1232.2,
+        "high": 1262.3,
+        "low": 1232.2,
+        "close": 1251.7,
+        "volume": 19461560,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-03",
+        "provider_candle_timestamp": "2026-06-03T00:00:00+05:30",
+        "open": 1219.9,
+        "high": 1248.3,
+        "low": 1213.7,
+        "close": 1242.0,
+        "volume": 13934754,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-02",
+        "provider_candle_timestamp": "2026-06-02T00:00:00+05:30",
+        "open": 1233.0,
+        "high": 1237.7,
+        "low": 1220.7,
+        "close": 1226.6,
+        "volume": 17920892,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-01",
+        "provider_candle_timestamp": "2026-06-01T00:00:00+05:30",
+        "open": 1257.1,
+        "high": 1261.9,
+        "low": 1235.9,
+        "close": 1239.7,
+        "volume": 9911975,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-29",
+        "provider_candle_timestamp": "2026-05-29T00:00:00+05:30",
+        "open": 1275.1,
+        "high": 1287.8,
+        "low": 1247.9,
+        "close": 1256.4,
+        "volume": 31007884,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-27",
+        "provider_candle_timestamp": "2026-05-27T00:00:00+05:30",
+        "open": 1286.0,
+        "high": 1293.4,
+        "low": 1266.7,
+        "close": 1272.7,
+        "volume": 18366272,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-26",
+        "provider_candle_timestamp": "2026-05-26T00:00:00+05:30",
+        "open": 1290.0,
+        "high": 1301.8,
+        "low": 1276.2,
+        "close": 1279.1,
+        "volume": 18400405,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-25",
+        "provider_candle_timestamp": "2026-05-25T00:00:00+05:30",
+        "open": 1271.0,
+        "high": 1293.5,
+        "low": 1270.9,
+        "close": 1291.8,
+        "volume": 13853923,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-22",
+        "provider_candle_timestamp": "2026-05-22T00:00:00+05:30",
+        "open": 1242.0,
+        "high": 1270.8,
+        "low": 1242.0,
+        "close": 1264.3,
+        "volume": 11601085,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-21",
+        "provider_candle_timestamp": "2026-05-21T00:00:00+05:30",
+        "open": 1245.3,
+        "high": 1248.3,
+        "low": 1234.4,
+        "close": 1242.8,
+        "volume": 14394386,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-20",
+        "provider_candle_timestamp": "2026-05-20T00:00:00+05:30",
+        "open": 1230.0,
+        "high": 1239.7,
+        "low": 1223.3,
+        "close": 1237.3,
+        "volume": 14953103,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-19",
+        "provider_candle_timestamp": "2026-05-19T00:00:00+05:30",
+        "open": 1251.1,
+        "high": 1256.3,
+        "low": 1229.8,
+        "close": 1240.8,
+        "volume": 38929053,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-18",
+        "provider_candle_timestamp": "2026-05-18T00:00:00+05:30",
+        "open": 1235.5,
+        "high": 1253.7,
+        "low": 1232.0,
+        "close": 1251.1,
+        "volume": 13918850,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-15",
+        "provider_candle_timestamp": "2026-05-15T00:00:00+05:30",
+        "open": 1246.6,
+        "high": 1258.0,
+        "low": 1242.0,
+        "close": 1244.5,
+        "volume": 11745614,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-14",
+        "provider_candle_timestamp": "2026-05-14T00:00:00+05:30",
+        "open": 1239.1,
+        "high": 1256.7,
+        "low": 1236.0,
+        "close": 1246.0,
+        "volume": 16535600,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-13",
+        "provider_candle_timestamp": "2026-05-13T00:00:00+05:30",
+        "open": 1238.3,
+        "high": 1249.2,
+        "low": 1227.2,
+        "close": 1235.6,
+        "volume": 19490295,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-12",
+        "provider_candle_timestamp": "2026-05-12T00:00:00+05:30",
+        "open": 1256.0,
+        "high": 1259.9,
+        "low": 1236.3,
+        "close": 1240.3,
+        "volume": 21110708,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-11",
+        "provider_candle_timestamp": "2026-05-11T00:00:00+05:30",
+        "open": 1259.4,
+        "high": 1275.7,
+        "low": 1252.0,
+        "close": 1266.4,
+        "volume": 18980488,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-08",
+        "provider_candle_timestamp": "2026-05-08T00:00:00+05:30",
+        "open": 1279.6,
+        "high": 1279.6,
+        "low": 1261.2,
+        "close": 1264.8,
+        "volume": 11137424,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-07",
+        "provider_candle_timestamp": "2026-05-07T00:00:00+05:30",
+        "open": 1284.7,
+        "high": 1294.0,
+        "low": 1273.2,
+        "close": 1279.0,
+        "volume": 25028552,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-06",
+        "provider_candle_timestamp": "2026-05-06T00:00:00+05:30",
+        "open": 1262.0,
+        "high": 1282.8,
+        "low": 1252.1,
+        "close": 1279.5,
+        "volume": 22909586,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-05",
+        "provider_candle_timestamp": "2026-05-05T00:00:00+05:30",
+        "open": 1264.0,
+        "high": 1266.7,
+        "low": 1245.5,
+        "close": 1251.3,
+        "volume": 24447935,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-04",
+        "provider_candle_timestamp": "2026-05-04T00:00:00+05:30",
+        "open": 1264.3,
+        "high": 1282.2,
+        "low": 1264.3,
+        "close": 1270.8,
+        "volume": 14597051,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-30",
+        "provider_candle_timestamp": "2026-04-30T00:00:00+05:30",
+        "open": 1261.0,
+        "high": 1272.2,
+        "low": 1259.0,
+        "close": 1263.4,
+        "volume": 17740110,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-29",
+        "provider_candle_timestamp": "2026-04-29T00:00:00+05:30",
+        "open": 1294.7,
+        "high": 1296.8,
+        "low": 1276.2,
+        "close": 1281.0,
+        "volume": 11716030,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-28",
+        "provider_candle_timestamp": "2026-04-28T00:00:00+05:30",
+        "open": 1314.3,
+        "high": 1317.7,
+        "low": 1286.7,
+        "close": 1292.0,
+        "volume": 16774778,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-27",
+        "provider_candle_timestamp": "2026-04-27T00:00:00+05:30",
+        "open": 1327.9,
+        "high": 1335.9,
+        "low": 1310.9,
+        "close": 1314.1,
+        "volume": 15385625,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-24",
+        "provider_candle_timestamp": "2026-04-24T00:00:00+05:30",
+        "open": 1336.3,
+        "high": 1348.8,
+        "low": 1324.0,
+        "close": 1326.2,
+        "volume": 14056743,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-23",
+        "provider_candle_timestamp": "2026-04-23T00:00:00+05:30",
+        "open": 1348.4,
+        "high": 1354.0,
+        "low": 1343.5,
+        "close": 1348.0,
+        "volume": 20111792,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-22",
+        "provider_candle_timestamp": "2026-04-22T00:00:00+05:30",
+        "open": 1380.0,
+        "high": 1380.1,
+        "low": 1365.0,
+        "close": 1367.6,
+        "volume": 13613487,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-21",
+        "provider_candle_timestamp": "2026-04-21T00:00:00+05:30",
+        "open": 1368.0,
+        "high": 1393.1,
+        "low": 1360.0,
+        "close": 1388.4,
+        "volume": 23312455,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-20",
+        "provider_candle_timestamp": "2026-04-20T00:00:00+05:30",
+        "open": 1364.7,
+        "high": 1376.4,
+        "low": 1353.0,
+        "close": 1356.2,
+        "volume": 21551520,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-17",
+        "provider_candle_timestamp": "2026-04-17T00:00:00+05:30",
+        "open": 1347.0,
+        "high": 1352.9,
+        "low": 1334.0,
+        "close": 1346.8,
+        "volume": 18151993,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-16",
+        "provider_candle_timestamp": "2026-04-16T00:00:00+05:30",
+        "open": 1352.0,
+        "high": 1366.9,
+        "low": 1340.2,
+        "close": 1345.5,
+        "volume": 24017236,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-15",
+        "provider_candle_timestamp": "2026-04-15T00:00:00+05:30",
+        "open": 1358.0,
+        "high": 1364.8,
+        "low": 1338.0,
+        "close": 1348.1,
+        "volume": 23827473,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-13",
+        "provider_candle_timestamp": "2026-04-13T00:00:00+05:30",
+        "open": 1304.9,
+        "high": 1357.0,
+        "low": 1296.7,
+        "close": 1351.1,
+        "volume": 30572141,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-10",
+        "provider_candle_timestamp": "2026-04-10T00:00:00+05:30",
+        "open": 1289.0,
+        "high": 1324.0,
+        "low": 1288.5,
+        "close": 1321.9,
+        "volume": 18174755,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-09",
+        "provider_candle_timestamp": "2026-04-09T00:00:00+05:30",
+        "open": 1299.9,
+        "high": 1308.0,
+        "low": 1275.9,
+        "close": 1281.3,
+        "volume": 22923062,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-08",
+        "provider_candle_timestamp": "2026-04-08T00:00:00+05:30",
+        "open": 1310.0,
+        "high": 1333.5,
+        "low": 1292.4,
+        "close": 1309.2,
+        "volume": 25148651,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-07",
+        "provider_candle_timestamp": "2026-04-07T00:00:00+05:30",
+        "open": 1229.0,
+        "high": 1250.4,
+        "low": 1216.6,
+        "close": 1245.5,
+        "volume": 25600557,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-06",
+        "provider_candle_timestamp": "2026-04-06T00:00:00+05:30",
+        "open": 1213.0,
+        "high": 1234.4,
+        "low": 1200.5,
+        "close": 1231.4,
+        "volume": 10058414,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-02",
+        "provider_candle_timestamp": "2026-04-02T00:00:00+05:30",
+        "open": 1196.0,
+        "high": 1222.1,
+        "low": 1187.6,
+        "close": 1215.8,
+        "volume": 20851722,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-01",
+        "provider_candle_timestamp": "2026-04-01T00:00:00+05:30",
+        "open": 1228.1,
+        "high": 1234.0,
+        "low": 1210.0,
+        "close": 1212.7,
+        "volume": 25472333,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-30",
+        "provider_candle_timestamp": "2026-03-30T00:00:00+05:30",
+        "open": 1216.5,
+        "high": 1222.6,
+        "low": 1200.4,
+        "close": 1205.9,
+        "volume": 23952775,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-27",
+        "provider_candle_timestamp": "2026-03-27T00:00:00+05:30",
+        "open": 1256.0,
+        "high": 1260.9,
+        "low": 1230.1,
+        "close": 1233.8,
+        "volume": 23630905,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-25",
+        "provider_candle_timestamp": "2026-03-25T00:00:00+05:30",
+        "open": 1258.9,
+        "high": 1272.9,
+        "low": 1254.4,
+        "close": 1259.7,
+        "volume": 17290030,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-24",
+        "provider_candle_timestamp": "2026-03-24T00:00:00+05:30",
+        "open": 1237.1,
+        "high": 1253.9,
+        "low": 1223.7,
+        "close": 1251.2,
+        "volume": 20617782,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-23",
+        "provider_candle_timestamp": "2026-03-23T00:00:00+05:30",
+        "open": 1226.6,
+        "high": 1234.9,
+        "low": 1218.1,
+        "close": 1222.7,
+        "volume": 17049534,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-20",
+        "provider_candle_timestamp": "2026-03-20T00:00:00+05:30",
+        "open": 1258.4,
+        "high": 1274.0,
+        "low": 1241.7,
+        "close": 1245.4,
+        "volume": 16421006,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-19",
+        "provider_candle_timestamp": "2026-03-19T00:00:00+05:30",
+        "open": 1267.6,
+        "high": 1285.9,
+        "low": 1243.7,
+        "close": 1250.1,
+        "volume": 14422899,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-18",
+        "provider_candle_timestamp": "2026-03-18T00:00:00+05:30",
+        "open": 1286.0,
+        "high": 1297.1,
+        "low": 1270.8,
+        "close": 1289.3,
+        "volume": 12961135,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-17",
+        "provider_candle_timestamp": "2026-03-17T00:00:00+05:30",
+        "open": 1278.9,
+        "high": 1294.4,
+        "low": 1273.0,
+        "close": 1288.7,
+        "volume": 22303102,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-16",
+        "provider_candle_timestamp": "2026-03-16T00:00:00+05:30",
+        "open": 1255.0,
+        "high": 1276.8,
+        "low": 1240.1,
+        "close": 1272.9,
+        "volume": 22740688,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-13",
+        "provider_candle_timestamp": "2026-03-13T00:00:00+05:30",
+        "open": 1251.9,
+        "high": 1262.3,
+        "low": 1248.7,
+        "close": 1254.8,
+        "volume": 17344394,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-12",
+        "provider_candle_timestamp": "2026-03-12T00:00:00+05:30",
+        "open": 1275.7,
+        "high": 1280.5,
+        "low": 1258.3,
+        "close": 1266.5,
+        "volume": 19676187,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-11",
+        "provider_candle_timestamp": "2026-03-11T00:00:00+05:30",
+        "open": 1300.0,
+        "high": 1306.5,
+        "low": 1290.9,
+        "close": 1294.6,
+        "volume": 13224259,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-10",
+        "provider_candle_timestamp": "2026-03-10T00:00:00+05:30",
+        "open": 1287.6,
+        "high": 1315.0,
+        "low": 1285.6,
+        "close": 1311.9,
+        "volume": 19136143,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-09",
+        "provider_candle_timestamp": "2026-03-09T00:00:00+05:30",
+        "open": 1272.7,
+        "high": 1282.7,
+        "low": 1251.1,
+        "close": 1278.4,
+        "volume": 16116652,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-06",
+        "provider_candle_timestamp": "2026-03-06T00:00:00+05:30",
+        "open": 1339.0,
+        "high": 1357.6,
+        "low": 1310.4,
+        "close": 1313.4,
+        "volume": 22778852,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-05",
+        "provider_candle_timestamp": "2026-03-05T00:00:00+05:30",
+        "open": 1368.9,
+        "high": 1370.8,
+        "low": 1347.6,
+        "close": 1357.6,
+        "volume": 17590491,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-04",
+        "provider_candle_timestamp": "2026-03-04T00:00:00+05:30",
+        "open": 1326.0,
+        "high": 1376.0,
+        "low": 1326.0,
+        "close": 1365.4,
+        "volume": 20009132,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-02",
+        "provider_candle_timestamp": "2026-03-02T00:00:00+05:30",
+        "open": 1355.0,
+        "high": 1379.2,
+        "low": 1355.0,
+        "close": 1374.0,
+        "volume": 16928683,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-27",
+        "provider_candle_timestamp": "2026-02-27T00:00:00+05:30",
+        "open": 1400.0,
+        "high": 1402.2,
+        "low": 1376.7,
+        "close": 1378.9,
+        "volume": 15096898,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-26",
+        "provider_candle_timestamp": "2026-02-26T00:00:00+05:30",
+        "open": 1405.1,
+        "high": 1410.0,
+        "low": 1392.1,
+        "close": 1404.9,
+        "volume": 27288792,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-25",
+        "provider_candle_timestamp": "2026-02-25T00:00:00+05:30",
+        "open": 1391.8,
+        "high": 1407.4,
+        "low": 1388.2,
+        "close": 1400.5,
+        "volume": 16297015,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-24",
+        "provider_candle_timestamp": "2026-02-24T00:00:00+05:30",
+        "open": 1400.9,
+        "high": 1400.9,
+        "low": 1382.3,
+        "close": 1384.8,
+        "volume": 18274784,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-23",
+        "provider_candle_timestamp": "2026-02-23T00:00:00+05:30",
+        "open": 1400.0,
+        "high": 1408.3,
+        "low": 1395.3,
+        "close": 1399.4,
+        "volume": 10728445,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-20",
+        "provider_candle_timestamp": "2026-02-20T00:00:00+05:30",
+        "open": 1388.5,
+        "high": 1403.7,
+        "low": 1384.0,
+        "close": 1394.5,
+        "volume": 10337877,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-19",
+        "provider_candle_timestamp": "2026-02-19T00:00:00+05:30",
+        "open": 1408.5,
+        "high": 1412.3,
+        "low": 1384.8,
+        "close": 1388.8,
+        "volume": 14323091,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-18",
+        "provider_candle_timestamp": "2026-02-18T00:00:00+05:30",
+        "open": 1410.1,
+        "high": 1412.3,
+        "low": 1398.9,
+        "close": 1408.2,
+        "volume": 4758071,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-17",
+        "provider_candle_timestamp": "2026-02-17T00:00:00+05:30",
+        "open": 1406.2,
+        "high": 1413.6,
+        "low": 1393.6,
+        "close": 1407.5,
+        "volume": 11756187,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-16",
+        "provider_candle_timestamp": "2026-02-16T00:00:00+05:30",
+        "open": 1404.0,
+        "high": 1414.0,
+        "low": 1400.5,
+        "close": 1411.6,
+        "volume": 5000042,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-13",
+        "provider_candle_timestamp": "2026-02-13T00:00:00+05:30",
+        "open": 1425.3,
+        "high": 1434.4,
+        "low": 1410.7,
+        "close": 1414.6,
+        "volume": 12228083,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-12",
+        "provider_candle_timestamp": "2026-02-12T00:00:00+05:30",
+        "open": 1406.1,
+        "high": 1433.0,
+        "low": 1405.3,
+        "close": 1430.0,
+        "volume": 19646265,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-11",
+        "provider_candle_timestamp": "2026-02-11T00:00:00+05:30",
+        "open": 1407.4,
+        "high": 1413.0,
+        "low": 1400.4,
+        "close": 1406.1,
+        "volume": 8551341,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-10",
+        "provider_candle_timestamp": "2026-02-10T00:00:00+05:30",
+        "open": 1401.0,
+        "high": 1409.5,
+        "low": 1395.5,
+        "close": 1406.5,
+        "volume": 16497628,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-09",
+        "provider_candle_timestamp": "2026-02-09T00:00:00+05:30",
+        "open": 1413.5,
+        "high": 1414.0,
+        "low": 1388.8,
+        "close": 1396.3,
+        "volume": 7889742,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-06",
+        "provider_candle_timestamp": "2026-02-06T00:00:00+05:30",
+        "open": 1396.7,
+        "high": 1410.5,
+        "low": 1394.7,
+        "close": 1406.1,
+        "volume": 10851190,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-05",
+        "provider_candle_timestamp": "2026-02-05T00:00:00+05:30",
+        "open": 1414.0,
+        "high": 1414.0,
+        "low": 1393.2,
+        "close": 1396.5,
+        "volume": 8982761,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-04",
+        "provider_candle_timestamp": "2026-02-04T00:00:00+05:30",
+        "open": 1387.0,
+        "high": 1414.0,
+        "low": 1386.9,
+        "close": 1408.4,
+        "volume": 11080683,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-03",
+        "provider_candle_timestamp": "2026-02-03T00:00:00+05:30",
+        "open": 1412.0,
+        "high": 1417.0,
+        "low": 1373.4,
+        "close": 1389.7,
+        "volume": 24896698,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-02",
+        "provider_candle_timestamp": "2026-02-02T00:00:00+05:30",
+        "open": 1329.9,
+        "high": 1354.4,
+        "low": 1329.1,
+        "close": 1352.8,
+        "volume": 12800245,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-01",
+        "provider_candle_timestamp": "2026-02-01T00:00:00+05:30",
+        "open": 1352.0,
+        "high": 1365.9,
+        "low": 1328.8,
+        "close": 1334.2,
+        "volume": 4969610,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-30",
+        "provider_candle_timestamp": "2026-01-30T00:00:00+05:30",
+        "open": 1368.2,
+        "high": 1381.9,
+        "low": 1353.2,
+        "close": 1355.0,
+        "volume": 24013717,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-29",
+        "provider_candle_timestamp": "2026-01-29T00:00:00+05:30",
+        "open": 1359.0,
+        "high": 1387.7,
+        "low": 1354.4,
+        "close": 1383.6,
+        "volume": 23118234,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-28",
+        "provider_candle_timestamp": "2026-01-28T00:00:00+05:30",
+        "open": 1362.6,
+        "high": 1380.4,
+        "low": 1362.6,
+        "close": 1367.7,
+        "volume": 13242696,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-27",
+        "provider_candle_timestamp": "2026-01-27T00:00:00+05:30",
+        "open": 1340.0,
+        "high": 1369.1,
+        "low": 1328.6,
+        "close": 1361.4,
+        "volume": 25263634,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-23",
+        "provider_candle_timestamp": "2026-01-23T00:00:00+05:30",
+        "open": 1340.5,
+        "high": 1355.2,
+        "low": 1335.7,
+        "close": 1343.4,
+        "volume": 14056524,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-22",
+        "provider_candle_timestamp": "2026-01-22T00:00:00+05:30",
+        "open": 1355.1,
+        "high": 1358.0,
+        "low": 1338.0,
+        "close": 1345.5,
+        "volume": 17179765,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-21",
+        "provider_candle_timestamp": "2026-01-21T00:00:00+05:30",
+        "open": 1367.5,
+        "high": 1371.5,
+        "low": 1339.5,
+        "close": 1349.0,
+        "volume": 21766068,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-20",
+        "provider_candle_timestamp": "2026-01-20T00:00:00+05:30",
+        "open": 1374.7,
+        "high": 1387.8,
+        "low": 1371.5,
+        "close": 1375.8,
+        "volume": 15012785,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-19",
+        "provider_candle_timestamp": "2026-01-19T00:00:00+05:30",
+        "open": 1399.9,
+        "high": 1400.0,
+        "low": 1360.0,
+        "close": 1380.6,
+        "volume": 23302883,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-16",
+        "provider_candle_timestamp": "2026-01-16T00:00:00+05:30",
+        "open": 1417.9,
+        "high": 1429.0,
+        "low": 1400.2,
+        "close": 1410.8,
+        "volume": 12530886,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      }
+    ]
+  },
+  {
+    "receipt": {
+      "kind": "daily",
+      "snapshot": 2,
+      "symbol": "ICICIBANK",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "started_at": "2026-10-31T05:53:00.276006+00:00",
+      "source_published_at": null,
+      "provider": "Upstox",
+      "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2026-10-30/2026-01-16",
+      "retrieved_at": "2026-10-31T05:53:00.449908+00:00",
+      "http_status": 200,
+      "attempts": 1,
+      "file": "outputs/rama_live_signal_qualification/v1/private/6264c2e402e23004d004199036616c73528092f7f5cdbf8dff13e23534f97c6f.json",
+      "sha256": "6264c2e402e23004d004199036616c73528092f7f5cdbf8dff13e23534f97c6f",
+      "status": "RECEIVED_VALIDATED_ENVELOPE",
+      "rows": 195,
+      "latest_session": "2026-10-30"
+    },
+    "bars": [
+      {
+        "session_date": "2026-10-30",
+        "provider_candle_timestamp": "2026-10-30T00:00:00+05:30",
+        "open": 1390.0,
+        "high": 1404.9,
+        "low": 1383.3,
+        "close": 1398.0,
+        "volume": 10523907,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-29",
+        "provider_candle_timestamp": "2026-10-29T00:00:00+05:30",
+        "open": 1374.0,
+        "high": 1389.0,
+        "low": 1367.5,
+        "close": 1386.6,
+        "volume": 11553461,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-28",
+        "provider_candle_timestamp": "2026-10-28T00:00:00+05:30",
+        "open": 1379.5,
+        "high": 1381.9,
+        "low": 1361.4,
+        "close": 1377.6,
+        "volume": 9519327,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-27",
+        "provider_candle_timestamp": "2026-10-27T00:00:00+05:30",
+        "open": 1400.9,
+        "high": 1400.9,
+        "low": 1377.6,
+        "close": 1386.9,
+        "volume": 16183741,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-26",
+        "provider_candle_timestamp": "2026-10-26T00:00:00+05:30",
+        "open": 1394.2,
+        "high": 1403.9,
+        "low": 1378.7,
+        "close": 1403.0,
+        "volume": 7936076,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-23",
+        "provider_candle_timestamp": "2026-10-23T00:00:00+05:30",
+        "open": 1404.5,
+        "high": 1404.5,
+        "low": 1377.9,
+        "close": 1394.2,
+        "volume": 11573221,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-22",
+        "provider_candle_timestamp": "2026-10-22T00:00:00+05:30",
+        "open": 1379.0,
+        "high": 1400.0,
+        "low": 1375.1,
+        "close": 1398.5,
+        "volume": 16108318,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-21",
+        "provider_candle_timestamp": "2026-10-21T00:00:00+05:30",
+        "open": 1406.0,
+        "high": 1409.7,
+        "low": 1383.0,
+        "close": 1385.0,
+        "volume": 17537734,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-19",
+        "provider_candle_timestamp": "2026-10-19T00:00:00+05:30",
+        "open": 1405.0,
+        "high": 1411.8,
+        "low": 1377.9,
+        "close": 1381.0,
+        "volume": 25149396,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-16",
+        "provider_candle_timestamp": "2026-10-16T00:00:00+05:30",
+        "open": 1395.0,
+        "high": 1398.8,
+        "low": 1380.0,
+        "close": 1397.0,
+        "volume": 14925887,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-15",
+        "provider_candle_timestamp": "2026-10-15T00:00:00+05:30",
+        "open": 1342.1,
+        "high": 1389.4,
+        "low": 1342.1,
+        "close": 1389.4,
+        "volume": 17551899,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-14",
+        "provider_candle_timestamp": "2026-10-14T00:00:00+05:30",
+        "open": 1356.2,
+        "high": 1361.2,
+        "low": 1338.6,
+        "close": 1338.6,
+        "volume": 8253235,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-13",
+        "provider_candle_timestamp": "2026-10-13T00:00:00+05:30",
+        "open": 1339.0,
+        "high": 1364.6,
+        "low": 1329.4,
+        "close": 1360.2,
+        "volume": 5765182,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-12",
+        "provider_candle_timestamp": "2026-10-12T00:00:00+05:30",
+        "open": 1352.8,
+        "high": 1357.9,
+        "low": 1334.5,
+        "close": 1340.0,
+        "volume": 8605258,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-09",
+        "provider_candle_timestamp": "2026-10-09T00:00:00+05:30",
+        "open": 1355.4,
+        "high": 1359.4,
+        "low": 1342.3,
+        "close": 1355.0,
+        "volume": 5507667,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-08",
+        "provider_candle_timestamp": "2026-10-08T00:00:00+05:30",
+        "open": 1350.0,
+        "high": 1360.8,
+        "low": 1340.0,
+        "close": 1349.0,
+        "volume": 11277755,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-07",
+        "provider_candle_timestamp": "2026-10-07T00:00:00+05:30",
+        "open": 1343.0,
+        "high": 1360.0,
+        "low": 1329.9,
+        "close": 1357.5,
+        "volume": 14774121,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-06",
+        "provider_candle_timestamp": "2026-10-06T00:00:00+05:30",
+        "open": 1330.1,
+        "high": 1343.5,
+        "low": 1327.9,
+        "close": 1342.8,
+        "volume": 12201451,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-05",
+        "provider_candle_timestamp": "2026-10-05T00:00:00+05:30",
+        "open": 1311.0,
+        "high": 1334.7,
+        "low": 1303.7,
+        "close": 1332.0,
+        "volume": 13223493,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-10-01",
+        "provider_candle_timestamp": "2026-10-01T00:00:00+05:30",
+        "open": 1316.0,
+        "high": 1329.9,
+        "low": 1308.4,
+        "close": 1310.6,
+        "volume": 13163495,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-30",
+        "provider_candle_timestamp": "2026-09-30T00:00:00+05:30",
+        "open": 1295.3,
+        "high": 1337.0,
+        "low": 1295.3,
+        "close": 1321.7,
+        "volume": 14095232,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-29",
+        "provider_candle_timestamp": "2026-09-29T00:00:00+05:30",
+        "open": 1295.7,
+        "high": 1304.8,
+        "low": 1291.0,
+        "close": 1292.2,
+        "volume": 14811396,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-28",
+        "provider_candle_timestamp": "2026-09-28T00:00:00+05:30",
+        "open": 1321.1,
+        "high": 1323.8,
+        "low": 1300.0,
+        "close": 1302.0,
+        "volume": 6327946,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-25",
+        "provider_candle_timestamp": "2026-09-25T00:00:00+05:30",
+        "open": 1332.9,
+        "high": 1340.8,
+        "low": 1312.0,
+        "close": 1326.8,
+        "volume": 10841310,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-24",
+        "provider_candle_timestamp": "2026-09-24T00:00:00+05:30",
+        "open": 1333.1,
+        "high": 1347.8,
+        "low": 1330.1,
+        "close": 1334.5,
+        "volume": 8653920,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-23",
+        "provider_candle_timestamp": "2026-09-23T00:00:00+05:30",
+        "open": 1339.9,
+        "high": 1344.5,
+        "low": 1333.5,
+        "close": 1340.0,
+        "volume": 4758314,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-22",
+        "provider_candle_timestamp": "2026-09-22T00:00:00+05:30",
+        "open": 1343.0,
+        "high": 1347.2,
+        "low": 1333.8,
+        "close": 1339.6,
+        "volume": 6433249,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-21",
+        "provider_candle_timestamp": "2026-09-21T00:00:00+05:30",
+        "open": 1347.8,
+        "high": 1352.0,
+        "low": 1340.4,
+        "close": 1345.0,
+        "volume": 5705598,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-18",
+        "provider_candle_timestamp": "2026-09-18T00:00:00+05:30",
+        "open": 1351.9,
+        "high": 1359.8,
+        "low": 1338.9,
+        "close": 1338.9,
+        "volume": 7509409,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-17",
+        "provider_candle_timestamp": "2026-09-17T00:00:00+05:30",
+        "open": 1352.0,
+        "high": 1363.0,
+        "low": 1347.6,
+        "close": 1347.6,
+        "volume": 7867524,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-16",
+        "provider_candle_timestamp": "2026-09-16T00:00:00+05:30",
+        "open": 1359.0,
+        "high": 1361.4,
+        "low": 1348.0,
+        "close": 1358.8,
+        "volume": 9625762,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-15",
+        "provider_candle_timestamp": "2026-09-15T00:00:00+05:30",
+        "open": 1379.3,
+        "high": 1390.0,
+        "low": 1350.4,
+        "close": 1350.4,
+        "volume": 10133488,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-11",
+        "provider_candle_timestamp": "2026-09-11T00:00:00+05:30",
+        "open": 1371.6,
+        "high": 1389.0,
+        "low": 1367.6,
+        "close": 1379.3,
+        "volume": 7064417,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-10",
+        "provider_candle_timestamp": "2026-09-10T00:00:00+05:30",
+        "open": 1385.9,
+        "high": 1393.0,
+        "low": 1373.9,
+        "close": 1384.5,
+        "volume": 10580641,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-09",
+        "provider_candle_timestamp": "2026-09-09T00:00:00+05:30",
+        "open": 1395.9,
+        "high": 1402.5,
+        "low": 1385.5,
+        "close": 1389.1,
+        "volume": 14229080,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-08",
+        "provider_candle_timestamp": "2026-09-08T00:00:00+05:30",
+        "open": 1424.0,
+        "high": 1424.9,
+        "low": 1396.3,
+        "close": 1399.4,
+        "volume": 12123411,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-07",
+        "provider_candle_timestamp": "2026-09-07T00:00:00+05:30",
+        "open": 1428.0,
+        "high": 1434.4,
+        "low": 1422.6,
+        "close": 1427.5,
+        "volume": 8035111,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-04",
+        "provider_candle_timestamp": "2026-09-04T00:00:00+05:30",
+        "open": 1432.1,
+        "high": 1438.3,
+        "low": 1421.4,
+        "close": 1423.2,
+        "volume": 6693889,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-03",
+        "provider_candle_timestamp": "2026-09-03T00:00:00+05:30",
+        "open": 1438.3,
+        "high": 1452.0,
+        "low": 1430.0,
+        "close": 1430.0,
+        "volume": 10503351,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-02",
+        "provider_candle_timestamp": "2026-09-02T00:00:00+05:30",
+        "open": 1425.1,
+        "high": 1436.0,
+        "low": 1420.7,
+        "close": 1426.5,
+        "volume": 8515824,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-09-01",
+        "provider_candle_timestamp": "2026-09-01T00:00:00+05:30",
+        "open": 1442.9,
+        "high": 1446.7,
+        "low": 1422.8,
+        "close": 1438.0,
+        "volume": 10627608,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-31",
+        "provider_candle_timestamp": "2026-08-31T00:00:00+05:30",
+        "open": 1422.8,
+        "high": 1454.0,
+        "low": 1419.0,
+        "close": 1454.0,
+        "volume": 15331697,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-28",
+        "provider_candle_timestamp": "2026-08-28T00:00:00+05:30",
+        "open": 1435.0,
+        "high": 1439.8,
+        "low": 1418.9,
+        "close": 1422.8,
+        "volume": 8625738,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-27",
+        "provider_candle_timestamp": "2026-08-27T00:00:00+05:30",
+        "open": 1445.0,
+        "high": 1453.8,
+        "low": 1433.1,
+        "close": 1443.0,
+        "volume": 11539716,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-26",
+        "provider_candle_timestamp": "2026-08-26T00:00:00+05:30",
+        "open": 1423.1,
+        "high": 1446.0,
+        "low": 1423.1,
+        "close": 1430.0,
+        "volume": 4177066,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-25",
+        "provider_candle_timestamp": "2026-08-25T00:00:00+05:30",
+        "open": 1408.0,
+        "high": 1424.9,
+        "low": 1408.0,
+        "close": 1422.7,
+        "volume": 7983249,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-24",
+        "provider_candle_timestamp": "2026-08-24T00:00:00+05:30",
+        "open": 1420.5,
+        "high": 1425.5,
+        "low": 1408.7,
+        "close": 1415.0,
+        "volume": 5307113,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-21",
+        "provider_candle_timestamp": "2026-08-21T00:00:00+05:30",
+        "open": 1417.0,
+        "high": 1420.0,
+        "low": 1411.2,
+        "close": 1420.0,
+        "volume": 4565280,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-20",
+        "provider_candle_timestamp": "2026-08-20T00:00:00+05:30",
+        "open": 1407.8,
+        "high": 1413.0,
+        "low": 1403.3,
+        "close": 1411.9,
+        "volume": 8425049,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-19",
+        "provider_candle_timestamp": "2026-08-19T00:00:00+05:30",
+        "open": 1412.0,
+        "high": 1416.0,
+        "low": 1391.5,
+        "close": 1402.0,
+        "volume": 10304210,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-18",
+        "provider_candle_timestamp": "2026-08-18T00:00:00+05:30",
+        "open": 1410.0,
+        "high": 1416.6,
+        "low": 1406.3,
+        "close": 1412.0,
+        "volume": 8345198,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-17",
+        "provider_candle_timestamp": "2026-08-17T00:00:00+05:30",
+        "open": 1418.0,
+        "high": 1423.6,
+        "low": 1407.0,
+        "close": 1415.3,
+        "volume": 5605603,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-14",
+        "provider_candle_timestamp": "2026-08-14T00:00:00+05:30",
+        "open": 1403.0,
+        "high": 1417.8,
+        "low": 1401.0,
+        "close": 1417.0,
+        "volume": 6097934,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-13",
+        "provider_candle_timestamp": "2026-08-13T00:00:00+05:30",
+        "open": 1429.0,
+        "high": 1429.0,
+        "low": 1406.4,
+        "close": 1406.8,
+        "volume": 11408206,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-12",
+        "provider_candle_timestamp": "2026-08-12T00:00:00+05:30",
+        "open": 1429.4,
+        "high": 1435.0,
+        "low": 1418.6,
+        "close": 1431.7,
+        "volume": 8201733,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-11",
+        "provider_candle_timestamp": "2026-08-11T00:00:00+05:30",
+        "open": 1432.1,
+        "high": 1434.0,
+        "low": 1412.2,
+        "close": 1429.6,
+        "volume": 10471914,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-10",
+        "provider_candle_timestamp": "2026-08-10T00:00:00+05:30",
+        "open": 1428.1,
+        "high": 1441.9,
+        "low": 1415.5,
+        "close": 1431.8,
+        "volume": 12749354,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-07",
+        "provider_candle_timestamp": "2026-08-07T00:00:00+05:30",
+        "open": 1451.0,
+        "high": 1455.0,
+        "low": 1418.2,
+        "close": 1421.0,
+        "volume": 14395789,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-06",
+        "provider_candle_timestamp": "2026-08-06T00:00:00+05:30",
+        "open": 1460.0,
+        "high": 1460.0,
+        "low": 1448.3,
+        "close": 1457.5,
+        "volume": 14954726,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-05",
+        "provider_candle_timestamp": "2026-08-05T00:00:00+05:30",
+        "open": 1454.6,
+        "high": 1454.6,
+        "low": 1431.2,
+        "close": 1450.1,
+        "volume": 11723296,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-04",
+        "provider_candle_timestamp": "2026-08-04T00:00:00+05:30",
+        "open": 1452.0,
+        "high": 1454.6,
+        "low": 1430.8,
+        "close": 1454.6,
+        "volume": 11458963,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-08-03",
+        "provider_candle_timestamp": "2026-08-03T00:00:00+05:30",
+        "open": 1442.0,
+        "high": 1460.0,
+        "low": 1433.0,
+        "close": 1460.0,
+        "volume": 7706747,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-31",
+        "provider_candle_timestamp": "2026-07-31T00:00:00+05:30",
+        "open": 1434.3,
+        "high": 1441.9,
+        "low": 1431.4,
+        "close": 1435.4,
+        "volume": 8752440,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-30",
+        "provider_candle_timestamp": "2026-07-30T00:00:00+05:30",
+        "open": 1431.1,
+        "high": 1442.2,
+        "low": 1422.6,
+        "close": 1433.9,
+        "volume": 14141173,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-29",
+        "provider_candle_timestamp": "2026-07-29T00:00:00+05:30",
+        "open": 1442.5,
+        "high": 1448.5,
+        "low": 1428.5,
+        "close": 1437.9,
+        "volume": 10856166,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-28",
+        "provider_candle_timestamp": "2026-07-28T00:00:00+05:30",
+        "open": 1442.3,
+        "high": 1445.9,
+        "low": 1417.6,
+        "close": 1430.8,
+        "volume": 19486209,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-27",
+        "provider_candle_timestamp": "2026-07-27T00:00:00+05:30",
+        "open": 1435.7,
+        "high": 1449.0,
+        "low": 1428.8,
+        "close": 1445.7,
+        "volume": 10608300,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-24",
+        "provider_candle_timestamp": "2026-07-24T00:00:00+05:30",
+        "open": 1428.0,
+        "high": 1440.0,
+        "low": 1415.4,
+        "close": 1432.9,
+        "volume": 10870914,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-23",
+        "provider_candle_timestamp": "2026-07-23T00:00:00+05:30",
+        "open": 1432.5,
+        "high": 1446.0,
+        "low": 1426.6,
+        "close": 1434.6,
+        "volume": 12409328,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-22",
+        "provider_candle_timestamp": "2026-07-22T00:00:00+05:30",
+        "open": 1466.4,
+        "high": 1466.4,
+        "low": 1438.4,
+        "close": 1440.7,
+        "volume": 8345136,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-21",
+        "provider_candle_timestamp": "2026-07-21T00:00:00+05:30",
+        "open": 1470.0,
+        "high": 1473.9,
+        "low": 1456.6,
+        "close": 1463.1,
+        "volume": 18269907,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-20",
+        "provider_candle_timestamp": "2026-07-20T00:00:00+05:30",
+        "open": 1444.5,
+        "high": 1480.0,
+        "low": 1439.5,
+        "close": 1460.2,
+        "volume": 22236415,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-17",
+        "provider_candle_timestamp": "2026-07-17T00:00:00+05:30",
+        "open": 1422.1,
+        "high": 1455.1,
+        "low": 1419.7,
+        "close": 1444.3,
+        "volume": 11112550,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-16",
+        "provider_candle_timestamp": "2026-07-16T00:00:00+05:30",
+        "open": 1420.1,
+        "high": 1423.7,
+        "low": 1406.2,
+        "close": 1418.2,
+        "volume": 10165264,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-15",
+        "provider_candle_timestamp": "2026-07-15T00:00:00+05:30",
+        "open": 1412.9,
+        "high": 1428.0,
+        "low": 1409.2,
+        "close": 1416.2,
+        "volume": 12961648,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-14",
+        "provider_candle_timestamp": "2026-07-14T00:00:00+05:30",
+        "open": 1400.0,
+        "high": 1411.8,
+        "low": 1392.0,
+        "close": 1407.7,
+        "volume": 14133017,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-13",
+        "provider_candle_timestamp": "2026-07-13T00:00:00+05:30",
+        "open": 1393.5,
+        "high": 1413.0,
+        "low": 1386.3,
+        "close": 1409.5,
+        "volume": 10091437,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-10",
+        "provider_candle_timestamp": "2026-07-10T00:00:00+05:30",
+        "open": 1389.7,
+        "high": 1408.2,
+        "low": 1389.6,
+        "close": 1401.2,
+        "volume": 6409645,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-09",
+        "provider_candle_timestamp": "2026-07-09T00:00:00+05:30",
+        "open": 1382.9,
+        "high": 1403.6,
+        "low": 1377.3,
+        "close": 1380.7,
+        "volume": 13948838,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-08",
+        "provider_candle_timestamp": "2026-07-08T00:00:00+05:30",
+        "open": 1410.3,
+        "high": 1418.3,
+        "low": 1375.9,
+        "close": 1380.6,
+        "volume": 10573142,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-07",
+        "provider_candle_timestamp": "2026-07-07T00:00:00+05:30",
+        "open": 1431.6,
+        "high": 1433.0,
+        "low": 1410.0,
+        "close": 1414.7,
+        "volume": 15664178,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-06",
+        "provider_candle_timestamp": "2026-07-06T00:00:00+05:30",
+        "open": 1412.0,
+        "high": 1431.6,
+        "low": 1411.6,
+        "close": 1426.9,
+        "volume": 12306949,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-03",
+        "provider_candle_timestamp": "2026-07-03T00:00:00+05:30",
+        "open": 1414.0,
+        "high": 1420.0,
+        "low": 1405.9,
+        "close": 1411.4,
+        "volume": 12901785,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-02",
+        "provider_candle_timestamp": "2026-07-02T00:00:00+05:30",
+        "open": 1381.9,
+        "high": 1405.0,
+        "low": 1376.8,
+        "close": 1400.0,
+        "volume": 15779429,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-07-01",
+        "provider_candle_timestamp": "2026-07-01T00:00:00+05:30",
+        "open": 1371.4,
+        "high": 1385.1,
+        "low": 1367.7,
+        "close": 1379.8,
+        "volume": 11948034,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-30",
+        "provider_candle_timestamp": "2026-06-30T00:00:00+05:30",
+        "open": 1402.0,
+        "high": 1402.0,
+        "low": 1366.1,
+        "close": 1375.2,
+        "volume": 18398057,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-29",
+        "provider_candle_timestamp": "2026-06-29T00:00:00+05:30",
+        "open": 1390.0,
+        "high": 1402.0,
+        "low": 1383.2,
+        "close": 1387.6,
+        "volume": 13249405,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-25",
+        "provider_candle_timestamp": "2026-06-25T00:00:00+05:30",
+        "open": 1381.9,
+        "high": 1404.0,
+        "low": 1380.1,
+        "close": 1387.5,
+        "volume": 17173209,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-24",
+        "provider_candle_timestamp": "2026-06-24T00:00:00+05:30",
+        "open": 1340.6,
+        "high": 1377.6,
+        "low": 1340.6,
+        "close": 1373.6,
+        "volume": 16440708,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-23",
+        "provider_candle_timestamp": "2026-06-23T00:00:00+05:30",
+        "open": 1358.0,
+        "high": 1369.1,
+        "low": 1331.5,
+        "close": 1338.3,
+        "volume": 11884879,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-22",
+        "provider_candle_timestamp": "2026-06-22T00:00:00+05:30",
+        "open": 1353.0,
+        "high": 1362.7,
+        "low": 1348.4,
+        "close": 1352.4,
+        "volume": 4814845,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-19",
+        "provider_candle_timestamp": "2026-06-19T00:00:00+05:30",
+        "open": 1340.5,
+        "high": 1352.3,
+        "low": 1332.0,
+        "close": 1346.5,
+        "volume": 9057322,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-18",
+        "provider_candle_timestamp": "2026-06-18T00:00:00+05:30",
+        "open": 1333.6,
+        "high": 1346.9,
+        "low": 1331.4,
+        "close": 1342.3,
+        "volume": 13467985,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-17",
+        "provider_candle_timestamp": "2026-06-17T00:00:00+05:30",
+        "open": 1342.0,
+        "high": 1346.0,
+        "low": 1333.4,
+        "close": 1336.8,
+        "volume": 8026424,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-16",
+        "provider_candle_timestamp": "2026-06-16T00:00:00+05:30",
+        "open": 1331.9,
+        "high": 1337.3,
+        "low": 1326.3,
+        "close": 1334.3,
+        "volume": 13069159,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-15",
+        "provider_candle_timestamp": "2026-06-15T00:00:00+05:30",
+        "open": 1354.6,
+        "high": 1362.7,
+        "low": 1325.3,
+        "close": 1327.6,
+        "volume": 16172921,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-12",
+        "provider_candle_timestamp": "2026-06-12T00:00:00+05:30",
+        "open": 1330.0,
+        "high": 1344.3,
+        "low": 1318.7,
+        "close": 1340.8,
+        "volume": 18339846,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-11",
+        "provider_candle_timestamp": "2026-06-11T00:00:00+05:30",
+        "open": 1286.5,
+        "high": 1333.0,
+        "low": 1286.5,
+        "close": 1317.0,
+        "volume": 35919374,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-10",
+        "provider_candle_timestamp": "2026-06-10T00:00:00+05:30",
+        "open": 1271.3,
+        "high": 1306.0,
+        "low": 1271.3,
+        "close": 1293.3,
+        "volume": 25951584,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-09",
+        "provider_candle_timestamp": "2026-06-09T00:00:00+05:30",
+        "open": 1255.0,
+        "high": 1279.9,
+        "low": 1252.7,
+        "close": 1275.0,
+        "volume": 22368579,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-08",
+        "provider_candle_timestamp": "2026-06-08T00:00:00+05:30",
+        "open": 1246.4,
+        "high": 1254.0,
+        "low": 1243.1,
+        "close": 1250.2,
+        "volume": 10714196,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-05",
+        "provider_candle_timestamp": "2026-06-05T00:00:00+05:30",
+        "open": 1257.0,
+        "high": 1265.0,
+        "low": 1250.0,
+        "close": 1262.1,
+        "volume": 10166393,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-04",
+        "provider_candle_timestamp": "2026-06-04T00:00:00+05:30",
+        "open": 1232.2,
+        "high": 1262.3,
+        "low": 1232.2,
+        "close": 1251.7,
+        "volume": 19461560,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-03",
+        "provider_candle_timestamp": "2026-06-03T00:00:00+05:30",
+        "open": 1219.9,
+        "high": 1248.3,
+        "low": 1213.7,
+        "close": 1242.0,
+        "volume": 13934754,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-02",
+        "provider_candle_timestamp": "2026-06-02T00:00:00+05:30",
+        "open": 1233.0,
+        "high": 1237.7,
+        "low": 1220.7,
+        "close": 1226.6,
+        "volume": 17920892,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-06-01",
+        "provider_candle_timestamp": "2026-06-01T00:00:00+05:30",
+        "open": 1257.1,
+        "high": 1261.9,
+        "low": 1235.9,
+        "close": 1239.7,
+        "volume": 9911975,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-29",
+        "provider_candle_timestamp": "2026-05-29T00:00:00+05:30",
+        "open": 1275.1,
+        "high": 1287.8,
+        "low": 1247.9,
+        "close": 1256.4,
+        "volume": 31007884,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-27",
+        "provider_candle_timestamp": "2026-05-27T00:00:00+05:30",
+        "open": 1286.0,
+        "high": 1293.4,
+        "low": 1266.7,
+        "close": 1272.7,
+        "volume": 18366272,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-26",
+        "provider_candle_timestamp": "2026-05-26T00:00:00+05:30",
+        "open": 1290.0,
+        "high": 1301.8,
+        "low": 1276.2,
+        "close": 1279.1,
+        "volume": 18400405,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-25",
+        "provider_candle_timestamp": "2026-05-25T00:00:00+05:30",
+        "open": 1271.0,
+        "high": 1293.5,
+        "low": 1270.9,
+        "close": 1291.8,
+        "volume": 13853923,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-22",
+        "provider_candle_timestamp": "2026-05-22T00:00:00+05:30",
+        "open": 1242.0,
+        "high": 1270.8,
+        "low": 1242.0,
+        "close": 1264.3,
+        "volume": 11601085,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-21",
+        "provider_candle_timestamp": "2026-05-21T00:00:00+05:30",
+        "open": 1245.3,
+        "high": 1248.3,
+        "low": 1234.4,
+        "close": 1242.8,
+        "volume": 14394386,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-20",
+        "provider_candle_timestamp": "2026-05-20T00:00:00+05:30",
+        "open": 1230.0,
+        "high": 1239.7,
+        "low": 1223.3,
+        "close": 1237.3,
+        "volume": 14953103,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-19",
+        "provider_candle_timestamp": "2026-05-19T00:00:00+05:30",
+        "open": 1251.1,
+        "high": 1256.3,
+        "low": 1229.8,
+        "close": 1240.8,
+        "volume": 38929053,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-18",
+        "provider_candle_timestamp": "2026-05-18T00:00:00+05:30",
+        "open": 1235.5,
+        "high": 1253.7,
+        "low": 1232.0,
+        "close": 1251.1,
+        "volume": 13918850,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-15",
+        "provider_candle_timestamp": "2026-05-15T00:00:00+05:30",
+        "open": 1246.6,
+        "high": 1258.0,
+        "low": 1242.0,
+        "close": 1244.5,
+        "volume": 11745614,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-14",
+        "provider_candle_timestamp": "2026-05-14T00:00:00+05:30",
+        "open": 1239.1,
+        "high": 1256.7,
+        "low": 1236.0,
+        "close": 1246.0,
+        "volume": 16535600,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-13",
+        "provider_candle_timestamp": "2026-05-13T00:00:00+05:30",
+        "open": 1238.3,
+        "high": 1249.2,
+        "low": 1227.2,
+        "close": 1235.6,
+        "volume": 19490295,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-12",
+        "provider_candle_timestamp": "2026-05-12T00:00:00+05:30",
+        "open": 1256.0,
+        "high": 1259.9,
+        "low": 1236.3,
+        "close": 1240.3,
+        "volume": 21110708,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-11",
+        "provider_candle_timestamp": "2026-05-11T00:00:00+05:30",
+        "open": 1259.4,
+        "high": 1275.7,
+        "low": 1252.0,
+        "close": 1266.4,
+        "volume": 18980488,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-08",
+        "provider_candle_timestamp": "2026-05-08T00:00:00+05:30",
+        "open": 1279.6,
+        "high": 1279.6,
+        "low": 1261.2,
+        "close": 1264.8,
+        "volume": 11137424,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-07",
+        "provider_candle_timestamp": "2026-05-07T00:00:00+05:30",
+        "open": 1284.7,
+        "high": 1294.0,
+        "low": 1273.2,
+        "close": 1279.0,
+        "volume": 25028552,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-06",
+        "provider_candle_timestamp": "2026-05-06T00:00:00+05:30",
+        "open": 1262.0,
+        "high": 1282.8,
+        "low": 1252.1,
+        "close": 1279.5,
+        "volume": 22909586,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-05",
+        "provider_candle_timestamp": "2026-05-05T00:00:00+05:30",
+        "open": 1264.0,
+        "high": 1266.7,
+        "low": 1245.5,
+        "close": 1251.3,
+        "volume": 24447935,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-05-04",
+        "provider_candle_timestamp": "2026-05-04T00:00:00+05:30",
+        "open": 1264.3,
+        "high": 1282.2,
+        "low": 1264.3,
+        "close": 1270.8,
+        "volume": 14597051,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-30",
+        "provider_candle_timestamp": "2026-04-30T00:00:00+05:30",
+        "open": 1261.0,
+        "high": 1272.2,
+        "low": 1259.0,
+        "close": 1263.4,
+        "volume": 17740110,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-29",
+        "provider_candle_timestamp": "2026-04-29T00:00:00+05:30",
+        "open": 1294.7,
+        "high": 1296.8,
+        "low": 1276.2,
+        "close": 1281.0,
+        "volume": 11716030,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-28",
+        "provider_candle_timestamp": "2026-04-28T00:00:00+05:30",
+        "open": 1314.3,
+        "high": 1317.7,
+        "low": 1286.7,
+        "close": 1292.0,
+        "volume": 16774778,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-27",
+        "provider_candle_timestamp": "2026-04-27T00:00:00+05:30",
+        "open": 1327.9,
+        "high": 1335.9,
+        "low": 1310.9,
+        "close": 1314.1,
+        "volume": 15385625,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-24",
+        "provider_candle_timestamp": "2026-04-24T00:00:00+05:30",
+        "open": 1336.3,
+        "high": 1348.8,
+        "low": 1324.0,
+        "close": 1326.2,
+        "volume": 14056743,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-23",
+        "provider_candle_timestamp": "2026-04-23T00:00:00+05:30",
+        "open": 1348.4,
+        "high": 1354.0,
+        "low": 1343.5,
+        "close": 1348.0,
+        "volume": 20111792,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-22",
+        "provider_candle_timestamp": "2026-04-22T00:00:00+05:30",
+        "open": 1380.0,
+        "high": 1380.1,
+        "low": 1365.0,
+        "close": 1367.6,
+        "volume": 13613487,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-21",
+        "provider_candle_timestamp": "2026-04-21T00:00:00+05:30",
+        "open": 1368.0,
+        "high": 1393.1,
+        "low": 1360.0,
+        "close": 1388.4,
+        "volume": 23312455,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-20",
+        "provider_candle_timestamp": "2026-04-20T00:00:00+05:30",
+        "open": 1364.7,
+        "high": 1376.4,
+        "low": 1353.0,
+        "close": 1356.2,
+        "volume": 21551520,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-17",
+        "provider_candle_timestamp": "2026-04-17T00:00:00+05:30",
+        "open": 1347.0,
+        "high": 1352.9,
+        "low": 1334.0,
+        "close": 1346.8,
+        "volume": 18151993,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-16",
+        "provider_candle_timestamp": "2026-04-16T00:00:00+05:30",
+        "open": 1352.0,
+        "high": 1366.9,
+        "low": 1340.2,
+        "close": 1345.5,
+        "volume": 24017236,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-15",
+        "provider_candle_timestamp": "2026-04-15T00:00:00+05:30",
+        "open": 1358.0,
+        "high": 1364.8,
+        "low": 1338.0,
+        "close": 1348.1,
+        "volume": 23827473,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-13",
+        "provider_candle_timestamp": "2026-04-13T00:00:00+05:30",
+        "open": 1304.9,
+        "high": 1357.0,
+        "low": 1296.7,
+        "close": 1351.1,
+        "volume": 30572141,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-10",
+        "provider_candle_timestamp": "2026-04-10T00:00:00+05:30",
+        "open": 1289.0,
+        "high": 1324.0,
+        "low": 1288.5,
+        "close": 1321.9,
+        "volume": 18174755,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-09",
+        "provider_candle_timestamp": "2026-04-09T00:00:00+05:30",
+        "open": 1299.9,
+        "high": 1308.0,
+        "low": 1275.9,
+        "close": 1281.3,
+        "volume": 22923062,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-08",
+        "provider_candle_timestamp": "2026-04-08T00:00:00+05:30",
+        "open": 1310.0,
+        "high": 1333.5,
+        "low": 1292.4,
+        "close": 1309.2,
+        "volume": 25148651,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-07",
+        "provider_candle_timestamp": "2026-04-07T00:00:00+05:30",
+        "open": 1229.0,
+        "high": 1250.4,
+        "low": 1216.6,
+        "close": 1245.5,
+        "volume": 25600557,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-06",
+        "provider_candle_timestamp": "2026-04-06T00:00:00+05:30",
+        "open": 1213.0,
+        "high": 1234.4,
+        "low": 1200.5,
+        "close": 1231.4,
+        "volume": 10058414,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-02",
+        "provider_candle_timestamp": "2026-04-02T00:00:00+05:30",
+        "open": 1196.0,
+        "high": 1222.1,
+        "low": 1187.6,
+        "close": 1215.8,
+        "volume": 20851722,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-04-01",
+        "provider_candle_timestamp": "2026-04-01T00:00:00+05:30",
+        "open": 1228.1,
+        "high": 1234.0,
+        "low": 1210.0,
+        "close": 1212.7,
+        "volume": 25472333,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-30",
+        "provider_candle_timestamp": "2026-03-30T00:00:00+05:30",
+        "open": 1216.5,
+        "high": 1222.6,
+        "low": 1200.4,
+        "close": 1205.9,
+        "volume": 23952775,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-27",
+        "provider_candle_timestamp": "2026-03-27T00:00:00+05:30",
+        "open": 1256.0,
+        "high": 1260.9,
+        "low": 1230.1,
+        "close": 1233.8,
+        "volume": 23630905,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-25",
+        "provider_candle_timestamp": "2026-03-25T00:00:00+05:30",
+        "open": 1258.9,
+        "high": 1272.9,
+        "low": 1254.4,
+        "close": 1259.7,
+        "volume": 17290030,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-24",
+        "provider_candle_timestamp": "2026-03-24T00:00:00+05:30",
+        "open": 1237.1,
+        "high": 1253.9,
+        "low": 1223.7,
+        "close": 1251.2,
+        "volume": 20617782,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-23",
+        "provider_candle_timestamp": "2026-03-23T00:00:00+05:30",
+        "open": 1226.6,
+        "high": 1234.9,
+        "low": 1218.1,
+        "close": 1222.7,
+        "volume": 17049534,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-20",
+        "provider_candle_timestamp": "2026-03-20T00:00:00+05:30",
+        "open": 1258.4,
+        "high": 1274.0,
+        "low": 1241.7,
+        "close": 1245.4,
+        "volume": 16421006,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-19",
+        "provider_candle_timestamp": "2026-03-19T00:00:00+05:30",
+        "open": 1267.6,
+        "high": 1285.9,
+        "low": 1243.7,
+        "close": 1250.1,
+        "volume": 14422899,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-18",
+        "provider_candle_timestamp": "2026-03-18T00:00:00+05:30",
+        "open": 1286.0,
+        "high": 1297.1,
+        "low": 1270.8,
+        "close": 1289.3,
+        "volume": 12961135,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-17",
+        "provider_candle_timestamp": "2026-03-17T00:00:00+05:30",
+        "open": 1278.9,
+        "high": 1294.4,
+        "low": 1273.0,
+        "close": 1288.7,
+        "volume": 22303102,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-16",
+        "provider_candle_timestamp": "2026-03-16T00:00:00+05:30",
+        "open": 1255.0,
+        "high": 1276.8,
+        "low": 1240.1,
+        "close": 1272.9,
+        "volume": 22740688,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-13",
+        "provider_candle_timestamp": "2026-03-13T00:00:00+05:30",
+        "open": 1251.9,
+        "high": 1262.3,
+        "low": 1248.7,
+        "close": 1254.8,
+        "volume": 17344394,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-12",
+        "provider_candle_timestamp": "2026-03-12T00:00:00+05:30",
+        "open": 1275.7,
+        "high": 1280.5,
+        "low": 1258.3,
+        "close": 1266.5,
+        "volume": 19676187,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-11",
+        "provider_candle_timestamp": "2026-03-11T00:00:00+05:30",
+        "open": 1300.0,
+        "high": 1306.5,
+        "low": 1290.9,
+        "close": 1294.6,
+        "volume": 13224259,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-10",
+        "provider_candle_timestamp": "2026-03-10T00:00:00+05:30",
+        "open": 1287.6,
+        "high": 1315.0,
+        "low": 1285.6,
+        "close": 1311.9,
+        "volume": 19136143,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-09",
+        "provider_candle_timestamp": "2026-03-09T00:00:00+05:30",
+        "open": 1272.7,
+        "high": 1282.7,
+        "low": 1251.1,
+        "close": 1278.4,
+        "volume": 16116652,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-06",
+        "provider_candle_timestamp": "2026-03-06T00:00:00+05:30",
+        "open": 1339.0,
+        "high": 1357.6,
+        "low": 1310.4,
+        "close": 1313.4,
+        "volume": 22778852,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-05",
+        "provider_candle_timestamp": "2026-03-05T00:00:00+05:30",
+        "open": 1368.9,
+        "high": 1370.8,
+        "low": 1347.6,
+        "close": 1357.6,
+        "volume": 17590491,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-04",
+        "provider_candle_timestamp": "2026-03-04T00:00:00+05:30",
+        "open": 1326.0,
+        "high": 1376.0,
+        "low": 1326.0,
+        "close": 1365.4,
+        "volume": 20009132,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-03-02",
+        "provider_candle_timestamp": "2026-03-02T00:00:00+05:30",
+        "open": 1355.0,
+        "high": 1379.2,
+        "low": 1355.0,
+        "close": 1374.0,
+        "volume": 16928683,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-27",
+        "provider_candle_timestamp": "2026-02-27T00:00:00+05:30",
+        "open": 1400.0,
+        "high": 1402.2,
+        "low": 1376.7,
+        "close": 1378.9,
+        "volume": 15096898,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-26",
+        "provider_candle_timestamp": "2026-02-26T00:00:00+05:30",
+        "open": 1405.1,
+        "high": 1410.0,
+        "low": 1392.1,
+        "close": 1404.9,
+        "volume": 27288792,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-25",
+        "provider_candle_timestamp": "2026-02-25T00:00:00+05:30",
+        "open": 1391.8,
+        "high": 1407.4,
+        "low": 1388.2,
+        "close": 1400.5,
+        "volume": 16297015,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-24",
+        "provider_candle_timestamp": "2026-02-24T00:00:00+05:30",
+        "open": 1400.9,
+        "high": 1400.9,
+        "low": 1382.3,
+        "close": 1384.8,
+        "volume": 18274784,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-23",
+        "provider_candle_timestamp": "2026-02-23T00:00:00+05:30",
+        "open": 1400.0,
+        "high": 1408.3,
+        "low": 1395.3,
+        "close": 1399.4,
+        "volume": 10728445,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-20",
+        "provider_candle_timestamp": "2026-02-20T00:00:00+05:30",
+        "open": 1388.5,
+        "high": 1403.7,
+        "low": 1384.0,
+        "close": 1394.5,
+        "volume": 10337877,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-19",
+        "provider_candle_timestamp": "2026-02-19T00:00:00+05:30",
+        "open": 1408.5,
+        "high": 1412.3,
+        "low": 1384.8,
+        "close": 1388.8,
+        "volume": 14323091,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-18",
+        "provider_candle_timestamp": "2026-02-18T00:00:00+05:30",
+        "open": 1410.1,
+        "high": 1412.3,
+        "low": 1398.9,
+        "close": 1408.2,
+        "volume": 4758071,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-17",
+        "provider_candle_timestamp": "2026-02-17T00:00:00+05:30",
+        "open": 1406.2,
+        "high": 1413.6,
+        "low": 1393.6,
+        "close": 1407.5,
+        "volume": 11756187,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-16",
+        "provider_candle_timestamp": "2026-02-16T00:00:00+05:30",
+        "open": 1404.0,
+        "high": 1414.0,
+        "low": 1400.5,
+        "close": 1411.6,
+        "volume": 5000042,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-13",
+        "provider_candle_timestamp": "2026-02-13T00:00:00+05:30",
+        "open": 1425.3,
+        "high": 1434.4,
+        "low": 1410.7,
+        "close": 1414.6,
+        "volume": 12228083,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-12",
+        "provider_candle_timestamp": "2026-02-12T00:00:00+05:30",
+        "open": 1406.1,
+        "high": 1433.0,
+        "low": 1405.3,
+        "close": 1430.0,
+        "volume": 19646265,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-11",
+        "provider_candle_timestamp": "2026-02-11T00:00:00+05:30",
+        "open": 1407.4,
+        "high": 1413.0,
+        "low": 1400.4,
+        "close": 1406.1,
+        "volume": 8551341,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-10",
+        "provider_candle_timestamp": "2026-02-10T00:00:00+05:30",
+        "open": 1401.0,
+        "high": 1409.5,
+        "low": 1395.5,
+        "close": 1406.5,
+        "volume": 16497628,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-09",
+        "provider_candle_timestamp": "2026-02-09T00:00:00+05:30",
+        "open": 1413.5,
+        "high": 1414.0,
+        "low": 1388.8,
+        "close": 1396.3,
+        "volume": 7889742,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-06",
+        "provider_candle_timestamp": "2026-02-06T00:00:00+05:30",
+        "open": 1396.7,
+        "high": 1410.5,
+        "low": 1394.7,
+        "close": 1406.1,
+        "volume": 10851190,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-05",
+        "provider_candle_timestamp": "2026-02-05T00:00:00+05:30",
+        "open": 1414.0,
+        "high": 1414.0,
+        "low": 1393.2,
+        "close": 1396.5,
+        "volume": 8982761,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-04",
+        "provider_candle_timestamp": "2026-02-04T00:00:00+05:30",
+        "open": 1387.0,
+        "high": 1414.0,
+        "low": 1386.9,
+        "close": 1408.4,
+        "volume": 11080683,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-03",
+        "provider_candle_timestamp": "2026-02-03T00:00:00+05:30",
+        "open": 1412.0,
+        "high": 1417.0,
+        "low": 1373.4,
+        "close": 1389.7,
+        "volume": 24896698,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-02",
+        "provider_candle_timestamp": "2026-02-02T00:00:00+05:30",
+        "open": 1329.9,
+        "high": 1354.4,
+        "low": 1329.1,
+        "close": 1352.8,
+        "volume": 12800245,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-02-01",
+        "provider_candle_timestamp": "2026-02-01T00:00:00+05:30",
+        "open": 1352.0,
+        "high": 1365.9,
+        "low": 1328.8,
+        "close": 1334.2,
+        "volume": 4969610,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-30",
+        "provider_candle_timestamp": "2026-01-30T00:00:00+05:30",
+        "open": 1368.2,
+        "high": 1381.9,
+        "low": 1353.2,
+        "close": 1355.0,
+        "volume": 24013717,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-29",
+        "provider_candle_timestamp": "2026-01-29T00:00:00+05:30",
+        "open": 1359.0,
+        "high": 1387.7,
+        "low": 1354.4,
+        "close": 1383.6,
+        "volume": 23118234,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-28",
+        "provider_candle_timestamp": "2026-01-28T00:00:00+05:30",
+        "open": 1362.6,
+        "high": 1380.4,
+        "low": 1362.6,
+        "close": 1367.7,
+        "volume": 13242696,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-27",
+        "provider_candle_timestamp": "2026-01-27T00:00:00+05:30",
+        "open": 1340.0,
+        "high": 1369.1,
+        "low": 1328.6,
+        "close": 1361.4,
+        "volume": 25263634,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-23",
+        "provider_candle_timestamp": "2026-01-23T00:00:00+05:30",
+        "open": 1340.5,
+        "high": 1355.2,
+        "low": 1335.7,
+        "close": 1343.4,
+        "volume": 14056524,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-22",
+        "provider_candle_timestamp": "2026-01-22T00:00:00+05:30",
+        "open": 1355.1,
+        "high": 1358.0,
+        "low": 1338.0,
+        "close": 1345.5,
+        "volume": 17179765,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-21",
+        "provider_candle_timestamp": "2026-01-21T00:00:00+05:30",
+        "open": 1367.5,
+        "high": 1371.5,
+        "low": 1339.5,
+        "close": 1349.0,
+        "volume": 21766068,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-20",
+        "provider_candle_timestamp": "2026-01-20T00:00:00+05:30",
+        "open": 1374.7,
+        "high": 1387.8,
+        "low": 1371.5,
+        "close": 1375.8,
+        "volume": 15012785,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-19",
+        "provider_candle_timestamp": "2026-01-19T00:00:00+05:30",
+        "open": 1399.9,
+        "high": 1400.0,
+        "low": 1360.0,
+        "close": 1380.6,
+        "volume": 23302883,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      },
+      {
+        "session_date": "2026-01-16",
+        "provider_candle_timestamp": "2026-01-16T00:00:00+05:30",
+        "open": 1417.9,
+        "high": 1429.0,
+        "low": 1400.2,
+        "close": 1410.8,
+        "volume": 12530886,
+        "instrument_key": "NSE_EQ|INE090A01021"
+      }
+    ]
+  }
+]

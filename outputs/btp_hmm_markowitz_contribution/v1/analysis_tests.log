@@ -1,0 +1,22 @@
+.......................F..                                               [100%]
+=================================== FAILURES ===================================
+______________________ test_deterministic_numerical_rerun ______________________
+
+source = <research.btp_hmm_contribution.v1.analyze.Source object at 0x7fd2d85c6510>
+result = {'common_inputs': [{'HMM_covariance_sha256': 'cf920465151984bede13022ab46b1aedcb72f626990a7de121429f13204a055d', 'asse...-01-01', 'delta_percentage_points': -1.149299523186779e-15, 'identical_Ridge_daily_active_mean': -0.0, ...}, ...], ...}
+
+    def test_deterministic_numerical_rerun(source,result):
+>    assert outputs(calculate(source))==outputs(result)
+E    AssertionError: assert {'SUMMARY_MET...712\r\n', ...} == {'SUMMARY_MET...e,3\r\n', ...}
+E      
+E      Omitting 4 identical items, use -vv to show
+E      Differing items:
+E      {'CONTROL_COMPARISONS.csv': 'date,control,plain_risk,hmm_risk,expected_daily_active_return,effective_holdings,s3_minus...82696073661,0.005889479914288874,3.2694957067244725e-06,13.104938980688395,1.1090806385508338,-0.9168366031695688\r\n'} != {'CONTROL_COMPARISONS.csv': 'control,date,effective_holdings,expected_daily_active_return,hmm_risk,plain_risk,s3_minus...980688395,3.2694957067244725e-06,0.005889479914288874,0.006963982696073661,-0.9168366031695688,1.1090806385508338\r\n'}
+E      {'PER_DATE_COMPARISON.csv': 'date...
+E      
+E      ...Full output truncated (3 lines hidden), use '-vv' to show
+
+research/btp_hmm_contribution/v1/test_analysis.py:100: AssertionError
+=========================== short test summary info ============================
+FAILED research/btp_hmm_contribution/v1/test_analysis.py::test_deterministic_numerical_rerun
+1 failed, 25 passed in 19.58s

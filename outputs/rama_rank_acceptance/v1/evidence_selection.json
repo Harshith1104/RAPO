@@ -1,0 +1,15 @@
+{
+  "selected": [
+    "outputs/rama_x_ax2_evidence/v1/test_evidence.py::test_new_six_are_actual_hash_bound_hdfcbank_candles",
+    "outputs/rama_x_ax2_evidence/v1/test_evidence.py::test_exact128_gap_grid_and110_remaining_payloads",
+    "outputs/rama_x_ax2_evidence/v1/test_evidence.py::test_all27728_stock_dates_remain_unqualified_without_synthetic_timestamp",
+    "outputs/rama_x_ax2_evidence/v1/test_evidence.py::test_eight_actual_sessions_are_not_relabelled_holidays",
+    "outputs/rama_x_ax2_evidence/v1/test_evidence.py::test_sampled64_archive_rows_match_without_upgrading_whole_history",
+    "outputs/rama_x_ax2_evidence/v1/test_evidence.py::test_frozen_experiment_binding_and_actual_training_gate_remain_blocked"
+  ],
+  "deselected": [],
+  "baseline_temp": "/tmp/rama_ax2_evidence_v1",
+  "old_tests_modified": false,
+  "legacy_expected_failures_unchanged": true,
+  "isolation": "Real protected state write-fused;all fixture mutations must be under scratch /tmp"
+}

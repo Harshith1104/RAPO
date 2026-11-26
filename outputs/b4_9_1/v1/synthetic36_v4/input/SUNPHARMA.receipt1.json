@@ -1,0 +1,9 @@
+{
+  "namespace": "SYNTHETIC_QA",
+  "http_status": 200,
+  "instrument_key": "NSE_EQ|INE044A01036",
+  "source_url": "https://fixture.invalid/SYNTHETIC_NOT_PROVIDER",
+  "payload_file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic36_v4/input/SUNPHARMA.SYNTHETIC.json",
+  "payload_sha256": "91162e920a5d00fdc507899b65826c4ce21fe80460e9001b8c3f84536ea224cf",
+  "retrieved_at": "2026-10-30T17:00:03+05:30"
+}

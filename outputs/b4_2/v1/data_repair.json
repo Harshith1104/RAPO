@@ -1,0 +1,143 @@
+{
+  "coverage": [
+    {
+      "symbol": "ICICIBANK",
+      "rows": 1731,
+      "missing_sessions": [
+        "2017-10-19",
+        "2018-11-07"
+      ],
+      "return_agreement": 1695,
+      "weekly_close_checks": 365,
+      "weekly_close_matches": 365
+    },
+    {
+      "symbol": "INFY",
+      "rows": 1731,
+      "missing_sessions": [
+        "2017-10-19",
+        "2018-11-07"
+      ],
+      "return_agreement": 1676,
+      "weekly_close_checks": 365,
+      "weekly_close_matches": 365
+    },
+    {
+      "symbol": "TCS",
+      "rows": 1731,
+      "missing_sessions": [
+        "2017-10-19",
+        "2018-11-07"
+      ],
+      "return_agreement": 1639,
+      "weekly_close_checks": 365,
+      "weekly_close_matches": 365
+    }
+  ],
+  "official_samples": [
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-14",
+      "official_origin_accepted": false,
+      "match": true,
+      "nse_sha256": "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+      "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-15",
+      "official_origin_accepted": true,
+      "match": true,
+      "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-01-16",
+      "official_origin_accepted": true,
+      "match": true,
+      "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "date": "2023-06-16",
+      "official_origin_accepted": false,
+      "match": true,
+      "nse_sha256": "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b",
+      "provider_sha256": "8080993eeb647951ea59bc6e7122272b7e96d727a1045dbd817520fad961c2c4"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-14",
+      "official_origin_accepted": false,
+      "match": true,
+      "nse_sha256": "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+      "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-15",
+      "official_origin_accepted": true,
+      "match": true,
+      "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-01-16",
+      "official_origin_accepted": true,
+      "match": true,
+      "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd"
+    },
+    {
+      "symbol": "INFY",
+      "date": "2023-06-16",
+      "official_origin_accepted": false,
+      "match": true,
+      "nse_sha256": "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b",
+      "provider_sha256": "1336d1fe9ecf8f33728616afe27c724acaf39246957bc207f9399ac6cc5cc3cd"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-14",
+      "official_origin_accepted": false,
+      "match": true,
+      "nse_sha256": "041cfdd8818863b7d5c75b2ebc5f90a385a73230dd21188f97a843694ad5d6bf",
+      "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-15",
+      "official_origin_accepted": true,
+      "match": true,
+      "nse_sha256": "872d0bbc89f2575cbafd5f1fc082113228f5487ec4e0c3f8f613c34bb38479f4",
+      "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-01-16",
+      "official_origin_accepted": true,
+      "match": true,
+      "nse_sha256": "0e6647522a43a0401bb9480e178b94e3d2bf24805011de2dd108e4a54fcabcf3",
+      "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc"
+    },
+    {
+      "symbol": "TCS",
+      "date": "2023-06-16",
+      "official_origin_accepted": false,
+      "match": true,
+      "nse_sha256": "707daca7d6594ae68c70de844397026d3f7e65293218b48218b0957671fd672b",
+      "provider_sha256": "3f43c2355484abef17dcd5d8a1eaa4cbe2233609f703a541ca85a793619ca8bc"
+    }
+  ],
+  "execution": false,
+  "price_units": "No inverse scaling or dividend adjustment inferred",
+  "actions": "B4 original action responses cover no 2017\u20132023 events; no absence inference",
+  "identity": "Current unique unchanged ISIN for pilot symbols; four known changed ISINs remain historically unresolved",
+  "verified": "Only exact source-origin-accepted sampled prices; not verified return chains",
+  "exploratory": "Hash-qualified screened returns, further cross-source corroborated rows where observed",
+  "excluded": "Existing invalid/action/identity return intervals remain missing; new disagreements are not repaired",
+  "permission": "Private configured research only; no public raw-data redistribution inferred"
+}

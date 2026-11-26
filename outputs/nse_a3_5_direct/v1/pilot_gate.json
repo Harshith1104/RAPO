@@ -1,0 +1,11 @@
+{
+  "schema_version": "direct-pilot-gate-v1",
+  "basic_checks_pass": true,
+  "compared_rows": 15,
+  "matched_rows": 15,
+  "mismatched_rows": 0,
+  "independent_certification": false,
+  "source_sha256": "b83d4a68ea1a8a8e5a277fccb5802c2535371c903a7dbc88bf6f0054c2f5e887",
+  "bulk_permitted": true,
+  "actual_use": "private lower-trust exploratory data validation; no old gate modified"
+}

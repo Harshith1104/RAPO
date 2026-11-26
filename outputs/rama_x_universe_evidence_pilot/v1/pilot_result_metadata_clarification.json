@@ -1,0 +1,10 @@
+{
+  "original_file": "pilot_result.json",
+  "original_field": "dated_exit_documents",
+  "original_value": 4,
+  "clarified_meaning": "Four collected primary exit documents; only three carry an explicit date in the retrieved content",
+  "explicitly_dated": 3,
+  "undated_notice": "DHFL_DELISTING / CML49771",
+  "original_source_and_early_summary_preserved": true,
+  "final_summary": "scientific_decision.json"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "direct-action-audit-v1",
+  "rows": 15068,
+  "type_counts": {
+    "dividend": 8593,
+    "agm": 5485,
+    "bonus": 243,
+    "split": 241,
+    "buyback": 231,
+    "rights": 132,
+    "other": 82,
+    "demerger": 58,
+    "merger": 3
+  },
+  "unclassified_rows": 82,
+  "null_counts": {
+    "exchange": 0,
+    "symbol": 0,
+    "isin": 34,
+    "company": 0,
+    "ex_date": 0,
+    "record_date": 10022,
+    "type": 0,
+    "ratio_num": 14699,
+    "ratio_den": 14699,
+    "cash_amount": 6508,
+    "face_value_from": 14827,
+    "face_value_to": 14827,
+    "raw_subject": 0,
+    "source_sha256": 0
+  },
+  "corporate_action_handling": "all event types excluded on effective date and next; no complex transformation guessed",
+  "adjusted_reference": "downloaded and stored separately, never used as point-in-time forecast features or a certified total-return chain",
+  "identity_history": "downloaded full symbol_history table is retrospective audit reference only; raw row ISIN preserved, no future relinking"
+}

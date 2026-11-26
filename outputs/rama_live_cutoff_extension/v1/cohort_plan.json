@@ -1,0 +1,29 @@
+{
+  "created_from": "Existing fixed16 evidence-only order, first15; no outcome or score selection",
+  "cohort": [
+    "INFY",
+    "HDFCBANK",
+    "ASIANPAINT",
+    "BAJAJ-AUTO",
+    "BRITANNIA",
+    "CIPLA",
+    "DIVISLAB",
+    "EICHERMOT",
+    "GRASIM",
+    "HINDALCO",
+    "ICICIBANK",
+    "INDUSINDBK",
+    "JSWSTEEL",
+    "LT",
+    "MARUTI"
+  ],
+  "required": 15,
+  "no_substitution_after_observation": true,
+  "maximum_new_provider_calls": 42,
+  "existing_ICICIBANK_pilot_reused": true,
+  "cutoff": "2026-10-30",
+  "signal_session": "2026-11-02",
+  "official_browser_pages": 2,
+  "official_downloads_maximum": 3,
+  "requests_read_only": true
+}

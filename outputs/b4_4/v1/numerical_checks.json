@@ -1,0 +1,62 @@
+{
+  "allocation_rows": 438,
+  "base_risk_max_error": 9.8879238130678e-17,
+  "min_eigenvalue": 6.519300300974536e-05,
+  "max_weight": 0.1,
+  "hmm": [
+    {
+      "fold": 2021,
+      "states": 2,
+      "training_end": "2020-12-31",
+      "posterior_sum_error": 3.3306690738754696e-16,
+      "transition_sum_error": 0.0,
+      "uses_smoothing": false
+    },
+    {
+      "fold": 2021,
+      "states": 3,
+      "training_end": "2020-12-31",
+      "posterior_sum_error": 4.440892098500626e-16,
+      "transition_sum_error": 2.220446049250313e-16,
+      "uses_smoothing": false
+    },
+    {
+      "fold": 2022,
+      "states": 2,
+      "training_end": "2021-12-31",
+      "posterior_sum_error": 3.3306690738754696e-16,
+      "transition_sum_error": 0.0,
+      "uses_smoothing": false
+    },
+    {
+      "fold": 2022,
+      "states": 3,
+      "training_end": "2021-12-31",
+      "posterior_sum_error": 3.3306690738754696e-16,
+      "transition_sum_error": 2.220446049250313e-16,
+      "uses_smoothing": false
+    },
+    {
+      "fold": 2023,
+      "states": 2,
+      "training_end": "2022-12-31",
+      "posterior_sum_error": 3.3306690738754696e-16,
+      "transition_sum_error": 0.0,
+      "uses_smoothing": false
+    },
+    {
+      "fold": 2023,
+      "states": 3,
+      "training_end": "2022-12-31",
+      "posterior_sum_error": 4.440892098500626e-16,
+      "transition_sum_error": 0.0,
+      "uses_smoothing": false
+    }
+  ],
+  "caveats": [
+    "20-session active means divided by20 are approximate daily means",
+    "20-session residual SD divided by20 is uncertainty-of-average scaling, not proven one-day innovation SD",
+    "minimum exposure .9 prevents a true cash-risk aversion response",
+    "three-state support gates also restrict the saved matched two-state risk sample"
+  ]
+}

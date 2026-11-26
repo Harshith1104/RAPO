@@ -1,0 +1,465 @@
+{
+  "status": "BLOCKED_PENDING_SCIENTIFIC_REVIEW",
+  "forecast": null,
+  "inference_calls": 0,
+  "reasons": [
+    "X4_SAME_MODEL_CAUSAL_TERMINAL_CONTINUATION",
+    "CURRENT_SOURCE_AND_SCIENTIFIC_ADMISSION"
+  ],
+  "source_status": "BLOCKED_PENDING_EXTERNAL_SOURCE",
+  "components": {
+    "model": {
+      "fold": 2023,
+      "penalty": 10.0,
+      "calibration_year": 2022,
+      "expert_coefficients": [
+        -0.0009351089482139901,
+        0.00031077230714821215
+      ],
+      "conditional_coefficients": [
+        -0.0009573893819093411,
+        0.00033368691876176716,
+        0.0015312073078677148,
+        -0.0014359336584790297
+      ],
+      "scaler_mean": [
+        0.010330572245414456,
+        2.8806535797217976e-05,
+        0.00024753643243684444,
+        -0.054221043983288295
+      ],
+      "scaler_scale": [
+        0.003269425297616749,
+        0.0018055837608871564,
+        0.0011338777378236981,
+        0.03985852828701602
+      ],
+      "coefficients": [
+        -8.170083403201316,
+        0.10234159507721578,
+        0.000991186598840177,
+        -0.001088194735120514,
+        -0.12659313259535346,
+        -0.06591110178568817,
+        0.021640263627028075
+      ],
+      "projections": [
+        {
+          "coefficients": [
+            0.025654880103197084,
+            0.007992812195006823,
+            0.00018305361635757628,
+            -0.002540711243452012,
+            -0.002800941192562578
+          ],
+          "residual_sd": 0.005185387622503197
+        },
+        {
+          "coefficients": [
+            0.16810739055050292,
+            -0.008346474971264731,
+            -0.013490806459433433,
+            0.0021233551148467015,
+            -0.055194444306328326
+          ],
+          "residual_sd": 0.2641623292327163
+        }
+      ]
+    },
+    "hmm": {
+      "fold": 2023,
+      "states": 2,
+      "training_end": "2021-12-31",
+      "training_rows": 1086,
+      "state_mass": [
+        926.1250644047452,
+        310.8749355952524
+      ],
+      "state_order": [
+        0,
+        1
+      ],
+      "transition": [
+        [
+          0.9856707055053928,
+          0.01432929449460727
+        ],
+        [
+          0.0414383233653493,
+          0.9585616766346506
+        ]
+      ],
+      "means": [
+        [
+          0.001274400604598742,
+          -0.43780924366071444,
+          -0.2914330259191901
+        ],
+        [
+          -0.003718962201755987,
+          1.2776171188856458,
+          0.8504613100667004
+        ]
+      ],
+      "covars": [
+        [
+          [
+            0.3640362885198324,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.2914341934695837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.3675884355160575
+          ]
+        ],
+        [
+          [
+            2.855926063724299,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8761543428299587,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.8744417878270674
+          ]
+        ]
+      ],
+      "startprob": [
+        0.7566813121396736,
+        0.2433186878603263
+      ],
+      "scaler_mean": [
+        0.0009306361246602345,
+        -4.782276672763691,
+        0.015954794260982872
+      ],
+      "scaler_scale": [
+        0.011536699151949615,
+        0.4486502000929414,
+        0.005998124382604489
+      ],
+      "training_sequence_lengths": [
+        177,
+        238,
+        214,
+        46,
+        175,
+        218,
+        18
+      ],
+      "iterations": 22,
+      "convergence_history": [
+        -4614.932492350522,
+        -3928.658309068348,
+        -3738.9548701588483,
+        -3701.899826954019,
+        -3670.4898814223266,
+        -3639.8165875957693,
+        -3621.486636042233,
+        -3611.4860307726008,
+        -3608.342570402752,
+        -3607.562504086665,
+        -3607.2207301988274,
+        -3607.0461838532087,
+        -3606.9469300835817,
+        -3606.8841770545546,
+        -3606.840828314501,
+        -3606.808912075503,
+        -3606.7843928032275,
+        -3606.7650287672996,
+        -3606.7494565371744,
+        -3606.736777488889,
+        -3606.726359404631,
+        -3606.717735385189
+      ],
+      "entropy_mean": 0.1136621907493333,
+      "warnings": [],
+      "uses_smoothing": false,
+      "parameter_cutoff": "2021-12-31 00:00:00",
+      "role": "Fit through y-2; y-1 calibration and y evaluation share frozen parameters"
+    },
+    "config": {
+      "config": {
+        "version": "RAMA_X_V1",
+        "primary": "H1: conventional-risk-residualized HMM persistence hazard predicts residual-expert error and justifies training-calibrated shrinkage",
+        "hypotheses": [
+          "H1 transition hazard",
+          "H2 posterior entropy",
+          "H3 state-conditional residual experts"
+        ],
+        "global_novelty_claim": false,
+        "seed": 42,
+        "development_end": "2023-12-31",
+        "evaluation_years": [
+          2021,
+          2022,
+          2023
+        ],
+        "fit_policy": "HMM fit through y-2; coefficients calibrated in y-1; predictions scored in y. No parameter refit on evaluation labels.",
+        "hmm_states_primary": 2,
+        "hmm_iterations": 300,
+        "minimum_hmm_rows": 500,
+        "minimum_beta_rows": 50,
+        "minimum_history_rows": 126,
+        "beta_window": 126,
+        "momentum_window": 63,
+        "momentum_skip": 5,
+        "reversal_window": 3,
+        "information_delay_sessions": 1,
+        "label_offset_from_information": 2,
+        "ridge_grid_training_only": [
+          10.0,
+          1000.0
+        ],
+        "ridge_selection": "first half calibration year to second half; purge last two information rows; one selected penalty reused across matched controls per fold",
+        "alpha_shrinkage": 0.1,
+        "max_alpha_daily": 0.005,
+        "primary_family": [
+          "X2_error_vs_B4",
+          "X3_error_vs_B4",
+          "X5_error_vs_B5"
+        ],
+        "promotion": "Mean paired MSE improvement with Holm p<0.05 over the three hypotheses; positive improvement in all three years; must beat conventional-risk control B5. No trading promotion without executable data/cost evidence.",
+        "configurations": {
+          "B0": "equal weight",
+          "B1": "capped minimum variance",
+          "B2": "residual momentum proportional weights",
+          "B3": "residual reversal proportional weights",
+          "B4": "fixed expert ridge + robust MVO",
+          "B5": "conventional risk error shrinkage + MVO",
+          "X1": "state risk adaptation only + MVO",
+          "X2": "H1 hazard error shrinkage + MVO",
+          "X3": "H2 entropy error shrinkage + MVO",
+          "X4": "primary combined shrinkage and uncertainty + MVO",
+          "X5": "H3 state expert interactions + MVO",
+          "B6": "same B4 forecast without MVO",
+          "B7": "same B4 MVO without target-turnover penalty"
+        },
+        "sensitivity_budget": [
+          "three-state X4",
+          "one additional information-session delay",
+          "strict complete-window residual features"
+        ],
+        "total_configuration_limit": 16,
+        "allocation_stride": 21,
+        "equity_budget": 0.9,
+        "max_weight": 0.1,
+        "max_turnover": 0.2,
+        "turnover_penalty_daily": 0.0001,
+        "cost_scenarios": [
+          "zero diagnostic",
+          "base pending qualified price/effective-date charges",
+          "high pending qualified price/effective-date charges"
+        ],
+        "execution": "P&L remains blocked if no defensible price/action panel; complete predictive/risk and numerical allocation tests regardless.",
+        "forward": "INACTIVE unless preregistered evidence criteria and current completed-bar/identity requirements pass; no automatic orders"
+      },
+      "frozen_at": "2026-10-23T10:26:46.529489+00:00",
+      "code_sha256": {
+        "research/rama_x/__init__.py": "a0989333cc18f088020ccb0917bab0e963ba55be81f8a4da14c928637701965b",
+        "research/rama_x/data.py": "7a849e08b0ec2a55b29ad80f2607d4234aafff810fd95aa22a9131a422161830",
+        "research/rama_x/model.py": "2ec3734b4b3e7f69b37e703399d33ea75bb199628d197fbe5d815fc65c9c3797",
+        "research/rama_x/run.py": "8a27fb118f7c50ce3d2bb6d9fddc12368172053b20721b9c54f2936677b6fb05"
+      },
+      "hypothesis_sha256": "dcfd717b493fb5354547b6ed37bfb88f925a9134e231871586f2fed46763a726",
+      "data_sha256": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29"
+    },
+    "sha256": {
+      "outputs/b4_2/v2/preregistration.json": "0aff90c69d97af9ce92336af42b85959ed5e797ed12f0e86880e60cbd4a5ebb9",
+      "outputs/b4_2/v2/calibration_models.json": "c9f76ae66ceee6a72f31c003bf366a88306264353b4cb9339e798a539ec836ec",
+      "outputs/b4_2/v2/hmm_diagnostics.json": "4af9233626d47a777ed9e9437bef670f6b501bc8813957bda2f667b18ab73106",
+      "outputs/b4_2/v2/screened_returns.parquet": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29",
+      "outputs/b4_2/v2/hypothesis_tests.json": "d381eadf404606bfa4c84a821f846f637e9eccc0f41363c536adc6c610be3eb9",
+      "outputs/b4_2/v2/forecast_date_metrics.csv": "9c7b9a045432275ebe7fcf1a8a95c005f8a640df27d172ab30b530bf5f4daf73",
+      "outputs/b4_2/v2/forecast_summary.csv": "ff01df7b53d03614343270dabcfdc0f768003c29781352ea624a8d0596371bfa",
+      "outputs/b4_2/v2/filtered_research_points.csv": "8e11ae9931426378f7e5b92e222786cbeb5bfbf6c2bbbd72be5d44e61b664a59"
+    },
+    "feature_order": [
+      "residual_momentum_percentile_minus_half",
+      "residual_reversal_percentile_minus_half"
+    ],
+    "control_order": [
+      "vol20",
+      "vol_change",
+      "trend63",
+      "drawdown126"
+    ],
+    "deployment_complete": false,
+    "missing": [
+      "X4_SAME_MODEL_CAUSAL_TERMINAL_CONTINUATION",
+      "CURRENT_SOURCE_AND_SCIENTIFIC_ADMISSION"
+    ],
+    "status": "BLOCKED_PENDING_SCIENTIFIC_REVIEW"
+  },
+  "scientific_tests": [
+    {
+      "hypothesis": "H1",
+      "model": "X2",
+      "baseline": "B4",
+      "loss_difference": {
+        "n": 720,
+        "mean": 2.556117973007833e-10,
+        "low": -6.957458970277006e-11,
+        "high": 5.812805292434967e-10,
+        "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+      },
+      "hac": {
+        "n": 720,
+        "mean": 2.556117973007833e-10,
+        "se": 1.6876119136978036e-10,
+        "p_value": 0.12986457796082157
+      },
+      "fold_differences": {
+        "2021": 3.1641012160736654e-11,
+        "2022": 5.519745839429138e-10,
+        "2023": 1.8230729157808505e-10
+      },
+      "holm_p": 0.25972915592164314,
+      "passes": false,
+      "vs_conventional_mse_difference": 1.1510058011722686e-11
+    },
+    {
+      "hypothesis": "H2",
+      "model": "X3",
+      "baseline": "B4",
+      "loss_difference": {
+        "n": 720,
+        "mean": 7.11118059404499e-11,
+        "low": 7.948474554198895e-12,
+        "high": 1.6022317097596104e-10,
+        "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+      },
+      "hac": {
+        "n": 720,
+        "mean": 7.11118059404499e-11,
+        "se": 3.9473703148244265e-11,
+        "p_value": 0.07162438767649389
+      },
+      "fold_differences": {
+        "2021": 8.049806794121229e-11,
+        "2022": 1.4167994339879285e-11,
+        "2023": 1.1926882045118006e-10
+      },
+      "holm_p": 0.21487316302948167,
+      "passes": false,
+      "vs_conventional_mse_difference": -1.7298993334861077e-10
+    },
+    {
+      "hypothesis": "H3",
+      "model": "X5",
+      "baseline": "B5",
+      "loss_difference": {
+        "n": 720,
+        "mean": -9.010173115673211e-09,
+        "low": -2.2321811224990627e-08,
+        "high": 4.041115639795892e-09,
+        "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+      },
+      "hac": {
+        "n": 720,
+        "mean": -9.010173115673211e-09,
+        "se": 6.7261796900407e-09,
+        "p_value": 0.1803859279115848
+      },
+      "fold_differences": {
+        "2021": -6.154011070744651e-10,
+        "2022": -2.250620276261614e-08,
+        "2023": -3.844613910459143e-09
+      },
+      "holm_p": 0.25972915592164314,
+      "passes": false,
+      "vs_conventional_mse_difference": -9.010173115673211e-09
+    }
+  ],
+  "current_compatible_universe": "15 scoped S2 returns are reusable only within their original basis; inadequate for original36 residual market proxy >=30 and current HMM path.",
+  "median_missing_is_serialization_requirement": false,
+  "median_recovery": "Recovered without fitting and checked against preserved archived X4 export; current source, causal and scientific gates remain unqualified.",
+  "inactive_five_session_revision_activated": false,
+  "orders": 0,
+  "component_recovery": {
+    "status": "RESOLVED_BY_IMPLEMENTATION",
+    "calibration_control_median": -8.217595208359068,
+    "calibration_valid_rows": 219,
+    "calibration_year": 2022,
+    "rows_replayed": 9112,
+    "dates_replayed": 238,
+    "maximum_absolute_forecast_difference": 9.486769009248164e-20,
+    "universe": [
+      "ADANIPORTS",
+      "APOLLOHOSP",
+      "ASIANPAINT",
+      "AXISBANK",
+      "BAJAJ-AUTO",
+      "BAJAJFINSV",
+      "BAJFINANCE",
+      "BHARTIARTL",
+      "BRITANNIA",
+      "CIPLA",
+      "COALINDIA",
+      "DIVISLAB",
+      "DRREDDY",
+      "EICHERMOT",
+      "GRASIM",
+      "HCLTECH",
+      "HDFCBANK",
+      "HINDALCO",
+      "HINDUNILVR",
+      "ICICIBANK",
+      "INDUSINDBK",
+      "INFY",
+      "ITC",
+      "JSWSTEEL",
+      "KOTAKBANK",
+      "LT",
+      "MARUTI",
+      "NESTLEIND",
+      "NTPC",
+      "ONGC",
+      "POWERGRID",
+      "RELIANCE",
+      "SBIN",
+      "SUNPHARMA",
+      "TATASTEEL",
+      "TCS",
+      "TECHM",
+      "TITAN",
+      "ULTRACEMCO",
+      "WIPRO"
+    ],
+    "archived_terminal_date": "2023-12-29",
+    "archived_terminal_probability": [
+      0.9996152697669034,
+      0.00038473023309664123
+    ],
+    "original_component_hashes": {
+      "outputs/b4_2/v2/preregistration.json": "0aff90c69d97af9ce92336af42b85959ed5e797ed12f0e86880e60cbd4a5ebb9",
+      "outputs/b4_2/v2/calibration_models.json": "c9f76ae66ceee6a72f31c003bf366a88306264353b4cb9339e798a539ec836ec",
+      "outputs/b4_2/v2/hmm_diagnostics.json": "4af9233626d47a777ed9e9437bef670f6b501bc8813957bda2f667b18ab73106",
+      "outputs/b4_2/v2/screened_returns.parquet": "0fd5c4eae6cabc43005ed58ec0cfa946b436684a6d5f33acdc17c302e936df29",
+      "outputs/b4_2/v2/hypothesis_tests.json": "d381eadf404606bfa4c84a821f846f637e9eccc0f41363c536adc6c610be3eb9",
+      "outputs/b4_2/v2/forecast_date_metrics.csv": "9c7b9a045432275ebe7fcf1a8a95c005f8a640df27d172ab30b530bf5f4daf73",
+      "outputs/b4_2/v2/forecast_summary.csv": "ff01df7b53d03614343270dabcfdc0f768003c29781352ea624a8d0596371bfa",
+      "outputs/b4_2/v2/filtered_research_points.csv": "8e11ae9931426378f7e5b92e222786cbeb5bfbf6c2bbbd72be5d44e61b664a59"
+    },
+    "prediction_export_sha256": "dd03dc2f76dae9650029f0c5c50296f4e7d05223700879087c32e9bd03d66a6d",
+    "reconstructed_scalar_original_publication_time": null,
+    "archived_filter_calls": 1,
+    "current_filter_calls": 0,
+    "model_fits": 0,
+    "current_prediction": false,
+    "scientific_promotion": false
+  }
+}

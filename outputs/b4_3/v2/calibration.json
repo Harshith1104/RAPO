@@ -1,0 +1,80 @@
+[
+  {
+    "slope_20": -0.001956723203392334,
+    "residual_sd_20": 0.08813565713645752,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2021,
+    "model": "ridge",
+    "calibration_dates": 159,
+    "prediction_error_rank_sd": 0.3036060548847845,
+    "training_end": "2018-11-06",
+    "calibration_end": "2020-11-13"
+  },
+  {
+    "slope_20": 0.002448725702921703,
+    "residual_sd_20": 0.08796736417530304,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2021,
+    "model": "xgb",
+    "calibration_dates": 159,
+    "prediction_error_rank_sd": 0.2907424756512484,
+    "training_end": "2018-11-06",
+    "calibration_end": "2020-11-13"
+  },
+  {
+    "slope_20": -0.0007248785274037624,
+    "residual_sd_20": 0.08298679827768467,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2022,
+    "model": "ridge",
+    "calibration_dates": 177,
+    "prediction_error_rank_sd": 0.2897568887828088,
+    "training_end": "2019-12-31",
+    "calibration_end": "2021-11-03"
+  },
+  {
+    "slope_20": -0.0016435375300427738,
+    "residual_sd_20": 0.08282004484605535,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2022,
+    "model": "xgb",
+    "calibration_dates": 177,
+    "prediction_error_rank_sd": 0.2935019779465661,
+    "training_end": "2019-12-31",
+    "calibration_end": "2021-11-03"
+  },
+  {
+    "slope_20": 0.0005129248351150667,
+    "residual_sd_20": 0.0678742266585428,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2023,
+    "model": "ridge",
+    "calibration_dates": 162,
+    "prediction_error_rank_sd": 0.2881928432015318,
+    "training_end": "2020-11-13",
+    "calibration_end": "2022-12-30"
+  },
+  {
+    "slope_20": 0.001578055049657854,
+    "residual_sd_20": 0.06766165524133379,
+    "units": "daily_decimal_active_price_return",
+    "shrinkage": 0.1,
+    "horizon": 20,
+    "fold": 2023,
+    "model": "xgb",
+    "calibration_dates": 162,
+    "prediction_error_rank_sd": 0.28788678235437726,
+    "training_end": "2020-11-13",
+    "calibration_end": "2022-12-30"
+  }
+]

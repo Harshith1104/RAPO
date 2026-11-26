@@ -1,0 +1,21 @@
+{
+  "selected": [
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_original_C7_race",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_original_C8_case",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_affected_source_check_correction",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_affected_terminal_snapshot",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_one_buffer_capture_and_effective_controls",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_atomic_byte_replacement_before_parse[operator]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_atomic_byte_replacement_before_parse[protocol]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_equal_timestamp_equal_size_replacement",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_inconsistent_receipt_proofs[effective_controls]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_inconsistent_receipt_proofs[captured_bytes]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_handoff_inconsistent_receipt_proofs[configuration_hash]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_independent_live_dependency_change_without_ledger_advance[source_bytes]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_independent_live_dependency_change_without_ledger_advance[missing_source]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_independent_live_dependency_change_without_ledger_advance[return_probe_error]",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py::test_independent_prefix_and_cross_field_corruption"
+  ],
+  "fixture_corrections": [],
+  "historical_assertions_outside_release": []
+}

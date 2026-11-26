@@ -1,0 +1,54 @@
+{
+  "python": {
+    "passed": 754,
+    "failed": 1,
+    "duration_seconds": 471.49,
+    "known_failure": "pre-B0 .gitignore mismatch",
+    "continuation_cases": 19,
+    "prior_b46_cases": 3
+  },
+  "frontend": {
+    "passed": 81,
+    "failed": 0,
+    "production_build": "PASSED"
+  },
+  "cpp": {
+    "passed": 5,
+    "failed": 0
+  },
+  "firefox": {
+    "checks": [
+      "Firefox read-only prospective status, OFF/zero labels, exclusions, refresh, pagination, 375/768/1440px, dark/light, no research orders",
+      "Firefox synthetic BUY5/SELL2/mobile SELL1; exact paise/fees, balanced journal, authorized-account isolation",
+      "Backend restart preserves trading test account and exact read-only research status",
+      "Browser quote expiry/disconnection blocks order review"
+    ],
+    "headless_firefox": true,
+    "source": "Real research receipts; isolated DEMO_SYNTHETIC trades only",
+    "broker_orders": false,
+    "initial_cash_paise": 100000000,
+    "cash_after_desktop": 98745445,
+    "intentional_disconnect": true,
+    "console_error_events": 7,
+    "cors_untrusted_blocked": true
+  },
+  "coverage_browser": {
+    "actual_firefox": true,
+    "counts_match": true,
+    "filter_and_empty_state": true,
+    "exclusions": true,
+    "corrected_calendar": true,
+    "frozen_abstention": true,
+    "recorder_off": true,
+    "genuine_predictions": 0,
+    "genuine_outcomes": 0,
+    "no_performance_curve": true,
+    "dark_light": true,
+    "mobile_no_overflow": true
+  },
+  "services_stopped": true,
+  "model_unchanged": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "mode": "OFF"
+}

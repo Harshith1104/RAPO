@@ -1,0 +1,13 @@
+.dividend-research{display:grid;gap:var(--mq-space-5,20px);min-width:0;margin-block:24px;color:var(--mq-text);scroll-margin-top:150px}
+.dividend-research p{overflow-wrap:anywhere;max-width:78ch;line-height:1.6}
+.dividend-research label{display:block;margin-block:12px 8px}
+.dividend-research input{min-height:44px;width:min(100%,32rem);box-sizing:border-box}
+.dividend-research .q-table{max-width:100%;overflow:auto}
+.dividend-research table{min-width:600px;font-variant-numeric:tabular-nums}
+.dividend-research summary{cursor:pointer;min-height:44px;display:list-item;padding:8px;box-sizing:border-box}
+.dividend-research :focus-visible{outline:2px solid var(--mq-accent);outline-offset:3px}
+.dividend-research th,.dividend-research td{vertical-align:top;white-space:normal}
+.dividend-research details{min-width:180px;max-width:34rem}
+.dividend-research .mq-section-header{flex-wrap:wrap}
+.dividend-research [aria-label="B4.7 qualification stages"] table{min-width:0;width:100%}
+.dividend-research [aria-label="B4.7 qualification stages"] td{width:3rem;text-align:right;font-size:16px}

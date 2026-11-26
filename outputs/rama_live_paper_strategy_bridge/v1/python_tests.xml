@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="42" time="9.817" timestamp="2026-10-31T14:27:56.976231+05:30" hostname="hxax"><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_exact_binding" time="0.004" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_tampered_binding" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_session[2026-10-31T10:00:00+00:00-BEFORE_INTENDED_SESSION]" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_session[2026-11-02T03:30:00+00:00-BEFORE_CONTINUOUS_SESSION]" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_session[2026-11-02T10:00:00+00:00-DATED_STRATEGY_SESSION_EXPIRED]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_session[2026-11-03T04:30:00+00:00-DATED_STRATEGY_SESSION_EXPIRED]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_session[2026-10-30T04:30:00+00:00-STRATEGY_NOT_YET_AVAILABLE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_rounding_and_no_mutation" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_fee_cash_and_before_after" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[uninitialized-VIRTUAL_ACCOUNT_NOT_INITIALIZED]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[reserved-VIRTUAL_ACCOUNT_UNAVAILABLE_OR_RESERVED]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[negative_cash-INVALID_VIRTUAL_CASH]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[invalid_fee-INVALID_COST_SCENARIO]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[outside-HOLDINGS_IDENTITY_OR_LONG_ONLY]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[short-HOLDINGS_IDENTITY_OR_LONG_ONLY]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[empty_nav-INVALID_NAV]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[all_cash-TURNOVER_LIMIT]" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[missing_quote-MISSING_AUTHORIZED_QUOTE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[stale-STALE_OR_FUTURE_QUOTE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[future_quote-STALE_OR_FUTURE_QUOTE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[identity-FROZEN_CURRENT_IDENTITY_MISMATCH]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[source-QUOTE_SOURCE_PROVENANCE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[ineligible-INELIGIBLE_QUOTE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[zero_price-INVALID_PRICE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[closed-MARKET_CLOSED_OR_SESSION_UNQUALIFIED]" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[bad_target-TARGET_BOUNDS_OR_CASH_RESERVE]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[big_order-ORDER_SIZE_LIMIT]" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_guards[low_nav-INSUFFICIENT_CASH_OR_FEE_RESERVE]" time="0.002"><failure message="AssertionError: {'status': 'CALCULATED_NON_EXECUTABLE', 'mode': 'PREVIEW_ONLY', 'executable': False, 'execution_authority': 'DISABLED', ...}&#10;assert False&#10; +  where False = any(&lt;generator object test_guards.&lt;locals&gt;.&lt;genexpr&gt; at 0x7f989d58c740&gt;)">sample = ({'status': 'QUALIFIED_SAVED_SHADOW_TARGET', 'version': 'RAMA_RANK_CUTOFF_EXTENSION_SHADOW_V1', 'weights': {'ASIANPAIN..._paise=10000, eligible=True, reasons=[]), ...}, {'initialized': True, 'epoch': 1, 'revision': 1, 'cash_paise': 0, ...})
+case = 'low_nav', reason = 'INSUFFICIENT_CASH_OR_FEE_RESERVE'
+
+    @pytest.mark.parametrize('case,reason',[
+     ('uninitialized','VIRTUAL_ACCOUNT_NOT_INITIALIZED'),('reserved','VIRTUAL_ACCOUNT_UNAVAILABLE_OR_RESERVED'),
+     ('negative_cash','INVALID_VIRTUAL_CASH'),('invalid_fee','INVALID_COST_SCENARIO'),
+     ('outside','HOLDINGS_IDENTITY_OR_LONG_ONLY'),('short','HOLDINGS_IDENTITY_OR_LONG_ONLY'),
+     ('empty_nav','INVALID_NAV'),('all_cash','TURNOVER_LIMIT'),('missing_quote','MISSING_AUTHORIZED_QUOTE'),
+     ('stale','STALE_OR_FUTURE_QUOTE'),('future_quote','STALE_OR_FUTURE_QUOTE'),('identity','FROZEN_CURRENT_IDENTITY_MISMATCH'),
+     ('source','QUOTE_SOURCE_PROVENANCE'),('ineligible','INELIGIBLE_QUOTE'),('zero_price','INVALID_PRICE'),
+     ('closed','MARKET_CLOSED_OR_SESSION_UNQUALIFIED'),('bad_target','TARGET_BOUNDS_OR_CASH_RESERVE'),
+     ('big_order','ORDER_SIZE_LIMIT'),('low_nav','INSUFFICIENT_CASH_OR_FEE_RESERVE')])
+    def test_guards(sample,case,reason):
+        t,q,a=sample;s=next(iter(q));extra=[]
+        if case=='uninitialized':a['initialized']=False
+        if case=='reserved':a['reserved_paise']=10
+        if case=='negative_cash':a['cash_paise']=-1
+        if case=='invalid_fee':a['fee_bps']=-1
+        if case=='outside':a['holdings']['OUTSIDE']=1
+        if case=='short':a['holdings'][s]=-1
+        if case=='empty_nav':a.update(cash_paise=0,holdings={})
+        if case=='all_cash':a['holdings']={}
+        if case=='missing_quote':q.pop(s)
+        if case in ['stale','future_quote']:q[s]=q[s].model_copy(update={'market_timestamp':(NOW+timedelta(seconds=-31 if case=='stale' else 1)).isoformat()})
+        if case=='identity':q[s]=q[s].model_copy(update={'isin':'WRONG'})
+        if case=='source':q[s]=q[s].model_copy(update={'provider':'SYNTHETIC'})
+        if case=='ineligible':q[s]=q[s].model_copy(update={'eligible':False})
+        if case=='zero_price':q[s]=q[s].model_copy(update={'price_paise':0})
+        if case=='closed':extra=['MARKET_CLOSED_OR_SESSION_UNQUALIFIED']
+        if case=='bad_target':t['weights'][s]=.2
+        if case=='big_order':a.update(cash_paise=1000000000,holdings={})
+        if case=='low_nav':
+            a.update(cash_paise=0,fee_bps=100,holdings={s:1})
+        r=m.calculate(t,q,a,NOW,session_reasons=extra)
+&gt;       assert any(reason in v for v in r['reasons']),r
+E       AssertionError: {'status': 'CALCULATED_NON_EXECUTABLE', 'mode': 'PREVIEW_ONLY', 'executable': False, 'execution_authority': 'DISABLED', ...}
+E       assert False
+E        +  where False = any(&lt;generator object test_guards.&lt;locals&gt;.&lt;genexpr&gt; at 0x7f989d58c740&gt;)
+
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py:97: AssertionError</failure></testcase><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_post_cost_concentration" time="0.002" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_blocked_strategies[S3]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_blocked_strategies[S4]" time="0.001" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_replay_and_conflicts" time="0.007" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_actual_app_status_and_no_mutation" time="8.492"><failure message="assert (403 == 200)&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code">client = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;
+
+    def test_actual_app_status_and_no_mutation(client):
+        a=client.get('/api/v2/activity?mode=AUTHORIZED_LIVE').json()
+        r=client.get('/api/v2/paper-strategy-bridge');assert r.status_code==200
+        assert r.json()['execution_contract']['live_broker_endpoint'] is None
+        p=client.post('/api/v2/paper-strategy-bridge/preview',json={'request_id':'actual_test1','strategy':'S2'})
+&gt;       assert p.status_code==200 and p.json()['preview']['orders']==[]
+E       assert (403 == 200)
+E        +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py:142: AssertionError</failure></testcase><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_disabled_execution[/api/v1/orders]" time="0.008" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_disabled_execution[/api/v2/orders?mode=AUTHORIZED_LIVE]" time="0.007" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_disabled_execution[/api/v2/paper-strategy-bridge/execute]" time="0.010" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_disabled_execution[/api/v2/paper-strategy-bridge/activate]" time="0.009" /><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_request_contract[body0]" time="0.015"><failure message="AssertionError: assert 403 == 422&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code&#10; +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'x', 'strategy': 'S1'})&#10; +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post">client = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;
+body = {'request_id': 'x', 'strategy': 'S1'}
+
+    @pytest.mark.parametrize('body',[{'request_id':'x','strategy':'S1'},{'request_id':'test_req1','strategy':'S1','price':1},
+     {'request_id':'test_req1','strategy':'S1','account_id':'SYNTHETIC_STREAM'},{'request_id':'test_req1','strategy':'S5'}])
+&gt;   def test_request_contract(client,body):assert client.post('/api/v2/paper-strategy-bridge/preview',json=body).status_code==422
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 403 == 422
+E    +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+E    +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'x', 'strategy': 'S1'})
+E    +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post
+
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py:153: AssertionError</failure></testcase><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_request_contract[body1]" time="0.019"><failure message="AssertionError: assert 403 == 422&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code&#10; +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S1', 'price': 1})&#10; +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post">client = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;
+body = {'request_id': 'test_req1', 'strategy': 'S1', 'price': 1}
+
+    @pytest.mark.parametrize('body',[{'request_id':'x','strategy':'S1'},{'request_id':'test_req1','strategy':'S1','price':1},
+     {'request_id':'test_req1','strategy':'S1','account_id':'SYNTHETIC_STREAM'},{'request_id':'test_req1','strategy':'S5'}])
+&gt;   def test_request_contract(client,body):assert client.post('/api/v2/paper-strategy-bridge/preview',json=body).status_code==422
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 403 == 422
+E    +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+E    +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S1', 'price': 1})
+E    +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post
+
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py:153: AssertionError</failure></testcase><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_request_contract[body2]" time="0.019"><failure message="AssertionError: assert 403 == 422&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code&#10; +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S1', 'account_id': 'SYNTHETIC_STREAM'})&#10; +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post">client = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;
+body = {'request_id': 'test_req1', 'strategy': 'S1', 'account_id': 'SYNTHETIC_STREAM'}
+
+    @pytest.mark.parametrize('body',[{'request_id':'x','strategy':'S1'},{'request_id':'test_req1','strategy':'S1','price':1},
+     {'request_id':'test_req1','strategy':'S1','account_id':'SYNTHETIC_STREAM'},{'request_id':'test_req1','strategy':'S5'}])
+&gt;   def test_request_contract(client,body):assert client.post('/api/v2/paper-strategy-bridge/preview',json=body).status_code==422
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 403 == 422
+E    +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+E    +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S1', 'account_id': 'SYNTHETIC_STREAM'})
+E    +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post
+
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py:153: AssertionError</failure></testcase><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_request_contract[body3]" time="0.018"><failure message="AssertionError: assert 403 == 422&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code&#10; +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S5'})&#10; +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post">client = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;
+body = {'request_id': 'test_req1', 'strategy': 'S5'}
+
+    @pytest.mark.parametrize('body',[{'request_id':'x','strategy':'S1'},{'request_id':'test_req1','strategy':'S1','price':1},
+     {'request_id':'test_req1','strategy':'S1','account_id':'SYNTHETIC_STREAM'},{'request_id':'test_req1','strategy':'S5'}])
+&gt;   def test_request_contract(client,body):assert client.post('/api/v2/paper-strategy-bridge/preview',json=body).status_code==422
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 403 == 422
+E    +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+E    +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S5'})
+E    +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post
+
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py:153: AssertionError</failure></testcase><testcase classname="research.rama_live_paper_strategy_bridge.v1.test_bridge" name="test_origin_size_and_tamper" time="0.034"><failure message="AssertionError: assert 403 == 503&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code&#10; +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S1'})&#10; +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post">client = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f987056b1d0&gt;
+
+    def test_origin_size_and_tamper(client,monkeypatch):
+        path='/api/v2/paper-strategy-bridge/preview';body={'request_id':'test_req1','strategy':'S1'}
+        assert client.post(path,json=body,headers={'Origin':'https://outside.invalid'}).status_code==403
+        assert client.post(path,content='x'*2049).status_code==413
+        monkeypatch.setattr(m,'BINDING_SHA','changed')
+        assert client.get('/api/v2/paper-strategy-bridge').status_code==503
+&gt;       assert client.post(path,json=body).status_code==503
+E       AssertionError: assert 403 == 503
+E        +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+E        +    where &lt;Response [403 Forbidden]&gt; = post('/api/v2/paper-strategy-bridge/preview', json={'request_id': 'test_req1', 'strategy': 'S1'})
+E        +      where post = &lt;starlette.testclient.TestClient object at 0x7f989d404590&gt;.post
+
+research/rama_live_paper_strategy_bridge/v1/test_bridge.py:161: AssertionError</failure></testcase></testsuite></testsuites>

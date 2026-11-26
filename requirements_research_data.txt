@@ -1,0 +1,6 @@
+# Phase A3.2B data-engineering dependencies.  Kept separate from the preserved
+# Phase 5/6 model environment contract.
+pyarrow>=18
+h5py>=3.12
+kaggle>=1.7
+pandas-market-calendars>=5.0

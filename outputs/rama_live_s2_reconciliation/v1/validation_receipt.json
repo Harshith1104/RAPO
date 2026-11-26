@@ -1,0 +1,26 @@
+{
+  "new": {
+    "tests": 33,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "retained": {
+    "tests": 93,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "total_passed": 126,
+  "total_failed": 0,
+  "positive_optimizer_tests": "Synthetic inherited fixtures only; no market-data fitting",
+  "actual_current_estimator_calls": 0,
+  "actual_current_optimizer_calls": 0,
+  "new_Ridge_inference_calls": 0,
+  "source_requests_in_tests": 0,
+  "credential_reads_in_tests": 0,
+  "orders": 0,
+  "website_rebuild": false,
+  "attempts_not_pooled": true,
+  "failed_harness_attempt_retained": true
+}

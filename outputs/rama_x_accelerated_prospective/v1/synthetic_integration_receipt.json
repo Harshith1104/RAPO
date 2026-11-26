@@ -1,0 +1,95 @@
+{
+  "data_class": "SYNTHETIC_QA",
+  "synthetic_security_paths": true,
+  "synthetic_calendar_not_NSE_calendar": true,
+  "cohort": 100,
+  "matured": 100,
+  "date_IC": {
+    "n": 100,
+    "baseline": 0.5286048604860486,
+    "challenger": -0.2723652990127774,
+    "delta": -0.800970159498826,
+    "reason": null,
+    "data_class": "SYNTHETIC_QA"
+  },
+  "prediction_event": "b43b5e20df36e53e12892d0b585fc12c97c1d57b81107799f92eaddd0af1b4e8",
+  "outcome_event": "79ad6e1189ff79931d9bdbfe59ea97333e742340c4d3e0fb57259e7561e60e52",
+  "retry_event": "b43b5e20df36e53e12892d0b585fc12c97c1d57b81107799f92eaddd0af1b4e8",
+  "receipt_count": 2,
+  "model_binding": {
+    "architecture": "FIXED_RANK_BLEND_NO_FIT",
+    "protocol_hash": "f799d32d4a5510aa865373292c71de31a8cf3e471c9a9a2ea7109e00a74dc2ea",
+    "source_hashes": {
+      "research/rama_accelerated/v1/archive.py": "7c361db8fb6f59db86bb936421dd21ceec305d19e189088cf9674134d75db920",
+      "research/rama_accelerated/v1/common.py": "10d2b3471ac0c35d274288fc441efcac66c8cf3774949db065eeff2652b263db",
+      "research/rama_accelerated/v1/evaluation.py": "ec5c4a3b53f6fd5af13e72314fa87fe9aa3df2a009127d7d985117055975f181",
+      "research/rama_readiness_program/v1/collector.py": "d03b22eebf0555dbdfd8e6c3e28ba629116d105347935679a464d6c987d4fe7d",
+      "research/rama_readiness_program/v1/validation.py": "3742905f644cd0546df460ad34376aafcf1d843f2dfc09c18a541d1c2d03ee8d",
+      "research/rama_readiness_program/v1/common.py": "b2af7542f3f272d7752092e6b959c0b08f22e0ce465e7eb43b7f4867dec295e8"
+    },
+    "library_versions": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "python": "3.14.7 (main, Aug 10 2026, 07:46:56) [GCC 16.1.1 20260728]"
+    },
+    "feature_contract": {
+      "required_TR_levels": 26,
+      "liquidity_bars_required": 60,
+      "older_momentum": "M_i=sum(log(1+r_TR)) over20 intervals ending s-5: levels[s-5]/levels[s-25]",
+      "reversal": "Q_i=-sum(log(1+r_TR)) over last5 intervals ending s: -log(levels[s]/levels[s-5])",
+      "s": "d-2",
+      "unit_policy": "No incompatible price/volume-era concatenation. Synthetic implementation conservatively denies mixedISIN/unit changes in60-session window; real complete action/no-action scope still required.",
+      "preprocessing": "Cross-sectional average-tie percentile ranks centred at0.5 on the identical pre-outcome admitted cohort; no fitting, scaling training or imputation",
+      "baseline": "R0=rank_pct(M)-0.5",
+      "challenger": "R1=0.5*(rank_pct(M)-0.5)+0.5*(rank_pct(Q)-0.5)",
+      "model_architecture": "Deterministic fixed rank-score models; no Ridge refit, fitted coefficients, training window,validation calibration or retraining",
+      "tuning_budget": 0,
+      "score_model_version": "SHA256(protocol+feature_contract+implementation_source_hashes)"
+    },
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "training_dates": 0,
+    "retraining": "NONE"
+  },
+  "cost_arithmetic": {
+    "sleeve_weight": 0.2,
+    "sleeve_one_way_turnover": 0.2,
+    "one_way_cost_fraction_total_capital": {
+      "10": 0.0002,
+      "25": 0.0005,
+      "50": 0.001
+    },
+    "target_weights": {
+      "QA097": 0.01,
+      "QA018": 0.01,
+      "QA017": 0.01,
+      "QA096": 0.01,
+      "QA039": 0.01,
+      "QA098": 0.01,
+      "QA076": 0.01,
+      "QA038": 0.01,
+      "QA019": 0.01,
+      "QA016": 0.01,
+      "QA037": 0.01,
+      "QA095": 0.01,
+      "QA075": 0.01,
+      "QA058": 0.01,
+      "QA036": 0.01,
+      "QA059": 0.01,
+      "QA015": 0.01,
+      "QA060": 0.01,
+      "QA040": 0.01,
+      "QA054": 0.01
+    },
+    "source": "Fixed rank weight arithmetic; no executable fills,dated fees,impact or net alpha claim",
+    "paper_execution": false
+  },
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "alpha_evidence": false,
+  "backtests_on_market_data": 0,
+  "model_fits": 0,
+  "early_fixture_note": "Initial synthetic_forecast_fixture.json/outcome are pre-final dependency-hash development artifacts; final_synthetic_* bind final code. They are not market observations."
+}

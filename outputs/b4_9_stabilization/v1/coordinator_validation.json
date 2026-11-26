@@ -1,0 +1,147 @@
+{
+  "schema_version": "RAMA_DUAL_COORDINATOR_VALIDATION_V1",
+  "baseline": {
+    "passed": 1053,
+    "failed": 16,
+    "errors": 0,
+    "xfail": 7,
+    "skipped": 0
+  },
+  "baseline_deselected": 186,
+  "failure_categories": {
+    "ordinary_preserved_candidate_failures": 11,
+    "historical_baseline_failures": 4,
+    "isolation_harness_failures": 1,
+    "expected_legacy_xfails": 7
+  },
+  "failure_detail": "outputs/rama_dual_mission/v1/failure_reconciliation_final.json",
+  "cpp_passed": 5,
+  "cpp_failed": 0,
+  "rank_focused": {
+    "passed": 63,
+    "failed": 0,
+    "errors": 0,
+    "xfail": 0,
+    "skipped": 0
+  },
+  "exact_original_six": {
+    "passed": 6,
+    "failed": 0,
+    "tests": [
+      "test_A1_late_history[prediction]",
+      "test_A1_late_history[outcome]",
+      "test_A2_mixed_action_gap[0]",
+      "test_A3_batch_invalidation",
+      "test_A4_intent_ack",
+      "test_A5_namespace_race"
+    ]
+  },
+  "rank_completed_log": "outputs/b4_9_stabilization/v1/focused_final_resumed.log",
+  "rank_completed_xml": "outputs/b4_9_stabilization/v1/focused_final.xml",
+  "rank_test_source_hashes": {
+    "tests/test_safety_stabilization.py": "db5e57efb9e09ea083ac6dc4b8c212237ff140677f21a85687fb8005a8242789",
+    "tests/test_adversarial_b496.py": "bca0e3e73cf9a4c468a333b5ff830d91cf463c3f8b12ee178ee2159832749685",
+    "tests/test_adversarial_b494.py": "f74157a6d3562efa402b2b5116f8fd58cfd5a7e68cae1c857c5142c3e3f88502",
+    "tests/test_safety_b495.py": "42e81b2438505eb452b1ab7ed34f5367acad5f84a442ef6574e1b6a7eb19fd6f"
+  },
+  "test_source_mtimes_precede_completed_run": true,
+  "scientific_sections_equal_to_revisions": [
+    4,
+    6
+  ],
+  "ax2_focused": {
+    "passed": 37,
+    "failed": 0,
+    "errors": 0,
+    "xfail": 0,
+    "skipped": 0
+  },
+  "ax2_focused_retained_without_rerun": true,
+  "preservation": {
+    "recorded_at": "2026-10-28T08:31:24.961079+00:00",
+    "protected": {
+      "total": 5610,
+      "matched": 5610,
+      "mismatches": []
+    },
+    "runtime": {
+      "total": 130,
+      "matched": 130,
+      "mismatches": []
+    },
+    "ledger": {
+      "events": 47,
+      "head": "4541d37982d2e8771160c277fb43f3300015a61abc8b7d57d3533b226090774b",
+      "types": {
+        "CALENDAR": 1,
+        "MODE": 3,
+        "FREEZE": 3,
+        "SOURCE": 7,
+        "IDENTITY": 2,
+        "ACTIONS": 2,
+        "BAR": 28,
+        "ABSTAIN": 1
+      },
+      "mode": {
+        "mode": "OFF",
+        "reason": "new experiment requires explicit opt-in"
+      },
+      "predictions": 0,
+      "outcomes": 0
+    },
+    "ledger_unchanged": true,
+    "controls_unchanged": true,
+    "env_metadata_unchanged": true,
+    "env_contents_not_read_or_hashed": true,
+    "runtime_file_set_unchanged": true,
+    "prior_seals": {
+      "B491": {
+        "total": 1496,
+        "matched": 1496,
+        "mismatches": []
+      },
+      "B492": {
+        "total": 11,
+        "matched": 11,
+        "mismatches": []
+      },
+      "B493": {
+        "total": 41,
+        "matched": 41,
+        "mismatches": []
+      },
+      "B494": {
+        "total": 27,
+        "matched": 27,
+        "mismatches": []
+      },
+      "B495": {
+        "total": 52,
+        "matched": 52,
+        "mismatches": []
+      },
+      "B496": {
+        "total": 64,
+        "matched": 64,
+        "mismatches": []
+      },
+      "AX1": {
+        "total": 66,
+        "matched": 66,
+        "mismatches": []
+      }
+    }
+  },
+  "resumed_artifact_preservation": {
+    "total": 93,
+    "matched": 93,
+    "mismatches": [],
+    "manifest": "outputs/rama_dual_mission/v1/resume_inventory.json",
+    "existing_reports_logs_sources_and_caches_preserved": true
+  },
+  "no_large_suite_rerun": true,
+  "independent_safety_acceptance": false,
+  "candidate7_registered": false,
+  "candidate7_approved": false,
+  "candidate7_active": false
+}

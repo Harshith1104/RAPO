@@ -1,0 +1,21 @@
+{
+  "status": "UNSEALED_REPORTING_DRAFT_NOT_FINAL",
+  "reason": "Original replay mixed history generators; audit harness strengthened with shared generator and baseline-positive control; new counterexamples unchanged",
+  "sha256": {
+    "preservation_and_OFF_receipt.json": "41e99c428bae1c6010d8655bd595422f29b4d7f4d0816a08a136f326153b1756",
+    "protocol_and_binding_review.json": "95e4e813f4d68ea5ea7ce58bfabb689b4fd49640363bdbe408c92c01372f062b",
+    "archived_failure_reconciliation.json": "0c1bfeead49e32ac5b1f09e00b3c7e4cde6ce600a6b9eb0e1a24e58d619d14ed",
+    "regression_receipt.json": "7bbb574faf387b3543a2bbaffc89a5dde93b25ed560bcfedc631a44b38195aaf",
+    "new_findings.json": "69c60572dcc3dbc63611f389b140b92dd6f3de9440e3e18f9c63a077422d5855",
+    "seven_finding_closure_matrix.json": "1a1bd594c11d40e24be7ee9dbc6ddb357db40f25614f58ad3546069f563365de",
+    "final_safety_verdict.json": "fc2c1250862a99d1f2d28e082c7c08468e03e14613fc951dfd92c40d4ddf4f89",
+    "B4_9_6_FINAL_SAFETY_ACCEPTANCE_VERDICT.md": "f8b235feaf46d3f38620f0df69275abc551353230be50cae617f66fd3c7e3081",
+    "B4_9_6_SCIENCE_AND_BINDING_REVIEW.md": "c428f79c3ec81647ea99add49db2d191cf4610281cf1f4f0eb4bacec36c1b301",
+    "B4_9_6_METHOD_AND_BASELINE.md": "387cd462f1dc83a38284affd891c2a9801ce4f7073ab6cbf2de10fb3a95e5178",
+    "B4_9_6_ADVERSARIAL_RESULTS.md": "96667eea4bad208e656331d29be19cbb3700f112f02c6f4ffdfc9e4dc848b95d",
+    "B4_9_6_FULL_TEST_RECONCILIATION.md": "9334517b0af1e34d96ad12a1ab6ce690e72c36936a5aa5a8a134b6f28676e38c",
+    "B4_9_6_PRESERVATION_LEDGER_AND_OFF.md": "ef3d08ac28db91703ebb3a1888db40012a976f6f5ddee0e136829061b09b19ef",
+    "B4_9_6_CROSS_FINDING_AND_NEW_DEFECTS.md": "318268d3b7aac3a7da5ac6c1e090fd79b1a2a931c7ecbc95614f53e6300ca2ac",
+    "B4_9_6_SEVEN_FINDING_CLOSURE_MATRIX.md": "20368ac6ad668d8f2dee6942f2a12f92d24a96901eb9945e1d4d0a444b39c859"
+  }
+}

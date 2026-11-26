@@ -1,0 +1,36 @@
+{
+  "added_source_files": [
+    "research/rama_live_markowitz_qualification/v1/audit.py",
+    "research/rama_live_markowitz_qualification/v1/test_qualification.py",
+    "research/rama_live_markowitz_qualification/v1/test_api.py",
+    "research/rama_live_markowitz_qualification/v1/serve_validation.py",
+    "research/rama_live_markowitz_qualification/v1/verify_browser.py",
+    "research/rama_live_markowitz_qualification/v1/preserve.py",
+    "research/rama_live_markowitz_qualification/v1/finalize.py",
+    "paper_trading/live_markowitz_api.py",
+    "paper_trading/frontend/src/live-markowitz-main.tsx",
+    "paper_trading/frontend/src/ui/CurrentMarkowitz.tsx",
+    "paper_trading/frontend/src/ui/current-markowitz.css",
+    "paper_trading/frontend/live-markowitz.html",
+    "paper_trading/frontend/vite.live-markowitz.config.ts",
+    "paper_trading/frontend/tests/currentMarkowitz.test.mjs"
+  ],
+  "existing_files_modified": [],
+  "added_source_sha256": {
+    "research/rama_live_markowitz_qualification/v1/audit.py": "290d0b7a10dc7b4471eaa7544483464a6d14d27c66a8cff79df3a495e1eed579",
+    "research/rama_live_markowitz_qualification/v1/test_qualification.py": "75f9d9010ec28e99b1117d02c77703d34e4607feca5b72274061778bed280d2f",
+    "research/rama_live_markowitz_qualification/v1/test_api.py": "cfbc133dbaa3eeb28747153aeeb15e5a057841ff1660e801584afc829ab4b1d8",
+    "research/rama_live_markowitz_qualification/v1/serve_validation.py": "8148fb944f944866d02bf63d91c038ed8fb3c924ce2017495e55218e30495c16",
+    "research/rama_live_markowitz_qualification/v1/verify_browser.py": "752216345897603d61497cdff6d2e9103a0c20fdafa8d561446938b4c07a74cf",
+    "research/rama_live_markowitz_qualification/v1/preserve.py": "bf0fa6caca427750292bf60fe2d037ce068a0a64eedfd4a3826cab84f7427c61",
+    "research/rama_live_markowitz_qualification/v1/finalize.py": "00927ba3aec53717cbc8626027e81d17bef803067ea03d19eb73513f1d9a74a5",
+    "paper_trading/live_markowitz_api.py": "39528ced2392f80e6ec557fb4d882b71215fb7ddd05f2ed4a22c20a123454a82",
+    "paper_trading/frontend/src/live-markowitz-main.tsx": "cfe771681e9aa9834d13283d8f76ea2575614832a4f0ccabcd7b94f6a9ef35dd",
+    "paper_trading/frontend/src/ui/CurrentMarkowitz.tsx": "d837ffd78f044c19bfe6ba9a5552f8c62039695e5c18ca61b9e61eaa627b4cbf",
+    "paper_trading/frontend/src/ui/current-markowitz.css": "26645e2abb7357ae224fe276431c8ad71a3a1e8f53fa5a3bb0a744b1bc273794",
+    "paper_trading/frontend/live-markowitz.html": "687f84b3749ae9b088c133dcd4d2240a2fd46101276a332d0a7ad8d5c20a0ebd",
+    "paper_trading/frontend/vite.live-markowitz.config.ts": "6fb29cfcf61bebedce3b03c0bf57ed9482fb50034d2a754ad6c2f91df166e685",
+    "paper_trading/frontend/tests/currentMarkowitz.test.mjs": "3a7321db9da1ecc9542d8535a80b709ff4e7111fe085d6bb35fd7fb46b2fdbeb"
+  },
+  "output_namespace": "outputs/rama_live_markowitz_qualification/v1"
+}

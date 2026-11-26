@@ -1,0 +1,81 @@
+{
+  "counts": {
+    "stocks": 40,
+    "candles": 7920,
+    "raw127": 40,
+    "aligned127": 40,
+    "raw126": 40,
+    "old_no_action_windows": 0,
+    "old_trailing_consecutive126": 0,
+    "valid126_in189": 40,
+    "frozen_universe": 36,
+    "numeric_screened_features": 34,
+    "identity_supported": 0,
+    "action_coverage_complete": 0,
+    "price_basis_supported": 0,
+    "semantic_compatibility": 0,
+    "current_cutoff": 0,
+    "current_numeric_features": 0,
+    "fully_qualified": 0,
+    "provider_events": 67,
+    "provider_dividends": 66,
+    "window_dividends": 58,
+    "ex_amount_record_reconciled": 4,
+    "partial_amount_record_reconciled": 3
+  },
+  "python": {
+    "passed": 799,
+    "failed": 1,
+    "seconds": 623.58,
+    "known_failure": "test_every_pre_b0_file_preserved: pre-B0 .gitignore mismatch; secret-ignore protection retained",
+    "new_cases": 45
+  },
+  "preservation": {
+    "checkpoint": {
+      "total": 1072,
+      "matched": 1072,
+      "mismatches": []
+    },
+    "seals": {
+      "B43": {
+        "total": 122,
+        "matched": 122,
+        "mismatches": []
+      },
+      "B44": {
+        "total": 58,
+        "matched": 58,
+        "mismatches": []
+      },
+      "B45": {
+        "total": 118,
+        "matched": 118,
+        "mismatches": []
+      },
+      "B46": {
+        "total": 134,
+        "matched": 134,
+        "mismatches": []
+      }
+    },
+    "runtime": {
+      "total": 108,
+      "matched": 108,
+      "mismatches": []
+    },
+    "env_metadata_unchanged": true,
+    "env_contents_not_read": true,
+    "pre_b0": {
+      "total": 1260,
+      "matched": 1259,
+      "mismatches": [
+        ".gitignore"
+      ]
+    }
+  },
+  "services_listening": {
+    "8010": false,
+    "5174": false,
+    "9232": false
+  }
+}

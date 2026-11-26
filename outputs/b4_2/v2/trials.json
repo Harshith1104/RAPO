@@ -1,0 +1,78 @@
+{
+  "primary_configurations": {
+    "B0": "equal weight",
+    "B1": "capped minimum variance",
+    "B2": "residual momentum proportional weights",
+    "B3": "residual reversal proportional weights",
+    "B4": "fixed expert ridge + robust MVO",
+    "B5": "conventional risk error shrinkage + MVO",
+    "X1": "state risk adaptation only + MVO",
+    "X2": "H1 hazard error shrinkage + MVO",
+    "X3": "H2 entropy error shrinkage + MVO",
+    "X4": "primary combined shrinkage and uncertainty + MVO",
+    "X5": "H3 state expert interactions + MVO",
+    "B6": "same B4 forecast without MVO",
+    "B7": "same B4 MVO without target-turnover penalty"
+  },
+  "sensitivities": [
+    "three-state X4",
+    "one additional information-session delay",
+    "strict complete-window residual features"
+  ],
+  "training_trials": [
+    {
+      "fold": 2021,
+      "kind": "TRAIN_ONLY_RIDGE",
+      "penalty": 10.0,
+      "loss": 0.00031288449349031565,
+      "selection_period": "2020 Jul-Dec"
+    },
+    {
+      "fold": 2021,
+      "kind": "TRAIN_ONLY_RIDGE",
+      "penalty": 1000.0,
+      "loss": 0.00031288194645452076,
+      "selection_period": "2020 Jul-Dec"
+    },
+    {
+      "fold": 2022,
+      "kind": "TRAIN_ONLY_RIDGE",
+      "penalty": 10.0,
+      "loss": 0.0002370011981818314,
+      "selection_period": "2021 Jul-Dec"
+    },
+    {
+      "fold": 2022,
+      "kind": "TRAIN_ONLY_RIDGE",
+      "penalty": 1000.0,
+      "loss": 0.00023701747431785662,
+      "selection_period": "2021 Jul-Dec"
+    },
+    {
+      "fold": 2023,
+      "kind": "TRAIN_ONLY_RIDGE",
+      "penalty": 10.0,
+      "loss": 0.00016611657196255933,
+      "selection_period": "2022 Jul-Dec"
+    },
+    {
+      "fold": 2023,
+      "kind": "TRAIN_ONLY_RIDGE",
+      "penalty": 1000.0,
+      "loss": 0.0001661168176081383,
+      "selection_period": "2022 Jul-Dec"
+    }
+  ],
+  "failures": [
+    {
+      "fold": 2021,
+      "status": "STRICT_WINDOW_REJECTED",
+      "reason": "insufficient completed training pairs"
+    },
+    {
+      "fold": 2023,
+      "status": "STRICT_WINDOW_REJECTED",
+      "reason": "insufficient completed training pairs"
+    }
+  ]
+}

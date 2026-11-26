@@ -1,0 +1,1052 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="16" failures="5" skipped="0" tests="57" time="83.527" timestamp="2026-10-27T14:15:51.812774+05:30" hostname="hxax"><testcase classname="tests.test_safety_stabilization" name="test_A1_late_history[prediction]" file="tests/test_adversarial_b496.py" line="170" time="1.048"><properties><property name="audit_witness" value="{&quot;phase&quot;: &quot;prediction&quot;, &quot;accepted_kind&quot;: null, &quot;reviewed_at&quot;: &quot;2026-10-30T16:51:00+05:30&quot;, &quot;history_observed_at&quot;: &quot;17:10:07+05:30&quot;}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_A1_late_history[outcome]" file="tests/test_adversarial_b496.py" line="170" time="2.136"><properties><property name="audit_witness" value="{&quot;phase&quot;: &quot;outcome&quot;, &quot;accepted_kind&quot;: null, &quot;reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;, &quot;history_observed_at&quot;: &quot;17:10:07+05:30&quot;}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_A2_mixed_action_gap[0]" file="tests/test_adversarial_b496.py" line="180" time="4.188"><properties><property name="audit_witness" value="{&quot;assessment&quot;: {&quot;state&quot;: &quot;KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS&quot;, &quot;changed&quot;: true, &quot;incomplete&quot;: true, &quot;known_corrections&quot;: {&quot;ICICIBANK&quot;: [&quot;POSITIVE_ACTION_CORRECTION&quot;]}, &quot;unknown_components&quot;: {&quot;ICICIBANK&quot;: [&quot;ACTION_EXPORT_CONTAINS_UNSUPPORTED_OR_CONTRADICTORY_RECORDS&quot;, &quot;CONSUMED_RAW_SOURCE_MISSING&quot;]}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;CONTRADICTORY_WITH_KNOWN_FACTS&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;65bb32436646e430341e27f6f3c78e7c22f941c00299943c7421c63fa7b2de24&quot;, &quot;current_evaluation_eligible&quot;: false, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}, &quot;invalidated&quot;: [&quot;eb2d22793edb4e137b7fd5849dec7cebf174c0885948435c8f94fdf4d9cbfee3&quot;], &quot;matched_before_clean&quot;: 0, &quot;matched_after_clean&quot;: 0, &quot;invalidated_after_clean&quot;: [&quot;eb2d22793edb4e137b7fd5849dec7cebf174c0885948435c8f94fdf4d9cbfee3&quot;]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_A2_mixed_action_gap[4]" file="tests/test_adversarial_b496.py" line="180" time="4.460"><properties><property name="audit_witness" value="{&quot;assessment&quot;: {&quot;state&quot;: &quot;KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS&quot;, &quot;changed&quot;: true, &quot;incomplete&quot;: true, &quot;known_corrections&quot;: {&quot;ICICIBANK&quot;: [&quot;POSITIVE_ACTION_CORRECTION&quot;]}, &quot;unknown_components&quot;: {&quot;ASIANPAINT&quot;: [&quot;CONSUMED_RAW_SOURCE_MISSING&quot;], &quot;ICICIBANK&quot;: [&quot;ACTION_EXPORT_CONTAINS_UNSUPPORTED_OR_CONTRADICTORY_RECORDS&quot;]}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;CONTRADICTORY_WITH_KNOWN_FACTS&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;83a7dbc7d34af30b7f93e4e8c56d680b96e28f6c7c8da9e0fcb623acd26e1c99&quot;, &quot;current_evaluation_eligible&quot;: false, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}, &quot;invalidated&quot;: [&quot;dedc41b11fdfb042483aeec66374052e91f8c705984150ef69b2b4c1873865e6&quot;], &quot;matched_before_clean&quot;: 0, &quot;matched_after_clean&quot;: 0, &quot;invalidated_after_clean&quot;: [&quot;dedc41b11fdfb042483aeec66374052e91f8c705984150ef69b2b4c1873865e6&quot;]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_A3_batch_invalidation" file="tests/test_adversarial_b496.py" line="211" time="5.058"><properties><property name="audit_witness" value="{&quot;invalidated&quot;: [&quot;83dc02ac1c6acdbaf54ff50b059515f7efb5911c868a475ae921b1e23001dfb0&quot;], &quot;batch_kinds&quot;: [null], &quot;batch_metrics&quot;: [null]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_A4_intent_ack" file="tests/test_adversarial_b496.py" line="241" time="0.118"><properties><property name="audit_witness" value="{&quot;reported_intent_persisted&quot;: true, &quot;actual_intent_present&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_A5_namespace_race" file="tests/test_adversarial_b496.py" line="311" time="1.389"><properties><property name="audit_witness" value="{&quot;writer_kind&quot;: &quot;B491_PREDICTION&quot;, &quot;reader_result&quot;: &quot;PersistenceUnresolved&quot;, &quot;explicit_unresolved&quot;: true, &quot;reader_message&quot;: &quot;SAFETY_STORAGE_UNRESOLVED:OperationalError&quot;, &quot;kinds&quot;: [&quot;B493_START&quot;, &quot;B495_ATTEMPT&quot;, &quot;B491_PREDICTION&quot;, &quot;B495_ATTEMPT_RESULT&quot;]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F01_original" file="tests/test_adversarial_b494.py" line="127" time="2.665"><properties><property name="audit_witness" value="{&quot;claimed_review&quot;: &quot;2026-10-28&quot;, &quot;actual_endpoint&quot;: &quot;2026-11-30&quot;, &quot;accepted&quot;: null, &quot;status&quot;: null}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F02_original[other_asset_source]" file="tests/test_adversarial_b494.py" line="135" time="4.330"><properties><property name="audit_witness" value="{&quot;assessment&quot;: {&quot;state&quot;: &quot;KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS&quot;, &quot;changed&quot;: true, &quot;incomplete&quot;: true, &quot;known_corrections&quot;: {&quot;ICICIBANK&quot;: [&quot;CONSUMED_ADMISSION_MASK_CORRECTION&quot;, &quot;POSITIVE_ACTION_CORRECTION&quot;]}, &quot;unknown_components&quot;: {&quot;INFY&quot;: [&quot;CONSUMED_RAW_SOURCE_MISSING&quot;]}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;d1e48a9fbdb5c41942ccbd91041fb74372c32b50837838909a30d00cf929b0e0&quot;, &quot;current_evaluation_eligible&quot;: false, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}, &quot;matched_after&quot;: 0, &quot;invalidations&quot;: [&quot;db40e2f851242d87afc8610cbef6306174c2d733231b28b7daa0577209557daa&quot;], &quot;raw_bytes_identical&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F02_original[same_asset_source]" file="tests/test_adversarial_b494.py" line="135" time="4.698"><properties><property name="audit_witness" value="{&quot;assessment&quot;: {&quot;state&quot;: &quot;KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS&quot;, &quot;changed&quot;: true, &quot;incomplete&quot;: true, &quot;known_corrections&quot;: {&quot;ICICIBANK&quot;: [&quot;POSITIVE_ACTION_CORRECTION&quot;]}, &quot;unknown_components&quot;: {&quot;ICICIBANK&quot;: [&quot;CONSUMED_RAW_SOURCE_MISSING&quot;]}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;3364e6e99abcbb2981d271b125e76a44e1abc2bca380fe08d0b9b50d067f443c&quot;, &quot;current_evaluation_eligible&quot;: false, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}, &quot;matched_after&quot;: 0, &quot;invalidations&quot;: [&quot;a2555ed10edf0c6fa6a3e592eadefad09dd2dd6c5ad6f0b49f803b06105152d9&quot;], &quot;raw_bytes_identical&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F04_original" file="tests/test_adversarial_b494.py" line="177" time="1.222"><properties><property name="audit_witness" value="{&quot;kinds&quot;: [&quot;B493_START&quot;, &quot;B495_ATTEMPT&quot;, &quot;B493_ABSTENTION&quot;, &quot;B495_ATTEMPT_RESULT&quot;], &quot;predictions&quot;: 0}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F06_original" file="tests/test_adversarial_b494.py" line="226" time="3.057"><properties><property name="audit_witness" value="{&quot;event_kinds&quot;: [&quot;B493_START&quot;, &quot;B495_ATTEMPT&quot;, &quot;B491_PREDICTION&quot;, &quot;B495_ATTEMPT_RESULT&quot;, &quot;B495_ATTEMPT&quot;, &quot;B493_INVALIDATION&quot;, &quot;B495_DEPENDENCY_REVIEW&quot;, &quot;B495_ATTEMPT_RESULT&quot;, &quot;B493_TERMINAL&quot;, &quot;B495_ATTEMPT&quot;, &quot;B493_CHECKPOINT&quot;, &quot;B495_ATTEMPT_RESULT&quot;], &quot;cap_closed&quot;: true, &quot;terminal&quot;: {&quot;collection_stopped&quot;: true, &quot;correction_policy&quot;: &quot;RETAIN_FROZEN_PRIMARY;REQUIRES_REVISIONED_ANALYSIS;NEVER_REOPEN_COLLECTION&quot;, &quot;exclusions&quot;: [{&quot;invalidation_hash&quot;: &quot;b3df80f017442b047179c57b9e7952e9173d42c4074c0137a8517369e35fe4df&quot;, &quot;prediction_hash&quot;: &quot;ee01db9422bd7d6f3c2ee7791b24ca567d2f7289096a8695b46bad2f2b805b32&quot;, &quot;reason&quot;: &quot;DEFINITIVE_INPUT_INVALIDATION_NOT_AN_OUTCOME&quot;}], &quot;first_signal&quot;: &quot;2026-11-02&quot;, &quot;membership&quot;: [], &quot;protocol_hash&quot;: &quot;6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2&quot;, &quot;schema_version&quot;: &quot;B495_FROZEN_PRIMARY_V1&quot;, &quot;snapshot_hash&quot;: &quot;f862254e0e7b7da6db2bedf821db293da68d05f8ae72423fcaef92de30eeb8bb&quot;, &quot;statistics&quot;: {&quot;decision&quot;: &quot;INSUFFICIENT_EVIDENCE_AT180_MONTH_CAP&quot;, &quot;formal_inference&quot;: null, &quot;matched_months&quot;: 0}, &quot;stopping_reason&quot;: &quot;180_SCHEDULED_SLOTS_CLOSED_AND_LABELS_RESOLVED&quot;, &quot;trigger_event_hash&quot;: &quot;16a8e487f10c514d434032e00dc8253ca32af51be8822bc0ea54bbb61a08a317&quot;}}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_positive_control" file="tests/test_adversarial_b496.py" line="134" time="2.867"><properties><property name="audit_witness" value="{&quot;metrics&quot;: {&quot;ridge&quot;: 0.652157598499062, &quot;momentum&quot;: -0.2868667917448406, &quot;delta_ic&quot;: 0.9390243902439026, &quot;n&quot;: 40}, &quot;invalidated&quot;: [], &quot;dependency_assessment&quot;: {&quot;state&quot;: &quot;VERIFIED_NO_RELEVANT_CHANGE&quot;, &quot;changed&quot;: false, &quot;incomplete&quot;: false, &quot;known_corrections&quot;: {}, &quot;unknown_components&quot;: {}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;current_evaluation_eligible&quot;: true, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F01_times[2026-11-30T11:20:07Z]" file="tests/test_adversarial_b496.py" line="143" time="3.027"><properties><property name="audit_witness" value="{&quot;stamp&quot;: &quot;2026-11-30T11:20:07Z&quot;, &quot;accepted&quot;: {&quot;ridge&quot;: 0.652157598499062, &quot;momentum&quot;: -0.2868667917448406, &quot;delta_ic&quot;: 0.9390243902439026, &quot;n&quot;: 40}}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F01_times[2026-11-30T11:20:06Z]" file="tests/test_adversarial_b496.py" line="143" time="2.611"><properties><property name="audit_witness" value="{&quot;stamp&quot;: &quot;2026-11-30T11:20:06Z&quot;, &quot;accepted&quot;: null}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F01_times[None]" file="tests/test_adversarial_b496.py" line="143" time="1.639"><properties><property name="audit_witness" value="{&quot;stamp&quot;: null, &quot;accepted&quot;: null}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F01_times[2026-11-30T16:51:00]" file="tests/test_adversarial_b496.py" line="143" time="1.688"><properties><property name="audit_witness" value="{&quot;stamp&quot;: &quot;2026-11-30T16:51:00&quot;, &quot;accepted&quot;: null}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F02_scope[2026-10-30-True]" file="tests/test_adversarial_b496.py" line="195" time="2.598"><properties><property name="audit_witness" value="{&quot;date&quot;: &quot;2026-10-30&quot;, &quot;assessment&quot;: {&quot;state&quot;: &quot;KNOWN_CORRECTION&quot;, &quot;changed&quot;: true, &quot;incomplete&quot;: false, &quot;known_corrections&quot;: {&quot;ADANIPORTS&quot;: [&quot;CONSUMED_ADMISSION_MASK_CORRECTION&quot;, &quot;POSITIVE_ACTION_CORRECTION&quot;]}, &quot;unknown_components&quot;: {}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;a76e8353ea381fc2841a2666b838fa3288f14cf15e843dedeba1291e094021bb&quot;, &quot;current_evaluation_eligible&quot;: false, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F02_scope[2026-11-02-False]" file="tests/test_adversarial_b496.py" line="195" time="2.555"><properties><property name="audit_witness" value="{&quot;date&quot;: &quot;2026-11-02&quot;, &quot;assessment&quot;: {&quot;state&quot;: &quot;VERIFIED_NO_RELEVANT_CHANGE&quot;, &quot;changed&quot;: false, &quot;incomplete&quot;: false, &quot;known_corrections&quot;: {}, &quot;unknown_components&quot;: {}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;current_evaluation_eligible&quot;: true, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F02_scope[2026-01-01-False]" file="tests/test_adversarial_b496.py" line="195" time="2.566"><properties><property name="audit_witness" value="{&quot;date&quot;: &quot;2026-01-01&quot;, &quot;assessment&quot;: {&quot;state&quot;: &quot;VERIFIED_NO_RELEVANT_CHANGE&quot;, &quot;changed&quot;: false, &quot;incomplete&quot;: false, &quot;known_corrections&quot;: {}, &quot;unknown_components&quot;: {}, &quot;evidence_states&quot;: {&quot;ADANIPORTS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;APOLLOHOSP&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ASIANPAINT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;AXISBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJ-AUTO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJAJFINSV&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BAJFINANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BHARTIARTL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;BRITANNIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;CIPLA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;COALINDIA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DIVISLAB&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;DRREDDY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;EICHERMOT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;GRASIM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HCLTECH&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HDFCBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDALCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;HINDUNILVR&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ICICIBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INDUSINDBK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;INFY&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ITC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;JSWSTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;KOTAKBANK&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;LT&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;MARUTI&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NESTLEIND&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;NTPC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ONGC&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;POWERGRID&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;RELIANCE&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SBIN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;SUNPHARMA&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TATASTEEL&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TCS&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TECHM&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;TITAN&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;ULTRACEMCO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}, &quot;WIPRO&quot;: {&quot;identity&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;basis&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;, &quot;actions&quot;: &quot;VERIFIED_SCOPED_SUPPORT&quot;}}, &quot;old_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;new_fingerprint&quot;: &quot;ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda&quot;, &quot;current_evaluation_eligible&quot;: true, &quot;effective_scope&quot;: {&quot;start&quot;: &quot;2026-01-23&quot;, &quot;end&quot;: &quot;2026-10-30&quot;}, &quot;source_reviewed_at&quot;: &quot;2026-11-30T16:51:00+05:30&quot;}}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F02_restart" file="tests/test_adversarial_b496.py" line="203" time="3.910"><properties><property name="audit_witness" value="{&quot;invalidated&quot;: [&quot;d5493cd2e250d40e0523e017d708f0c90c87f314271346611fae2136b922d1d0&quot;]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F04_storage[initial_storage]" file="tests/test_adversarial_b496.py" line="219" time="0.090"><properties><property name="audit_witness" value="{&quot;stage&quot;: &quot;initial_storage&quot;, &quot;event_kinds&quot;: []}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F04_storage[business_insert]" file="tests/test_adversarial_b496.py" line="219" time="1.223"><properties><property name="audit_witness" value="{&quot;stage&quot;: &quot;business_insert&quot;, &quot;event_kinds&quot;: [&quot;B493_START&quot;, &quot;B495_ATTEMPT&quot;, &quot;B493_ABSTENTION&quot;, &quot;B495_ATTEMPT_RESULT&quot;]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F04_storage[ack_after_business]" file="tests/test_adversarial_b496.py" line="219" time="1.351"><properties><property name="audit_witness" value="{&quot;stage&quot;: &quot;ack_after_business&quot;, &quot;event_kinds&quot;: [&quot;B493_START&quot;, &quot;B495_ATTEMPT&quot;, &quot;B491_PREDICTION&quot;, &quot;B495_ATTEMPT_RESULT&quot;]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F04_lock" file="tests/test_adversarial_b496.py" line="265" time="1.261"><properties><property name="audit_witness" value="{&quot;receipt&quot;: &quot;08fe83d20b229ff72b4047df09d40f01acf3e0826c1478ee0d1137f878967d52&quot;, &quot;kinds&quot;: [&quot;B493_START&quot;, &quot;B495_ATTEMPT&quot;, &quot;B493_ABSTENTION&quot;, &quot;B495_ATTEMPT_RESULT&quot;]}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F04_duplicates" file="tests/test_adversarial_b496.py" line="301" time="2.991"><properties><property name="audit_witness" value="{&quot;committed_predictions&quot;: 1, &quot;off_writer_reached&quot;: false}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F03_calendar[missing_January]" file="tests/test_adversarial_b496.py" line="393" time="0.079"><properties><property name="audit_witness" value="{&quot;fault&quot;: &quot;missing_January&quot;, &quot;rejected&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F03_calendar[special_removed]" file="tests/test_adversarial_b496.py" line="393" time="0.074"><properties><property name="audit_witness" value="{&quot;fault&quot;: &quot;special_removed&quot;, &quot;rejected&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F03_calendar[deadline_changed]" file="tests/test_adversarial_b496.py" line="393" time="0.074"><properties><property name="audit_witness" value="{&quot;fault&quot;: &quot;deadline_changed&quot;, &quot;rejected&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F05_F06_cap[179]" file="tests/test_adversarial_b496.py" line="346" time="2.907"><properties><property name="audit_witness" value="{&quot;slot&quot;: 179, &quot;accounting&quot;: {&quot;status&quot;: &quot;START_BOUND_TO_AUTHORIZED_FIRST_SLOT&quot;, &quot;scheduled_slots&quot;: 179, &quot;current_slot_number&quot;: 179, &quot;attempted_slots&quot;: 1, &quot;abstained_slots&quot;: 0, &quot;missed_slots&quot;: 177, &quot;eligible_decisions&quot;: 1, &quot;elapsed_closed_slots&quot;: 178, &quot;collection_cap_closed&quot;: false, &quot;consecutive_monthly_abstentions&quot;: 0, &quot;review_required&quot;: false}, &quot;frozen&quot;: null}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F05_F06_cap[180]" file="tests/test_adversarial_b496.py" line="346" time="2.996"><properties><property name="audit_witness" value="{&quot;slot&quot;: 180, &quot;accounting&quot;: {&quot;status&quot;: &quot;START_BOUND_TO_AUTHORIZED_FIRST_SLOT&quot;, &quot;scheduled_slots&quot;: 180, &quot;current_slot_number&quot;: 180, &quot;attempted_slots&quot;: 1, &quot;abstained_slots&quot;: 0, &quot;missed_slots&quot;: 178, &quot;eligible_decisions&quot;: 1, &quot;elapsed_closed_slots&quot;: 179, &quot;collection_cap_closed&quot;: false, &quot;consecutive_monthly_abstentions&quot;: 0, &quot;review_required&quot;: false}, &quot;frozen&quot;: null}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F05_F06_cap[181]" file="tests/test_adversarial_b496.py" line="346" time="2.911"><properties><property name="audit_witness" value="{&quot;slot&quot;: 181, &quot;accounting&quot;: {&quot;status&quot;: &quot;START_BOUND_TO_AUTHORIZED_FIRST_SLOT&quot;, &quot;scheduled_slots&quot;: 180, &quot;current_slot_number&quot;: 181, &quot;attempted_slots&quot;: 1, &quot;abstained_slots&quot;: 0, &quot;missed_slots&quot;: 179, &quot;eligible_decisions&quot;: 1, &quot;elapsed_closed_slots&quot;: 180, &quot;collection_cap_closed&quot;: true, &quot;consecutive_monthly_abstentions&quot;: 0, &quot;review_required&quot;: false}, &quot;frozen&quot;: {&quot;collection_stopped&quot;: true, &quot;correction_policy&quot;: &quot;RETAIN_FROZEN_PRIMARY;REQUIRES_REVISIONED_ANALYSIS;NEVER_REOPEN_COLLECTION&quot;, &quot;exclusions&quot;: [{&quot;invalidation_hash&quot;: &quot;ba928a49e2ec1a7e90a5873c12b117980f560ca4761dc5089144110d98bba6dc&quot;, &quot;prediction_hash&quot;: &quot;e64623fe809f392fcab901da73c565561c5001ddd550b85a4c3ecc512e57c991&quot;, &quot;reason&quot;: &quot;DEFINITIVE_INPUT_INVALIDATION_NOT_AN_OUTCOME&quot;}], &quot;first_signal&quot;: &quot;2026-11-02&quot;, &quot;membership&quot;: [], &quot;protocol_hash&quot;: &quot;6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2&quot;, &quot;schema_version&quot;: &quot;B495_FROZEN_PRIMARY_V1&quot;, &quot;snapshot_hash&quot;: &quot;39953336054be70c94efc0f8ddefaa4c7788ef1dd3c35485cdf3eca939574ae3&quot;, &quot;statistics&quot;: {&quot;decision&quot;: &quot;INSUFFICIENT_EVIDENCE_AT180_MONTH_CAP&quot;, &quot;formal_inference&quot;: null, &quot;matched_months&quot;: 0}, &quot;stopping_reason&quot;: &quot;180_SCHEDULED_SLOTS_CLOSED_AND_LABELS_RESOLVED&quot;, &quot;trigger_event_hash&quot;: &quot;141affa703466947fa76b3e19d43890a0d316e80a25b08daaf1271d61e0e491b&quot;}}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F06_freeze_retry" file="tests/test_adversarial_b496.py" line="357" time="0.253"><properties><property name="audit_witness" value="{&quot;terminal_count&quot;: 1, &quot;stopped&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F06_correction" file="tests/test_adversarial_b496.py" line="369" time="4.550"><properties><property name="audit_witness" value="{&quot;snapshot_same&quot;: true, &quot;status&quot;: &quot;TERMINAL_FROZEN_REQUIRES_REVISIONED_REVIEW&quot;, &quot;collection_stopped&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F06_prefix" file="tests/test_adversarial_b496.py" line="378" time="0.131"><properties><property name="audit_witness" value="{&quot;count&quot;: 126, &quot;stopping_reason&quot;: &quot;FIRST126_MATCHED&quot;, &quot;unchanged&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_F07_tampering[research/safety_b495/finality.py]" file="tests/test_adversarial_b496.py" line="406" time="0.078"><failure message="ValueError: CANDIDATE_BINDING_MISMATCH">lab = namespace(a=&lt;research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5adaf22b0&gt;, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_sa0'))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7ff60213aa50&gt;
+request = &lt;FixtureRequest for &lt;Function test_F07_tampering[research/safety_b495/finality.py]&gt;&gt;
+target = 'research/safety_b495/finality.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+&gt;       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+&gt;       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError</failure></testcase><testcase classname="tests.test_safety_stabilization" name="test_F07_tampering[research/safety_b495/commit.py]" file="tests/test_adversarial_b496.py" line="406" time="0.086"><failure message="ValueError: CANDIDATE_BINDING_MISMATCH">lab = namespace(a=&lt;research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5adacd950&gt;, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_sa1'))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7ff5acc6e190&gt;
+request = &lt;FixtureRequest for &lt;Function test_F07_tampering[research/safety_b495/commit.py]&gt;&gt;
+target = 'research/safety_b495/commit.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+&gt;       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+&gt;       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError</failure></testcase><testcase classname="tests.test_safety_stabilization" name="test_F07_tampering[research/safety_b495/operations.py]" file="tests/test_adversarial_b496.py" line="406" time="0.086"><failure message="ValueError: CANDIDATE_BINDING_MISMATCH">lab = namespace(a=&lt;research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5adaf2cb0&gt;, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_sa2'))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7ff5ada0ae40&gt;
+request = &lt;FixtureRequest for &lt;Function test_F07_tampering[research/safety_b495/operations.py]&gt;&gt;
+target = 'research/safety_b495/operations.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+&gt;       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+&gt;       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError</failure></testcase><testcase classname="tests.test_safety_stabilization" name="test_F07_tampering[research/prospective_b45/data.py]" file="tests/test_adversarial_b496.py" line="406" time="0.079"><failure message="ValueError: CANDIDATE_BINDING_MISMATCH">lab = namespace(a=&lt;research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad936fd0&gt;, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_F07_tampering_research_pr0'))
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7ff6021c0750&gt;
+request = &lt;FixtureRequest for &lt;Function test_F07_tampering[research/prospective_b45/data.py]&gt;&gt;
+target = 'research/prospective_b45/data.py'
+
+    @pytest.mark.parametrize('target',['research/safety_b495/finality.py','research/safety_b495/commit.py','research/safety_b495/operations.py','research/prospective_b45/data.py'])
+    def test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target):
+        tree=lab.root/'COPIED_RUNTIME';tree.mkdir()
+        for name in lab.p['processing']['code_hashes']|lab.p['processing']['data_hashes']:
+            dest=tree/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/name,dest)
+        binding.closure();monkeypatch.setattr(binding,'ROOT',tree);monkeypatch.setattr(binding,'PARENT',tree/'outputs/b4_9_3/v1/candidate_protocol_revision5.json')
+&gt;       binding.validate(lab.p,sha(lab.p));p=tree/target;p.write_text(p.read_text()+'\n# B496_COPY_ONLY\n')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:413: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+&gt;       if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: CANDIDATE_BINDING_MISMATCH
+
+research/safety_stabilization/binding.py:57: ValueError</failure></testcase><testcase classname="tests.test_safety_stabilization" name="test_F07_pins" file="tests/test_adversarial_b496.py" line="417" time="0.080"><properties><property name="audit_witness" value="{&quot;omitted_pin_rejected&quot;: true, &quot;library_version_rejected&quot;: true}" /></properties></testcase><testcase classname="tests.test_safety_stabilization" name="test_routing_candidate7_and_exact_scientific_preservation" file="tests/test_safety_stabilization.py" line="63" time="1.262"><failure message="research.safety_b495.operations.PersistenceUnresolved: SAFETY_STORAGE_UNRESOLVED:ValueError">self = &lt;research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad937430&gt;
+phase = 'PREDICTION', target = '2026-11-02'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-10-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_routing_candidate7_and_ex0/inputs/snapshot.json')
+body = &lt;function SafetyRecorder.record.&lt;locals&gt;.body at 0x7ff5adae1010&gt;
+signal = '2026-11-02'
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())&gt;ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_current_view(recovered,self._own()) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+&gt;           try:
+                 
+
+research/safety_stabilization/adapter.py:160: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/safety_stabilization/adapter.py:214: in body
+    if result['status']=='ABSTAIN':return self._abstain(signal,result['reason'],calendar,bundle)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:47: in _write
+    proof=self._approved(data.get('signal_session'));c,p=self.config,self.protocol;operation=ops.ACTIVE.get()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_b493/adapter.py:37: in _approved
+    proof=super()._approved(signal)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+research/monthly_b491/adapter.py:48: in _approved
+    c,p=self._settings()
+        ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError
+
+The above exception was the direct cause of the following exception:
+
+lab = namespace(a=&lt;research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad937430&gt;, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-21/test_routing_candidate7_and_ex0'))
+
+    def test_F07_actual_new_and_transitive_code_tampering(lab,monkeypatch,request,target):
+&gt;       old.test_F07_new_and_transitive_dependency_tampering_rejects(lab,monkeypatch,request,target)
+          ^^^^^^^^^^^^^
+
+tests/test_safety_stabilization.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adversarial_b496.py:102: in decision
+    def decision(lab):return lab.a.record(lab.cal,lab.start,'2026-11-02')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:215: in record
+    q=result['candidate'];q['approved_first_signal']=c['first_signal'];q['append_requested_at']=instant(self.now()).isoformat()
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;research.safety_stabilization.adapter.SafetyRecorder object at 0x7ff5ad937430&gt;
+phase = 'PREDICTION', target = '2026-11-02'
+calendar = {'version': 'B491_NSE_2026_MECHANISM_COMPLETE_V1', 'reviewed_at': '2026-10-30T17:00:00+05:30', 'source_refs': ['https:...uction-session', ...], 'complete_months': ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', ...], ...}
+bundle = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_routing_candidate7_and_ex0/inputs/snapshot.json')
+body = &lt;function SafetyRecorder.record.&lt;locals&gt;.body at 0x7ff5adae1010&gt;
+signal = '2026-11-02'
+
+    def _run(self,phase,target,calendar,bundle,body,*,signal=None):
+        self._approved(signal);operation=ops.request(self,phase,target,calendar,bundle)
+        try:events=self._own()
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            raise ops.PersistenceUnresolved('LEDGER_READ_UNAVAILABLE_OR_INVALID',operation_id=operation['operation_id'],intent_persisted=None) from ex
+        if phase=='OUTCOME':
+            pred=next((e for e in events if e['kind']=='B491_PREDICTION' and e['record_hash']==target),None)
+            if pred:
+                deadline=pred['payload']['censoring_deadline']
+                try:time_state=instant(self.now())&gt;ready_after(calendar,deadline)
+                except (ValueError,KeyError,TypeError):time_state='UNSUPPORTED_DEADLINE_REQUIRES_REJECTION'
+                operation['time_state']=dict(after_censoring_deadline=time_state)
+                operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+        done=self._completed(events,operation)
+        # Completed receipts are immutable history,not cached current approval.
+        # New source bytes or known/unknown current dependency changes create
+        # a distinct auditable attempt and must undergo fresh admission.
+        if done and done['payload']['disposition']=='SUCCESS' and done['payload'].get('receipt_hash'):
+            subject=next((e for e in events if e['record_hash']==done['payload']['receipt_hash']),None)
+            if subject:
+                q=subject['payload'];changed={}
+                for f,h in q.get('source_versions',q.get('source_hashes',{})).items():
+                    current=ops.observed(f)['sha256']
+                    if current!=h:changed[f]=current
+                pred_hash=subject['record_hash'] if subject['kind']=='B491_PREDICTION' else q.get('prediction_hash')
+                invalid=[e['record_hash'] for e in events if e['kind']=='B493_INVALIDATION' and e['payload']['prediction_hash']==pred_hash]
+                latest=next((e for e in reversed(events) if e['kind']=='B495_DEPENDENCY_REVIEW' and e['payload']['prediction_hash']==pred_hash),None)
+                unknown=latest['payload']['assessment'] if latest and not latest['payload']['assessment']['current_evaluation_eligible'] else None
+                newer=next((e for e in reversed(events) if e['kind']=='B491_OUTCOME' and e['payload']['prediction_hash']==pred_hash),None)
+                superseded=newer['record_hash'] if subject['kind']=='B491_OUTCOME' and newer and newer['record_hash']!=subject['record_hash'] else None
+                if changed or invalid or unknown or superseded:
+                    operation['superseding_dependency_state']=dict(changed=changed,invalidations=invalid,unresolved=unknown,newer_outcome=superseded)
+                    operation['operation_id']=sha({k:v for k,v in operation.items() if k!='operation_id'})
+                    done=self._completed(events,operation)
+        if done:
+            recovered=ops.recovered(events,done)
+            return self._batch_current_view(recovered,self._own()) if phase=='MATURATION_BATCH' else recovered
+        try:self._write('B495_ATTEMPT','B495_ATTEMPT:'+operation['operation_id'],operation|dict(signal_session=signal),calendar=calendar)
+        except (OSError,sqlite3.Error,TypeError,ValueError) as ex:
+            # Commit acknowledgement can fail AFTER the intent is durable.
+            # Read-back is observational only and never bypasses OFF/approval.
+            try:
+                current=self._own()
+                persisted=any(e['kind']=='B495_ATTEMPT' and e['payload']['operation_id']==operation['operation_id'] for e in current)
+            except (OSError,sqlite3.Error,TypeError,ValueError):persisted=None
+            raise ops.PersistenceUnresolved(type(ex).__name__,operation_id=operation['operation_id'],intent_persisted=persisted) from ex
+        token=ops.ACTIVE.set(operation)
+        try:
+            try:
+                if operation.get('bundle') and operation['bundle']['sha256']=='FORBIDDEN_SOURCE_PATH':raise ValueError('SOURCE_PATH_FORBIDDEN')
+                result=body();events=self._own();done=self._completed(events,operation)
+                if not done:
+                    data=dict(operation_id=operation['operation_id'],disposition='SUCCESS',response=result)
+                    self._write('B495_ATTEMPT_RESULT','B495_ATTEMPT_RESULT:'+operation['operation_id'],data,calendar=calendar)
+                return self._batch_current_view(result,self._own()) if phase=='MATURATION_BATCH' else result
+            except (ValueError,PermissionError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError) as ex:
+                # ACK loss after an atomic commit is read recovery,not a false
+                # failure and never a duplicate scientific observation.
+                try:
+                    events=self._own();done=self._completed(events,operation)
+                    if done:
+                        recovered=ops.recovered(events,done)
+                        return self._batch_current_view(recovered,self._own()) if phase=='MATURATION_BATCH' else recovered
+                    reason=str(ex) if isinstance(ex,(ValueError,PermissionError)) else type(ex).__name__
+                    data=dict(signal_session=signal,raised_reason=reason,reason=reason,phase=phase,target=target,
+                        dependency_fingerprint=operation['operation_id'],recorded=False,prediction=False,outcome=False)
+                    kind='B493_ABSTENTION' if phase=='PREDICTION' else 'B493_ASSESSMENT_REJECTED'
+                    event=self._write(kind,'B495_REJECTION:'+operation['operation_id'],data,calendar=calendar)
+&gt;               except ops.AuditRejection:raise
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               research.safety_b495.operations.PersistenceUnresolved: SAFETY_STORAGE_UNRESOLVED:ValueError
+
+research/safety_stabilization/adapter.py:180: PersistenceUnresolved</failure></testcase><testcase classname="tests.test_safety_stabilization" name="test_A1_exact_endorsement_bound_and_valid_late_review[False-False]" file="tests/test_safety_stabilization.py" line="71" time="0.070"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A1_exact_endorsement_boun0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A1_exact_endorsement_bound_and_valid_late_review[True-True]" file="tests/test_safety_stabilization.py" line="71" time="0.069"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A1_exact_endorsement_boun1')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A1_lookback_ignores_unconsumed_ancient_receipts" file="tests/test_safety_stabilization.py" line="80" time="0.069"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A1_lookback_ignores_uncon0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]" file="tests/test_safety_stabilization.py" line="95" time="0.068"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]" file="tests/test_safety_stabilization.py" line="95" time="0.068"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur1')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]" file="tests/test_safety_stabilization.py" line="95" time="0.068"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur2')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]" file="tests/test_safety_stabilization.py" line="95" time="0.068"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur3')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]" file="tests/test_safety_stabilization.py" line="95" time="0.069"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A2_each_positive_fact_sur4')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A3_cache_interleaving_invalidation_and_restart_cannot_return_old_metrics" file="tests/test_safety_stabilization.py" line="107" time="0.073"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A3_cache_interleaving_inv0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A3_cached_batch_detects_unavailable_nested_source" file="tests/test_safety_stabilization.py" line="122" time="0.072"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A3_cached_batch_detects_u0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A4_unreadable_ack_recovery_is_unknown_not_false_or_success" file="tests/test_safety_stabilization.py" line="129" time="0.075"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A4_unreadable_ack_recover0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A4_before_intent_permission_failure_reports_verified_absence" file="tests/test_safety_stabilization.py" line="142" time="0.070"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A4_before_intent_permissi0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A5_atomic_namespace_crash_rolls_back_all_schema" file="tests/test_safety_stabilization.py" line="148" time="0.069"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_atomic_namespace_crash0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A5_conflicting_initial_bindings_cannot_share_namespace" file="tests/test_safety_stabilization.py" line="167" time="0.081"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_conflicting_initial_bi0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A5_partial_store_does_not_get_silently_migrated" file="tests/test_safety_stabilization.py" line="178" time="0.068"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_partial_store_does_not0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase><testcase classname="tests.test_safety_stabilization" name="test_A5_independent_process_initialization_and_duplicate_decision" file="tests/test_safety_stabilization.py" line="185" time="0.068"><error message="failed on setup with &quot;ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED&quot;">tmp_path = PosixPath('/tmp/pytest-of-hxax/pytest-21/test_A5_independent_process_in0')
+protocol = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+
+    @pytest.fixture
+    def lab(tmp_path,protocol):
+        cal=read(ROOT/'outputs/b4_9_1/v1/exchange_calendar_revision4.json');cal['reviewed_at']='2026-10-30T17:00:00+05:30'
+        clock=SimpleNamespace(value=instant('2026-11-01T10:00:00+05:30'))
+        p=put(tmp_path/'INACTIVE_CANDIDATE_COPY.json',protocol);db=tmp_path/'B496_SYNTHETIC_ONLY.sqlite3';approvals=[]
+        for i,kind in enumerate(['B491_DESIGN_APPROVAL','B491_PASSIVE_ACTIVATION']):
+            approvals.append(ref(put(tmp_path/(kind+'.FAKE_QA_ONLY.json'),dict(kind=kind,approved=True,namespace='SYNTHETIC_QA',
+                protocol_hash=sha(protocol),model_hash=protocol['model']['artifact_hash'],processing_hash=sha(protocol['processing']),
+                ledger=str(db),operator_instruction_ref='B496_FIXTURE_NOT_USER_AUTHORIZATION',
+                approved_at=(instant(protocol['registered_at'])+timedelta(minutes=10+i)).isoformat(),
+                expires_at='2061-01-01T00:00:00Z',first_signal='2026-11-02',mode='PASSIVE_ONLY',trading=False))))
+        config=put(tmp_path/'QA_ONLY_CONFIG.json',dict(schema_version='B491_OPERATOR_CONFIG_V1',namespace='SYNTHETIC_QA',
+            mode='PASSIVE',paused=False,protocol_file=str(p),protocol_sha256=h(p),protocol_hash=sha(protocol),
+            processing_hash=sha(protocol['processing']),ledger=str(db),design_approval=approvals[0],passive_approval=approvals[1],
+            first_signal='2026-11-02',review_ack=None))
+        start=source(tmp_path/'inputs',protocol,cal,'2026-10-30')
+&gt;       a=SafetyRecorder(config,qa=True,now=lambda:clock.value)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_adversarial_b496.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/monthly_b491/adapter.py:29: in __init__
+    self._settings()  # read-only validation,no database creation or append
+    ^^^^^^^^^^^^^^^^
+research/safety_stabilization/adapter.py:39: in _settings
+    p=read(f);validate(p,c['protocol_hash'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = {'schema_version': 'STABILIZATION_INACTIVE_CANDIDATE7_V1', 'experiment_id': 'RAMA_RANK_MONTHLY_DYNAMIC40_B49_V1', 'revision': 7, 'registered_at': '2026-10-27T08:45:52.951428+00:00', ...}
+expected = '6770e5c260efabf043aa500b533b9ba2dd0b67afa4ff8c0f07b3b7f36ce8b7d2'
+
+    def validate(p,expected):
+        if sha(p)!=expected:raise ValueError('PROTOCOL_HASH_MISMATCH')
+        parent=read(PARENT)
+        if p['revision']!=7 or p['processing']['version']!=VERSION or p['supersedes_protocol_hash']!=sha(parent):raise ValueError('CANDIDATE_BINDING_MISMATCH')
+        if any(p[k]!=parent[k] for k in SCIENCE) or p['recorder']!=parent['recorder']:raise ValueError('FROZEN_DEFINITION_CHANGED')
+        if any(p['safety_candidate'][k] for k in ['registered','approved','activation']):raise PermissionError('CANDIDATE_CANNOT_AUTHORIZE')
+        pins=p['processing']['code_hashes']
+        if set(pins)!=set(closure()):raise ValueError('RUNTIME_DEPENDENCY_CLOSURE_CHANGED')
+&gt;       if any(digest(ROOT/f)!=h for f,h in pins.items()):raise ValueError('RUNTIME_DEPENDENCY_HASH_CHANGED')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: RUNTIME_DEPENDENCY_HASH_CHANGED
+
+research/safety_stabilization/binding.py:62: ValueError</error></testcase></testsuite></testsuites>

@@ -1,0 +1,108 @@
+Traceback (most recent call last):
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/btp_strategy_demo/v1/verify_browser.py", line 61, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/research/btp_strategy_demo/v1/verify_browser.py", line 24, in main
+    b.wait("document.querySelector('select[aria-label=\"Rank research date\"]').value!=="+json.dumps(prior))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 34, in wait
+    raise AssertionError(expr+'\n'+self.js('document.body.innerText'))
+AssertionError: document.querySelector('select[aria-label="Rank research date"]').value!=="2023-11-01"
+Skip to research
+QuantLab
+NSE research terminal
+
+RESEARCH WORKSPACE
+
+Strategy comparison
+RAMA-Rank
+RAMA-X
+HMM regimes
+Markowitz
+
+Read-only faculty demo
+Offline artifacts · no accounts or orders
+
+Research / Strategies
+Offline · read only
+
+NOVEMBER BTP REVIEW · 6 NOVEMBER 2026
+
+From rankings to portfolios.
+
+Trace each decision from its archived signal to its risk model, constraints and research evidence.
+
+Faculty demo guide
+Rank research date
+Require qualified historical PIT evidence
+HISTORICAL EXPLORATORY
+Recorder OFF
+47 genuine ledger events
+0 genuine predictions / outcomes
+No registration or approval changes
+FROZEN RIDGE · EXACT ARTIFACT REPLAY
+Rank stocks before constructing a portfolio.
+HISTORICAL EXPLORATORY
+
+Score ranks are not returns;held-out slope may invert their ordering;20-session active mean/20 is a first-order daily conversion,not compounded return.
+
+Archived decision
+2023-11-01
+Ranked stocks
+33
+Label horizon
+20 sessions
+Analytical price returns
+Current signal
+INACTIVE
+Recorder OFF
+Scores reproduce saved serialized Ridge predictions; selection uses no future labels
+Rank	Security	Ridge score ↑	Calibrated daily active mean	Information through	Selection explanation
+33	COALINDIA	0.45484	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+32	BAJAJ-AUTO	0.47382	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+31	BAJAJFINSV	0.48283	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+30	TITAN	0.48602	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+29	GRASIM	0.48734	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+28	INDUSINDBK	0.48762	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+27	CIPLA	0.48822	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+26	ULTRACEMCO	0.48834	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+25	NTPC	0.50034	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+24	ADANIPORTS	0.5011	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+23	ONGC	0.5011	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+22	AXISBANK	0.50416	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+21	JSWSTEEL	0.5076	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+20	HINDALCO	0.50845	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+19	MARUTI	0.50907	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+18	SBIN	0.50987	-0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+17	WIPRO	0.51193	0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+16	LT	0.51242	0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+15	POWERGRID	0.51521	0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+14	BHARTIARTL	0.51996	0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+13	TATASTEEL	0.52273	0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+12	RELIANCE	0.52275	0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+11	EICHERMOT	0.52349	0.00%	2023-10-31	Outside S1 Top10;still optimizer-eligible
+10	TECHM	0.52681	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+9	HINDUNILVR	0.53354	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+8	HDFCBANK	0.53436	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+7	ITC	0.53735	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+6	APOLLOHOSP	0.53929	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+5	ICICIBANK	0.53974	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+4	BRITANNIA	0.54066	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+3	SUNPHARMA	0.54197	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+2	ASIANPAINT	0.54423	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+1	DIVISLAB	0.55275	0.00%	2023-10-31	Selected by S1 Top10 among the shared risk-qualified pool
+Excluded securities and model identity
+Historical statistical evaluation
+HISTORICAL STATISTICALLY EVALUATED
+
+Saved datewise rank IC and descriptive block intervals on exploratory inputs. IC is unitless; no prospective alpha claim.
+
+Model	Mean rank IC	95% interval	Dates / non-overlap
+momentum	-0.06471	-0.11588 to -0.00803	544 / 26
+reversal	0.00927	-0.02967 to 0.04581	544 / 26
+ridge	0.04957	-0.00743 to 0.10761	544 / 26
+volmom	-0.07725	-0.1355 to -0.02081	544 / 26
+xgb	0.01575	-0.03954 to 0.0731	544 / 26
+Source labels, limitations and evidence hashes
+QuantLab · Research / Strategies
+Archived evidence, explicit uncertainty · Asia/Kolkata

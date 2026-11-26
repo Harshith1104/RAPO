@@ -1,0 +1,45 @@
+{
+  "added_source_files": [
+    "paper_trading/live_strategies.py",
+    "paper_trading/live_strategy_api.py",
+    "paper_trading/frontend/live-strategies.html",
+    "paper_trading/frontend/vite.live-strategies.config.ts",
+    "paper_trading/frontend/src/live-strategies-main.tsx",
+    "paper_trading/frontend/src/ui/LiveStrategies.tsx",
+    "paper_trading/frontend/src/ui/live-strategies.css",
+    "paper_trading/frontend/tests/liveStrategies.test.mjs",
+    "research/rama_live_paper_integration/v1/preservation.py",
+    "research/rama_live_paper_integration/v1/test_shadow.py",
+    "research/rama_live_paper_integration/v1/test_api.py",
+    "research/rama_live_paper_integration/v1/serve_validation.py",
+    "research/rama_live_paper_integration/v1/verify_browser.py",
+    "research/rama_live_paper_integration/v1/finalize.py"
+  ],
+  "existing_files_modified": [],
+  "source_sha256": {
+    "paper_trading/live_strategies.py": "916bda332c8147d5946f0f8690af5a86dfcdd99ab89e71a9b17c17ca18350e85",
+    "paper_trading/live_strategy_api.py": "ea45f54b1cbca0985369a3764f500cb6bbe85dacbc4c700470447023e9fb5cd7",
+    "paper_trading/frontend/live-strategies.html": "6da99794ff8cbe576767b0498d04ab9222487f836959f9e62ff6d86829c2f85f",
+    "paper_trading/frontend/vite.live-strategies.config.ts": "332839040c9c746d53c6ed4dfaa22e427e3394cc0c7a1f2856e54b96cda2f270",
+    "paper_trading/frontend/src/live-strategies-main.tsx": "48a77c4b4076668f48a77b45ca1e2d835bc62342abb9c5d6aa61207823d97eaa",
+    "paper_trading/frontend/src/ui/LiveStrategies.tsx": "5a76b8354fdac0ce96c7ade1bae520fb8477b4155188f1c356a8d1be27dde105",
+    "paper_trading/frontend/src/ui/live-strategies.css": "6cf856d6f8f49b784d84d9784d40bd78be6960f17e798f1157d0bbb911dc1ff9",
+    "paper_trading/frontend/tests/liveStrategies.test.mjs": "7658eb6360713c5b37c90e1afbd2d8390aef5eef53fc2509c7194311e04db332",
+    "research/rama_live_paper_integration/v1/preservation.py": "fd05a2a2cb9902f96836717f831704310665c742e9f3a0e9426c1c8c700c7393",
+    "research/rama_live_paper_integration/v1/test_shadow.py": "2926824f9a91f3d2834a6573eb2ca0565cd3b89e8a7d77b7ac4dc0ca86a243c8",
+    "research/rama_live_paper_integration/v1/test_api.py": "24062aaae669bbfb0982bbe2f3e3d2f9bd4ed10958011034631572649043b2fc",
+    "research/rama_live_paper_integration/v1/serve_validation.py": "83b5a60ad9d0a38ce48ec87f2f8cdd0e5ba3190cf6f54c3de30cbd5c659c16fc",
+    "research/rama_live_paper_integration/v1/verify_browser.py": "63eb597dfbcccd44987de1d27716a241af6c9d8c8497f79ddba376df57572a97",
+    "research/rama_live_paper_integration/v1/finalize.py": "6bac7bea7131125a640609d818aaae51fd337b9e6ebdeef25e7bb97c41199aa2"
+  },
+  "generated_output_directory": "outputs/rama_live_paper_integration/v1",
+  "production_entrypoint": "paper_trading.live_strategy_api:create_app",
+  "actual_existing_factory": "paper_trading.qualification_api:create_app -> dividend -> coverage -> prospective -> Rank -> RAMA-X -> api",
+  "actual_existing_frontend": "b46-main + main + QuantTerminal + b47/b48 additions; shared AppShell navigation",
+  "disposable_task_state": [
+    "scratch/",
+    "validation_account/",
+    "vite-cache/"
+  ],
+  "original_source_and_builds_unchanged": true
+}

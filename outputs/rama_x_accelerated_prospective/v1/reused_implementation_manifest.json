@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "source": "research/rama_readiness_program/v1/collector.py",
+      "sha256": "d03b22eebf0555dbdfd8e6c3e28ba629116d105347935679a464d6c987d4fe7d",
+      "usage": "Private unmodified source reuse; output root binding redirected to new scratch only"
+    },
+    {
+      "source": "research/rama_readiness_program/v1/validation.py",
+      "sha256": "3742905f644cd0546df460ad34376aafcf1d843f2dfc09c18a541d1c2d03ee8d",
+      "usage": "Private unmodified source reuse; output root binding redirected to new scratch only"
+    },
+    {
+      "source": "research/rama_readiness_program/v1/common.py",
+      "sha256": "b2af7542f3f272d7752092e6b959c0b08f22e0ce465e7eb43b7f4867dec295e8",
+      "usage": "Private unmodified source reuse; output root binding redirected to new scratch only"
+    },
+    {
+      "source": "research/rama_readiness_program/v1/rank_entrypoint.py",
+      "sha256": "3e428d835dae8aa5cdc0229b5acec43f481d5336e0f5e90e395dab814d3baecb",
+      "usage": "Private unmodified source reuse; output root binding redirected to new scratch only"
+    }
+  ],
+  "sealed_originals_edited": false,
+  "new_framework": "research/rama_accelerated/v1",
+  "root_rebinding_is_not_accepted_runtime_identity": true,
+  "collector_network_enabled": false,
+  "collector_forward_classes_enabled": false
+}

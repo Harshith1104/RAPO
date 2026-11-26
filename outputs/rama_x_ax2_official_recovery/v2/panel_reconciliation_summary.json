@@ -1,0 +1,18 @@
+{
+  "panels_inspected": 129,
+  "ohlcv_comparisons": 192,
+  "classification_counts": {
+    "PRECISION_DIFFERENCE_ONLY": 106,
+    "VALUE_OR_BASIS_CONFLICT": 82,
+    "EXACT_OHLCV_MATCH": 4
+  },
+  "prior_vendor_gap_content_positions": 96,
+  "prior_provider_gap_content_positions": 18,
+  "prior_any_source_gap_content_positions": 102,
+  "recovered_nse_positions": 128,
+  "new_vs_prior_provider_positions": 110,
+  "new_vs_all_existing_payload_positions": 26,
+  "scope": "All 128 are newly recovered original-source-panel gaps. 110 is relative only to the previous 18 provider positions, not to every existing vendor panel.",
+  "supersedes_for_field_comparison": "existing_panel_gap_comparisons.csv is a broad overlap index including quality flags and uppercase unmapped fields. Use panel_field_reconciliation.csv for actual OHLCV comparison.",
+  "inventories_unchanged": true
+}

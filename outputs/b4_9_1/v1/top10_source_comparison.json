@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "research/rama_rank/protocol.json": "ea3a02469335f61bfe004e918ceabe19032cb419a9b43d74b5f40b552c2f19e5",
+    "research/rama_rank/risk.py": "3d80f0078e605a981ec65389cd97a475dd543befd549f467f65a754d4bf08efc",
+    "B4_3_PAPER_REPLICATION.md": "d6e9dde4ccd53be352251f6b3003e2d1284a71b4da383c8579120ac55b9d6520",
+    "outputs/b4_3/v2/theoretical_weights.csv": "5e5696b95dab64c1c1dc740812c3aaaf0e92fca40dec600a850e56e530dbe1b3",
+    "outputs/b4_3/v1/source_review/code_baseline.py.txt": "60041af5da247b047079bba0107c95c6565e2bd7cab2d176be4d2325530c4da2",
+    "outputs/b4_9/v1/registered_protocol_v2.json": "c4f9b06d294d27ab01a01f5b04f51c74cbcdeaadd8acd7420331555d3e2e4059"
+  },
+  "author_baseline": "Arithmetic mean of top10 forward outcomes;fully invested analytical benchmark",
+  "frozen_NSE_B43": "Ten positive weights0.09,total equity0.90,cash0.10;all stored B_ridge decision groups checked",
+  "B49": "Ten weights0.09,cash0.10",
+  "resolution": "B49 matches frozen NSEadaptation,not author fully invested benchmark",
+  "accidental_new_cash_rule": false,
+  "weighting_amendment_required": false,
+  "primary_rank_IC_affected": false,
+  "changing_to100percent_equity_would_change_secondary_scale": true
+}

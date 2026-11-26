@@ -1,0 +1,23 @@
+{
+  "completed_at_utc": "2026-10-21T11:15:03.106164+00:00",
+  "gate": "BLOCKED",
+  "output_sha256": {
+    "python_tests.log": "f59f4bf299708565287f28583f0e4802284e2b2665b8a22d2d943fe51d6989b8",
+    "certification_manifest.json": "b831c8706e162c8f6d471fccd050b551074ab85a28f94cf9a086596a07896612",
+    "cpp_release_build.log": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+    "imports.json": "5009a2e6ab16692dd63b40f510e8dc010ce1a39c36cecd826fd4913b9208c00d",
+    "protected_inventory.json": "7134bb0b0f90b121e4ffb0b2256313324b388815f0db84d6b3c0c94d422bcdeb",
+    "cpp_release_tests.log": "0c38f8f00b0ab5b5e36b5994185d5fbd0c1f45c660f3e4252826423379c39d09",
+    "test_results.json": "2562a6ab19c66c79d9931e46db2b7fb35e2be96dfa4f2857d9b6197a8f177237",
+    "validation_receipt.json": "d0063aec98f6bf9502cdc98bdb6c28efd3836a9d1ee2c65f8c77b44214c4807b",
+    "vendor_comparisons.json": "0b570a45e35106cc731aeaceaabad1f88871cd507a0580906d2ee319e91b3f9d",
+    "specification_review.json": "4c9812a415b82a343e58ad680cafc7eabd7cc7241d0269f57326c99fbcfbded9"
+  },
+  "report_sha256": {
+    "A3_4_STAGE2_5B_GATE_DECISION.md": "2191c70086cb3b6f8f1f3a19b8ac9fd64e60a2b938411214095cab5f3b90e2e1",
+    "A3_4_STAGE2_5B_IMPORT_GUIDE.md": "ffa74dfaf34d76197879d9050eacd2c2c6915bd940268f049de5205ab99d76b8",
+    "A3_4_STAGE2_5B_TEST_REPORT.md": "2ba9b7dcf6d81ee694c35d51278383204f2c1f6f7ff608b3b257a7c3d5b0ea14",
+    "A3_4_STAGE2_5B_PROVENANCE_REPORT.md": "546d94c2c0460799e978ea9658a47288fd4692de6b5b82aeb315ebeaff7b3fac"
+  },
+  "protected_files_unchanged": 714
+}

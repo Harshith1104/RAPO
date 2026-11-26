@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-10-22T07:17:06.957697+00:00",
+  "reason": "all-family common intersection has zero scoring rows due sparse strict volmom features; no nonempty primary scores inspected",
+  "change": "pair-specific common asset/date scoring; unchanged minimum 15 assets; no imputation, exclusions or model changes",
+  "primary_and_secondary_family": "same 12 MSE/IC comparisons; nonestimable comparisons remain explicit and reserve multiplicity slots",
+  "no_new_forecast_fits": true,
+  "forecasts_sha256": "033e3d14a3b8b70f8ba5675e5ec71981224ebd52755c6f754ae31b35ab6b5969",
+  "original_completion_receipt_sha256": "96a646e51aa98db4d9cc75330cd27c353de874e47ec016b62cd29d3567a36006"
+}

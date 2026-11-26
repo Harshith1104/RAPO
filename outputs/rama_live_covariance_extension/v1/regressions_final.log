@@ -1,0 +1,822 @@
+...........................EEEEEEEEE..........................EEEEEEEEEE [ 48%]
+EEEEEEEEEEEEEEEEE..EEEEEEEEEEEEEEEEEE................................... [ 96%]
+.....                                                                    [100%]
+==================================== ERRORS ====================================
+__ ERROR at setup of test_saved_rank_and_blocked_s2_s3_visible_in_actual_app ___
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_______________ ERROR at setup of test_no_new_mutating_routes[] ________________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/evaluate] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/execute] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+____________ ERROR at setup of test_no_new_mutating_routes[/orders] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/activate] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_no_new_mutating_routes[/collect] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_integrity_drift_refuses_weights_and_no_upstream_exception_leak _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_______ ERROR at setup of test_no_account_or_activity_mutation_on_reads ________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_qualified_synthetic_path_uses_exact_frozen_model_without_fitting _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_old_preview_scope_cannot_qualify_current_window[identity] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_old_preview_scope_cannot_qualify_current_window[price_basis] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_old_preview_scope_cannot_qualify_current_window[actions] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_________ ERROR at setup of test_fourteen_names_never_produce_a_signal _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+__________ ERROR at setup of test_stock_level_refusals[identity_key] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+__________ ERROR at setup of test_stock_level_refusals[identity_age] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_stock_level_refusals[permission] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+____________ ERROR at setup of test_stock_level_refusals[unstable] _____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+____________ ERROR at setup of test_stock_level_refusals[not_twice] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_stock_level_refusals[future_bar] ____________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+__________ ERROR at setup of test_stock_level_refusals[unit_conflict] __________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_________ ERROR at setup of test_stock_level_refusals[action_unknown] __________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+__________ ERROR at setup of test_stock_level_refusals[removed_mask] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_stock_level_refusals[fake_return] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+___________ ERROR at setup of test_stock_level_refusals[few_returns] ___________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_stock_level_refusals[stale_cutoff_bar] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_______ ERROR at setup of test_stock_level_refusals[future_availability] _______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+______________ ERROR at setup of test_stock_level_refusals[basis] ______________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_masked_nonconsecutive_history_allowed_without_future_filling _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_______ ERROR at setup of test_global_admission_fail_closed[after_open] ________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+______ ERROR at setup of test_global_admission_fail_closed[bad_adjacency] ______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+______ ERROR at setup of test_global_admission_fail_closed[model_change] _______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_global_admission_fail_closed[code_refs] ________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_____ ERROR at setup of test_global_admission_fail_closed[calendar_future] _____
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_____ ERROR at setup of test_global_admission_fail_closed[content_tamper] ______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+____ ERROR at setup of test_global_admission_fail_closed[duplicate_symbol] _____
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_____ ERROR at setup of test_actual_api_account_and_shadow_routes_coexist ______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_explicit_evaluation_only_and_idempotent_no_ledger_write _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body0] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body1] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body2] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body3] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_clients_cannot_supply_features_models_execution_or_modes[body4] _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[execute] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_________ ERROR at setup of test_no_strategy_execution_surface[orders] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[activate] ________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[collect] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_no_strategy_execution_surface[approve] _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+________ ERROR at setup of test_local_origin_guard_and_bounded_payload _________
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_catalog_tamper_fails_closed_without_leaking_exception _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_pinned_model_tamper_refusal_without_touching_original _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+______ ERROR at setup of test_existing_manual_order_workflow_not_removed _______
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_____ ERROR at setup of test_prospective_state_drift_refuses_shadow_result _____
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+_ ERROR at setup of test_blocked_decision_never_calls_numeric_model_or_order_adapters _
+
+self = PosixPath('/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_live_covariance_extension/v1/scratch/regressions_final'
+
+/usr/lib/python3.14/pathlib/__init__.py:1011: FileNotFoundError
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_saved_rank_and_blocked_s2_s3_visible_in_actual_app
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/evaluate]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/execute]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/orders]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/activate]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_new_mutating_routes[/collect]
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_integrity_drift_refuses_weights_and_no_upstream_exception_leak
+ERROR research/rama_live_markowitz_qualification/v1/test_api.py::test_no_account_or_activity_mutation_on_reads
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_qualified_synthetic_path_uses_exact_frozen_model_without_fitting
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_old_preview_scope_cannot_qualify_current_window[identity]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_old_preview_scope_cannot_qualify_current_window[price_basis]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_old_preview_scope_cannot_qualify_current_window[actions]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_fourteen_names_never_produce_a_signal
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[identity_key]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[identity_age]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[permission]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[unstable]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[not_twice]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[future_bar]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[unit_conflict]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[action_unknown]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[removed_mask]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[fake_return]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[few_returns]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[stale_cutoff_bar]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[future_availability]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_stock_level_refusals[basis]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_masked_nonconsecutive_history_allowed_without_future_filling
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_global_admission_fail_closed[after_open]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_global_admission_fail_closed[bad_adjacency]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_global_admission_fail_closed[model_change]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_global_admission_fail_closed[code_refs]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_global_admission_fail_closed[calendar_future]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_global_admission_fail_closed[content_tamper]
+ERROR research/rama_live_signal_qualification/v1/test_admission.py::test_global_admission_fail_closed[duplicate_symbol]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_actual_api_account_and_shadow_routes_coexist
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_explicit_evaluation_only_and_idempotent_no_ledger_write
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body0]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body1]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body2]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body3]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_clients_cannot_supply_features_models_execution_or_modes[body4]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[execute]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[orders]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[activate]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[collect]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_no_strategy_execution_surface[approve]
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_local_origin_guard_and_bounded_payload
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_catalog_tamper_fails_closed_without_leaking_exception
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_pinned_model_tamper_refusal_without_touching_original
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_existing_manual_order_workflow_not_removed
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_prospective_state_drift_refuses_shadow_result
+ERROR research/rama_live_paper_integration/v1/test_api.py::test_blocked_decision_never_calls_numeric_model_or_order_adapters
+95 passed, 1 warning, 54 errors in 15.99s

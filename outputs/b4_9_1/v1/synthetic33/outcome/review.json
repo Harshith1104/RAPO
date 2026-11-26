@@ -1,0 +1,1373 @@
+{
+  "schema_version": "B491_SCOPED_REVIEW_V1",
+  "namespace": "SYNTHETIC_QA",
+  "reviewed_at": "2026-11-30T17:00:09+05:30",
+  "source_refs": [
+    {
+      "file": "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json",
+      "sha256": "0ba9988a59b19d83f824ce424bee326cdcde3ee343216460e609eff4ac9055a7"
+    }
+  ],
+  "rows": [
+    {
+      "symbol": "ICICIBANK",
+      "instrument_key": "NSE_EQ|INE090A01021",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "INFY",
+      "instrument_key": "NSE_EQ|INE009A01021",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "instrument_key": "NSE_EQ|INE742F01042",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "instrument_key": "NSE_EQ|INE437A01024",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "instrument_key": "NSE_EQ|INE021A01026",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "AXISBANK",
+      "instrument_key": "NSE_EQ|INE238A01034",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "instrument_key": "NSE_EQ|INE917I01010",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "instrument_key": "NSE_EQ|INE918I01026",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "instrument_key": "NSE_EQ|INE296A01032",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "instrument_key": "NSE_EQ|INE397D01024",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "BRITANNIA",
+      "instrument_key": "NSE_EQ|INE216A01030",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "CIPLA",
+      "instrument_key": "NSE_EQ|INE059A01026",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "COALINDIA",
+      "instrument_key": "NSE_EQ|INE522F01014",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "DIVISLAB",
+      "instrument_key": "NSE_EQ|INE361B01024",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "DRREDDY",
+      "instrument_key": "NSE_EQ|INE089A01031",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "EICHERMOT",
+      "instrument_key": "NSE_EQ|INE066A01021",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "GRASIM",
+      "instrument_key": "NSE_EQ|INE047A01021",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "HCLTECH",
+      "instrument_key": "NSE_EQ|INE860A01027",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "HDFCBANK",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "HINDALCO",
+      "instrument_key": "NSE_EQ|INE038A01020",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "instrument_key": "NSE_EQ|INE030A01027",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "instrument_key": "NSE_EQ|INE095A01012",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "ITC",
+      "instrument_key": "NSE_EQ|INE154A01025",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "instrument_key": "NSE_EQ|INE019A01038",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "instrument_key": "NSE_EQ|INE237A01036",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "LT",
+      "instrument_key": "NSE_EQ|INE018A01030",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "MARUTI",
+      "instrument_key": "NSE_EQ|INE585B01010",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "NESTLEIND",
+      "instrument_key": "NSE_EQ|INE239A01024",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "NTPC",
+      "instrument_key": "NSE_EQ|INE733E01010",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "ONGC",
+      "instrument_key": "NSE_EQ|INE213A01029",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "POWERGRID",
+      "instrument_key": "NSE_EQ|INE752E01010",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "RELIANCE",
+      "instrument_key": "NSE_EQ|INE002A01018",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "SBIN",
+      "instrument_key": "NSE_EQ|INE062A01020",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": true,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "instrument_key": "NSE_EQ|INE044A01036",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "TATASTEEL",
+      "instrument_key": "NSE_EQ|INE081A01020",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "TCS",
+      "instrument_key": "NSE_EQ|INE467B01029",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "TECHM",
+      "instrument_key": "NSE_EQ|INE669C01036",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "TITAN",
+      "instrument_key": "NSE_EQ|INE280A01028",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "instrument_key": "NSE_EQ|INE481G01011",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "NON_CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    },
+    {
+      "symbol": "WIPRO",
+      "instrument_key": "NSE_EQ|INE075A01022",
+      "cutoff": "2026-11-30",
+      "origin_verified": true,
+      "identity": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "basis": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ]
+      },
+      "actions": {
+        "supported": false,
+        "start": "2026-01-01",
+        "end": "2026-11-30",
+        "source_refs": [
+          "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/b4_9_1/v1/synthetic33/outcome/SYNTHETIC_ORIGIN.json"
+        ],
+        "events": []
+      },
+      "closing_class": "CAS",
+      "final_daily_close_supported": true,
+      "blockers": []
+    }
+  ]
+}

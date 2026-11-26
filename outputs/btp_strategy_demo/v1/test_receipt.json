@@ -1,0 +1,40 @@
+{
+  "new_python": {
+    "file": "python_tests_complete.xml",
+    "sha256": "2790970771faeb1d73bf8f306febf3dff995b8e4d174826a7df0e716dbabea7e",
+    "tests": 32,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "existing_regressions": {
+    "file": "regressions.xml",
+    "sha256": "8332f9eb2458cd2b1521e5e545d92e91ea74b475c83dfa3e37c06c32284e53ac",
+    "tests": 79,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python_passed": 111,
+  "python_failed": 0,
+  "node_passed": 90,
+  "node_failed": 0,
+  "browser_assertions_passed": 20,
+  "browser_failed": 0,
+  "typescript": "PASS",
+  "production_build": "PASS",
+  "deterministic_replay": {
+    "status": "PASS",
+    "deterministic_payload_sha256": "58586b2633a317b3d07bc27753f52ff5f97e05641dd897f728664c9e83dad55a",
+    "dates": 33
+  },
+  "repeat_and_initial_failed_runs_not_pooled": true,
+  "market_model_fits": 0,
+  "market_backtests": 0,
+  "initial_development_receipts": [
+    "python_tests.xml",
+    "python_tests.log",
+    "browser_initial_attempt.log"
+  ],
+  "scope": "32 new Python/API tests,79 retained numerical/filtering/rank regressions,90 Node tests including3 new source-contract tests,20 real Firefox assertions;no operational trade regressions"
+}

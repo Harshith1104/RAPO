@@ -1,0 +1,7 @@
+{
+  "direction": "Descending high score is predicted high future return rank",
+  "metric_ties": "Spearman average ranks,finite matched labels/scores;undefined constant vectors unscorable",
+  "selection_ties": "Alphabetical symbol ascending",
+  "comparator": "Original frozen momentum20 feature,compound20 COMPLETE screened returns through cutoff,no tuning",
+  "comparator_hash": "5dcfedbba79d894fc90b126afec29ce5596aa86c1dfaad868c776416ceef9745"
+}

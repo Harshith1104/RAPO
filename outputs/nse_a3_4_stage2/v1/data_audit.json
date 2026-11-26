@@ -1,0 +1,28 @@
+[
+  {
+    "symbol": "NIFTY_50",
+    "sessions": 1731,
+    "observations": 1725,
+    "missing_sessions": 6,
+    "valid_daily_returns": 1718,
+    "adjustment_mismatches": 0,
+    "max_factor_error": 0.0,
+    "intraday_timestamp_present": 0,
+    "adjustment_conventions": [
+      "adjusted_close_supplied_separately"
+    ]
+  },
+  {
+    "symbol": "INDIA_VIX",
+    "sessions": 1731,
+    "observations": 1715,
+    "missing_sessions": 16,
+    "valid_daily_returns": 1695,
+    "adjustment_mismatches": 0,
+    "max_factor_error": 0.0,
+    "intraday_timestamp_present": 0,
+    "adjustment_conventions": [
+      "adjusted_close_supplied_separately"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE154A01025/days/1/2026-10-23/2026-01-02",
+  "retrieved_at": "2026-10-23T17:01:04.348624+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ITC",
+  "instrument_key": "NSE_EQ|INE154A01025",
+  "kind": "daily",
+  "snapshot": 2,
+  "started_at": "2026-10-23T17:01:04.226147+00:00",
+  "sha256": "7d0898210a1fdc5c939fc4e57127601366f33f487d9c16d07f507db5d574c33e",
+  "file": "private/7d0898210a1fdc5c939fc4e57127601366f33f487d9c16d07f507db5d574c33e.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

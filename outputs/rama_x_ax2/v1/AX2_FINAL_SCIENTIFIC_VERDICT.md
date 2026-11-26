@@ -1,0 +1,13 @@
+# AX2 — BLOCKED BY EXACT DATA REQUIREMENTS
+
+The predefined 16-stock pilot contains 27, 600 raw records, 27, 013 screened retrospective returns, 150 corporate-action records and five observedISINtransitions. All eight missing dates are absent from the full annual source files across every symbol and trading series. The archived publisher'sXBOMcalendar rule reproduces all eight exclusions with the installed library. This supports an upstream calendar-filter explanation; originalETLjob logs are unavailable, so the exact deletion stage remains unproven.
+
+Twelve real pilotOHLCVrecords were recovered from existing hash-boundUpstoxresponses:ICICIBANKandINFYon six missing dates each. They retain their actual 2026 observation times. The 128 pilot gaps therefore include 12 locally recovered contents and**116 remaining payload gaps**. Nothing was spliced into the old return panel or promoted into point-in-time evidence. Exact requests are in `pilot_gap_manifest.csv`and `minimal_acquisition_manifest.json`.
+
+Qualified pilot symbols:**0 of 16**. Qualified historical symbol/date observations:**0**. B2/V1 models trained on market data:**0/0**. ChronologicalOOSdecisions:**0**. B2IC, V1IC, paired incrementalIC, confidence interval and net-cost evidence:**unavailable**. Scientific verdict:**BLOCKED BY EXACT DATA REQUIREMENTS**.
+
+The smallest remaining gate is a source-specific historical availability/revision bound plus supported unit, identity and action scope over one adequately long pilot interval. An actual historical observation**or a documented conservative availability bound**can suffice; an original download timestamp is not intrinsically required. Dated sector mappings, independent-return certification andB49 approval are not prerequisites for this volume-only study. Existing lower-trust retrospective research permissions remain unchanged.
+
+**Single next action:**obtain that bounded evidence and the exact missing-day contents, then run the already frozen one-featureB2-versus-V1 comparison without expanding the model search. NoHMM, sector or neural extension is launched. No positive or negative volume-alpha conclusion can be drawn from this blocked experiment.
+
+Engineering tests passed**37/37**. All**5610 protected prior files**and**130 runtime files**match the coordinator's independent baseline atTrackBpublication. Genuine ledger and accounts are untouched. Synthetic model fits are test fixtures, not historical evidence. No market fit, model promotion, prospective recording or production approval occurred. SeparateRAMA-Rankcandidate 7 work does not upgradeAX2 data or its scientific verdict.

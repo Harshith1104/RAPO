@@ -1,0 +1,377 @@
+{
+  "$defs": {
+    "Observation": {
+      "additionalProperties": false,
+      "properties": {
+        "symbol": {
+          "title": "Symbol",
+          "type": "string"
+        },
+        "isin": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Isin"
+        },
+        "instrument_key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Instrument Key"
+        },
+        "quote_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote Id"
+        },
+        "provider": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Provider"
+        },
+        "source_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Type"
+        },
+        "market_timestamp": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Market Timestamp"
+        },
+        "provider_timestamp": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Provider Timestamp"
+        },
+        "receive_timestamp": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Receive Timestamp"
+        },
+        "price_paise": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Paise"
+        },
+        "eligible": {
+          "default": false,
+          "title": "Eligible",
+          "type": "boolean"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        }
+      },
+      "required": [
+        "symbol"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "SignalDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "strategy_id": {
+          "title": "Strategy Id",
+          "type": "string"
+        },
+        "strategy_version": {
+          "default": "SHADOW_INTERFACE_V1",
+          "title": "Strategy Version",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "evaluation_timestamp": {
+          "title": "Evaluation Timestamp",
+          "type": "string"
+        },
+        "market_session": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Market Session"
+        },
+        "candidate_local_date": {
+          "title": "Candidate Local Date",
+          "type": "string"
+        },
+        "data_availability_cutoff": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Data Availability Cutoff"
+        },
+        "feature_coverage": {
+          "additionalProperties": true,
+          "title": "Feature Coverage",
+          "type": "object"
+        },
+        "models": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Models",
+          "type": "array"
+        },
+        "forecast": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Forecast"
+        },
+        "hmm_probabilities": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hmm Probabilities"
+        },
+        "covariance": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Covariance"
+        },
+        "target_weights": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Weights"
+        },
+        "proposed_orders": {
+          "default": [],
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Proposed Orders",
+          "type": "array"
+        },
+        "preflight": {
+          "default": "BLOCKED_NO_QUALIFIED_TARGET",
+          "title": "Preflight",
+          "type": "string"
+        }
+      },
+      "required": [
+        "strategy_id",
+        "status",
+        "reasons",
+        "evaluation_timestamp",
+        "market_session",
+        "candidate_local_date",
+        "feature_coverage",
+        "models"
+      ],
+      "title": "SignalDecision",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "SHADOW_INTERFACE_V1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "decision_id": {
+      "title": "Decision Id",
+      "type": "string"
+    },
+    "request_id": {
+      "title": "Request Id",
+      "type": "string"
+    },
+    "evaluated_at": {
+      "title": "Evaluated At",
+      "type": "string"
+    },
+    "mode": {
+      "const": "SHADOW_ONLY",
+      "default": "SHADOW_ONLY",
+      "title": "Mode",
+      "type": "string"
+    },
+    "source_snapshot_hash": {
+      "title": "Source Snapshot Hash",
+      "type": "string"
+    },
+    "source": {
+      "additionalProperties": true,
+      "title": "Source",
+      "type": "object"
+    },
+    "observations": {
+      "items": {
+        "$ref": "#/$defs/Observation"
+      },
+      "title": "Observations",
+      "type": "array"
+    },
+    "strategies": {
+      "items": {
+        "$ref": "#/$defs/SignalDecision"
+      },
+      "title": "Strategies",
+      "type": "array"
+    },
+    "virtual_portfolio": {
+      "additionalProperties": true,
+      "title": "Virtual Portfolio",
+      "type": "object"
+    },
+    "actual_provider_observations_read": {
+      "title": "Actual Provider Observations Read",
+      "type": "integer"
+    },
+    "virtual_orders_executed": {
+      "const": 0,
+      "default": 0,
+      "title": "Virtual Orders Executed",
+      "type": "integer"
+    },
+    "brokerage_execution_enabled": {
+      "const": false,
+      "default": false,
+      "title": "Brokerage Execution Enabled",
+      "type": "boolean"
+    },
+    "genuine_evidence": {
+      "const": false,
+      "default": false,
+      "title": "Genuine Evidence",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "decision_id",
+    "request_id",
+    "evaluated_at",
+    "source_snapshot_hash",
+    "source",
+    "observations",
+    "strategies",
+    "virtual_portfolio",
+    "actual_provider_observations_read"
+  ],
+  "title": "ShadowDecision",
+  "type": "object"
+}

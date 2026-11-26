@@ -1,0 +1,25 @@
+{
+  "engineering": "COMPLETE",
+  "findings": {
+    "B492-F01": "FIXED",
+    "B492-F02": "FIXED",
+    "B492-F03": "FIXED",
+    "B492-F04": "FIXED",
+    "B492-F05": "FIXED",
+    "B492-F06": "FIXED",
+    "B492-F07": "FIXED"
+  },
+  "independent_safety_acceptance": "PENDING_RE_AUDIT",
+  "protocol_approval": "NOT_GRANTED",
+  "revision4": "UNAPPROVED_PRESERVED",
+  "candidate_revision5": "UNREGISTERED_UNAPPROVED_INACTIVE",
+  "new_registration": "REQUIRED",
+  "recorder": "OFF",
+  "paused": true,
+  "genuine_predictions": 0,
+  "genuine_outcomes": 0,
+  "November2_operation": "BLOCKED",
+  "full_regression_all_green": false,
+  "preserved_pre_existing_files": 5355,
+  "runtime_files": 130
+}

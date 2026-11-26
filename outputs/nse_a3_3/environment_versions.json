@@ -1,0 +1,12 @@
+{
+  "schema_version": "nse-a3.3-environment-v1",
+  "python": "3.14.7",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.18.1",
+  "hmmlearn": "0.3.3",
+  "pyarrow": "26.0.0",
+  "matplotlib": "3.11.2",
+  "git_commit": "not-a-git-worktree"
+}

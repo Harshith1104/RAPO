@@ -1,0 +1,10 @@
+{
+  "frozen_at": "2026-10-23T13:40:06.313183+00:00",
+  "code_sha256": "3d80f0078e605a981ec65389cd97a475dd543befd549f467f65a754d4bf08efc",
+  "prior_ranking_sha256": "a49a34d8b419f6b571443923ecfa481cc482a6480663b326e597becb3a45196a",
+  "comparison": "same eligible assets/dates, risk matrices only differ; daily multivariate Gaussian loss; lower better",
+  "turnover_primary": 0.9,
+  "turnover_sensitivity": 0.2,
+  "clarification": "Primary Top10 and optimized controls share .9 absolute maximum target distance (90% stock budget). .2 applies only uncertainty sensitivity, not matched ablation. No realized holdings drift is inferred.",
+  "no_selection_from_risk": true
+}

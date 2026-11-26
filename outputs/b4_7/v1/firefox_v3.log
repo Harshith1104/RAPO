@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_dividend_browser.py", line 71, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--run',default='v1');main(p.parse_args().run)
+                                                                     ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_dividend_browser.py", line 65, in main
+    exec(compile(source,'<B47_additive_browser_acceptance>','exec'),namespace);namespace['main'](run)
+                                                                               ~~~~~~~~~~~~~~~~~^^^^^
+  File "<B47_additive_browser_acceptance>", line 41, in main
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/verify_b3_1_browser.py", line 17, in trade
+    b.click("document.querySelector('.mq-trade-dock "+('.q-primary' if side=='BUY' else '.mq-sell-button')+"')")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 42, in click
+    p=json.loads(self.js("(()=>{const e="+expr+";if(!e||e.disabled)throw Error('Missing/disabled control');e.scrollIntoView({block:'center'});const r=e.getBoundingClientRect();return JSON.stringify({x:Math.round(r.x+r.width/2),y:Math.round(r.y+r.height/2)})})()"))
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/paper_trading/b2_browser.py", line 28, in js
+    if r.get('type')=='exception':raise RuntimeError(r)
+                                  ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: {'realm': '1ac216da-5463-4d4d-aba9-90e0a538a9f6', 'type': 'exception', 'exceptionDetails': {'columnNumber': 95, 'exception': {'type': 'error'}, 'lineNumber': 0, 'stackTrace': {'callFrames': [{'columnNumber': 95, 'functionName': '', 'lineNumber': 0, 'url': 'http://127.0.0.1:5174/stocks/WIPRO'}, {'columnNumber': 281, 'functionName': '', 'lineNumber': 0, 'url': 'http://127.0.0.1:5174/stocks/WIPRO'}]}, 'text': 'Error: Missing/disabled control'}}

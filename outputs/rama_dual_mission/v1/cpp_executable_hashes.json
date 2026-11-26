@@ -1,0 +1,32 @@
+[
+  {
+    "target": "nse_a3_2_tests",
+    "sha256": "2cd9d0015b09f4d37f63e65826fd0c45d89a0004113143243d77c235b5236003",
+    "scratch_sha256": "2cd9d0015b09f4d37f63e65826fd0c45d89a0004113143243d77c235b5236003",
+    "match": true
+  },
+  {
+    "target": "nse_a3_1_tests",
+    "sha256": "a9f1580576699d6a233b79d53a1a829a76633033fa8933ac213ce23942786f7f",
+    "scratch_sha256": "a9f1580576699d6a233b79d53a1a829a76633033fa8933ac213ce23942786f7f",
+    "match": true
+  },
+  {
+    "target": "nse_a2_tests",
+    "sha256": "910a1f34ab90a29dcde6e66d99365dcfd877995e85656ef496a7130be37232b9",
+    "scratch_sha256": "910a1f34ab90a29dcde6e66d99365dcfd877995e85656ef496a7130be37232b9",
+    "match": true
+  },
+  {
+    "target": "phase_a1_adversarial_regressions",
+    "sha256": "344fd46fb0df375279626d037a35e8e01da2584c876359ea87e955a64af6d0d7",
+    "scratch_sha256": "344fd46fb0df375279626d037a35e8e01da2584c876359ea87e955a64af6d0d7",
+    "match": true
+  },
+  {
+    "target": "hft_tests",
+    "sha256": "547588e1347844822e65a87557833e52525a0fa55e2a2b80063c054ed57faa3e",
+    "scratch_sha256": "547588e1347844822e65a87557833e52525a0fa55e2a2b80063c054ed57faa3e",
+    "match": true
+  }
+]

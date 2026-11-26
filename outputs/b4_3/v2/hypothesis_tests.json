@@ -1,0 +1,98 @@
+[
+  {
+    "hypothesis": "xgb_vs_momentum",
+    "mean_ic_difference": 0.08045733180214822,
+    "interval": {
+      "n": 544,
+      "mean": 0.08045733180214822,
+      "low": -0.018825242754770218,
+      "high": 0.1730176700801361,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 544,
+      "mean": 0.08045733180214822,
+      "se": 0.048544270828562205,
+      "p_value": 0.09743839281164991
+    },
+    "fold_differences": {
+      "2021": 0.014359191374321251,
+      "2022": 0.05409104804981045,
+      "2023": 0.18457174956647704
+    },
+    "holm_p": 0.22681035820674073,
+    "passes": false
+  },
+  {
+    "hypothesis": "xgb_vs_ridge",
+    "mean_ic_difference": -0.0338175903063969,
+    "interval": {
+      "n": 544,
+      "mean": -0.0338175903063969,
+      "low": -0.07068248636153827,
+      "high": 0.001462747114010869,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 544,
+      "mean": -0.0338175903063969,
+      "se": 0.017951205307639783,
+      "p_value": 0.05958366878918963
+    },
+    "fold_differences": {
+      "2021": -0.04483189597784814,
+      "2022": -0.003259747601053671,
+      "2023": -0.053901579829506864
+    },
+    "holm_p": 0.22681035820674073,
+    "passes": false
+  },
+  {
+    "hypothesis": "hmm2_vs_plain",
+    "mean_loss_difference": -0.030955857584419374,
+    "interval": {
+      "n": 387,
+      "mean": -0.030955857584419374,
+      "low": -0.06469390945457848,
+      "high": -0.0010349617877741045,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 387,
+      "mean": -0.030955857584419374,
+      "se": 0.01624470826158449,
+      "p_value": 0.05670258955168518
+    },
+    "fold_differences": {
+      "2021": -0.018956933242700428,
+      "2022": -0.03167006428879358,
+      "2023": -0.0682512569015927
+    },
+    "holm_p": 0.22681035820674073,
+    "passes": false
+  },
+  {
+    "hypothesis": "hmm2_vs_vol",
+    "mean_loss_difference": -0.02687095451632523,
+    "interval": {
+      "n": 387,
+      "mean": -0.02687095451632523,
+      "low": -0.0994529790931432,
+      "high": 0.02693293226664836,
+      "status": "DESCRIPTIVE_BLOCK_BOOTSTRAP_NOT_MULTIPLICITY_ADJUSTED"
+    },
+    "hac": {
+      "n": 387,
+      "mean": -0.02687095451632523,
+      "se": 0.031602935827643786,
+      "p_value": 0.3951762884172362
+    },
+    "fold_differences": {
+      "2021": -0.06634275847545602,
+      "2022": 0.030134401262208926,
+      "2023": -0.05523257934711887
+    },
+    "holm_p": 0.3951762884172362,
+    "passes": false
+  }
+]

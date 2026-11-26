@@ -1,0 +1,31 @@
+{
+  "sealed_at_utc": "2026-10-30T04:28:25.460893+00:00",
+  "sha256": {
+    "outputs/rama_rank_candidate9_acceptance/v1/COUNTEREXAMPLES_AND_FIX_VERIFICATION.md": "be40ce01754142ea4d1d0b1ef8c0d89f102ce57d2ac217700cddb461dd2e88bf",
+    "outputs/rama_rank_candidate9_acceptance/v1/EXACT_COMMANDS.md": "283a5f6d926e5ef9fe478c7f3dd1cf41b9fe6cda37707732cf958a9ff2f40517",
+    "outputs/rama_rank_candidate9_acceptance/v1/INDEPENDENT_ACCEPTANCE.md": "e4be607829879d866ad312357833893464f09dd6d5f38098e9bbb91faeb1b9f9",
+    "outputs/rama_rank_candidate9_acceptance/v1/PRESERVATION_RECEIPT.md": "41e0f7bad7efdff5205a40d6d03eb74e86053a84c1768cfca7f01f262cdd662d",
+    "outputs/rama_rank_candidate9_acceptance/v1/REGISTRATION_AND_OPERATOR_REVIEW.md": "0cf9b91075f6e0a09116fe797c3667a0e24c23ee1310a1ecdac1377e03b46a4e",
+    "outputs/rama_rank_candidate9_acceptance/v1/candidate7_original.xml": "34c5d52106d02be1e78eac6e79b7b3f05064acfe95b0d8afe40372b35bff5f97",
+    "outputs/rama_rank_candidate9_acceptance/v1/candidate7_original_selection.json": "132f95e9751fe6952a344b68f0f6623998fd0da0873d4fa8e187777b167db1a1",
+    "outputs/rama_rank_candidate9_acceptance/v1/candidate8_original_and_repair.xml": "f6b5a25a189328bf32987c47ee2e89123b2aa38bb22b38ac78734d731ef8795c",
+    "outputs/rama_rank_candidate9_acceptance/v1/candidate8_original_and_repair_selection.json": "d5c3d9e4e7e696104d81bb6b45bd591dbb999a304700986660262683a58dc140",
+    "outputs/rama_rank_candidate9_acceptance/v1/candidate9_acceptance_verdict.json": "b02c3267ae45c5b3557c08c672354139b89a05251fee81b2e19fe97cc2e871c1",
+    "outputs/rama_rank_candidate9_acceptance/v1/candidate9_independent.xml": "226daed0f35dc2e8011be84f8d9b408620103acf683d9ccc8b353bec7d6e1624",
+    "outputs/rama_rank_candidate9_acceptance/v1/candidate9_independent_selection.json": "e4f3b7d0da5850b07ee7ce08ba435df784842f6349a4442153adcf6caa7e50ad",
+    "outputs/rama_rank_candidate9_acceptance/v1/combined_handoff.json": "9679733a688a65ab8c52ba92faacc117abca84147c8037495128f7efcb25e4b0",
+    "outputs/rama_rank_candidate9_acceptance/v1/preservation_baseline.json": "896bceb0a07171fbc1301b9f87aeef7ac354795d4ed6f8379ed115fa33d7f4f5",
+    "outputs/rama_rank_candidate9_acceptance/v1/preservation_initial_state.json": "65e54cf7377e1e931cf78b975cbddfa1144901e4ccb34b7cea9eea55ed444469",
+    "outputs/rama_rank_candidate9_acceptance/v1/preservation_receipt.json": "2baedad1ede46fa3fa723e76697c562071b6cbde0e0b54ee321a61acbdcba1da",
+    "outputs/rama_rank_candidate9_acceptance/v1/proposed_registration_record_DRAFT.json": "f7178f71dc2e0c23eb7e304f7e3071a817c78903425a23d5c433539ff38c046d",
+    "outputs/rama_rank_candidate9_acceptance/v1/source_binding_and_reuse.json": "c97f1b75a32535771cb9385618dbe3c206a789f40b7d6c88db64000bbb1680f2",
+    "outputs/rama_rank_candidate9_acceptance/v1/test_evidence.json": "800eb849de02042e6d3c68971206c3df8cbd48f5fe5d6d0452b460fd1724fdb4",
+    "research/candidate9_independent_acceptance/v1/finish_mission.py": "439359fdf9891aa5e582292f8aa54dd42ee4a2e18e2f10dbf3330f875065c9bf",
+    "research/candidate9_independent_acceptance/v1/report.py": "9fb5b0c8f83614af7fc4efdc8df0f13b94a6fdb8fd1e012362b795a7a72fd685",
+    "research/candidate9_independent_acceptance/v1/run.py": "2212c9532644b78b5e236356ae49799e08b585a862f95e50a7d27869669f390d",
+    "research/candidate9_independent_acceptance/v1/test_acceptance.py": "15b6b4eaecb96a665ee19cb7e5b97881e02a3595f9f937d9a9bece5f9c5a7c8e"
+  },
+  "manifest_sha256": "e5840a37ca52ff2ea55b72b9dff172bd1828a419c01eebfdf198b0c329912307",
+  "integrity_only": true,
+  "registration_or_activation_authority": false
+}

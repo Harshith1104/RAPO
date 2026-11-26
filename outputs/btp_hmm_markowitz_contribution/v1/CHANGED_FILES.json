@@ -1,0 +1,35 @@
+{
+  "added_source_files": [
+    "research/btp_hmm_contribution/v1/analyze.py",
+    "research/btp_hmm_contribution/v1/charts.py",
+    "research/btp_hmm_contribution/v1/reports.py",
+    "research/btp_hmm_contribution/v1/test_analysis.py",
+    "research/btp_hmm_contribution/v1/test_api.py",
+    "research/btp_hmm_contribution/v1/verify_browser.py",
+    "research/btp_hmm_contribution/v1/finalize.py",
+    "paper_trading/hmm_contribution_api.py",
+    "paper_trading/frontend/hmm-contribution.html",
+    "paper_trading/frontend/vite.hmm-contribution.config.ts",
+    "paper_trading/frontend/src/hmm-contribution-main.tsx",
+    "paper_trading/frontend/src/ui/HMMContribution.tsx",
+    "paper_trading/frontend/tests/hmmContribution.test.mjs"
+  ],
+  "existing_files_modified": [],
+  "outputs": "outputs/btp_hmm_markowitz_contribution/v1",
+  "prior_sealed_UI_API_demo_unchanged": true,
+  "source_hashes": {
+    "research/btp_hmm_contribution/v1/analyze.py": "3a5badb71a3fb50d1723646bfb2f58273ff4672cdabc25de55c06ba9fc0d9f83",
+    "research/btp_hmm_contribution/v1/charts.py": "839c0eefed9aedecabefe453cec8063eee3cdc4112adcf6b15b87f3e0765a670",
+    "research/btp_hmm_contribution/v1/reports.py": "f0b69580174552de9be77e98e3c47a93972bd8e838795c36faf1f46ee0f6b9ef",
+    "research/btp_hmm_contribution/v1/test_analysis.py": "889671d0403228b817a1d8c139035b21b10b11a2fb4516c2937fc493cab62bc3",
+    "research/btp_hmm_contribution/v1/test_api.py": "86d7232d33c5002f3c20a7474f52723dc6a44c94e41f2ab4613462d55db49325",
+    "research/btp_hmm_contribution/v1/verify_browser.py": "805e96269f089a65208b3dd18be02855473209d17d9df10a7758efeac71ccbcf",
+    "research/btp_hmm_contribution/v1/finalize.py": "59b8c9d284b4fdf1ae5b6fb19523c68396699a0e775d6401cc608b14b045be4c",
+    "paper_trading/hmm_contribution_api.py": "5c4dba8a8539bf0645c8f243b0ac7c2df90863c01124282a7014b698452babaa",
+    "paper_trading/frontend/hmm-contribution.html": "97b9670e85fc8fc62d4cb41cd2137b0b61d795f6f06e71c7160fd54f7c6a007a",
+    "paper_trading/frontend/vite.hmm-contribution.config.ts": "46710b1323e253b4be3dfaff961292e2c8c17db227cfed134659633312cc143b",
+    "paper_trading/frontend/src/hmm-contribution-main.tsx": "31c2f1e6c27e450c4f9b7b1c9574c6966f115df3bd1a646ec56bc25bfb7a76b8",
+    "paper_trading/frontend/src/ui/HMMContribution.tsx": "c0e83e4e48c74c384b4760192a376afd618c8d25c2b7f002332d77f19765aff4",
+    "paper_trading/frontend/tests/hmmContribution.test.mjs": "e4fb0bbefbcdc4820ccec72b39d4f74165b55e1f406170d14822fbf60eed4758"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE044A01036/corporate-actions",
+  "retrieved_at": "2026-10-23T17:01:40.868879+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "SUNPHARMA",
+  "instrument_key": "NSE_EQ|INE044A01036",
+  "kind": "actions",
+  "snapshot": 1,
+  "started_at": "2026-10-23T17:01:40.387457+00:00",
+  "sha256": "ba22ce0fa3d6954555ed5a98ac5e43b83517bf4a914a98029afcc06797537715",
+  "file": "private/ba22ce0fa3d6954555ed5a98ac5e43b83517bf4a914a98029afcc06797537715.json",
+  "requested_start": "2026-01-02",
+  "requested_end": "2026-10-23",
+  "source_published_at": null
+}

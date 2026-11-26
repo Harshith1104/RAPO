@@ -1,0 +1,1223 @@
+{
+  "schema": "RAMA_SYNTHETIC_FORECAST_V1",
+  "data_class": "SYNTHETIC_QA",
+  "protocol_hash": "f799d32d4a5510aa865373292c71de31a8cf3e471c9a9a2ea7109e00a74dc2ea",
+  "model_binding": {
+    "architecture": "FIXED_RANK_BLEND_NO_FIT",
+    "protocol_hash": "f799d32d4a5510aa865373292c71de31a8cf3e471c9a9a2ea7109e00a74dc2ea",
+    "source_hashes": {
+      "research/rama_accelerated/v1/archive.py": "7c361db8fb6f59db86bb936421dd21ceec305d19e189088cf9674134d75db920",
+      "research/rama_accelerated/v1/common.py": "4df8c0da2c0c8bccbbda34583ef056174c9126a9eeea9341369a5d0bba7da3b7",
+      "research/rama_accelerated/v1/evaluation.py": "f02da942744bdac8c2eea336bd2654f4c0b7c0acd7c9f704392ee0ff921cf196"
+    },
+    "feature_contract": {
+      "required_TR_levels": 26,
+      "liquidity_bars_required": 60,
+      "older_momentum": "M_i=sum(log(1+r_TR)) over20 intervals ending s-5: levels[s-5]/levels[s-25]",
+      "reversal": "Q_i=-sum(log(1+r_TR)) over last5 intervals ending s: -log(levels[s]/levels[s-5])",
+      "s": "d-2",
+      "unit_policy": "No incompatible price/volume-era concatenation. Synthetic implementation conservatively denies mixedISIN/unit changes in60-session window; real complete action/no-action scope still required.",
+      "preprocessing": "Cross-sectional average-tie percentile ranks centred at0.5 on the identical pre-outcome admitted cohort; no fitting, scaling training or imputation",
+      "baseline": "R0=rank_pct(M)-0.5",
+      "challenger": "R1=0.5*(rank_pct(M)-0.5)+0.5*(rank_pct(Q)-0.5)",
+      "model_architecture": "Deterministic fixed rank-score models; no Ridge refit, fitted coefficients, training window,validation calibration or retraining",
+      "tuning_budget": 0,
+      "score_model_version": "SHA256(protocol+feature_contract+implementation_source_hashes)"
+    },
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "training_dates": 0,
+    "retraining": "NONE"
+  },
+  "decision_session": "2040-04-02",
+  "forecast_cutoff": "2040-04-02T09:00:00+05:30",
+  "information_session": "2040-03-29",
+  "evidence_snapshot_hash": "e8b40a26679e6bd7e714606c648691182c1c69dfebe1c521868e4835c035ebee",
+  "source_event_hashes": [
+    "10c009fca6bba07ab42535644fe5893d983c0d98c0cd5b8eba3c7898f640b6df",
+    "10f20072f8e0f7be9c6081eda24b2a212cef56aaddc79168ef9a71688d4aacbe",
+    "24a1303884115b5bd9fedced2b1f9adc52611fa336162ffac859d9027d01e8f9",
+    "24bc3758e8939e3c832a1a96b3ed6dc6ba9bb73f46d6a368e785687547c9767c",
+    "710bf211a8afe38a5f443f177550a95bf6432662bc241c42a926e3ec433a620b",
+    "991b083f983ed9def5a216e5cc74d9102b0cce130c8167d82d2d07ea3f033c57",
+    "a2cef0314aea0566cf556fe5bcf48e45881ddded071f974df2fbfbab8c30e38b",
+    "b52933dff4416cb77b9b97b21ec0bcf9e7da06e626252246354d5af6a20189f3",
+    "b65ae2f08707357920ad2b394cb29527bd18004349917421f3a8e3254125f13a",
+    "c20b06ff88622bed612069af9aac64549c93de657ea775d481fdcd75ada86ac6"
+  ],
+  "monthly_universe": {
+    "month": "2040-04",
+    "selection_session": "2040-04-02",
+    "members": [
+      "QA000",
+      "QA001",
+      "QA002",
+      "QA003",
+      "QA004",
+      "QA005",
+      "QA006",
+      "QA007",
+      "QA008",
+      "QA009",
+      "QA010",
+      "QA011",
+      "QA012",
+      "QA013",
+      "QA014",
+      "QA015",
+      "QA016",
+      "QA017",
+      "QA018",
+      "QA019",
+      "QA020",
+      "QA021",
+      "QA022",
+      "QA023",
+      "QA024",
+      "QA025",
+      "QA026",
+      "QA027",
+      "QA028",
+      "QA029",
+      "QA030",
+      "QA031",
+      "QA032",
+      "QA033",
+      "QA034",
+      "QA035",
+      "QA036",
+      "QA037",
+      "QA038",
+      "QA039",
+      "QA040",
+      "QA041",
+      "QA042",
+      "QA043",
+      "QA044",
+      "QA045",
+      "QA046",
+      "QA047",
+      "QA048",
+      "QA049",
+      "QA050",
+      "QA051",
+      "QA052",
+      "QA053",
+      "QA054",
+      "QA055",
+      "QA056",
+      "QA057",
+      "QA058",
+      "QA059",
+      "QA060",
+      "QA061",
+      "QA062",
+      "QA063",
+      "QA064",
+      "QA065",
+      "QA066",
+      "QA067",
+      "QA068",
+      "QA069",
+      "QA070",
+      "QA071",
+      "QA072",
+      "QA073",
+      "QA074",
+      "QA075",
+      "QA076",
+      "QA077",
+      "QA078",
+      "QA079",
+      "QA080",
+      "QA081",
+      "QA082",
+      "QA083",
+      "QA084",
+      "QA085",
+      "QA086",
+      "QA087",
+      "QA088",
+      "QA089",
+      "QA090",
+      "QA091",
+      "QA092",
+      "QA093",
+      "QA094",
+      "QA095",
+      "QA096",
+      "QA097",
+      "QA098",
+      "QA099"
+    ],
+    "selection_snapshot": "e8b40a26679e6bd7e714606c648691182c1c69dfebe1c521868e4835c035ebee",
+    "universe_hash": "49bdc70cd3402a2f4952b011d7fdb3a9fa58c992fa13c1cad0d177d06d840ff3"
+  },
+  "cohort": [
+    {
+      "security_id": "QA000",
+      "symbol": "QA000",
+      "isin": "INE000000005",
+      "median_turnover_INR": 100000000.0,
+      "M": -0.016984890458976665,
+      "Q": 0.006058044764973403,
+      "baseline": -0.385,
+      "challenger": 0.010000000000000009
+    },
+    {
+      "security_id": "QA001",
+      "symbol": "QA001",
+      "isin": "INE000000013",
+      "median_turnover_INR": 99990000.0,
+      "M": -0.013904058405068476,
+      "Q": 0.003945949895362233,
+      "baseline": -0.305,
+      "challenger": -0.009999999999999981
+    },
+    {
+      "security_id": "QA002",
+      "symbol": "QA002",
+      "isin": "INE000000021",
+      "median_turnover_INR": 99980000.0,
+      "M": -0.011024592849802062,
+      "Q": 0.001839347864025953,
+      "baseline": -0.22499999999999998,
+      "challenger": -0.015000000000000013
+    },
+    {
+      "security_id": "QA003",
+      "symbol": "QA003",
+      "isin": "INE000000039",
+      "median_turnover_INR": 99970000.0,
+      "M": -0.008239335777920687,
+      "Q": -0.00015657388622791757,
+      "baseline": -0.185,
+      "challenger": -0.08499999999999999
+    },
+    {
+      "security_id": "QA004",
+      "symbol": "QA004",
+      "isin": "INE000000047",
+      "median_turnover_INR": 99960000.0,
+      "M": -0.005432196392267663,
+      "Q": -0.0019470656176165946,
+      "baseline": -0.11499999999999999,
+      "challenger": -0.135
+    },
+    {
+      "security_id": "QA005",
+      "symbol": "QA005",
+      "isin": "INE000000054",
+      "median_turnover_INR": 99950000.0,
+      "M": -0.002489253319198248,
+      "Q": -0.003456793498656907,
+      "baseline": -0.044999999999999984,
+      "challenger": -0.165
+    },
+    {
+      "security_id": "QA006",
+      "symbol": "QA006",
+      "isin": "INE000000062",
+      "median_turnover_INR": 99940000.0,
+      "M": 0.0006903525526382737,
+      "Q": -0.004637022472022245,
+      "baseline": 0.03500000000000003,
+      "challenger": -0.175
+    },
+    {
+      "security_id": "QA007",
+      "symbol": "QA007",
+      "isin": "INE000000070",
+      "median_turnover_INR": 99930000.0,
+      "M": 0.004184784899502247,
+      "Q": -0.005470318569964938,
+      "baseline": 0.11499999999999999,
+      "challenger": -0.14500000000000002
+    },
+    {
+      "security_id": "QA008",
+      "symbol": "QA008",
+      "isin": "INE000000088",
+      "median_turnover_INR": 99920000.0,
+      "M": 0.008042063521617848,
+      "Q": -0.005972301370746891,
+      "baseline": 0.19499999999999995,
+      "challenger": -0.11500000000000002
+    },
+    {
+      "security_id": "QA009",
+      "symbol": "QA009",
+      "isin": "INE000000096",
+      "median_turnover_INR": 99910000.0,
+      "M": 0.012275509778679528,
+      "Q": -0.006190245831966479,
+      "baseline": 0.275,
+      "challenger": -0.07999999999999999
+    },
+    {
+      "security_id": "QA010",
+      "symbol": "QA010",
+      "isin": "INE000000104",
+      "median_turnover_INR": 99900000.0,
+      "M": 0.01686251169494213,
+      "Q": -0.006198632994921738,
+      "baseline": 0.385,
+      "challenger": -0.03
+    },
+    {
+      "security_id": "QA011",
+      "symbol": "QA011",
+      "isin": "INE000000112",
+      "median_turnover_INR": 99890000.0,
+      "M": -0.022248904674149195,
+      "Q": 0.004906852163904851,
+      "baseline": -0.475,
+      "challenger": -0.065
+    },
+    {
+      "security_id": "QA012",
+      "symbol": "QA012",
+      "isin": "INE000000120",
+      "median_turnover_INR": 99880000.0,
+      "M": -0.017143413519267625,
+      "Q": 0.005020573713688137,
+      "baseline": -0.395,
+      "challenger": -0.020000000000000018
+    },
+    {
+      "security_id": "QA013",
+      "symbol": "QA013",
+      "isin": "INE000000138",
+      "median_turnover_INR": 99870000.0,
+      "M": -0.011930417657540104,
+      "Q": 0.0050371289117441265,
+      "baseline": -0.255,
+      "challenger": 0.05499999999999999
+    },
+    {
+      "security_id": "QA014",
+      "symbol": "QA014",
+      "isin": "INE000000146",
+      "median_turnover_INR": 99860000.0,
+      "M": -0.006725193630688686,
+      "Q": 0.004859376406405325,
+      "baseline": -0.135,
+      "challenger": 0.09999999999999998
+    },
+    {
+      "security_id": "QA015",
+      "symbol": "QA015",
+      "isin": "INE000000153",
+      "median_turnover_INR": 99850000.0,
+      "M": -0.0016423556608708978,
+      "Q": 0.004408862330660845,
+      "baseline": -0.034999999999999976,
+      "challenger": 0.13999999999999999
+    },
+    {
+      "security_id": "QA016",
+      "symbol": "QA016",
+      "isin": "INE000000161",
+      "median_turnover_INR": 99840000.0,
+      "M": 0.003215036292593787,
+      "Q": 0.0036333066234224276,
+      "baseline": 0.06499999999999995,
+      "challenger": 0.16499999999999998
+    },
+    {
+      "security_id": "QA017",
+      "symbol": "QA017",
+      "isin": "INE000000179",
+      "median_turnover_INR": 99830000.0,
+      "M": 0.0077652809295623015,
+      "Q": 0.002511537738702607,
+      "baseline": 0.16500000000000004,
+      "challenger": 0.20500000000000002
+    },
+    {
+      "security_id": "QA018",
+      "symbol": "QA018",
+      "isin": "INE000000187",
+      "median_turnover_INR": 99820000.0,
+      "M": 0.01195582549096219,
+      "Q": 0.001055423567837721,
+      "baseline": 0.265,
+      "challenger": 0.21000000000000002
+    },
+    {
+      "security_id": "QA019",
+      "symbol": "QA019",
+      "isin": "INE000000195",
+      "median_turnover_INR": 99810000.0,
+      "M": 0.015768297917926333,
+      "Q": -0.0006913530118799471,
+      "baseline": 0.365,
+      "challenger": 0.165
+    },
+    {
+      "security_id": "QA020",
+      "symbol": "QA020",
+      "isin": "INE000000203",
+      "median_turnover_INR": 99800000.0,
+      "M": 0.019220293059891702,
+      "Q": -0.0026575225688665327,
+      "baseline": 0.44499999999999995,
+      "challenger": 0.09499999999999997
+    },
+    {
+      "security_id": "QA021",
+      "symbol": "QA021",
+      "isin": "INE000000211",
+      "median_turnover_INR": 99790000.0,
+      "M": 0.022363729602126625,
+      "Q": -0.004751034515289909,
+      "baseline": 0.475,
+      "challenger": 0.03999999999999998
+    },
+    {
+      "security_id": "QA022",
+      "symbol": "QA022",
+      "isin": "INE000000229",
+      "median_turnover_INR": 99780000.0,
+      "M": -0.018715696467370257,
+      "Q": 0.004131118038751325,
+      "baseline": -0.425,
+      "challenger": -0.06499999999999997
+    },
+    {
+      "security_id": "QA023",
+      "symbol": "QA023",
+      "isin": "INE000000237",
+      "median_turnover_INR": 99770000.0,
+      "M": -0.01591499405746699,
+      "Q": 0.002095242636648287,
+      "baseline": -0.355,
+      "challenger": -0.07
+    },
+    {
+      "security_id": "QA024",
+      "symbol": "QA024",
+      "isin": "INE000000245",
+      "median_turnover_INR": 99760000.0,
+      "M": -0.013123814547088664,
+      "Q": 0.00024093153336135487,
+      "baseline": -0.28500000000000003,
+      "challenger": -0.12
+    },
+    {
+      "security_id": "QA025",
+      "symbol": "QA025",
+      "isin": "INE000000252",
+      "median_turnover_INR": 99750000.0,
+      "M": -0.010226556973911727,
+      "Q": -0.001350477954788154,
+      "baseline": -0.21500000000000002,
+      "challenger": -0.165
+    },
+    {
+      "security_id": "QA026",
+      "symbol": "QA026",
+      "isin": "INE000000260",
+      "median_turnover_INR": 99740000.0,
+      "M": -0.00711784115495373,
+      "Q": -0.0026225382863716007,
+      "baseline": -0.14500000000000002,
+      "challenger": -0.19
+    },
+    {
+      "security_id": "QA027",
+      "symbol": "QA027",
+      "isin": "INE000000278",
+      "median_turnover_INR": 99730000.0,
+      "M": -0.003712576666784706,
+      "Q": -0.003549115751131815,
+      "baseline": -0.065,
+      "challenger": -0.18000000000000002
+    },
+    {
+      "security_id": "QA028",
+      "symbol": "QA028",
+      "isin": "INE000000286",
+      "median_turnover_INR": 99720000.0,
+      "M": 4.5922456017422064e-05,
+      "Q": -0.004136966115789065,
+      "baseline": 0.015000000000000013,
+      "challenger": -0.15
+    },
+    {
+      "security_id": "QA029",
+      "symbol": "QA029",
+      "isin": "INE000000294",
+      "median_turnover_INR": 99710000.0,
+      "M": 0.00418055211950108,
+      "Q": -0.004425184903117163,
+      "baseline": 0.10499999999999998,
+      "challenger": -0.125
+    },
+    {
+      "security_id": "QA030",
+      "symbol": "QA030",
+      "isin": "INE000000302",
+      "median_turnover_INR": 99700000.0,
+      "M": 0.008678268507393838,
+      "Q": -0.004481549615939606,
+      "baseline": 0.20499999999999996,
+      "challenger": -0.08000000000000002
+    },
+    {
+      "security_id": "QA031",
+      "symbol": "QA031",
+      "isin": "INE000000310",
+      "median_turnover_INR": 99690000.0,
+      "M": 0.01349136714082011,
+      "Q": -0.004396076888524725,
+      "baseline": 0.30500000000000005,
+      "challenger": -0.019999999999999962
+    },
+    {
+      "security_id": "QA032",
+      "symbol": "QA032",
+      "isin": "INE000000328",
+      "median_turnover_INR": 99680000.0,
+      "M": 0.01854205541208742,
+      "Q": -0.00427240194361822,
+      "baseline": 0.42500000000000004,
+      "challenger": 0.05000000000000002
+    },
+    {
+      "security_id": "QA033",
+      "symbol": "QA033",
+      "isin": "INE000000336",
+      "median_turnover_INR": 99670000.0,
+      "M": -0.02026574494968436,
+      "Q": 0.0067810878352112525,
+      "baseline": -0.455,
+      "challenger": -0.005000000000000032
+    },
+    {
+      "security_id": "QA034",
+      "symbol": "QA034",
+      "isin": "INE000000344",
+      "median_turnover_INR": 99660000.0,
+      "M": -0.0150455691957605,
+      "Q": 0.006663758643229656,
+      "baseline": -0.325,
+      "challenger": 0.05500000000000002
+    },
+    {
+      "security_id": "QA035",
+      "symbol": "QA035",
+      "isin": "INE000000351",
+      "median_turnover_INR": 99650000.0,
+      "M": -0.009917718095443284,
+      "Q": 0.006292420722116887,
+      "baseline": -0.20500000000000002,
+      "challenger": 0.10500000000000001
+    },
+    {
+      "security_id": "QA036",
+      "symbol": "QA036",
+      "isin": "INE000000369",
+      "median_turnover_INR": 99640000.0,
+      "M": -0.004989377468748835,
+      "Q": 0.005607169742485318,
+      "baseline": -0.10499999999999998,
+      "challenger": 0.14
+    },
+    {
+      "security_id": "QA037",
+      "symbol": "QA037",
+      "isin": "INE000000377",
+      "median_turnover_INR": 99630000.0,
+      "M": -0.0003488434534224538,
+      "Q": 0.004578167050512505,
+      "baseline": -0.0050000000000000044,
+      "challenger": 0.15999999999999998
+    },
+    {
+      "security_id": "QA038",
+      "symbol": "QA038",
+      "isin": "INE000000385",
+      "median_turnover_INR": 99620000.0,
+      "M": 0.003942889958516993,
+      "Q": 0.0032084042936011414,
+      "baseline": 0.08499999999999996,
+      "challenger": 0.16999999999999998
+    },
+    {
+      "security_id": "QA039",
+      "symbol": "QA039",
+      "isin": "INE000000393",
+      "median_turnover_INR": 99610000.0,
+      "M": 0.007857962692532361,
+      "Q": 0.001533323120635366,
+      "baseline": 0.18500000000000005,
+      "challenger": 0.18500000000000005
+    },
+    {
+      "security_id": "QA040",
+      "symbol": "QA040",
+      "isin": "INE000000401",
+      "median_turnover_INR": 99600000.0,
+      "M": 0.011404337115173746,
+      "Q": -0.00038263838355589996,
+      "baseline": 0.255,
+      "challenger": 0.125
+    },
+    {
+      "security_id": "QA041",
+      "symbol": "QA041",
+      "isin": "INE000000419",
+      "median_turnover_INR": 99590000.0,
+      "M": 0.014625074725471698,
+      "Q": -0.0024522153760448973,
+      "baseline": 0.33499999999999996,
+      "challenger": 0.06999999999999998
+    },
+    {
+      "security_id": "QA042",
+      "symbol": "QA042",
+      "isin": "INE000000427",
+      "median_turnover_INR": 99580000.0,
+      "M": 0.017594256720926182,
+      "Q": -0.004573603894670875,
+      "baseline": 0.405,
+      "challenger": 0.015000000000000013
+    },
+    {
+      "security_id": "QA043",
+      "symbol": "QA043",
+      "isin": "INE000000435",
+      "median_turnover_INR": 99570000.0,
+      "M": 0.020409928013546796,
+      "Q": -0.006640088106449227,
+      "baseline": 0.45499999999999996,
+      "challenger": -0.0050000000000000044
+    },
+    {
+      "security_id": "QA044",
+      "symbol": "QA044",
+      "isin": "INE000000443",
+      "median_turnover_INR": 99560000.0,
+      "M": -0.02081088294951794,
+      "Q": 0.0024487860804107697,
+      "baseline": -0.46499999999999997,
+      "challenger": -0.11499999999999999
+    },
+    {
+      "security_id": "QA045",
+      "symbol": "QA045",
+      "isin": "INE000000450",
+      "median_turnover_INR": 99550000.0,
+      "M": -0.017951664805554657,
+      "Q": 0.0007797898420944804,
+      "baseline": -0.405,
+      "challenger": -0.15500000000000003
+    },
+    {
+      "security_id": "QA046",
+      "symbol": "QA046",
+      "isin": "INE000000468",
+      "median_turnover_INR": 99540000.0,
+      "M": -0.0149076649838209,
+      "Q": -0.0005822058243261097,
+      "baseline": -0.315,
+      "challenger": -0.17
+    },
+    {
+      "security_id": "QA047",
+      "symbol": "QA047",
+      "isin": "INE000000476",
+      "median_turnover_INR": 99530000.0,
+      "M": -0.011587454991955681,
+      "Q": -0.0016025544995459384,
+      "baseline": -0.245,
+      "challenger": -0.195
+    },
+    {
+      "security_id": "QA048",
+      "symbol": "QA048",
+      "isin": "INE000000484",
+      "median_turnover_INR": 99520000.0,
+      "M": -0.007926073352364504,
+      "Q": -0.002279108468092872,
+      "baseline": -0.16499999999999998,
+      "challenger": -0.175
+    },
+    {
+      "security_id": "QA049",
+      "symbol": "QA049",
+      "isin": "INE000000492",
+      "median_turnover_INR": 99510000.0,
+      "M": -0.0038912054853490474,
+      "Q": -0.002642518621561507,
+      "baseline": -0.07500000000000001,
+      "challenger": -0.16
+    },
+    {
+      "security_id": "QA050",
+      "symbol": "QA050",
+      "isin": "INE000000500",
+      "median_turnover_INR": 99500000.0,
+      "M": 0.0005137658191509686,
+      "Q": -0.0027533915762179006,
+      "baseline": 0.025000000000000022,
+      "challenger": -0.125
+    },
+    {
+      "security_id": "QA051",
+      "symbol": "QA051",
+      "isin": "INE000000518",
+      "median_turnover_INR": 99490000.0,
+      "M": 0.00525011913174378,
+      "Q": -0.0026965456257990184,
+      "baseline": 0.135,
+      "challenger": -0.065
+    },
+    {
+      "security_id": "QA052",
+      "symbol": "QA052",
+      "isin": "INE000000526",
+      "median_turnover_INR": 99480000.0,
+      "M": 0.010247514615102205,
+      "Q": -0.002572900645191112,
+      "baseline": 0.235,
+      "challenger": 0.0050000000000000044
+    },
+    {
+      "security_id": "QA053",
+      "symbol": "QA053",
+      "isin": "INE000000534",
+      "median_turnover_INR": 99470000.0,
+      "M": 0.015410710157963692,
+      "Q": -0.002489784121051386,
+      "baseline": 0.345,
+      "challenger": 0.06999999999999998
+    },
+    {
+      "security_id": "QA054",
+      "symbol": "QA054",
+      "isin": "INE000000542",
+      "median_turnover_INR": 99460000.0,
+      "M": 0.020628629022339418,
+      "Q": -0.002550604593897887,
+      "baseline": 0.46499999999999997,
+      "challenger": 0.12499999999999997
+    },
+    {
+      "security_id": "QA055",
+      "symbol": "QA055",
+      "isin": "INE000000559",
+      "median_turnover_INR": 99450000.0,
+      "M": -0.018210699192930058,
+      "Q": 0.008153992394747789,
+      "baseline": -0.415,
+      "challenger": 0.035
+    },
+    {
+      "security_id": "QA056",
+      "symbol": "QA056",
+      "isin": "INE000000567",
+      "median_turnover_INR": 99440000.0,
+      "M": -0.013217813939780498,
+      "Q": 0.007556881693689732,
+      "baseline": -0.29500000000000004,
+      "challenger": 0.08499999999999996
+    },
+    {
+      "security_id": "QA057",
+      "symbol": "QA057",
+      "isin": "INE000000575",
+      "median_turnover_INR": 99430000.0,
+      "M": -0.008491414124005559,
+      "Q": 0.0066208624694894525,
+      "baseline": -0.195,
+      "challenger": 0.11500000000000002
+    },
+    {
+      "security_id": "QA058",
+      "symbol": "QA058",
+      "isin": "INE000000583",
+      "median_turnover_INR": 99420000.0,
+      "M": -0.004100511872482393,
+      "Q": 0.005340022327202654,
+      "baseline": -0.08500000000000002,
+      "challenger": 0.145
+    },
+    {
+      "security_id": "QA059",
+      "symbol": "QA059",
+      "isin": "INE000000591",
+      "median_turnover_INR": 99410000.0,
+      "M": -8.226016679024895e-05,
+      "Q": 0.0037413109869604,
+      "baseline": 0.0050000000000000044,
+      "challenger": 0.14
+    },
+    {
+      "security_id": "QA060",
+      "symbol": "QA060",
+      "isin": "INE000000609",
+      "median_turnover_INR": 99400000.0,
+      "M": 0.003561618483750806,
+      "Q": 0.001881887555843953,
+      "baseline": 0.07499999999999996,
+      "challenger": 0.13999999999999996
+    },
+    {
+      "security_id": "QA061",
+      "symbol": "QA061",
+      "isin": "INE000000617",
+      "median_turnover_INR": 99390000.0,
+      "M": 0.006865032509539404,
+      "Q": -0.0001563700151772096,
+      "baseline": 0.14500000000000002,
+      "challenger": 0.08500000000000002
+    },
+    {
+      "security_id": "QA062",
+      "symbol": "QA062",
+      "isin": "INE000000625",
+      "median_turnover_INR": 99380000.0,
+      "M": 0.009894318280995407,
+      "Q": -0.0022746543707237166,
+      "baseline": 0.22499999999999998,
+      "challenger": 0.024999999999999994
+    },
+    {
+      "security_id": "QA063",
+      "symbol": "QA063",
+      "isin": "INE000000633",
+      "median_turnover_INR": 99370000.0,
+      "M": 0.012741928197024244,
+      "Q": -0.0043665804982939704,
+      "baseline": 0.29500000000000004,
+      "challenger": -0.019999999999999962
+    },
+    {
+      "security_id": "QA064",
+      "symbol": "QA064",
+      "isin": "INE000000641",
+      "median_turnover_INR": 99360000.0,
+      "M": 0.015517607351830165,
+      "Q": -0.006328233542798323,
+      "baseline": 0.355,
+      "challenger": -0.05000000000000002
+    },
+    {
+      "security_id": "QA065",
+      "symbol": "QA065",
+      "isin": "INE000000658",
+      "median_turnover_INR": 99350000.0,
+      "M": 0.018337903614674467,
+      "Q": -0.008067989937755371,
+      "baseline": 0.41500000000000004,
+      "challenger": -0.034999999999999976
+    },
+    {
+      "security_id": "QA066",
+      "symbol": "QA066",
+      "isin": "INE000000666",
+      "median_turnover_INR": 99340000.0,
+      "M": -0.02268059687375068,
+      "Q": 0.0014836971256011466,
+      "baseline": -0.485,
+      "challenger": -0.15999999999999998
+    },
+    {
+      "security_id": "QA067",
+      "symbol": "QA067",
+      "isin": "INE000000674",
+      "median_turnover_INR": 99330000.0,
+      "M": -0.01944072764561522,
+      "Q": 0.00036973329308853664,
+      "baseline": -0.435,
+      "challenger": -0.18999999999999997
+    },
+    {
+      "security_id": "QA068",
+      "symbol": "QA068",
+      "isin": "INE000000682",
+      "median_turnover_INR": 99320000.0,
+      "M": -0.01587411818819362,
+      "Q": -0.0003977476558780779,
+      "baseline": -0.345,
+      "challenger": -0.18
+    },
+    {
+      "security_id": "QA069",
+      "symbol": "QA069",
+      "isin": "INE000000690",
+      "median_turnover_INR": 99310000.0,
+      "M": -0.011939256475664628,
+      "Q": -0.0008407459226402736,
+      "baseline": -0.265,
+      "challenger": -0.165
+    },
+    {
+      "security_id": "QA070",
+      "symbol": "QA070",
+      "isin": "INE000000708",
+      "median_turnover_INR": 99300000.0,
+      "M": -0.0076298381678796545,
+      "Q": -0.0010122806159920117,
+      "baseline": -0.15500000000000003,
+      "challenger": -0.13
+    },
+    {
+      "security_id": "QA071",
+      "symbol": "QA071",
+      "isin": "INE000000716",
+      "median_turnover_INR": 99290000.0,
+      "M": -0.002975331700038275,
+      "Q": -0.0009913832985839477,
+      "baseline": -0.05499999999999999,
+      "challenger": -0.07
+    },
+    {
+      "security_id": "QA072",
+      "symbol": "QA072",
+      "isin": "INE000000724",
+      "median_turnover_INR": 99280000.0,
+      "M": 0.001961863099265493,
+      "Q": -0.0008755550993582162,
+      "baseline": 0.04500000000000004,
+      "challenger": -0.014999999999999986
+    },
+    {
+      "security_id": "QA073",
+      "symbol": "QA073",
+      "isin": "INE000000732",
+      "median_turnover_INR": 99270000.0,
+      "M": 0.007092379872253751,
+      "Q": -0.000771409726572081,
+      "baseline": 0.15500000000000003,
+      "challenger": 0.05500000000000002
+    },
+    {
+      "security_id": "QA074",
+      "symbol": "QA074",
+      "isin": "INE000000740",
+      "median_turnover_INR": 99260000.0,
+      "M": 0.012308399181221397,
+      "Q": -0.0007844174415820859,
+      "baseline": 0.28500000000000003,
+      "challenger": 0.11500000000000002
+    },
+    {
+      "security_id": "QA075",
+      "symbol": "QA075",
+      "isin": "INE000000757",
+      "median_turnover_INR": 99250000.0,
+      "M": 0.01749390108291138,
+      "Q": -0.001008761988244622,
+      "baseline": 0.395,
+      "challenger": 0.15000000000000002
+    },
+    {
+      "security_id": "QA076",
+      "symbol": "QA076",
+      "isin": "INE000000765",
+      "median_turnover_INR": 99240000.0,
+      "M": 0.022535689277312088,
+      "Q": -0.0015183102428482087,
+      "baseline": 0.485,
+      "challenger": 0.175
+    },
+    {
+      "security_id": "QA077",
+      "symbol": "QA077",
+      "isin": "INE000000773",
+      "median_turnover_INR": 99230000.0,
+      "M": -0.01666146850744976,
+      "Q": 0.008639329887037306,
+      "baseline": -0.375,
+      "challenger": 0.06
+    },
+    {
+      "security_id": "QA078",
+      "symbol": "QA078",
+      "isin": "INE000000781",
+      "median_turnover_INR": 99220000.0,
+      "M": -0.012174091549947974,
+      "Q": 0.007449367574796639,
+      "baseline": -0.275,
+      "challenger": 0.08999999999999997
+    },
+    {
+      "security_id": "QA079",
+      "symbol": "QA079",
+      "isin": "INE000000799",
+      "median_turnover_INR": 99210000.0,
+      "M": -0.008052784786900524,
+      "Q": 0.005931172536067564,
+      "baseline": -0.175,
+      "challenger": 0.11000000000000001
+    },
+    {
+      "security_id": "QA080",
+      "symbol": "QA080",
+      "isin": "INE000000807",
+      "median_turnover_INR": 99200000.0,
+      "M": -0.004308940980760845,
+      "Q": 0.004134226503496485,
+      "baseline": -0.09499999999999997,
+      "challenger": 0.10500000000000004
+    },
+    {
+      "security_id": "QA081",
+      "symbol": "QA081",
+      "isin": "INE000000815",
+      "median_turnover_INR": 99190000.0,
+      "M": -0.000918037063578403,
+      "Q": 0.002134455496286769,
+      "baseline": -0.015000000000000013,
+      "challenger": 0.10499999999999998
+    },
+    {
+      "security_id": "QA082",
+      "symbol": "QA082",
+      "isin": "INE000000823",
+      "median_turnover_INR": 99180000.0,
+      "M": 0.0021780606430512606,
+      "Q": 2.6992001986414493e-05,
+      "baseline": 0.05500000000000005,
+      "challenger": 0.04500000000000004
+    },
+    {
+      "security_id": "QA083",
+      "symbol": "QA083",
+      "isin": "INE000000831",
+      "median_turnover_INR": 99170000.0,
+      "M": 0.005065571925086942,
+      "Q": -0.0020828384853324167,
+      "baseline": 0.125,
+      "challenger": -0.01999999999999999
+    },
+    {
+      "security_id": "QA084",
+      "symbol": "QA084",
+      "isin": "INE000000849",
+      "median_turnover_INR": 99160000.0,
+      "M": 0.007850579303902094,
+      "Q": -0.004089468074988112,
+      "baseline": 0.17500000000000004,
+      "challenger": -0.06499999999999997
+    },
+    {
+      "security_id": "QA085",
+      "symbol": "QA085",
+      "isin": "INE000000856",
+      "median_turnover_INR": 99150000.0,
+      "M": 0.010648891336725974,
+      "Q": -0.005897059331532617,
+      "baseline": 0.245,
+      "challenger": -0.08499999999999999
+    },
+    {
+      "security_id": "QA086",
+      "symbol": "QA086",
+      "isin": "INE000000864",
+      "median_turnover_INR": 99140000.0,
+      "M": 0.013574967652073333,
+      "Q": -0.007428583666069244,
+      "baseline": 0.31499999999999995,
+      "challenger": -0.08000000000000002
+    },
+    {
+      "security_id": "QA087",
+      "symbol": "QA087",
+      "isin": "INE000000872",
+      "median_turnover_INR": 99130000.0,
+      "M": 0.01673097416916214,
+      "Q": -0.008633161432056724,
+      "baseline": 0.375,
+      "challenger": -0.06
+    },
+    {
+      "security_id": "QA088",
+      "symbol": "QA088",
+      "isin": "INE000000880",
+      "median_turnover_INR": 99120000.0,
+      "M": -0.0237985942055019,
+      "Q": 0.0015079394088877152,
+      "baseline": -0.495,
+      "challenger": -0.15999999999999998
+    },
+    {
+      "security_id": "QA089",
+      "symbol": "QA089",
+      "isin": "INE000000898",
+      "median_turnover_INR": 99110000.0,
+      "M": -0.019963280260999028,
+      "Q": 0.0009815067923293341,
+      "baseline": -0.445,
+      "challenger": -0.15
+    },
+    {
+      "security_id": "QA090",
+      "symbol": "QA090",
+      "isin": "INE000000906",
+      "median_turnover_INR": 99100000.0,
+      "M": -0.01575155163390729,
+      "Q": 0.0007435767465722165,
+      "baseline": -0.33499999999999996,
+      "challenger": -0.125
+    },
+    {
+      "security_id": "QA091",
+      "symbol": "QA091",
+      "isin": "INE000000914",
+      "median_turnover_INR": 99090000.0,
+      "M": -0.011183417568659593,
+      "Q": 0.0007214516489399969,
+      "baseline": -0.235,
+      "challenger": -0.08000000000000002
+    },
+    {
+      "security_id": "QA092",
+      "symbol": "QA092",
+      "isin": "INE000000922",
+      "median_turnover_INR": 99080000.0,
+      "M": -0.006312905134062241,
+      "Q": 0.0008217280442455177,
+      "baseline": -0.125,
+      "challenger": -0.0050000000000000044
+    },
+    {
+      "security_id": "QA093",
+      "symbol": "QA093",
+      "isin": "INE000000930",
+      "median_turnover_INR": 99070000.0,
+      "M": -0.0012228873492938774,
+      "Q": 0.0009392502166978289,
+      "baseline": -0.025000000000000022,
+      "challenger": 0.04999999999999999
+    },
+    {
+      "security_id": "QA094",
+      "symbol": "QA094",
+      "isin": "INE000000948",
+      "median_turnover_INR": 99060000.0,
+      "M": 0.0039828173501677,
+      "Q": 0.000967222195279227,
+      "baseline": 0.09499999999999997,
+      "challenger": 0.11499999999999999
+    },
+    {
+      "security_id": "QA095",
+      "symbol": "QA095",
+      "isin": "INE000000955",
+      "median_turnover_INR": 99050000.0,
+      "M": 0.009189320948980395,
+      "Q": 0.0008074817886489782,
+      "baseline": 0.21499999999999997,
+      "challenger": 0.15999999999999998
+    },
+    {
+      "security_id": "QA096",
+      "symbol": "QA096",
+      "isin": "INE000000963",
+      "median_turnover_INR": 99040000.0,
+      "M": 0.014281583546752685,
+      "Q": 0.0003799227034839703,
+      "baseline": 0.32499999999999996,
+      "challenger": 0.19499999999999995
+    },
+    {
+      "security_id": "QA097",
+      "symbol": "QA097",
+      "isin": "INE000000971",
+      "median_turnover_INR": 99030000.0,
+      "M": 0.01915534533802088,
+      "Q": -0.00036985730501370995,
+      "baseline": 0.43500000000000005,
+      "challenger": 0.22000000000000003
+    },
+    {
+      "security_id": "QA098",
+      "symbol": "QA098",
+      "isin": "INE000000989",
+      "median_turnover_INR": 99020000.0,
+      "M": 0.023727044017679333,
+      "Q": -0.001465415661455971,
+      "baseline": 0.495,
+      "challenger": 0.185
+    },
+    {
+      "security_id": "QA099",
+      "symbol": "QA099",
+      "isin": "INE000000997",
+      "median_turnover_INR": 99010000.0,
+      "M": -0.016053837780503954,
+      "Q": 0.008101599752919242,
+      "baseline": -0.365,
+      "challenger": 0.05499999999999999
+    }
+  ],
+  "rejections": [],
+  "outcome_sessions": [
+    "2040-04-02",
+    "2040-04-03",
+    "2040-04-04",
+    "2040-04-05",
+    "2040-04-06"
+  ],
+  "grace_session": "2040-04-13",
+  "calendar_marks": [
+    {
+      "close": "2040-04-02T15:30:00+05:30",
+      "open": "2040-04-02T09:15:00+05:30",
+      "session": "2040-04-02"
+    },
+    {
+      "close": "2040-04-03T15:30:00+05:30",
+      "open": "2040-04-03T09:15:00+05:30",
+      "session": "2040-04-03"
+    },
+    {
+      "close": "2040-04-04T15:30:00+05:30",
+      "open": "2040-04-04T09:15:00+05:30",
+      "session": "2040-04-04"
+    },
+    {
+      "close": "2040-04-05T15:30:00+05:30",
+      "open": "2040-04-05T09:15:00+05:30",
+      "session": "2040-04-05"
+    },
+    {
+      "close": "2040-04-06T15:30:00+05:30",
+      "open": "2040-04-06T09:15:00+05:30",
+      "session": "2040-04-06"
+    },
+    {
+      "close": "2040-04-09T15:30:00+05:30",
+      "open": "2040-04-09T09:15:00+05:30",
+      "session": "2040-04-09"
+    },
+    {
+      "close": "2040-04-10T15:30:00+05:30",
+      "open": "2040-04-10T09:15:00+05:30",
+      "session": "2040-04-10"
+    },
+    {
+      "close": "2040-04-11T15:30:00+05:30",
+      "open": "2040-04-11T09:15:00+05:30",
+      "session": "2040-04-11"
+    },
+    {
+      "close": "2040-04-12T15:30:00+05:30",
+      "open": "2040-04-12T09:15:00+05:30",
+      "session": "2040-04-12"
+    },
+    {
+      "close": "2040-04-13T15:30:00+05:30",
+      "open": "2040-04-13T09:15:00+05:30",
+      "session": "2040-04-13"
+    }
+  ],
+  "genuine": false,
+  "prediction_id": "4c257a3ee709fb35d4a780f2e4ffdf144326e02353cf442ec97565850aacdec4"
+}

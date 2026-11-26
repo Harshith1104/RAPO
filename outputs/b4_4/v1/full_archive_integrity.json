@@ -1,0 +1,38 @@
+{
+  "recorded_at": "2026-10-23T14:33:42.321840+00:00",
+  "original": {
+    "total": 1260,
+    "unchanged": 1259,
+    "changed": [
+      ".gitignore"
+    ]
+  },
+  "b4": {
+    "total": 63,
+    "unchanged": 63,
+    "changed": []
+  },
+  "rama_x": {
+    "total": 116,
+    "unchanged": 111,
+    "changed": [
+      "paper_trading/frontend/dist/assets/RamaResearch-_FDJa-e7.js",
+      "paper_trading/frontend/dist/assets/TradingChart-DZp1hhws.js",
+      "paper_trading/frontend/dist/assets/index-CYY6-DYt.js",
+      "paper_trading/frontend/dist/index.html",
+      "paper_trading/frontend/src/QuantTerminal.tsx"
+    ]
+  },
+  "env_metadata_unchanged": true,
+  "private_config_never_read_or_hashed": true,
+  "preservation_manifests_not_rebased": true,
+  "expected_changes": [
+    "paper_trading/frontend/src/QuantTerminal.tsx",
+    "paper_trading/frontend/dist/*"
+  ],
+  "known_preexisting_mismatch": ".gitignore (secure .env ignore preserved)",
+  "b43": {
+    "total": 122,
+    "changed": []
+  }
+}

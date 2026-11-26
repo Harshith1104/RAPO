@@ -1,0 +1,2633 @@
+{
+  "before": {
+    "counts": {
+      "passed": 1,
+      "failed": 6,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "cases": [
+      {
+        "id": "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[prediction]",
+        "status": "failed",
+        "witness": {
+          "phase": "prediction",
+          "accepted_kind": "B491_PREDICTION",
+          "reviewed_at": "2026-10-30T16:51:00+05:30",
+          "history_observed_at": "17:10:07+05:30"
+        }
+      },
+      {
+        "id": "tests.test_adversarial_b496::test_F01_review_must_follow_all_consumed_observations[outcome]",
+        "status": "failed",
+        "witness": {
+          "phase": "outcome",
+          "accepted_kind": "B491_OUTCOME",
+          "reviewed_at": "2026-11-30T16:51:00+05:30",
+          "history_observed_at": "17:10:07+05:30"
+        }
+      },
+      {
+        "id": "tests.test_adversarial_b496::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[0]",
+        "status": "failed",
+        "witness": {
+          "assessment": {
+            "state": "UNKNOWN_OR_INCOMPLETE",
+            "changed": false,
+            "incomplete": true,
+            "known_corrections": {},
+            "unknown_components": {
+              "ICICIBANK": [
+                "CONSUMED_RAW_SOURCE_MISSING"
+              ]
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "65bb32436646e430341e27f6f3c78e7c22f941c00299943c7421c63fa7b2de24",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          },
+          "invalidated": [],
+          "matched_before_clean": 0,
+          "matched_after_clean": 1,
+          "invalidated_after_clean": []
+        }
+      },
+      {
+        "id": "tests.test_adversarial_b496::test_F02_positive_action_not_erased_by_other_unsupported_action_and_gap[4]",
+        "status": "passed",
+        "witness": {
+          "assessment": {
+            "state": "KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS",
+            "changed": true,
+            "incomplete": true,
+            "known_corrections": {
+              "ICICIBANK": [
+                "CONSUMED_ADMISSION_MASK_CORRECTION"
+              ]
+            },
+            "unknown_components": {
+              "ASIANPAINT": [
+                "CONSUMED_RAW_SOURCE_MISSING"
+              ]
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "83a7dbc7d34af30b7f93e4e8c56d680b96e28f6c7c8da9e0fcb623acd26e1c99",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          },
+          "invalidated": [
+            "7b2f562099e2cdf492ea767fb2ed3bec02e6f930f88d62cf0b9a14673f3bfef5"
+          ],
+          "matched_before_clean": 0,
+          "matched_after_clean": 0,
+          "invalidated_after_clean": [
+            "7b2f562099e2cdf492ea767fb2ed3bec02e6f930f88d62cf0b9a14673f3bfef5"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_adversarial_b496::test_F01_F02_batch_retry_does_not_represent_invalidated_metrics_as_current",
+        "status": "failed",
+        "witness": {
+          "invalidated": [
+            "a8cd74a749b3faa74b1d7cf82785f80f9027eea75ba265796c7c3346b88904d2"
+          ],
+          "batch_kinds": [
+            "B491_OUTCOME"
+          ],
+          "batch_metrics": [
+            {
+              "delta_ic": 0.9390243902439026,
+              "momentum": -0.2868667917448406,
+              "n": 40,
+              "ridge": 0.652157598499062
+            }
+          ]
+        }
+      },
+      {
+        "id": "tests.test_adversarial_b496::test_F04_intent_ack_loss_must_not_claim_intent_absent",
+        "status": "failed",
+        "witness": {
+          "reported_intent_persisted": false,
+          "actual_intent_present": true
+        }
+      },
+      {
+        "id": "tests.test_adversarial_b496::test_F04_namespace_initialization_race_is_explicitly_unresolved",
+        "status": "failed",
+        "witness": {
+          "writer_kind": "B491_PREDICTION",
+          "reader_result": "TypeError",
+          "explicit_unresolved": false,
+          "reader_message": "'NoneType' object is not subscriptable",
+          "kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B491_PREDICTION",
+            "B495_ATTEMPT_RESULT"
+          ]
+        }
+      }
+    ]
+  },
+  "after": {
+    "counts": {
+      "passed": 63,
+      "failed": 0,
+      "xfail": 0,
+      "skipped": 0
+    },
+    "cases": [
+      {
+        "id": "tests.test_safety_stabilization::test_A1_late_history[prediction]",
+        "status": "passed",
+        "witness": {
+          "phase": "prediction",
+          "accepted_kind": null,
+          "reviewed_at": "2026-10-30T16:51:00+05:30",
+          "history_observed_at": "17:10:07+05:30"
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A1_late_history[outcome]",
+        "status": "passed",
+        "witness": {
+          "phase": "outcome",
+          "accepted_kind": null,
+          "reviewed_at": "2026-11-30T16:51:00+05:30",
+          "history_observed_at": "17:10:07+05:30"
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A2_mixed_action_gap[0]",
+        "status": "passed",
+        "witness": {
+          "assessment": {
+            "state": "KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS",
+            "changed": true,
+            "incomplete": true,
+            "known_corrections": {
+              "ICICIBANK": [
+                "POSITIVE_ACTION_CORRECTION"
+              ]
+            },
+            "unknown_components": {
+              "ICICIBANK": [
+                "ACTION_EXPORT_CONTAINS_UNSUPPORTED_OR_CONTRADICTORY_RECORDS",
+                "CONSUMED_RAW_SOURCE_MISSING"
+              ]
+            },
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "CONTRADICTORY_WITH_KNOWN_FACTS"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "65bb32436646e430341e27f6f3c78e7c22f941c00299943c7421c63fa7b2de24",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          },
+          "invalidated": [
+            "356ff9f25ea534ea0770035f26bcec10c5d91fb772d4700abeed6137f49068d7"
+          ],
+          "matched_before_clean": 0,
+          "matched_after_clean": 0,
+          "invalidated_after_clean": [
+            "356ff9f25ea534ea0770035f26bcec10c5d91fb772d4700abeed6137f49068d7"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A2_mixed_action_gap[4]",
+        "status": "passed",
+        "witness": {
+          "assessment": {
+            "state": "KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS",
+            "changed": true,
+            "incomplete": true,
+            "known_corrections": {
+              "ICICIBANK": [
+                "POSITIVE_ACTION_CORRECTION"
+              ]
+            },
+            "unknown_components": {
+              "ASIANPAINT": [
+                "CONSUMED_RAW_SOURCE_MISSING"
+              ],
+              "ICICIBANK": [
+                "ACTION_EXPORT_CONTAINS_UNSUPPORTED_OR_CONTRADICTORY_RECORDS"
+              ]
+            },
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "CONTRADICTORY_WITH_KNOWN_FACTS"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "83a7dbc7d34af30b7f93e4e8c56d680b96e28f6c7c8da9e0fcb623acd26e1c99",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          },
+          "invalidated": [
+            "eb7cce996ea8f62df0f4422ee302efa64e0a8050f0a66b716f37ad213e3730ab"
+          ],
+          "matched_before_clean": 0,
+          "matched_after_clean": 0,
+          "invalidated_after_clean": [
+            "eb7cce996ea8f62df0f4422ee302efa64e0a8050f0a66b716f37ad213e3730ab"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A3_batch_invalidation",
+        "status": "passed",
+        "witness": {
+          "invalidated": [
+            "c9f9ef1440a5f7215b6b78f61809c64c14e037538de1a0b7e4cda7f483ac3160"
+          ],
+          "batch_kinds": [
+            null
+          ],
+          "batch_metrics": [
+            null
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A4_intent_ack",
+        "status": "passed",
+        "witness": {
+          "reported_intent_persisted": true,
+          "actual_intent_present": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A5_namespace_race",
+        "status": "passed",
+        "witness": {
+          "writer_kind": "B491_PREDICTION",
+          "reader_result": "PersistenceUnresolved",
+          "explicit_unresolved": true,
+          "reader_message": "SAFETY_STORAGE_UNRESOLVED:OperationalError",
+          "kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B491_PREDICTION",
+            "B495_ATTEMPT_RESULT"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F01_original",
+        "status": "passed",
+        "witness": {
+          "claimed_review": "2026-10-28",
+          "actual_endpoint": "2026-11-30",
+          "accepted": null,
+          "status": null
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F02_original[other_asset_source]",
+        "status": "passed",
+        "witness": {
+          "assessment": {
+            "state": "KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS",
+            "changed": true,
+            "incomplete": true,
+            "known_corrections": {
+              "ICICIBANK": [
+                "CONSUMED_ADMISSION_MASK_CORRECTION",
+                "POSITIVE_ACTION_CORRECTION"
+              ]
+            },
+            "unknown_components": {
+              "INFY": [
+                "CONSUMED_RAW_SOURCE_MISSING"
+              ]
+            },
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "d1e48a9fbdb5c41942ccbd91041fb74372c32b50837838909a30d00cf929b0e0",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          },
+          "matched_after": 0,
+          "invalidations": [
+            "ea213cd1e4b5a34fcc85f30ffe70854949af2718cc0489af538cf93404fb31f7"
+          ],
+          "raw_bytes_identical": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F02_original[same_asset_source]",
+        "status": "passed",
+        "witness": {
+          "assessment": {
+            "state": "KNOWN_CORRECTION_WITH_UNKNOWN_COMPONENTS",
+            "changed": true,
+            "incomplete": true,
+            "known_corrections": {
+              "ICICIBANK": [
+                "POSITIVE_ACTION_CORRECTION"
+              ]
+            },
+            "unknown_components": {
+              "ICICIBANK": [
+                "CONSUMED_RAW_SOURCE_MISSING"
+              ]
+            },
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "3364e6e99abcbb2981d271b125e76a44e1abc2bca380fe08d0b9b50d067f443c",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          },
+          "matched_after": 0,
+          "invalidations": [
+            "b3e0cfe9c15db3aafa6b6649c3561bbce6d11688df5825b7caba503cd29228bf"
+          ],
+          "raw_bytes_identical": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F04_original",
+        "status": "passed",
+        "witness": {
+          "kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B493_ABSTENTION",
+            "B495_ATTEMPT_RESULT"
+          ],
+          "predictions": 0
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F06_original",
+        "status": "passed",
+        "witness": {
+          "event_kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B491_PREDICTION",
+            "B495_ATTEMPT_RESULT",
+            "B495_ATTEMPT",
+            "B493_INVALIDATION",
+            "B495_DEPENDENCY_REVIEW",
+            "B495_ATTEMPT_RESULT",
+            "B493_TERMINAL",
+            "B495_ATTEMPT",
+            "B493_CHECKPOINT",
+            "B495_ATTEMPT_RESULT"
+          ],
+          "cap_closed": true,
+          "terminal": {
+            "collection_stopped": true,
+            "correction_policy": "RETAIN_FROZEN_PRIMARY;REQUIRES_REVISIONED_ANALYSIS;NEVER_REOPEN_COLLECTION",
+            "exclusions": [
+              {
+                "invalidation_hash": "18811c6e84c72ab8cfe6769e29b42df4354fe5681e6312287e4145f9a6ca821a",
+                "prediction_hash": "da35631570ff5a0fc6c9836d658f899fbdd067c104a34f15ed70debdcf6aeec3",
+                "reason": "DEFINITIVE_INPUT_INVALIDATION_NOT_AN_OUTCOME"
+              }
+            ],
+            "first_signal": "2026-11-02",
+            "membership": [],
+            "protocol_hash": "66a60b805e6cb636f66d03337acef133653fd66c732f3421c38f00c9a2d87089",
+            "schema_version": "B495_FROZEN_PRIMARY_V1",
+            "snapshot_hash": "906f8f77d5a98922d5c07b98c748d304259456d119fec1991ce64df7a43c073f",
+            "statistics": {
+              "decision": "INSUFFICIENT_EVIDENCE_AT180_MONTH_CAP",
+              "formal_inference": null,
+              "matched_months": 0
+            },
+            "stopping_reason": "180_SCHEDULED_SLOTS_CLOSED_AND_LABELS_RESOLVED",
+            "trigger_event_hash": "c5183628927fc7b7eb9455e9b29fb6460011e9e129596fab3c0c1f8cca54751c"
+          }
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_positive_control",
+        "status": "passed",
+        "witness": {
+          "metrics": {
+            "ridge": 0.652157598499062,
+            "momentum": -0.2868667917448406,
+            "delta_ic": 0.9390243902439026,
+            "n": 40
+          },
+          "invalidated": [],
+          "dependency_assessment": {
+            "state": "VERIFIED_NO_RELEVANT_CHANGE",
+            "changed": false,
+            "incomplete": false,
+            "known_corrections": {},
+            "unknown_components": {},
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "current_evaluation_eligible": true,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          }
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F01_times[2026-11-30T11:20:07Z]",
+        "status": "passed",
+        "witness": {
+          "stamp": "2026-11-30T11:20:07Z",
+          "accepted": {
+            "ridge": 0.652157598499062,
+            "momentum": -0.2868667917448406,
+            "delta_ic": 0.9390243902439026,
+            "n": 40
+          }
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F01_times[2026-11-30T11:20:06Z]",
+        "status": "passed",
+        "witness": {
+          "stamp": "2026-11-30T11:20:06Z",
+          "accepted": null
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F01_times[None]",
+        "status": "passed",
+        "witness": {
+          "stamp": null,
+          "accepted": null
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F01_times[2026-11-30T16:51:00]",
+        "status": "passed",
+        "witness": {
+          "stamp": "2026-11-30T16:51:00",
+          "accepted": null
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F02_scope[2026-10-30-True]",
+        "status": "passed",
+        "witness": {
+          "date": "2026-10-30",
+          "assessment": {
+            "state": "KNOWN_CORRECTION",
+            "changed": true,
+            "incomplete": false,
+            "known_corrections": {
+              "ADANIPORTS": [
+                "CONSUMED_ADMISSION_MASK_CORRECTION",
+                "POSITIVE_ACTION_CORRECTION"
+              ]
+            },
+            "unknown_components": {},
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "a76e8353ea381fc2841a2666b838fa3288f14cf15e843dedeba1291e094021bb",
+            "current_evaluation_eligible": false,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          }
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F02_scope[2026-11-02-False]",
+        "status": "passed",
+        "witness": {
+          "date": "2026-11-02",
+          "assessment": {
+            "state": "VERIFIED_NO_RELEVANT_CHANGE",
+            "changed": false,
+            "incomplete": false,
+            "known_corrections": {},
+            "unknown_components": {},
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "current_evaluation_eligible": true,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          }
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F02_scope[2026-01-01-False]",
+        "status": "passed",
+        "witness": {
+          "date": "2026-01-01",
+          "assessment": {
+            "state": "VERIFIED_NO_RELEVANT_CHANGE",
+            "changed": false,
+            "incomplete": false,
+            "known_corrections": {},
+            "unknown_components": {},
+            "evidence_states": {
+              "ADANIPORTS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "APOLLOHOSP": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ASIANPAINT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "AXISBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJ-AUTO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJAJFINSV": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BAJFINANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BHARTIARTL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "BRITANNIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "CIPLA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "COALINDIA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DIVISLAB": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "DRREDDY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "EICHERMOT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "GRASIM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HCLTECH": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HDFCBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDALCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "HINDUNILVR": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ICICIBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INDUSINDBK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "INFY": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ITC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "JSWSTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "KOTAKBANK": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "LT": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "MARUTI": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NESTLEIND": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "NTPC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ONGC": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "POWERGRID": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "RELIANCE": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SBIN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "SUNPHARMA": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TATASTEEL": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TCS": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TECHM": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "TITAN": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "ULTRACEMCO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              },
+              "WIPRO": {
+                "identity": "VERIFIED_SCOPED_SUPPORT",
+                "basis": "VERIFIED_SCOPED_SUPPORT",
+                "actions": "VERIFIED_SCOPED_SUPPORT"
+              }
+            },
+            "old_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "new_fingerprint": "ef0c357fcda585938ee95c93f773b75c471d93284a4940d18a5f95feb3424fda",
+            "current_evaluation_eligible": true,
+            "effective_scope": {
+              "start": "2026-01-23",
+              "end": "2026-10-30"
+            },
+            "source_reviewed_at": "2026-11-30T16:51:00+05:30"
+          }
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F02_restart",
+        "status": "passed",
+        "witness": {
+          "invalidated": [
+            "c5f13b853cc10d57c1de4cfc5987afaa4f9c910cc064c3a5b4acaaab18875143"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F04_storage[initial_storage]",
+        "status": "passed",
+        "witness": {
+          "stage": "initial_storage",
+          "event_kinds": []
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F04_storage[business_insert]",
+        "status": "passed",
+        "witness": {
+          "stage": "business_insert",
+          "event_kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B493_ABSTENTION",
+            "B495_ATTEMPT_RESULT"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F04_storage[ack_after_business]",
+        "status": "passed",
+        "witness": {
+          "stage": "ack_after_business",
+          "event_kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B491_PREDICTION",
+            "B495_ATTEMPT_RESULT"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F04_lock",
+        "status": "passed",
+        "witness": {
+          "receipt": "96978dc873a664bace05befcfbba44a443572cbe33fa5241c15b3042326ab6fc",
+          "kinds": [
+            "B493_START",
+            "B495_ATTEMPT",
+            "B493_ABSTENTION",
+            "B495_ATTEMPT_RESULT"
+          ]
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F04_duplicates",
+        "status": "passed",
+        "witness": {
+          "committed_predictions": 1,
+          "off_writer_reached": false
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F03_calendar[missing_January]",
+        "status": "passed",
+        "witness": {
+          "fault": "missing_January",
+          "rejected": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F03_calendar[special_removed]",
+        "status": "passed",
+        "witness": {
+          "fault": "special_removed",
+          "rejected": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F03_calendar[deadline_changed]",
+        "status": "passed",
+        "witness": {
+          "fault": "deadline_changed",
+          "rejected": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F05_F06_cap[179]",
+        "status": "passed",
+        "witness": {
+          "slot": 179,
+          "accounting": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 179,
+            "current_slot_number": 179,
+            "attempted_slots": 1,
+            "abstained_slots": 0,
+            "missed_slots": 177,
+            "eligible_decisions": 1,
+            "elapsed_closed_slots": 178,
+            "collection_cap_closed": false,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          },
+          "frozen": null
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F05_F06_cap[180]",
+        "status": "passed",
+        "witness": {
+          "slot": 180,
+          "accounting": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 180,
+            "current_slot_number": 180,
+            "attempted_slots": 1,
+            "abstained_slots": 0,
+            "missed_slots": 178,
+            "eligible_decisions": 1,
+            "elapsed_closed_slots": 179,
+            "collection_cap_closed": false,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          },
+          "frozen": null
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F05_F06_cap[181]",
+        "status": "passed",
+        "witness": {
+          "slot": 181,
+          "accounting": {
+            "status": "START_BOUND_TO_AUTHORIZED_FIRST_SLOT",
+            "scheduled_slots": 180,
+            "current_slot_number": 181,
+            "attempted_slots": 1,
+            "abstained_slots": 0,
+            "missed_slots": 179,
+            "eligible_decisions": 1,
+            "elapsed_closed_slots": 180,
+            "collection_cap_closed": true,
+            "consecutive_monthly_abstentions": 0,
+            "review_required": false
+          },
+          "frozen": {
+            "collection_stopped": true,
+            "correction_policy": "RETAIN_FROZEN_PRIMARY;REQUIRES_REVISIONED_ANALYSIS;NEVER_REOPEN_COLLECTION",
+            "exclusions": [
+              {
+                "invalidation_hash": "a08f8da96b284cd91bfebd0499890cad3f1320235fd52c77473474e6efd205fc",
+                "prediction_hash": "6a321a941a4440158113f875e49043039e121bfb4dbd206cef2ae2f20a4c0570",
+                "reason": "DEFINITIVE_INPUT_INVALIDATION_NOT_AN_OUTCOME"
+              }
+            ],
+            "first_signal": "2026-11-02",
+            "membership": [],
+            "protocol_hash": "66a60b805e6cb636f66d03337acef133653fd66c732f3421c38f00c9a2d87089",
+            "schema_version": "B495_FROZEN_PRIMARY_V1",
+            "snapshot_hash": "4b86ccb92796cd93a93c40ff12db32270bd3a6efe69b6e9ea55013dc0e3d8bc7",
+            "statistics": {
+              "decision": "INSUFFICIENT_EVIDENCE_AT180_MONTH_CAP",
+              "formal_inference": null,
+              "matched_months": 0
+            },
+            "stopping_reason": "180_SCHEDULED_SLOTS_CLOSED_AND_LABELS_RESOLVED",
+            "trigger_event_hash": "fa8a55fdfb7343f879667302d4fedb3f0c8887f93232643056277be2dd0e8464"
+          }
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F06_freeze_retry",
+        "status": "passed",
+        "witness": {
+          "terminal_count": 1,
+          "stopped": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F06_correction",
+        "status": "passed",
+        "witness": {
+          "snapshot_same": true,
+          "status": "TERMINAL_FROZEN_REQUIRES_REVISIONED_REVIEW",
+          "collection_stopped": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F06_prefix",
+        "status": "passed",
+        "witness": {
+          "count": 126,
+          "stopping_reason": "FIRST126_MATCHED",
+          "unchanged": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F07_pins",
+        "status": "passed",
+        "witness": {
+          "omitted_pin_rejected": true,
+          "library_version_rejected": true
+        }
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F01_same_clock_price_changes_still_reject[True]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F01_same_clock_price_changes_still_reject[False]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/finality.py]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/adapter.py]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/safety_stabilization/storage.py]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_F07_actual_new_and_transitive_code_tampering[research/prospective_b45/data.py]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_routing_candidate7_and_exact_scientific_preservation",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A1_exact_endorsement_bound_and_valid_late_review[False-False]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A1_exact_endorsement_bound_and_valid_late_review[True-True]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A1_lookback_ignores_unconsumed_ancient_receipts",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A3_cache_interleaving_invalidation_and_restart_cannot_return_old_metrics",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A3_cached_batch_detects_unavailable_nested_source",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A3_prediction_only_source_change_invalidates_cached_summary[snapshot]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A3_prediction_only_source_change_invalidates_cached_summary[payload]",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A3_pending_batch_cache_expires_at_frozen_censor_deadline",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A3_unavailable_cached_current_view_is_explicitly_unresolved",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A4_unreadable_ack_recovery_is_unknown_not_false_or_success",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A4_before_intent_permission_failure_reports_verified_absence",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A5_atomic_namespace_crash_rolls_back_all_schema",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A5_conflicting_initial_bindings_cannot_share_namespace",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A5_partial_store_does_not_get_silently_migrated",
+        "status": "passed",
+        "witness": null
+      },
+      {
+        "id": "tests.test_safety_stabilization::test_A5_independent_process_initialization_and_duplicate_decision",
+        "status": "passed",
+        "witness": null
+      }
+    ]
+  },
+  "findings": [
+    {
+      "finding": "A1",
+      "original": "B496-N01",
+      "severity": "HIGH",
+      "status": "FIXED",
+      "tests": [
+        "test_A1_late_history[prediction]",
+        "test_A1_late_history[outcome]"
+      ],
+      "code": [
+        "research/safety_stabilization/finality.py:proof",
+        "research/safety_stabilization/adapter.py:preflight,outcome,_write"
+      ],
+      "root_cause": "Old finality compared only the cutoff bar,omitting late separately retrieved consumed history",
+      "repair": "Endorsement causally covers all existing observations in the actual consumed scope,both receipt versions;scope hash/source versions bound;equal instants retain prior convention;no TTL",
+      "new_tests": [
+        "tests.test_safety_stabilization::test_A1_late_history[prediction]",
+        "tests.test_safety_stabilization::test_A1_late_history[outcome]",
+        "tests.test_safety_stabilization::test_A1_exact_endorsement_bound_and_valid_late_review[False-False]",
+        "tests.test_safety_stabilization::test_A1_exact_endorsement_bound_and_valid_late_review[True-True]",
+        "tests.test_safety_stabilization::test_A1_lookback_ignores_unconsumed_ancient_receipts"
+      ]
+    },
+    {
+      "finding": "A2",
+      "original": "B496-N02",
+      "severity": "HIGH",
+      "status": "FIXED",
+      "tests": [
+        "test_A2_mixed_action_gap[0]"
+      ],
+      "code": [
+        "research/safety_stabilization/dependencies.py:assess",
+        "research/safety_stabilization/adapter.py:_dependency_assessment"
+      ],
+      "root_cause": "all(events_valid) suppressed an individual confirmed dividend when another event was unsupported;missing raw bars suppressed mask fallback",
+      "repair": "Source-bound positive events assessed individually;unknown/contradictory siblings and incomplete scope recorded separately;durable invalidations remain monotonic",
+      "new_tests": [
+        "tests.test_safety_stabilization::test_A2_mixed_action_gap[0]",
+        "tests.test_safety_stabilization::test_A2_mixed_action_gap[4]",
+        "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Dividend]",
+        "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Split]",
+        "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Bonus]",
+        "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Rights]",
+        "tests.test_safety_stabilization::test_A2_each_positive_fact_survives_unknown_companion_and_partial_export[Demerger]"
+      ]
+    },
+    {
+      "finding": "A3",
+      "original": "B496-N03",
+      "severity": "MEDIUM",
+      "status": "FIXED",
+      "tests": [
+        "test_A3_batch_invalidation"
+      ],
+      "code": [
+        "research/safety_stabilization/adapter.py:_batch_current_view,_run,mature_due"
+      ],
+      "root_cause": "Cached batch SUCCESS had response rather than receipt_hash,so direct outcome invalidation guard was skipped",
+      "repair": "Batch key binds scientific lineage and censor deadline;recovered/current views recheck prediction+outcome sources,invalidation,latest dependency review and superseding outcomes;stale views have no current metrics",
+      "new_tests": [
+        "tests.test_safety_stabilization::test_A3_batch_invalidation",
+        "tests.test_safety_stabilization::test_A3_cache_interleaving_invalidation_and_restart_cannot_return_old_metrics",
+        "tests.test_safety_stabilization::test_A3_cached_batch_detects_unavailable_nested_source",
+        "tests.test_safety_stabilization::test_A3_prediction_only_source_change_invalidates_cached_summary[snapshot]",
+        "tests.test_safety_stabilization::test_A3_prediction_only_source_change_invalidates_cached_summary[payload]",
+        "tests.test_safety_stabilization::test_A3_pending_batch_cache_expires_at_frozen_censor_deadline",
+        "tests.test_safety_stabilization::test_A3_unavailable_cached_current_view_is_explicitly_unresolved"
+      ]
+    },
+    {
+      "finding": "A4",
+      "original": "B496-N04",
+      "severity": "LOW",
+      "status": "FIXED",
+      "tests": [
+        "test_A4_intent_ack"
+      ],
+      "code": [
+        "research/safety_stabilization/adapter.py:_run"
+      ],
+      "root_cause": "Initial intent append OSError implied intent_persisted=false even after a successful commit with lost acknowledgement",
+      "repair": "Read-back determines present/absent;unreadable storage yieldsunknown;all return explicit unresolved,never business success",
+      "new_tests": [
+        "tests.test_safety_stabilization::test_A4_intent_ack",
+        "tests.test_safety_stabilization::test_A4_unreadable_ack_recovery_is_unknown_not_false_or_success",
+        "tests.test_safety_stabilization::test_A4_before_intent_permission_failure_reports_verified_absence"
+      ]
+    },
+    {
+      "finding": "A5",
+      "original": "B496-N05",
+      "severity": "MEDIUM",
+      "status": "FIXED",
+      "tests": [
+        "test_A5_namespace_race"
+      ],
+      "code": [
+        "research/safety_stabilization/storage.py:Ledger.__init__,verify_binding",
+        "research/safety_stabilization/adapter.py:_reader,_run"
+      ],
+      "root_cause": "executescript committed schema before namespace INSERT;concurrent reader dereferenced absent row outside intent exception handling",
+      "repair": "All DDL+namespace+immutable candidate/start binding share BEGIN IMMEDIATE;partial/conflicting stores reject;unavailable reads are typedunresolved;no genuine migration",
+      "new_tests": [
+        "tests.test_safety_stabilization::test_A5_namespace_race",
+        "tests.test_safety_stabilization::test_A5_atomic_namespace_crash_rolls_back_all_schema",
+        "tests.test_safety_stabilization::test_A5_conflicting_initial_bindings_cannot_share_namespace",
+        "tests.test_safety_stabilization::test_A5_partial_store_does_not_get_silently_migrated",
+        "tests.test_safety_stabilization::test_A5_independent_process_initialization_and_duplicate_decision"
+      ]
+    }
+  ],
+  "original_sources_unchanged": true
+}

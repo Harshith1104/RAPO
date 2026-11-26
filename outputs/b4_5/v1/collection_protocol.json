@@ -1,0 +1,15 @@
+{
+  "frozen_at": "2026-10-23T16:13:17.871986+00:00",
+  "pilot": [
+    "ICICIBANK",
+    "INFY"
+  ],
+  "candidate_population": 40,
+  "selection": "B4.4 internally clean window, unchanged current/historical key candidates; not profitability",
+  "requests": "one official master, two daily snapshots per pilot, one actions response per pilot; max2 attempts on transient errors; stop401/403/429",
+  "price_basis": "UNKNOWN until supported; no automatic adjustment",
+  "completion": "two identical post-close+30min observations at least2seconds apart",
+  "passive_mode": "OFF",
+  "source_published_at": null,
+  "predictions": 0
+}

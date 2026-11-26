@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.7, pytest-9.1.1, pluggy-1.7.0 -- /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python
+rootdir: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 1 item
+
+outputs/rama_rank_acceptance/v1/test_ack_recovery_contract.py::test_lost_rejection_ack_is_explicitly_unknown_then_same_receipt_recovers PASSED [100%]
+
+- generated xml file: /home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/outputs/rama_rank_acceptance/v1/ack_contract.xml -
+============================== 1 passed in 34.37s ==============================

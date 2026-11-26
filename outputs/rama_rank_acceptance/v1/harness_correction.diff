@@ -1,0 +1,17 @@
+--- outputs/rama_dual_mission/v1/safe_suite.py
++++ outputs/rama_rank_acceptance/v1/safe_suite_corrected.py
+@@ -69,7 +69,13 @@
+                 name=Path(os.fsdecode(path)).name
+                 if name.startswith('.env') and Path(os.fsdecode(path)).absolute().is_relative_to(ROOT):raise PermissionError('MISSION_FORBIDS_SECRET_READ')
+             write=bool(flags&(os.O_WRONLY|os.O_RDWR|os.O_CREAT|os.O_TRUNC|os.O_APPEND))
+-            if write and forbidden(path):raise PermissionError('MISSION_FORBIDS_PROTECTED_WRITE:'+str(path))
++            if write and forbidden(path):
++                # Preserve exclusive-create's occupied-file failure without
++                # allowing ANY protected write. The hook itself rejects it.
++                if flags & os.O_EXCL and flags & os.O_CREAT and os.path.lexists(path):
++                    import errno
++                    raise FileExistsError(errno.EEXIST,os.strerror(errno.EEXIST),os.fsdecode(path))
++                raise PermissionError('MISSION_FORBIDS_PROTECTED_WRITE:'+str(path))
+         elif event in ['os.remove','os.rmdir','os.truncate','os.chmod','os.utime'] and forbidden(args[0]):
+             raise PermissionError('MISSION_FORBIDS_PROTECTED_MUTATION')
+         elif event in ['os.rename','os.link','os.symlink'] and any(forbidden(p) for p in args[:2]):

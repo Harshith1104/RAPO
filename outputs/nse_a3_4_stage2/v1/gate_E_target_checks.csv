@@ -1,0 +1,9 @@
+model,target,passes_all_baselines,sufficient_events,all_fits_healthy
+H1,event_1,False,True,True
+H1,event_5,False,True,True
+H1,variance_1,False,True,True
+H1,variance_5,False,True,True
+H2,event_1,False,True,True
+H2,event_5,False,True,True
+H2,variance_1,False,True,True
+H2,variance_5,False,True,True

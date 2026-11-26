@@ -1,0 +1,70 @@
+{
+  "protocol_sha256": "67782b334dc7272018f881dd4a816572359d87c33c72a54f660ad729d355008b",
+  "protocol": {
+    "schema_version": "a35c-protocol-v1",
+    "label": "EXPLORATORY_ANALYTICAL_ALLOCATIONS_NOT_EXECUTED_TRADES",
+    "data_version": "nse_a3_5_direct/v2",
+    "research_period": [
+      "2017-01-01",
+      "2023-12-31"
+    ],
+    "case_selection": "indices 0,7,14,21,28,35 of saved 36-date development grid; no outcome selection",
+    "constructors": [
+      "equal_weight",
+      "inverse_volatility",
+      "minimum_variance",
+      "regularized_mvo",
+      "shrinkage_mvo",
+      "uncertainty_mvo"
+    ],
+    "primary_covariance": "ledoit_wolf",
+    "primary_mean": "saved historical_mean forecast",
+    "uncertainty": "saved IID mean standard error, uncalibrated diagnostic",
+    "minimum_observations": 126,
+    "training_slots": 252,
+    "max_exposure": 0.9,
+    "min_exposure": 0.0,
+    "risk_only_exposure": 0.9,
+    "max_stock_weight": 0.1,
+    "gamma": 10.0,
+    "l2_coefficient": 0.02,
+    "l2_reference": "same-input capped minimum variance, not previous holdings",
+    "l1_turnover_penalty": 5e-05,
+    "shrinkage_alpha": 0.1,
+    "uncertainty_kappa": 1.96,
+    "prior_targets": "first date explicit 90%-equity equal weight; subsequent base cases previous constructor target, no price drift or actual holdings",
+    "core_perturbations": [
+      "mu_plus_1bp_alternating",
+      "mu_minus_1bp_alternating",
+      "mu_1bp_fixed_seed_direction",
+      "standard_error_plus_10pct",
+      "covariance_5pct_psd_scaling"
+    ],
+    "assumption_changes": [
+      "sample_covariance",
+      "ewma_covariance",
+      "training_378_slots",
+      "exclude_lexically_last_security",
+      "stricter_screen_excludes_1pct_raw_returns",
+      "gamma_5",
+      "gamma_20",
+      "solver_ftol_1e-8",
+      "exact_repeat"
+    ],
+    "seed": 3525,
+    "gate_D": {
+      "mu_median_L1_at_most": 0.1,
+      "mu_L1_reduction_vs_legacy_at_least": 0.5,
+      "core_max_absolute_change_at_most": 0.03,
+      "unit_exposure_volatility_ratio_to_minvar_at_most": 1.25,
+      "effective_holdings_ratio_to_minvar_at_least": 0.8,
+      "minimum_equity_for_matched_gate": 0.8,
+      "solver_failures": 0,
+      "gate_scope": "all six prespecified cases; no credit for all-cash stability; descriptive development evidence only"
+    },
+    "selection_rule": "eligible robust methods passing D: prefer shrinkage_mvo then regularized_mvo; otherwise minimum_variance, then inverse_volatility if numerically necessary; cash-aware uncertainty method not promoted solely for low exposure",
+    "no_new_mean_fits": true,
+    "HMM": "not activated",
+    "execution_and_certification": "unchanged blocked"
+  }
+}

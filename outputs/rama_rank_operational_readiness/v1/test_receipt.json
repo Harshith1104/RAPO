@@ -1,0 +1,18 @@
+{
+  "xml": "outputs/rama_x_universe_evidence_pilot/v1/readiness_tests_final.xml",
+  "sha256": "02469fa973bf969dcbac111414bce944434a83e4e74bfe4c359a663d8ec25f96",
+  "passed": 39,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "xfail": 0,
+  "previous_development_run": {
+    "xml": "readiness_tests.xml",
+    "passed": 33,
+    "not_pooled": true
+  },
+  "scope": "Bounded evidence checks and in-memory inherited guard; no real recorder constructor or writes",
+  "prior_candidate9_tests": "15 retained sealed; not rerun",
+  "prior_eligibility_tests": "22 retained sealed; not rerun",
+  "command": "PYTHONPATH=. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q -p no:cacheprovider research/rama_integrated_readiness/v1/test_readiness.py --basetemp=/tmp/rama_integrated_readiness_v1_final --junitxml=outputs/rama_x_universe_evidence_pilot/v1/readiness_tests_final.xml"
+}

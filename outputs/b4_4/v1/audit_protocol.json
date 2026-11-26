@@ -1,0 +1,30 @@
+{
+  "no_new_historical_fit": true,
+  "selection": "all five saved models; leave-one-security-out, historical volatility median stratification; no sector guesses",
+  "synthetic_strengths": [
+    0,
+    0.03,
+    0.1,
+    0.3,
+    1
+  ],
+  "synthetic_replicates": 12,
+  "block": 40,
+  "placebo_offsets": [
+    80,
+    160,
+    240
+  ],
+  "clean_subset": [
+    "ICICIBANK",
+    "INFY",
+    "TCS"
+  ],
+  "clean_window": [
+    "2023-01-02",
+    "2023-03-31"
+  ],
+  "minimum15": true,
+  "old_thresholds_unchanged": true,
+  "passive_activation": false
+}

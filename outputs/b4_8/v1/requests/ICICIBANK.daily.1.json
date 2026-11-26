@@ -1,0 +1,18 @@
+{
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v3/historical-candle/NSE_EQ%7CINE090A01021/days/1/2026-10-23/2026-10-13",
+  "retrieved_at": "2026-10-24T08:05:45.710934+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "symbol": "ICICIBANK",
+  "instrument_key": "NSE_EQ|INE090A01021",
+  "kind": "daily",
+  "snapshot": 1,
+  "file": "outputs/b4_8/v1/private/f075ecb3ff8e61eb4a4292eaa31dd9e1bfead491c1b94e3ddbf3b9ba70ca541a.json",
+  "sha256": "f075ecb3ff8e61eb4a4292eaa31dd9e1bfead491c1b94e3ddbf3b9ba70ca541a",
+  "started_at": "2026-10-24T08:05:45.567301+00:00",
+  "requested_start": "2026-10-13",
+  "requested_end": "2026-10-23",
+  "status": "RECEIVED_FOR_VALIDATION",
+  "source_published_at": null
+}

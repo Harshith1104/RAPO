@@ -1,0 +1,488 @@
+[
+  {
+    "symbol": "ADANIPORTS",
+    "observed_historical_isins": [
+      "INE742F01042"
+    ],
+    "source_sha256": "549e4a3285144f078e78653a3534256705c197077e4142b650b6b4f65f7e622a",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "observed_historical_isins": [
+      "INE437A01024"
+    ],
+    "source_sha256": "e23e6db93f326c08cbfc5749feaa6ff64ec31c54945079dd521d692345c2efbb",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "observed_historical_isins": [
+      "INE021A01026"
+    ],
+    "source_sha256": "552d16cad4ddf0d283aa6e6eeafa588f9db7ccd9bcefe98a570e5bf12f4f77ca",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "AXISBANK",
+    "observed_historical_isins": [
+      "INE238A01034"
+    ],
+    "source_sha256": "ce463acd397a213843810c021ec6fd5b6c9fc4d2f85e566aa19e17cd90e97d8f",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "observed_historical_isins": [
+      "INE917I01010"
+    ],
+    "source_sha256": "8ed577673c097ada8798a85fbe621a13e9f1d3118000999b20c265186dd1c03e",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "observed_historical_isins": [
+      "INE918I01018",
+      "INE918I01026"
+    ],
+    "source_sha256": "bc18f43fc31ea6b7f7cfc31ac7a8a2fee6f8e564593f3583a90c29a7b42dbe84",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "observed_historical_isins": [
+      "INE296A01024"
+    ],
+    "source_sha256": "dd8986a8c514e8c7a7f2db0bed95dfda1e0dcadd54588714ff800e1ef6c93a7f",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": true,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "observed_historical_isins": [
+      "INE397D01024"
+    ],
+    "source_sha256": "0fdbd58e97afe727fac8dcaf30b705e62aca2bbd5bb464c8f2924fcb8dcd83cb",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "BRITANNIA",
+    "observed_historical_isins": [
+      "INE216A01022",
+      "INE216A01030"
+    ],
+    "source_sha256": "5b807c6d97ff67fe35b2d5482ef79facd7a776b97a6a51def61507977ded8b37",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "CIPLA",
+    "observed_historical_isins": [
+      "INE059A01026"
+    ],
+    "source_sha256": "16409c34f526449e218c231eb161e37bfd7a0c9492e26f1886d2a258138ad490",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "COALINDIA",
+    "observed_historical_isins": [
+      "INE522F01014"
+    ],
+    "source_sha256": "18869325a318a3a09445c92ab602e23576db392340ff6fc328fe17eed95f3609",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "DIVISLAB",
+    "observed_historical_isins": [
+      "INE361B01024"
+    ],
+    "source_sha256": "4ca89e0f3ba5031249047c8a8414fbd49a8ee78293d655103d95bdb49d1a41d2",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "DRREDDY",
+    "observed_historical_isins": [
+      "INE089A01023"
+    ],
+    "source_sha256": "6603ecc4bd4a053c57a8871966c02d1587813c9cdb3457751616aac366444fa9",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": true,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "EICHERMOT",
+    "observed_historical_isins": [
+      "INE066A01013",
+      "INE066A01021"
+    ],
+    "source_sha256": "15ffe3c6b10540c8479ea9a271bed1fdbfe42446dc07249fe9c90f78ead6c27a",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "GRASIM",
+    "observed_historical_isins": [
+      "INE047A01021"
+    ],
+    "source_sha256": "4f0125845cda82fa58bee8ea72e2733b03f06a92a220ac150fbfb1ef2c058c72",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "HCLTECH",
+    "observed_historical_isins": [
+      "INE860A01027"
+    ],
+    "source_sha256": "72c0f343545a88aa64bbc3072dab93c7f3b6b53f90a2b91c0b9caae7c5952c73",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "HDFCBANK",
+    "observed_historical_isins": [
+      "INE040A01026",
+      "INE040A01034"
+    ],
+    "source_sha256": "ecff123b3a46871580334889a00a179435a590bf02d386b48c63439440f014d6",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "HINDALCO",
+    "observed_historical_isins": [
+      "INE038A01020"
+    ],
+    "source_sha256": "e586a2384a7ab45150737a7b1cd6ad0891f2008f3659ecc9a9ef5022a402fcde",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "observed_historical_isins": [
+      "INE030A01027"
+    ],
+    "source_sha256": "3c9cc7c9ab9ff5a30ef342853f67bc5bff1c383cbfa3904a219a5bfe30f1e4c8",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "ICICIBANK",
+    "observed_historical_isins": [
+      "INE090A01021"
+    ],
+    "source_sha256": "1a20b687682ae8a1a3e8dc479ff0fc6deb648360784e96ecfd47c0985f2a7116",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "observed_historical_isins": [
+      "INE095A01012"
+    ],
+    "source_sha256": "ecd2f37109a9855b4c1af9ebf67857b1d1002e44ff3b19dad77bbf53ffdbb2ab",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "INFY",
+    "observed_historical_isins": [
+      "INE009A01021"
+    ],
+    "source_sha256": "6c75e6715f22711e8cdd4f268128be0ea49eb71353a201f00d12815c7163c04b",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "ITC",
+    "observed_historical_isins": [
+      "INE154A01025"
+    ],
+    "source_sha256": "bd4f7a94c976ff262407a55121c195da4a2f3bb08291a3c957c705152f9d0f59",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "observed_historical_isins": [
+      "INE019A01020",
+      "INE019A01038"
+    ],
+    "source_sha256": "9d4abe5bd98b58f2c80edb574a73f7df84d99742c04faf648b6bab8875392ef7",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "observed_historical_isins": [
+      "INE237A01028"
+    ],
+    "source_sha256": "572469c570bed0cf22c4a52362a1f038b65428b54797b8c4b690fb5c47a2c3b7",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": true,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "LT",
+    "observed_historical_isins": [
+      "INE018A01030"
+    ],
+    "source_sha256": "f99aa555fe5d66fcb7864c771ca47010565447a6d1af8f0154fa39be6c5d8023",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "MARUTI",
+    "observed_historical_isins": [
+      "INE585B01010"
+    ],
+    "source_sha256": "2f06b248fba1f54b52088c33a1e025bb4ebad6f6aa181f0b3eeaabe3b90a8704",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "NESTLEIND",
+    "observed_historical_isins": [
+      "INE239A01016"
+    ],
+    "source_sha256": "097998306f3532622b858dce71c73887c1cb6e731db1747fb1ce791fadf46659",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": true,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "NTPC",
+    "observed_historical_isins": [
+      "INE733E01010"
+    ],
+    "source_sha256": "6ee729927a86b530c2f75d0da34b87c4aa88997552a6d5f043f117b7e6edfc0f",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "ONGC",
+    "observed_historical_isins": [
+      "INE213A01029"
+    ],
+    "source_sha256": "bc0b2cba94af79d408ccd8a49bef5dcaa85e6c3e55779b18f4ceaf681d348e0a",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "POWERGRID",
+    "observed_historical_isins": [
+      "INE752E01010"
+    ],
+    "source_sha256": "a883e8d992fa081641a46df30571da33d511ff0dca35ad27dec6aada12531d8f",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "RELIANCE",
+    "observed_historical_isins": [
+      "INE002A01018"
+    ],
+    "source_sha256": "4269a2b2ffb3f359ee7d400f91d2e1a197923a7ff4b47cfe0b24bb8c5b5bdd61",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "SBIN",
+    "observed_historical_isins": [
+      "INE062A01020"
+    ],
+    "source_sha256": "5136d1779109e722a9189e43afc6cdd77f4713af9f829c10361ba81471fdb075",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "observed_historical_isins": [
+      "INE044A01036"
+    ],
+    "source_sha256": "17c0fc18aaa2a85d44ea9d9aec72cb1881e173ef0f6feb36cf42559183ecffe9",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "TATASTEEL",
+    "observed_historical_isins": [
+      "INE081A01012",
+      "INE081A01020"
+    ],
+    "source_sha256": "13b8dab69d588dc256c1c79b33653b8c7714af9e7ee941659eef672b581ec5dc",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "TCS",
+    "observed_historical_isins": [
+      "INE467B01029"
+    ],
+    "source_sha256": "4161012e102a0ea34c9a089a0111382514dfd627e6a94a02502e996fa6981698",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "TECHM",
+    "observed_historical_isins": [
+      "INE669C01036"
+    ],
+    "source_sha256": "73a8d5fed975accd8f23b7cb1da7da8b1f5cf81d5ca4d1017142eb8f315ca26e",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "TITAN",
+    "observed_historical_isins": [
+      "INE280A01028"
+    ],
+    "source_sha256": "d9ac491e5e24b0dddf81d2f17400fc33a6de8e420e14d5bce324dba32aef6922",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "observed_historical_isins": [
+      "INE481G01011"
+    ],
+    "source_sha256": "50a7dab9f4dc637ac12c80d3cb0edcb5399bb9ee1bf6b3f398c877d8217f4ade",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  },
+  {
+    "symbol": "WIPRO",
+    "observed_historical_isins": [
+      "INE075A01022"
+    ],
+    "source_sha256": "191ebe9c3420720fba17e17cfbd9ad3259d9b2da029c212acda7a86ca2a19902",
+    "rows": 1725,
+    "first": "2017-01-02",
+    "last": "2023-12-29",
+    "excluded_from_b43": false,
+    "no_current_isin_splice": true
+  }
+]

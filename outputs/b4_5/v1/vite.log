@@ -1,0 +1,53 @@
+npm notice run btp-paper-terminal@0.1.0 dev
+npm notice run vite --host 127.0.0.1 --port 5173 --strictPort --port 5174
+
+  VITE v8.3.5  ready in 176 ms
+
+  ➜  Local:   http://127.0.0.1:5174/
+9:59:15 PM [vite] (client) dependency optimized: react-dom
+9:59:15 PM [vite] (client) optimized dependencies changed. reloading
+9:59:23 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+9:59:25 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+9:59:29 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+9:59:37 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+9:59:52 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:02:30 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:02:32 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:02:36 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:02:44 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:02:59 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:05:26 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:05:28 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:05:33 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:05:41 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+10:05:56 PM [vite] ws proxy error:
+Error: connect ECONNREFUSED 127.0.0.1:8010
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)

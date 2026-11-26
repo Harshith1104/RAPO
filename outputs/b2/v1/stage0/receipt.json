@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "browser_buy": 5,
+  "browser_sell": 2,
+  "account": {
+    "initialized": true,
+    "epoch": 1,
+    "initial_paise": 100000000,
+    "cash_paise": 98912650,
+    "reserved_paise": 0,
+    "available_paise": 98912650,
+    "fee_bps": 10,
+    "positions": [
+      {
+        "symbol": "RELIANCE",
+        "quantity": 3,
+        "cost_paise": 1084827,
+        "mark_paise": 361619,
+        "market_value_paise": 1084857,
+        "unrealized_paise": 30,
+        "mark_status": "FRESH_SYNTHETIC"
+      }
+    ],
+    "valuation_paise": 99997507,
+    "realized_net_fees_paise": -2523,
+    "unrealized_paise": 30,
+    "total_pnl_paise": -2493,
+    "label": "SYNTHETIC_DEMONSTRATION_PNL_NOT_STRATEGY_PERFORMANCE"
+  },
+  "orders": [
+    {
+      "id": "00f0c6d5-4d14-4029-aa1e-1a998e81f30e",
+      "epoch": 1,
+      "idempotency_key": "c2f15afb-edd0-4dd4-ba1a-e8146e16ffde",
+      "symbol": "RELIANCE",
+      "side": "SELL",
+      "quantity": 2,
+      "quote_id": "bbb0c987-c936-4f4a-a7e8-34dd934efcfc",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 361614,
+      "fee_paise": 724,
+      "gross_realized_paise": 10,
+      "created_at": "2026-10-22T13:30:47.965389+00:00",
+      "filled_at": "2026-10-22T13:30:47.965389+00:00",
+      "source_type": "DEMO_SYNTHETIC",
+      "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+    },
+    {
+      "id": "7981d450-d68f-4a94-aa7b-6626fd081611",
+      "epoch": 1,
+      "idempotency_key": "ce42a5a7-c092-47b3-ac34-5c536cc30de6",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "quantity": 5,
+      "quote_id": "c7a1884b-e9b2-4a0a-aff9-fa4b76dc0632",
+      "status": "FILLED",
+      "reason": null,
+      "price_paise": 361609,
+      "fee_paise": 1809,
+      "gross_realized_paise": 0,
+      "created_at": "2026-10-22T13:30:47.654576+00:00",
+      "filled_at": "2026-10-22T13:30:47.654576+00:00",
+      "source_type": "DEMO_SYNTHETIC",
+      "fill_assumption": "B0 immediate full synthetic quote fill; no spread, queue, liquidity or exchange execution claim"
+    }
+  ],
+  "journal_balanced": true
+}

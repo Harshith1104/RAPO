@@ -1,0 +1,39 @@
+....................................FF.........................          [100%]
+=================================== FAILURES ===================================
+_____________ test_F01_same_clock_price_changes_still_reject[True] _____________
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f6fc2399090>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-26/test_F01_same_clock_price_chan0'))
+later = True
+
+    @pytest.mark.parametrize('later',[True,False])
+    def test_F01_old_or_ambiguous_finality_cannot_supersede_current_labels(lab,later):
+        pred=decision(lab);out=endpoint(lab);old=lab.a.outcome(pred['record_hash'],lab.cal,out)
+        new=corrected_endpoint(lab,out,later=later)
+        if not later:
+            with pytest.raises(AuditRejection,match='CONFLICTING_FINALITY'):lab.a.outcome(pred['record_hash'],lab.cal,new)
+            assert len([e for e in lab.a._own() if e['kind']=='B491_OUTCOME'])==1
+        else:
+>           revised=lab.a.outcome(pred['record_hash'],lab.cal,new);assert revised['record_hash']!=old['record_hash']
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^
+E           KeyError: 'record_hash'
+
+tests/test_safety_b495.py:305: KeyError
+____________ test_F01_same_clock_price_changes_still_reject[False] _____________
+
+lab = namespace(a=<research.safety_stabilization.adapter.SafetyRecorder object at 0x7f6fc17ec370>, cal={'version': 'B491_NSE...: True, 'revision6_preserved': True}}, root=PosixPath('/tmp/pytest-of-hxax/pytest-26/test_F01_same_clock_price_chan1'))
+later = False
+
+    @pytest.mark.parametrize('later',[True,False])
+    def test_F01_old_or_ambiguous_finality_cannot_supersede_current_labels(lab,later):
+        pred=decision(lab);out=endpoint(lab);old=lab.a.outcome(pred['record_hash'],lab.cal,out)
+        new=corrected_endpoint(lab,out,later=later)
+        if not later:
+>           with pytest.raises(AuditRejection,match='CONFLICTING_FINALITY'):lab.a.outcome(pred['record_hash'],lab.cal,new)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           Failed: DID NOT RAISE AuditRejection
+
+tests/test_safety_b495.py:302: Failed
+=========================== short test summary info ============================
+FAILED tests/test_safety_stabilization.py::test_F01_same_clock_price_changes_still_reject[True]
+FAILED tests/test_safety_stabilization.py::test_F01_same_clock_price_changes_still_reject[False]
+2 failed, 61 passed in 141.90s (0:02:21)

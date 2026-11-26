@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-10-31T07:28:00.566526+00:00",
+  "initial_workstation": {
+    "result": "Operator JSON quoting failure after source-page observation; no export",
+    "folder": "official_browser_initial"
+  },
+  "fixed_port_bootstraps": {
+    "count": 2,
+    "result": "Local9236 bind collision before browser/source navigation",
+    "folders": [
+      "official_browser_port_failure",
+      "official_browser"
+    ]
+  },
+  "final_workstation": {
+    "folder": "official_browser_final",
+    "result": "Normal Firefox ephemeral local control port; closed",
+    "action_exports": 1,
+    "anchor_archive_downloads": 2,
+    "source_access_denied": false,
+    "navigation_mistarget_retained_in_journal": true,
+    "settled_pointer_fix": true
+  },
+  "provider_source_retries": 0,
+  "no_access_controls_bypassed": true
+}

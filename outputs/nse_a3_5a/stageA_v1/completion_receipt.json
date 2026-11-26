@@ -1,0 +1,31 @@
+{
+  "completed_at_utc": "2026-10-22T06:45:54.415580+00:00",
+  "scope": "STAGE_A_NUMERICAL_IMPLEMENTATION_ONLY_DATA_BLOCKED",
+  "protected_files_unchanged": 814,
+  "output_sha256": {
+    "frozen_protocol.json": "43aa6e1b8087d8a0430f750c3a16b85fef1de265ddeec5230aa0b462e9acb303",
+    "cpp_release_build.log": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+    "data_capability_audit.json": "622b4373ae5206b35c23ca622f65f0c0f23b7e0f127bddecb038793db06d8eb6",
+    "all_python_tests.log": "63cdfdfdff72137c2cded7f76e4484f61c4e230a0d66037904e54ecdf4fb429c",
+    "SYNTHETIC_ONLY_return_forecasts.csv": "93b727f385abf85c0547392e922c11e41c6ec62322169403a8bbb564a30f1437",
+    "experiment_registry.json": "de85fa54dfc0025eff5c3c9935e272d32da0b32322748b9aa65b9adb09cd369b",
+    "cpp_release_tests.log": "c27eff613c34691dd3b8a9716a6cc9505c8195dec8a670eabb49826b1fd245be",
+    "test_results.json": "cfcf1469e0c71e155c1b4b0f20fa393e71218f1a9ba67fa6a173c5444c05ae60",
+    "validation_receipt.json": "b7fb31c6a37f054bb1fc59a719bb30f713f99f3578c68a06d3af17971ad4c497",
+    "SYNTHETIC_ONLY_return_forecasts.parquet": "3cf8f6de33fa18c990f4d4be9dc894814a8553412c2362db9b080da1be8c3995",
+    "historical_return_forecasts_BLOCKED_EMPTY.parquet": "10a6dd1c0e204dbadacfb4380299628d6a2682615c5a20ad2346f4fe8e8ca464",
+    "unperformed_exports.json": "032c7e2cad4149bc426143d4d9d3cc01959577bdccb573af70a82fa50feef99f"
+  },
+  "report_sha256": {
+    "A3_5A_ARCHIVE_INTEGRITY.md": "1b8528f8879e0115d5fb65dd1b3f16d3fe919cdeea1c41fd762e1ac119a9ae46",
+    "A3_5A_RETURN_FORECASTING_REPORT.md": "73b15a01613412c10969d244a80290f50c41dbfb2032571db6a507aecccb6038",
+    "A3_5A_ADVERSARIAL_TEST_REPORT.md": "c90115cc22d5b1fa1b67f01c312458084756532bc1ee687db00201afe1b61bfa",
+    "A3_5A_ROBUST_MVO_REPORT.md": "129b2798507e5f619924080ebf7df0d9a001c9547f0486f3e68da62a10a9e0c6",
+    "A3_5A_COVARIANCE_RESEARCH.md": "07bce1701603b322f426199d244982b3a1ae565830ac053b080499543a8900a0",
+    "A3_5A_CHRONOLOGICAL_VALIDATION.md": "e7c9d340a381043db7b6af83f11c07f1d3ba2cf4a0e8dff4a94c374706f420a2",
+    "A3_5A_RESEARCH_PROTOCOL.md": "d22bac9b1384407467a44be52cf7a7edc19eef7c81b414ceed231affcb7e9395",
+    "A3_5A_UNCERTAINTY_ANALYSIS.md": "3a5351e2512df15ecd263629474130b97b2a23f173b9236e5c9d9b7abcf990a4",
+    "A3_5A_HMM_CHALLENGER_REPORT.md": "f8d7c35021c630f0339689f6423ba2a41c33149e4eebf253f77c8c8092e64dba",
+    "A3_5A_FINAL_GATE_DECISION.md": "e61c27ee18b3611bacef1fd3199758eb2fbdcc65009a52e45bffe670b52e19c7"
+  }
+}

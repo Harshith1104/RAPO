@@ -1,0 +1,22 @@
+{
+  "chronological_label_purge_passed": true,
+  "minimum_training_dates": 257,
+  "score_min": 0.18986016511917114,
+  "score_max": 0.7807972431182861,
+  "minimum_risk_eigenvalue": 2.897380620735445e-05,
+  "maximum_target_constraint_violation": 2.4424906541753444e-15,
+  "maximum_weight": 0.1,
+  "min_cash": 0.0999999999999975,
+  "max_cash": 0.1000000000000007,
+  "maximum_target_turnover": 0.9000000000000015,
+  "no_executed_targets": true,
+  "all_label_information_precedes_decision": true,
+  "synthetic_history": false,
+  "financial_metrics_computed": false,
+  "source_hashes": {
+    "predictions.parquet": "bf7513a66c4ff1ce25e1b1210624241f8f48916599b219e915d9bf56ed9fff58",
+    "risk_forecasts.csv": "fca63d3499646495aa4b676b2ee02cd75d7c8558b7a444f8aaa5f9c0dde35c70",
+    "allocation_diagnostics.csv": "ece504c67bef7ce4e31deb5ea16f8cc34db3638973524effc253252b1e6ed40a",
+    "walk_forward_splits.csv": "c6487759d39baac10b199b11651ff1315e607b2e9d0b7ba9264c8d23aeed8f30"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "schema": "RAMA_X_LONG_MOMENTUM_DYNAMIC_UNIVERSE_PROPOSED_V1",
+  "status": "PREREGISTRATION_READY_PROPOSAL_DATA_BLOCKED",
+  "created_at_utc": "2026-10-30T04:26:34.365787+00:00",
+  "hypothesis": "On a dated liquid NSE universe, adding one fixed skipped-month12-2 total-return momentum feature to a matched15-feature Ridge improves20-session future total-return rank IC by at least0.005.",
+  "source_of_selection": "Conceptual evidence/data feasibility after completed negative volume study; no new candidate performance computed",
+  "prior_volume_hypothesis": "RETIRED_FROM_ACTIVE_TUNING; preserve completed null/negative result",
+  "universe": {
+    "exchange": "NSE_CM",
+    "instrument": "ORDINARY_FULLY_PAID_EQUITY",
+    "series": "EQ",
+    "exclude": [
+      "ETFs",
+      "REITs",
+      "InvITs",
+      "SME",
+      "partly_paid",
+      "preference",
+      "warrants",
+      "debt"
+    ],
+    "historical_membership": "Complete dated security/status/identity master required; include later disappeared/delisted firms; no current-member or future-survival filter",
+    "rebalance": "First actual NSE session of each calendar month; rank candidate pool using information through d-2",
+    "count": 100,
+    "liquidity": "Median raw INR traded value on60 exact canonical sessions ending d-2; positive actual shares; no gap/zero filling",
+    "minimum_median_turnover_inr": 20000000,
+    "minimum_listing_sessions": 252,
+    "tie_break": "Stable security_id ascending",
+    "daily_status": "Known effective suspension/delisting/series changes remove admission prospectively; no midmonth replacement or outcome-driven substitution",
+    "master_completeness_gate": true,
+    "minimum_selected_names": 100,
+    "listing_age_and_unit_scopes_required": true
+  },
+  "history": {
+    "required_start": "2010-01-01",
+    "required_end": "2023-12-31",
+    "canonical_calendar": "Actual dated NSE session files required; not invented weekday calendar",
+    "first_model_decision_not_before": "2011-01-01",
+    "evaluation_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "folds": [
+      {
+        "evaluation_year": 2021,
+        "train_decisions_after": "2011-01-01",
+        "train_and_label_end_before": "2019-01-01",
+        "validation_year": 2019,
+        "reserved_calibration_year": 2020
+      },
+      {
+        "evaluation_year": 2022,
+        "train_decisions_after": "2011-01-01",
+        "train_and_label_end_before": "2020-01-01",
+        "validation_year": 2020,
+        "reserved_calibration_year": 2021
+      },
+      {
+        "evaluation_year": 2023,
+        "train_decisions_after": "2011-01-01",
+        "train_and_label_end_before": "2021-01-01",
+        "validation_year": 2021,
+        "reserved_calibration_year": 2022
+      }
+    ],
+    "validation_use": "Fixed alpha100, no tuning; validation/calibration reserved for predeclared diagnostics only, never parameter/sample selection",
+    "exposure": "2021-2023 already exposed in earlier project;2024-2025 excluded; this remains retrospective, not fresh OOS"
+  },
+  "availability": {
+    "cutoff": "09:00 Asia/Kolkata on decision d; information end d-2 for bars and eligibility liquidity",
+    "clock_rule": "Only source bytes observed before cutoff OR independently documented bound tied to the exact historical source version; arbitrary assumed lags do not qualify this program",
+    "corrections": "Bitemporal effective/availability versions retained; choose only version available as-of. No present-day back-adjusted feed or future action factor in earlier features",
+    "label_rule": "Outcomes may become known later, but all training-label and correction versions must be available before that fold training cutoff"
+  },
+  "primary_pair": {
+    "baseline": "M0: newly fit15 price-derived feature Ridge; independent of frozen B1 and earlier raw-return B2",
+    "challenger": "M1: same pipeline/sample/labels plus exactly one momentum252_skip21 feature",
+    "baseline_feature_names": [
+      "ret1",
+      "ret5",
+      "momentum20",
+      "logsum60",
+      "vol20",
+      "vol60",
+      "downside20",
+      "beta60",
+      "relative20",
+      "momentum_rank",
+      "volatility_rank",
+      "market20",
+      "market_vol20",
+      "breadth",
+      "dispersion"
+    ],
+    "baseline_basis": "Use the same15 algebraic definitions on historically qualified total-return increments; this differs from the completed raw-price-return study",
+    "new_feature": "At information session s=d-2: exp(sum(log(1+r_TR[k])) for k=s-251..s-21)-1; exactly231 consecutive qualified return intervals; skip latest21",
+    "estimator": "Training-only median+missing indicators+standardization+Ridge(alpha100,unpenalized intercept)",
+    "feature_missing": "New momentum cannot be imputed; no entire-missing baseline feature; any outcome/survival information cannot choose predictor eligibility",
+    "annual_refit": true,
+    "alpha": 100,
+    "search_budget": 0,
+    "minimum_training_dates": 250
+  },
+  "outcomes": {
+    "horizon_sessions": 20,
+    "entry": "Official OPEN on decision session d, after09:00 score cutoff",
+    "exit": "Official CLOSE on d+19",
+    "type": "Gross holding-period total shareholder return; not executable fill PnL",
+    "adjustments": "Holdings/cash ledger: splits/bonuses affect shares on effective dates; cash dividends after entry accrue gross cash; exclude entitlement already ex before entry; no assumed future factor or missing cashflow",
+    "complex_events": "Explicit rights, merger, suspension/delisting payoff/conversion records required. Unknown stays unknown and counts against coverage; never remove firms because they later disappear or substitute zero/last-price liquidation",
+    "labels": "Cross-sectional percentile rank among same fixed past-selected cohort; paired scoring on identical computable outcomes; report missingness by exit/event state"
+  },
+  "sample_gates": {
+    "complete_master_coverage_fraction": 1.0,
+    "source_hash_matches_fraction": 1.0,
+    "min_daily_matched_names": 80,
+    "minimum_evaluation_dates": 500,
+    "minimum_dates_each_year": 126,
+    "minimum_prescheduled_nonoverlap_dates": 26,
+    "minimum_outcome_coverage_fraction": 0.95,
+    "maximum_complete_date_missing_fraction": 0.05,
+    "minimum_training_dates_each_fold": 250,
+    "require_inactive_delisted_outcome_evidence": true,
+    "change_thresholds_after_metrics": false
+  },
+  "inference": {
+    "primary": "Mean paired datewise Spearman IC(M1)-IC(M0)",
+    "bootstrap": {
+      "repetitions": 2000,
+      "block_scheduled_sessions": 63,
+      "seed": 49,
+      "calendar_nan_gaps_retained": true,
+      "two_sided": true
+    },
+    "nonoverlap": "Prescheduled every20 canonical evaluation sessions starting first2021 session; never select offset for performance",
+    "positive": "All mandatory gates, mean_delta>=0.005,CI95_lower>0,two_sided_p<.05,>=2/3 positive annual deltas; no single-fold-only promotion",
+    "negative": "UpperCI<=0 OR point_mean<=0: null/negative exploratory result, not proof of zero effect",
+    "inconclusive": "Executed but other positive criteria fail; CI upper<0.005 can additionally rule out the declared practical minimum",
+    "blocked": "Any mandatory evidence/coverage gate fails; no fit. Record exact missing security/session/scope.",
+    "multiple_testing": "One new primary comparison; previous volume study/prior selections disclosed. No parameter, feature, universe-size or window tournament."
+  },
+  "costs_and_exposures": {
+    "primary_portfolio_diagnostic": "Long-only top20 equal weights versus same dated100-name equal-weight benchmark;20-session prescheduled rebalance; paired weights selected without future outcomes",
+    "reference_capital_inr": 1000000,
+    "participation_cap_fraction_past_ADV20": 0.01,
+    "fee_rule": "Dated official buy/sell statutory and exchange fee schedules required; no current tariff backdating",
+    "spread_impact": "Dated spread/fill or independently supported conservative costs required for net claims. Without them label10/25/50bps one-way scenarios as illustrative only",
+    "diagnostic_cost_bps": [
+      10,
+      25,
+      50
+    ],
+    "impact_sensitivity": "If supporting data exist: fee+halfspread+gamma*sigma20*sqrt(order_notional/ADV20), gamma fixed0.1/0.3/0.5, no fitted calibration on test",
+    "short_portfolios": "No net short-spread claim without dated borrow availability/cost evidence",
+    "risk_checks": "Past beta120 to historically qualified NIFTY50; size/liquidity exposures; sector exposure only with dated classifications. These diagnose, never choose an alternative primary arm.",
+    "risk_neutralization": "No adaptive post-result neutralization. Sector-neutral model would require separate proposal and dated sector data."
+  },
+  "stop_rules": [
+    "No fitting in current mission",
+    "No acquisition beyond small evidence pilot without a concrete authorized follow-up",
+    "Stop on missing master/action/version/delist scope; do not revert to fixed16 survivors",
+    "If next study is null/negative, retire this feature rather than vary skip/window/alpha",
+    "Any preregistration change needs new version before metrics and selection-history disclosure"
+  ],
+  "prospective_justification": "Only after evidence gates and statistically/economically robust exploratory results, independently reviewed untouched future period/universe design and separate registration/design/activation authorizations. No automatic transition.",
+  "free_evidence_pilot": {
+    "dates": [
+      "2017-01-02",
+      "2017-07-03",
+      "2018-01-01",
+      "2018-07-02",
+      "2019-01-01",
+      "2019-07-01",
+      "2020-01-01",
+      "2020-07-01",
+      "2021-01-01",
+      "2021-07-01",
+      "2022-01-03",
+      "2022-07-01",
+      "2023-01-02",
+      "2023-07-03"
+    ],
+    "scope": "Fourteen first-Jan/first-Jul2017-2023 dated master/status/identity snapshots, with source availability/version evidence and examples of later-disappeared issuers. Content first/last trading dates do not substitute.",
+    "after_pilot": "If viable, obtain full scope2010-2023. If unavailable free, stop and document gap; no paid purchase authorized."
+  },
+  "required_input_files": [
+    "dated_security_master_versions.jsonl",
+    "complete_master_scope_receipts.jsonl",
+    "raw_CM_OHLCV_INR2010_2023.parquet",
+    "dated_action_versions_and_cashflows.jsonl",
+    "delisting_merger_rights_outcomes.jsonl",
+    "NSE_actual_sessions2010_2023.json",
+    "historical_source_revision_manifest.json"
+  ],
+  "model_fits_authorized_this_mission": false,
+  "protocol_registered": false,
+  "strict_AX2_replaced": false,
+  "V1_study_replaced": false
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "actions",
+  "snapshot": 1,
+  "symbol": "ICICIBANK",
+  "instrument_key": "NSE_EQ|INE090A01021",
+  "started_at": "2026-10-31T05:53:00.452419+00:00",
+  "source_published_at": null,
+  "provider": "Upstox",
+  "url": "https://api.upstox.com/v2/fundamentals/INE090A01021/corporate-actions",
+  "retrieved_at": "2026-10-31T05:53:00.974336+00:00",
+  "http_status": 200,
+  "attempts": 1,
+  "file": "outputs/rama_live_signal_qualification/v1/private/f9d6046db7b3a471224ad7dfe55e06a9cab9162e74a457e7a407df07f9d20f66.json",
+  "sha256": "f9d6046db7b3a471224ad7dfe55e06a9cab9162e74a457e7a407df07f9d20f66",
+  "status": "RECEIVED_VALIDATED_ENVELOPE",
+  "records": 1
+}

@@ -1,0 +1,51 @@
+hmm_venv/
+hmm_venv_1/
+__pycache__/
+*.pyc
+.venv/
+.venv*/
+.ipynb_checkpoints/
+
+# C++ build products and raw/licensed NSE market-data files
+hft_engine/build*/
+hft_engine/data/
+*.DAT
+*.DAT.gz
+*.DAT.gz.trg
+Sample_CMsegment.zip
+CASH_Orders_DDMMYYYY.txt
+CASH_Trades_DDMMYYYY.txt
+CASH_Index_DDMMYYYY.txt
+demo_event_log.csv
+
+# Phase A3.2B research-data workspace.  Source data may be licensed and large;
+# only code, tests, and the root-level audit reports/catalogues are versionable.
+research_data/raw/
+research_data/normalized/
+research_data/quarantine/
+research_data/manifests/
+research_data/quality/
+research_data/reports/
+research_data/sources/
+*.part
+*.h5
+*.hdf5
+*.parquet
+kaggle.json
+.kaggle/
+.env
+
+# Local environments, account state, and generated runtime files
+.venv/
+venv/
+node_modules/
+**/node_modules/
+paper_trading/runtime/
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

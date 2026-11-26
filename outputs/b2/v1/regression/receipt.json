@@ -1,0 +1,65 @@
+[
+  {
+    "name": "python_tests",
+    "command": [
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "log_sha256": "136724cc05b69973988739abd90a826553eb20d2fbe879bd6b7aca1c707d3795"
+  },
+  {
+    "name": "frontend_tests",
+    "command": [
+      "npm",
+      "test"
+    ],
+    "exit_code": 0,
+    "log_sha256": "332c7733b88c569787afe0a46b0c6f9139d6c1931ba8af743520633620593506"
+  },
+  {
+    "name": "frontend_build",
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exit_code": 0,
+    "log_sha256": "756166ad63a05a08d5c80209a190cd80ff50dbc2d794e755d1b9779b90e08977"
+  },
+  {
+    "name": "cpp_build",
+    "command": [
+      "cmake",
+      "--build",
+      "hft_engine/build-release",
+      "-j2"
+    ],
+    "exit_code": 0,
+    "log_sha256": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794"
+  },
+  {
+    "name": "cpp_tests",
+    "command": [
+      "ctest",
+      "--test-dir",
+      "hft_engine/build-release",
+      "--output-on-failure"
+    ],
+    "exit_code": 0,
+    "log_sha256": "e92c213dfbdbb2ab5d2dc38d34f3df34746e6e4743ce06b2f90088d000988aee"
+  },
+  {
+    "name": "dependencies",
+    "command": [
+      "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "exit_code": 0,
+    "log_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09"
+  }
+]

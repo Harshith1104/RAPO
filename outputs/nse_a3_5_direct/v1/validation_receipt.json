@@ -1,0 +1,57 @@
+{
+  "schema_version": "direct-validation-v1",
+  "tests": [
+    {
+      "name": "python_tests",
+      "command": [
+        "/home/hxax/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "started_utc": "2026-10-22T08:42:09.594144+00:00",
+      "finished_utc": "2026-10-22T08:42:25.387087+00:00",
+      "exit_code": 0,
+      "log_sha256": "3ab9bff4133951df864c38a6fefee674104e164336061586a42ba5236b989f4a",
+      "summary": [
+        "431 passed, 30 warnings in 15.17s"
+      ]
+    },
+    {
+      "name": "cpp_build",
+      "command": [
+        "cmake",
+        "--build",
+        "hft_engine/build-release",
+        "-j2"
+      ],
+      "started_utc": "2026-10-22T08:42:25.387274+00:00",
+      "finished_utc": "2026-10-22T08:42:25.399092+00:00",
+      "exit_code": 0,
+      "log_sha256": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794",
+      "summary": []
+    },
+    {
+      "name": "cpp_tests",
+      "command": [
+        "ctest",
+        "--test-dir",
+        "hft_engine/build-release",
+        "--output-on-failure"
+      ],
+      "started_utc": "2026-10-22T08:42:25.399185+00:00",
+      "finished_utc": "2026-10-22T08:42:25.439390+00:00",
+      "exit_code": 0,
+      "log_sha256": "0c38f8f00b0ab5b5e36b5994185d5fbd0c1f45c660f3e4252826423379c39d09",
+      "summary": [
+        "100% tests passed out of 5"
+      ]
+    }
+  ],
+  "preservation": {
+    "protected_files": 1006,
+    "unchanged": 1006,
+    "changed": [],
+    "baseline_sha256": "b9eef7667ba623fce8c34b5f9b8fceebfb8424bb477484915ce9e3adeda95415"
+  }
+}
