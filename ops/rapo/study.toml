@@ -1,0 +1,21 @@
+[study]
+months = 6
+interim_month = 5
+timezone = "Asia/Kolkata"
+capital_environment = "RAPO_INITIAL_CAPITAL_INR"
+
+[execution]
+mode = "PAPER_ONLY"
+recorder_enabled = false
+
+[costs]
+# Leave rates absent until a dated operator-reviewed policy is adopted.
+# Required keys for settlement: version, effective_from, effective_through,
+# fee_bps, slippage_bps. Dates use TOML date syntax.
+
+[capital_inr]
+# Optional explicit proposals per independent portfolio. Quote decimal INR values.
+# Supported keys: S1, S2, S3. An omitted key uses RAPO_INITIAL_CAPITAL_INR if set.
+S1 = "3000000.00"
+S2 = "3000000.00"
+S3 = "3000000.00"

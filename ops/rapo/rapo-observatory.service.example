@@ -1,0 +1,14 @@
+[Unit]
+Description=RAPO local paper research observatory
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW
+ExecStart="%h/Downloads/BTP/BTP_WEB_FINAL/BTP_Eval_NEW/.venv/bin/python" -B -m uvicorn paper_trading.rapo:create_app --factory --host 127.0.0.1 --port 8074 --no-proxy-headers
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target
