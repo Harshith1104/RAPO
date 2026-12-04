@@ -1,0 +1,137 @@
+# RAPO — proposed six-month paper-study configuration
+# STATUS: REVIEW ONLY. This file is deliberately non-operative.
+# Do NOT load this file as the production runtime configuration without
+# first mapping it to the application's actual validated configuration schema.
+# No capital is funded; no portfolio is initialized or activated.
+
+[proposal]
+proposal_id = "RAPO-2026-12-04-INITIAL-001"
+platform = "RAPO"
+proposal_status = "PROPOSED_NOT_APPROVED"
+created_date = "2026-12-04"
+operative = false
+approved = false
+effective = false
+currency = "INR"
+timezone = "Asia/Kolkata"
+
+[study]
+duration_months = 6
+interim_review_month = 5
+activation_date = "" # intentionally unset; set only after explicit approval and activation
+planned_end_date = "" # calculate from the actual activation date, not today's date
+clock_starts_on_each_portfolio_activation = true
+exchange_calendar = "verified NSE trading calendar"
+scheduler_enabled = false
+automatic_start = false
+
+[capital]
+per_portfolio_initial_capital_inr = 1000000
+per_portfolio_initial_capital_paise = 100000000
+portfolio_count = 3
+total_proposed_capital_inr = 3000000
+total_proposed_capital_paise = 300000000
+capital_status = "PROPOSED_NOT_FUNDED"
+funded = false
+cash_initialized = false
+funding_transaction_id = "" # intentionally empty; no funding transaction exists
+allocation_policy = "Equal initial capital in three isolated paper ledgers; no shared cash"
+source_account = "New isolated RAPO paper ledgers; never reuse or mutate the existing authorized virtual account"
+
+[execution]
+mode = "PAPER_ONLY"
+paper_order_generation_enabled = false
+paper_fill_processing_enabled = false
+brokerage_execution_enabled = false
+real_order_endpoints_enabled = false
+automated_execution_enabled = false
+unattended_decision_scheduling_enabled = false
+execution_authorized = false
+explicit_operator_approval_required = true
+
+[data]
+provider = "Upstox Market Data Feed V3"
+credential_handling = "Use the existing secure credential loader; never copy secrets into this file"
+explicit_bounded_collection_only = true
+background_collection_enabled = false
+fresh_identity_match_required = true
+fresh_quote_required_for_modeled_fills = true
+stale_quote_fallback_allowed = false
+synthetic_market_data_allowed = false
+archived_data_may_be_presented_as_live = false
+
+[qualification]
+# These are the last supplied qualification states, not fresh checks as of this proposal.
+recheck_all_qualifications_before_activation = true
+s1_status_at_last_report = "REQUIRES_CURRENT_SIGNAL_REQUALIFICATION"
+s2_status_at_last_report = "REQUIRES_FRESH_INPUTS_AND_TURNOVER_REVIEW"
+s3_status_at_last_report = "BLOCKED_PENDING_HMM_QUALIFICATION"
+s3_original_universe_required_assets = 30
+s3_qualified_assets_at_last_report = 15
+s3_risk_dates_without_required_basis_at_last_report = 374
+s3_risk_dates_total_at_last_report = 537
+
+[portfolios.S1]
+portfolio_id = "RAPO-PAPER-S1"
+strategy = "RAMA-Rank"
+initial_capital_inr = 1000000
+initial_capital_paise = 100000000
+funded = false
+initialized = false
+activated = false
+status = "STANDBY_PENDING_REQUALIFICATION_AND_APPROVAL"
+model_retraining_allowed = false
+paper_execution_enabled = false
+
+[portfolios.S2]
+portfolio_id = "RAPO-PAPER-S2"
+strategy = "Ridge + Markowitz"
+initial_capital_inr = 1000000
+initial_capital_paise = 100000000
+funded = false
+initialized = false
+activated = false
+status = "STANDBY_PENDING_FRESH_INPUTS_TURNOVER_REVIEW_AND_APPROVAL"
+model_retraining_allowed = false
+paper_execution_enabled = false
+
+[portfolios.S3]
+portfolio_id = "RAPO-PAPER-S3"
+strategy = "HMM-conditioned Markowitz"
+initial_capital_inr = 1000000
+initial_capital_paise = 100000000
+funded = false
+initialized = false
+activated = false
+status = "STANDBY_BLOCKED_PENDING_HMM_QUALIFICATION_AND_APPROVAL"
+model_retraining_allowed = false
+paper_execution_enabled = false
+
+[authorization]
+activation_approved = false
+capital_funding_approved = false
+source_access_and_collection_approved = false
+paper_fill_policy_approved = false
+fee_and_slippage_policy_approved = false
+risk_limits_approved = false
+operator_identity_confirmed = false
+explicit_activation_action_required = true
+activation_command = "" # must be identified from the verified application; do not invent one
+
+[safety]
+use_existing_frozen_strategy_constraints = true
+preserve_existing_accounts = true
+preserve_existing_ledger = true
+preserve_existing_model_hashes = true
+no_real_brokerage_orders = true
+no_automatic_liquidation = true
+no_automatic_account_reset = true
+no_unapproved_recorder_writes = true
+fail_closed_on_missing_or_stale_data = true
+
+[review]
+review_required_before_runtime_integration = true
+runtime_schema_verified = false
+preflight_passed = false
+activation_ready = false
+notes = "Draft proposal only. Inspect the current RAPO configuration schema and map these values into a separate, validated, non-operative review artifact. Do not overwrite production configuration or start any portfolio."
