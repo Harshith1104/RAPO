@@ -6,6 +6,7 @@ type SavedPortfolio = {
   fees_paise: number | null;
   orders: Ledger['orders'];
   valuation_session: string | null;
+  archive_status?: string;
 };
 const sessionFormatter = new Intl.DateTimeFormat('en-IN', {dateStyle: 'medium', timeZone: 'UTC'});
 
@@ -33,7 +34,8 @@ export function useSavedPortfolio(enabled: boolean) {
     ? 'NSE close · ' + sessionFormatter.format(new Date(snapshot.valuation_session))
     : undefined;
   const activity = snapshot ? {orders: snapshot.orders, journal: [], order_events: [], resets: []} : null;
-  const source = date ?? (snapshot?.account ? 'Saved cash and holdings'
+  const source = snapshot?.archive_status === 'HISTORICAL_READ_ONLY' ? 'Historical paper account · read-only · no current valuation'
+    : date ?? (snapshot?.account ? 'Saved cash and holdings'
     : status === 'loading' ? 'Loading saved paper account…'
       : status === 'failed' ? 'Saved paper account could not be loaded' : 'Saved paper account is unfunded');
 

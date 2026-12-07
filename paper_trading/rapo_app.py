@@ -63,6 +63,34 @@ def create_app(frontend=WEB, *, storage=None):
         from psycopg import Error
         storage_errors += (Error,)
     saved_file = os.environ.get('RAPO_SAVED_ACCOUNT_PATH') if not isinstance(base, Postgres) else None
+    archive_enabled = (isinstance(base, Postgres) and
+                       os.environ.get('RAPO_ARCHIVED_ACCOUNT_ENABLED') == '1')
+    if archive_enabled:
+        import base64
+        import hmac
+
+        archive_user = os.environ.get('RAPO_ARCHIVE_USERNAME', '')
+        archive_password = os.environ.get('RAPO_ARCHIVE_PASSWORD', '')
+        if not archive_user or ':' in archive_user or len(archive_password) < 16:
+            raise RuntimeError('Configure archive access credentials before enabling the account archive')
+        archive_credentials = (archive_user + ':' + archive_password).encode('utf-8')
+
+        async def archive_auth(request, call_next):
+            # Render health probes must continue to work without credentials.
+            if request.url.path == '/healthz':
+                return await call_next(request)
+            scheme, _, token = request.headers.get('authorization', '').partition(' ')
+            try:
+                supplied = base64.b64decode(token, validate=True) if scheme.lower() == 'basic' else b''
+            except ValueError:
+                supplied = b''
+            if not hmac.compare_digest(supplied, archive_credentials):
+                return JSONResponse({'detail': 'Authentication required'}, status_code=401,
+                                    headers={'WWW-Authenticate': 'Basic realm="RAPO private archive"',
+                                             'Cache-Control': 'no-store'})
+            response = await call_next(request)
+            response.headers['Cache-Control'] = 'no-store'
+            return response
 
     @asynccontextmanager
     async def lifespan(app):
@@ -83,6 +111,8 @@ def create_app(frontend=WEB, *, storage=None):
                     await task
 
     app = FastAPI(title='RAPO — Regime-Adaptive Portfolio Optimization', lifespan=lifespan)
+    if archive_enabled:
+        app.middleware('http')(archive_auth)
 
     @app.get('/healthz')
     def health():
@@ -135,6 +165,17 @@ def create_app(frontend=WEB, *, storage=None):
 
     @app.get('/api/rapo/saved-portfolio')
     def saved_portfolio():
+        if archive_enabled:
+            try:
+                with base.connect() as db:
+                    db.execute('SET TRANSACTION READ ONLY')
+                    row = db.execute('SELECT payload FROM rapo_study.saved_account_archive '
+                                     'WHERE source_sha256=%s',
+                                     ('8b6453eb8032975e41c13ef302b793e0ff25e6f65129c85ee82e1186510587e5',)).fetchone()
+            except storage_errors as exc:
+                raise HTTPException(503, 'Saved archive review required') from exc
+            if row:
+                return row[0]
         if not saved_file:
             return dict(account=None, fees_paise=None, orders=[], valuation_session=None)
         path = Path(saved_file).expanduser().resolve()
