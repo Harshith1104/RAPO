@@ -27,6 +27,46 @@ const names: Record<string, string> = {
   'RAPO-PAPER-S3': 'Causal regime-conditioned covariance',
 };
 
+type ArchivedTarget = {id: string; name: string; weights: {symbol: string; weight: number}[];
+  cash_weight: number; equity_weight: number; risk_daily: number | null; information_through: string};
+type StrategyArchive = {dates: string[]; default_date: string; source_label: string;
+  snapshots: Record<string, Record<string, ArchivedTarget>>};
+
+function ArchivedAllocation({portfolio}: {portfolio: Portfolio}) {
+  const [archive, setArchive] = useState<StrategyArchive>();
+  const [date, setDate] = useState('');
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch('/api/rapo/strategy-archive', {signal: controller.signal})
+      .then(readApiResponse<StrategyArchive>)
+      .then(data => {setArchive(data); setDate(data.default_date);})
+      .catch(() => {if (!controller.signal.aborted) setFailed(true);});
+    return () => controller.abort();
+  }, []);
+  const target = archive?.snapshots[date]?.[portfolio.id.replace('RAPO-PAPER-', '')];
+  const capital = portfolio.configured_capital_inr;
+  const pct = (v: number) => `${(v * 100).toFixed(2)}%`;
+  const proposed = (v: number) => capital == null ? '—' : inr.format(Number(capital) * v);
+  return <section aria-label="Historical target allocation" style={{margin: '24px 0'}}>
+    <h3>Historical target allocation</h3>
+    <p className="rt-muted">Research only — not current holdings, funded capital, or executable instructions.</p>
+    {failed ? <p role="status">Private research archive unavailable or disabled.</p> : !archive ? <p role="status">Loading archived allocation…</p> : <>
+      <label>Evaluation date <select value={date} onChange={e => setDate(e.target.value)}>
+        {[...archive.dates].reverse().map(d => <option key={d} value={d}>{d}</option>)}
+      </select></label>
+      <p className="rt-muted">{archive.source_label}</p>
+      {target ? <>
+        <p>Information through {target.information_through} · Equity {pct(target.equity_weight)} · Cash {pct(target.cash_weight)} · Estimated daily volatility {target.risk_daily == null ? '—' : pct(target.risk_daily)}</p>
+        <div className="q-table"><table><thead><tr><th>Stock</th><th>Target weight</th><th>Illustrative target value</th></tr></thead><tbody>
+          {target.weights.filter(w => w.weight > 1e-8).sort((a,b) => b.weight-a.weight).map(w => <tr key={w.symbol}><td>{w.symbol}</td><td>{pct(w.weight)}</td><td>{proposed(w.weight)}</td></tr>)}
+          <tr><td>Cash reserve</td><td>{pct(target.cash_weight)}</td><td>{proposed(target.cash_weight)}</td></tr>
+        </tbody></table></div>
+      </> : <p>No archived target for this date.</p>}
+    </>}
+  </section>;
+}
+
 export function RapoStudy({openStock}: {openStock: (symbol: string) => void}) {
   const [study, setStudy] = useState<Study>();
   const [history, setHistory] = useState<History>();
@@ -91,6 +131,7 @@ export function RapoStudy({openStock}: {openStock: (symbol: string) => void}) {
             <div><dt>Holdings</dt><dd>{portfolio.holdings.length}</dd></div>
             <div><dt>Paper fills</dt><dd>{portfolio.trade_count}</dd></div>
           </dl>
+          <ArchivedAllocation portfolio={portfolio}/>
           <h3>Holdings</h3>
           {portfolio.holdings.length ? <div className="q-table"><table><thead><tr><th>Stock</th><th>Shares</th>
             <th>Average cost</th><th>Verified mark</th></tr></thead>

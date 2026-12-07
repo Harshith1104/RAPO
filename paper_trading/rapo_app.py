@@ -126,6 +126,35 @@ def create_app(frontend=WEB, *, storage=None):
     def instrument_list():
         return list(instruments.values())
 
+    @app.get('/api/rapo/strategy-archive')
+    def strategy_archive():
+        # Never publish research through an unauthenticated deployment.
+        if not archive_enabled or os.environ.get('RAPO_RESEARCH_ARCHIVE_ENABLED') != '1':
+            raise HTTPException(404, 'Private research archive disabled')
+        import hashlib
+        path = ROOT / 'outputs/btp_strategy_demo/v1/strategy_bundle.json'
+        try:
+            raw = path.read_bytes()
+            if hashlib.sha256(raw).hexdigest() != '58586b2633a317b3d07bc27753f52ff5f97e05641dd897f728664c9e83dad55a':
+                raise ValueError('Strategy archive integrity mismatch')
+            archive = json.loads(raw)
+            if archive['schema'] != 'BTP_READ_ONLY_STRATEGY_DEMO_V1':
+                raise ValueError('Unknown archive schema')
+            snapshots = {}
+            for date in archive['dates']:
+                rows = {}
+                for s in archive['snapshots'][date]['strategies']:
+                    if s['id'] not in ('S1', 'S2', 'S3'):
+                        continue
+                    if s['executed'] or s['genuine']:
+                        raise ValueError('Unexpected execution status')
+                    rows[s['id']] = {k: s[k] for k in ('id', 'name', 'weights', 'cash_weight', 'risk_daily', 'equity_weight', 'information_through')}
+                snapshots[date] = rows
+            return {'dates': archive['dates'], 'default_date': archive['default_date'],
+                    'source_label': archive['source_label'], 'snapshots': snapshots}
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            raise HTTPException(503, 'Strategy archive review required') from exc
+
     @app.get('/api/rapo/portfolios')
     def portfolios():
         try:
