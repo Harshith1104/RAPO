@@ -1,5 +1,6 @@
 import {lazy, Suspense, useEffect, useState, type ReactNode} from 'react';
-import {api, money, type Account, type Envelope, type Instrument, type Ledger} from '../api';
+import {money, type Account, type Instrument, type Ledger} from '../api';
+import {rapoGet, type History} from '../rapoApi';
 import type {ChartBar} from '../TradingChart';
 import {calendarStatus, useCloseSnapshot} from './RapoClose';
 import {companyNames, OrdersTable} from './MarketViews';
@@ -54,8 +55,8 @@ export function RapoOverview(p: Props) {
   const [failed, setFailed] = useState('');
   useEffect(() => {
     let active = true;
-    api<Envelope<{records: ChartBar[]; source_name: string}>>(`/history/${encodeURIComponent(symbol)}?limit=1260`)
-      .then(({data}) => {if (active) setHistory({symbol, bars: data.records, source: data.source_name});})
+    rapoGet<History>(`/history/${encodeURIComponent(symbol)}?limit=1260`)
+      .then((data) => {if (active) setHistory({symbol, bars: data.records, source: data.source_name});})
       .catch(() => {if (active) setFailed(symbol);});
     return () => {active = false;};
   }, [symbol]);
@@ -115,7 +116,7 @@ export function RapoOverview(p: Props) {
           <span className="rt-archive-date">Archive · {date(lastBar?.date)}</span>
         </div>
         {bars.length ? <Suspense fallback={<div className="rt-chart-empty">Loading chart…</div>}><TradingChart key={`${symbol}-${range}`} bars={bars.slice(-ranges[range])} candles dark={p.dark}/></Suspense>
-          : <div className="rt-chart-empty" role="status">{failed === symbol ? 'Price history unavailable' : 'Loading archived bars…'}</div>}
+          : <div className="rt-chart-empty" role="status">{failed === symbol ? 'Price history unavailable' : history?.symbol === symbol ? 'Awaiting verified daily reports' : 'Loading exchange observations…'}</div>}
         <div className="rt-chart-foot"><small title={history?.source}>Historical series</small></div>
       </Card>
       <div className="rt-primary-aside">

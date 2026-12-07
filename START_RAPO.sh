@@ -22,7 +22,7 @@ args=(
     --setenv=PYTHONDONTWRITEBYTECODE=1
 )
 
-for key in RAPO_RUNTIME_DIR RAPO_INITIAL_CAPITAL_INR; do
+for key in RAPO_RUNTIME_DIR RAPO_INITIAL_CAPITAL_INR RAPO_SAVED_ACCOUNT_PATH; do
     if [[ -v $key ]]; then
         args+=(--setenv="$key")
     fi

@@ -7,10 +7,9 @@ from dataclasses import dataclass
 from datetime import date
 import calendar
 import json
-from contextlib import closing
-import sqlite3
 
-from .rapo import ledger
+from .rapo import open_ledger
+from .rapo_db import Postgres
 from .rapo_fill import modeled_fill
 
 
@@ -53,11 +52,15 @@ def apply_fill(cash, positions, fill, isin, reserve_paise):
     return cash
 
 
-def prior_decision(db, decision_id):
+def prior_decision(db, decision_id, postgres=False):
+    match = "(body::jsonb ->> 'decision_id')=%s" if postgres else "json_extract(body,'$.decision_id')=?"
     return [json.loads(row[0]) for row in db.execute(
-        """SELECT body FROM events WHERE kind='FILL' AND json_extract(body,'$.decision_id')=?
-           ORDER BY seq""", (decision_id,),
+        f"SELECT body FROM events WHERE kind='FILL' AND {match} ORDER BY seq", (decision_id,),
     )]
+
+
+def bind(query, postgres):
+    return query.replace('?', '%s') if postgres else query
 
 
 def settle(base, strategy, decision_id, quote, identity, provider, at, side, quantity, costs, reserve_paise):
@@ -66,14 +69,13 @@ def settle(base, strategy, decision_id, quote, identity, provider, at, side, qua
         raise ValueError('Invalid instruction')
     isin = identity['isin']
     event_id = json.dumps([decision_id, isin], separators=(',', ':'))
-    # mode=rw prevents sqlite from silently creating a missing ledger.
-    with closing(sqlite3.connect(ledger(base, strategy).as_uri() + '?mode=rw', uri=True)) as db, db:
-        db.execute('BEGIN IMMEDIATE')
+    postgres = isinstance(base, Postgres)
+    with open_ledger(base, strategy, write=True) as db:
         if db.execute('SELECT id FROM identity').fetchall() != [(strategy,)]:
             raise ValueError('Portfolio identity mismatch')
-        if any(receipt.get('basket') for receipt in prior_decision(db, decision_id)):
+        if any(receipt.get('basket') for receipt in prior_decision(db, decision_id, postgres)):
             raise ValueError('Decision requires basket replay')
-        prior = db.execute('SELECT kind,body FROM events WHERE event_id=?', (event_id,)).fetchone()
+        prior = db.execute(bind('SELECT kind,body FROM events WHERE event_id=?', postgres), (event_id,)).fetchone()
         if prior:
             receipt = json.loads(prior[1])
             if prior[0] != 'FILL' or (receipt['side'], receipt['quantity']) != (side, quantity):
@@ -85,7 +87,7 @@ def settle(base, strategy, decision_id, quote, identity, provider, at, side, qua
         fill = modeled_fill(quote, identity, provider, at, side, quantity, costs)
         apply_fill(cash, positions, fill, isin, reserve_paise)
         receipt = dict(fill, decision_id=decision_id, isin=isin, instrument_key=identity['instrument_key'])
-        db.execute('INSERT INTO events(event_id,utc,kind,body) VALUES (?,?,?,?)',
+        db.execute(bind('INSERT INTO events(event_id,utc,kind,body) VALUES (?,?,?,?)', postgres),
                    (event_id, at.isoformat(), 'FILL', json.dumps(receipt, sort_keys=True)))
         return receipt
 
@@ -107,11 +109,11 @@ def settle_basket(base, strategy, decision_id, instructions, provider, at, costs
         raise ValueError('Basket requires unique security identities')
     planned = [(item.identity['isin'], item.identity['instrument_key'], item.side, item.quantity)
                for item in orders]
-    with closing(sqlite3.connect(ledger(base, strategy).as_uri() + '?mode=rw', uri=True)) as db, db:
-        db.execute('BEGIN IMMEDIATE')
+    postgres = isinstance(base, Postgres)
+    with open_ledger(base, strategy, write=True) as db:
         if db.execute('SELECT id FROM identity').fetchall() != [(strategy,)]:
             raise ValueError('Portfolio identity mismatch')
-        prior = prior_decision(db, decision_id)
+        prior = prior_decision(db, decision_id, postgres)
         if prior:
             committed = [(fill['isin'], fill['instrument_key'], fill['side'], fill['quantity']) for fill in prior]
             if planned != committed or not all(fill.get('basket') is True for fill in prior):
@@ -129,9 +131,10 @@ def settle_basket(base, strategy, decision_id, instructions, provider, at, costs
                                  decision_id=decision_id, basket=True))
         if cash < reserve_paise:
             raise ValueError('Insufficient cash reserve')
-        db.executemany(
-            "INSERT INTO events(event_id,utc,kind,body) VALUES (?,?,'FILL',?)",
-            [(json.dumps([decision_id, fill['isin']], separators=(',', ':')),
-              at.isoformat(), json.dumps(fill, sort_keys=True)) for fill in receipts],
-        )
+        for fill in receipts:
+            db.execute(
+                bind("INSERT INTO events(event_id,utc,kind,body) VALUES (?,?,'FILL',?)", postgres),
+                (json.dumps([decision_id, fill['isin']], separators=(',', ':')),
+                 at.isoformat(), json.dumps(fill, sort_keys=True)),
+            )
         return receipts

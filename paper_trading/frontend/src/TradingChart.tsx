@@ -17,7 +17,17 @@ export const TradingChart=memo(function TradingChart({bars=[],points=[],candles=
   const series=candles&&!demo?chart.addSeries(CandlestickSeries,{upColor:token('--mq-chart-up'),downColor:token('--mq-chart-down'),wickUpColor:token('--mq-chart-up'),wickDownColor:token('--mq-chart-down'),borderVisible:false}):chart.addSeries(AreaSeries,{lineColor:token('--mq-chart-line'),topColor:token('--mq-chart-top'),bottomColor:token('--mq-chart-bottom'),lineWidth:2,priceLineVisible:false,crosshairMarkerRadius:4,priceFormat:{type:'price',precision:2,minMove:.01}});
   const volumes=!demo?chart.addSeries(HistogramSeries,{priceScaleId:'volume',priceFormat:{type:'volume'},color:token('--mq-chart-volume-up'),lastValueVisible:false,priceLineVisible:false}):null;
   volumes?.priceScale().applyOptions({scaleMargins:{top:.82,bottom:0}});
-  chart.subscribeCrosshairMove(p=>{const v=p.seriesData.get(series) as {value?:number;close?:number}|undefined;setHover(v?`${p.time?clockLabel(p.time):''} · ₹${(v.value??v.close??0).toLocaleString('en-IN',{maximumFractionDigits:2})}`:'Move across the chart to inspect a price')});
+  chart.subscribeCrosshairMove(point=>{
+   const value=point.seriesData.get(series) as {value?:number;open?:number;high?:number;low?:number;close?:number}|undefined;
+   const timestamp=point.time ? clockLabel(point.time) : '';
+   const format=(number:number)=>number.toLocaleString('en-IN',{maximumFractionDigits:2});
+   if(value?.open!=null&&value.high!=null&&value.low!=null&&value.close!=null){
+    setHover(`${timestamp} · O ${format(value.open)}  H ${format(value.high)}  L ${format(value.low)}  C ${format(value.close)}`);
+    return;
+   }
+   const price=value?.value??value?.close;
+   setHover(price==null?'Move across the chart to inspect a price':`${timestamp} · ₹${format(price)}`);
+  });
   chartRef.current=chart;
   (host.current as HTMLDivElement&{update?:(b:ChartBar[],p:DemoPoint[])=>void}).update=(b,p)=>{
    const rows=demo?[...new Map(p.map(x=>[Math.floor(Date.parse(x.timestamp)/1000),x])).values()].sort((a,b)=>Date.parse(a.timestamp)-Date.parse(b.timestamp)).map(x=>({time:Math.floor(Date.parse(x.timestamp)/1000) as UTCTimestamp,value:x.price_paise/100})):

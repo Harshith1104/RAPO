@@ -1,24 +1,38 @@
 # RAPO
 
-Regime-Adaptive Portfolio Optimization
+Regime-Adaptive Portfolio Optimization monitors three independent, six-month paper portfolio studies. Each starts in standby with an empty append-only ledger. The capital proposals in [study.toml](ops/rapo/study.toml) appear separately from funded capital. Activation requires qualified evidence, a current cost and risk policy, and operator approval.
 
-Build and start the unified terminal from this checkout:
+## Local development
+
+With Python and Node installed, install the RAPO dependencies and build the site.
 
 ```bash
+python -m venv .venv
+.venv/bin/pip install -r ops/rapo/requirements.txt pytest
+npm ci --prefix paper_trading/frontend
 ops/rapo/build_frontend.sh --test
-./START_RAPO.sh
-./RAPO_HEALTH_CHECK.sh
+.venv/bin/python -m uvicorn paper_trading.rapo_app:create_app --factory --host 127.0.0.1 --port 8074
 ```
 
-Open http://127.0.0.1:8074/. Use **Portfolio** for the saved paper account and **RAPO Portfolios** for the three independent study ledgers. The local service runs in paper-only preview mode.
+Open http://127.0.0.1:8074/. **RAPO Portfolios** shows S1, S2, and S3. **Portfolio** can show an existing paper account if `RAPO_SAVED_ACCOUNT_PATH` points to a clean, closed SQLite snapshot you are authorized to use. SQLite is the default when `RAPO_DATABASE_URL` is absent. The existing systemd wrapper `./START_RAPO.sh` and SQLite status, backup, and restore scripts remain available. Run `ops/rapo/build_frontend.sh --preview` and `ops/rapo/preview.sh` for a scratch review on port 8075.
 
-Set optional `S1`, `S2`, and `S3` capital proposals under `[capital_inr]` in `ops/rapo/study.toml`. The proposals appear in the study panel and leave the ledgers unfunded. Forward study activation requires qualified evidence, fresh market inputs, an effective cost and risk policy, and separate approval.
+```bash
+.venv/bin/python -m pytest -q tests/test_rapo_standby.py tests/test_rapo_postgres.py
+```
 
-Use `./RAPO_HEALTH_CHECK.sh` for the running HTTP service, `./RAPO_STATUS.sh` for disk-backed portfolio state and `./STOP_RAPO.sh` to shut down. The credentials and accounts for the archived application remain separate.
+Set `RAPO_TEST_DATABASE_URL` to an empty, disposable PostgreSQL database to run the integration test, and set `RAPO_TEST_DATABASE_CA_PEM` to exercise verified TLS. The test intentionally writes sample events into the disposable database. Use a fresh test database for each run.
 
-[Study report](outputs/rapo_six_month_deployment/FINAL_DEPLOYMENT_REPORT.md) · [Runbook](outputs/rapo_six_month_deployment/DEPLOYMENT_RUNBOOK.md) · [Archived BTP submission](deliverables/BTP_FINAL_EVALUATION_2026-11-26/)
+## Deploy to Render with Aiven
 
+1. In Aiven, create a dedicated PostgreSQL database for RAPO. Use a database role that can create and own schemas in that database. Copy its direct service URI and obtain the Aiven project CA certificate. If the Aiven service has an IP allowlist, permit the outbound ranges displayed for **both** Render services.
+2. In Render, select **New → Blueprint**, connect this repository, choose branch `deploy/aiven-render`, and use the root `render.yaml`. Review the Singapore region and compute plans for the web service and cron job before applying.
+3. For **rapo-web** and **rapo-standby**, set `RAPO_DATABASE_URL` to the same Aiven database URI and `RAPO_DATABASE_CA_PEM` to the complete multiline CA certificate. The application verifies the database hostname and CA using `verify-full`. Apply the Blueprint and wait for the web deploy to become healthy.
+4. Open the web service URL and verify `/healthz` reports `PAPER_ONLY` and `recorder: OFF`. Open **RAPO Portfolios** and check all three proposals, their unfunded status, and the qualification gates. Use **Trigger Run** on the cron job and inspect its log. A daily history entry appears only when an observation runs after the completion barrier on a qualified session.
 
-## Terminal preview
+The web process uses the Dockerfile command to start Uvicorn on Render's `PORT`. The cron command is `python -m paper_trading.rapo_app observe`. The cron runs every 15 minutes during UTC hours 10 through 18, covering the NSE completion barrier and subsequent retries. Both processes apply versioned migrations under a PostgreSQL advisory lock and verify ledger identities. The web process serves the built frontend and API on one origin. The cron and web share durable PostgreSQL storage for study observations and authorized closing references. Use Aiven's backup and recovery controls for PostgreSQL.
 
-Run `ops/rapo/build_frontend.sh --preview` and `ops/rapo/preview.sh`. Open http://127.0.0.1:8075/ for the review build. The preview uses scratch copies of the saved account and study reports. It runs independently of the normal service on port 8074.
+The pinned calendar certifies sessions through December 2026. Extend it with verified evidence before scheduling later sessions. The job records an observation only for the session it actually observes and leaves missed sessions as gaps.
+
+Public NSE price display is off by default. Use `RAPO_PUBLISH_NSE_CLOSES=1` for both services only if you have rights to retrieve and publish that data in this deployment. The chart shows verified observations as they become available. Existing workstation account state and private research archives are outside the production build. S1/S2/S3 have no funded capital, fills, or NAV to import into a fresh deployment.
+
+[Aiven TLS documentation](https://aiven.io/docs/platform/concepts/tls-ssl-certificates) · [Render Blueprints](https://render.com/docs/infrastructure-as-code) · [Render cron jobs](https://render.com/docs/cronjobs) · [NSE data usage policy](https://www.nseindia.com/static/market-data/nse-data-policy)

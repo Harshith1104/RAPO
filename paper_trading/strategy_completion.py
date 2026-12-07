@@ -1,24 +1,10 @@
 """Pure admission/review projections. No account, model, order or network writes."""
 from datetime import timedelta
 from copy import deepcopy
-from .live_strategies import instant
+from .rapo_quote import instant, quote_reasons
 from .paper_strategy_bridge import calculate, strategy_window
 
 LEGACY_IDENTITY = {'APOLLOHOSP': {'isin': 'INE437A01024', 'instrument_key': 'NSE_EQ|INE437A01024'}}
-
-def quote_reasons(q, identity, status, at):
-    reasons=[]
-    if not q:return ['MISSING_AUTHORIZED_QUOTE']
-    if not q.eligible:reasons+=q.reasons or ['PROVIDER_PREFLIGHT_REFUSED']
-    if not status.get('authentication_verified') or not status.get('live_connection_verified'):reasons+=['PROVIDER_NOT_AUTHENTICATED_CONNECTED']
-    if status.get('market_state')!='MARKET_OPEN':reasons+=['MARKET_CLOSED_OR_SESSION_UNQUALIFIED']
-    if not identity or q.isin!=identity.get('isin') or q.instrument_key!=identity.get('instrument_key'):reasons+=['ACCOUNT_SECURITY_IDENTITY_UNVERIFIED']
-    if q.provider!='Upstox' or q.source_type!='LIVE_OR_DELAYED_AUTHORIZED':reasons+=['QUOTE_SOURCE_PROVENANCE']
-    if type(q.price_paise)!=int or q.price_paise<=0 or not q.quote_id:reasons+=['INVALID_PRICE_OR_QUOTE_ID']
-    try:
-        if any(not 0<=(at-instant(getattr(q,k))).total_seconds()<=30 for k in ['market_timestamp','provider_timestamp','receive_timestamp']):reasons+=['STALE_OR_FUTURE_QUOTE']
-    except (ValueError,TypeError,AttributeError):reasons+=['INVALID_QUOTE_TIMESTAMP']
-    return sorted(set(reasons))
 
 def value_account(account, quotes, status, identities, at):
     positions=[];total=0;valid=bool(account.get('initialized'));expiry=[]

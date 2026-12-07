@@ -93,10 +93,14 @@ def test_calendar_and_idempotent_daily_report(study):
     assert report.read_bytes() == original
 
 
-def test_combined_app_preserves_btp_routes_and_rapo_standby(study):
+def test_standalone_app_preserves_rapo_routes_and_standby(study, monkeypatch):
     import re
     from fastapi.testclient import TestClient
 
+    from paper_trading.rapo_closes import ExchangeCloses
+
+    # Route checks are deterministic and do not contact the exchange.
+    monkeypatch.setattr(ExchangeCloses, 'view', lambda *args, **kwargs: {'session': None, 'prices': {}})
     with TestClient(rapo.create_app(), base_url='http://127.0.0.1:8074') as client:
         original = client.get('/')
         assert original.status_code == 200
@@ -111,24 +115,26 @@ def test_combined_app_preserves_btp_routes_and_rapo_standby(study):
         assert all(client.get(asset).status_code == 200 for asset in assets)
         assert client.get('/terminal-assets/missing.js').status_code == 404
         assert client.get('/api/missing').status_code == 404
-        assert client.get('/api/demo/health').json()['order_execution'] is False
-        assert len(client.get('/api/v1/instruments').json()) >= 40
-        assert client.get('/api/v1/history/INFY').status_code == 200
-        assert client.get('/api/v2/strategy-terminal').json()['execution_enabled'] is False
-        assert client.get('/archive/api/v1/research/strategies').status_code == 200
+        assert client.get('/healthz').json()['execution'] == 'PAPER_ONLY'
+        assert len(client.get('/api/rapo/instruments').json()) == 40
+        assert client.get('/api/rapo/history/INFY').json()['records'] == []
+        assert client.get('/api/rapo/history/UNKNOWN').status_code == 404
+        assert client.get('/api/rapo/history/INFY?limit=1734').status_code == 422
+        assert client.get('/api/rapo/exchange-closes').json()['prices'] == {}
+        history = client.get('/api/rapo/study-history').json()['sessions']
+        assert all(row['collector'] == 'OFF' and all(p['nav'] is None for p in row['portfolios'])
+                   for row in history)
+        saved = client.get('/api/rapo/saved-portfolio').json()
+        assert saved == dict(account=None, fees_paise=None, orders=[], valuation_session=None)
         data = client.get('/api/rapo/portfolios').json()
         assert data['recorder'] == 'OFF'
         assert len(data['portfolios']) == 3
         assert all(row['status'].startswith('BLOCKED_') and row['activation'] is None
                    for row in data['portfolios'])
-        preview = '/api/v2/strategy-readiness/preview'
-        local = {'Origin': 'http://127.0.0.1:8074', 'X-B0-Local': '1'}
-        # Validation should reach the established handler on a same-origin request.
-        assert client.post(preview, json={}, headers=local).status_code == 422
-        assert client.post(preview, json={}, headers=local | {'Origin': 'http://foreign.invalid'}).status_code == 403
-        for path in ('/api/v1/orders', '/api/v2/orders', '/api/v2/strategy-readiness/check'):
-            assert client.post(path, json={}, headers=local).status_code == 403
-        assert client.get('/rapo/', headers={'Host': 'foreign.invalid'}).status_code == 400
+        for path in ('/api/demo/health', '/api/v1/instruments', '/api/v2/strategy-terminal',
+                     '/archive/api/v1/research/strategies'):
+            assert client.get(path).status_code == 404
+        assert client.post('/api/rapo/portfolios', json={}).status_code == 405
 
 
 def test_independent_capital_proposals_survive_restart(study, monkeypatch, tmp_path):

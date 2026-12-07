@@ -1,7 +1,7 @@
 """Pure reference-price arithmetic. No broker client, account access or writes."""
 from dataclasses import dataclass
 from datetime import date
-from .strategy_completion import quote_reasons
+from .rapo_quote import quote_reasons
 
 @dataclass(frozen=True)
 class CostPolicy:

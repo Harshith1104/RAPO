@@ -14,6 +14,7 @@ from typing import Annotated, Literal
 from zoneinfo import ZoneInfo
 import numpy as np
 from pydantic import BaseModel, ConfigDict, Field
+from .rapo_quote import instant
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'outputs/rama_live_paper_integration/v1'
@@ -95,12 +96,6 @@ def catalog():
         if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != model['sha256']:
             raise ValueError('FROZEN_MODEL_HASH_MISMATCH')
     return value
-
-def instant(value):
-    result = datetime.fromisoformat(value.replace('Z', '+00:00'))
-    if result.tzinfo is None:
-        raise ValueError('TIMEZONE_REQUIRED')
-    return result
 
 def validate_history(returns, available_at, evaluation, *, minimum=126):
     """Numeric/cutoff checks only; callers still need scoped source certificates.

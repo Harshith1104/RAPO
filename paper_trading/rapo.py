@@ -1,11 +1,9 @@
 """Read-only observatory over independent, unactivated paper study ledgers."""
 import argparse
-import asyncio
-from contextlib import asynccontextmanager, closing, suppress
+from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation
 import hashlib
-from importlib import import_module
 import json
 import os
 from pathlib import Path
@@ -14,8 +12,7 @@ import sqlite3
 import tempfile
 import tomllib
 
-from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
-from fastapi.staticfiles import StaticFiles
+from .rapo_db import Postgres
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / 'ops/rapo/study.toml'
@@ -29,7 +26,7 @@ FOLDERS = ('database', 'logs', 'health', 'backups', 'daily_reports', 'monthly_re
 
 
 def runtime():
-    path = Path(os.environ.get('RAPO_RUNTIME_DIR', ROOT / 'rapo_runtime')).expanduser().resolve()
+    path = Path(os.environ.get('RAPO_RUNTIME_DIR') or ROOT / 'rapo_runtime').expanduser().resolve()
     if path != ROOT / 'rapo_runtime' and (path.is_relative_to(ROOT) or ROOT.is_relative_to(path)):
         raise ValueError('Use rapo_runtime or a dedicated external study directory')
     marker = path / '.rapo-study-v1'
@@ -63,7 +60,7 @@ def settings():
     months = config['study']['months']
     if months != 6 or config['execution'] != {'mode':'PAPER_ONLY','recorder_enabled':False}:
         raise ValueError('Invalid study configuration')
-    default = capital_amount(os.environ.get('RAPO_INITIAL_CAPITAL_INR'))
+    default = capital_amount(os.environ.get('RAPO_INITIAL_CAPITAL_INR') or None)
     proposed = config.get('capital_inr', {})
     if proposed.keys() - STRATEGIES.keys():
         raise ValueError('Unknown portfolio capital key')
@@ -80,7 +77,23 @@ def ledger(base, key):
     return path
 
 
+@contextmanager
+def open_ledger(base, key, *, write=False):
+    if isinstance(base, Postgres):
+        with base.ledger(key, write=write) as db:
+            yield db
+        return
+    mode = 'rw' if write else 'ro'
+    with closing(sqlite3.connect(ledger(base, key).as_uri() + '?mode=' + mode, uri=True)) as db, db:
+        if write:
+            db.execute('BEGIN IMMEDIATE')
+        yield db
+
+
 def initialize(base):
+    if isinstance(base, Postgres):
+        base.migrate(STRATEGIES)
+        return
     for key in STRATEGIES:
         with closing(sqlite3.connect(ledger(base,key))) as db, db:
             db.execute('BEGIN IMMEDIATE')
@@ -108,14 +121,16 @@ def snapshot(base):
         cost_status = 'CONFIGURED' if costs.effective_from <= today <= costs.effective_through else 'OUTSIDE_EFFECTIVE_DATES'
     portfolios = []
     for key,(name,reason) in STRATEGIES.items():
-        with closing(sqlite3.connect(ledger(base,key).as_uri()+'?mode=ro',uri=True)) as db:
-            if db.execute('PRAGMA quick_check').fetchone()!=('ok',) or db.execute('SELECT id FROM identity').fetchall()!=[(key,)]:
+        with open_ledger(base, key) as db:
+            if not isinstance(base, Postgres) and db.execute('PRAGMA quick_check').fetchone() != ('ok',):
+                raise ValueError('Ledger integrity failure')
+            if db.execute('SELECT id FROM identity').fetchall() != [(key,)]:
                 raise ValueError('Ledger integrity failure')
             if db.execute('SELECT 1 FROM events LIMIT 1').fetchone():
                 raise ValueError('Unexpected events in standby ledger; operator review required')
         portfolios.append(dict(id='RAPO-PAPER-'+key,name=name,status='BLOCKED_PENDING_QUALIFICATION' if key=='S3' else 'BLOCKED_PENDING_EVIDENCE',
                                reason=reason,configured_capital_inr=capital[key],initial_capital_inr=None,cash=None,holdings=[],nav=None,activation=None,trade_count=0))
-    return dict(study_months=months,interim_review_month=5,cost_policy_status=cost_status,portfolios=portfolios,recorder='OFF',disk_free_bytes=shutil.disk_usage(base).free)
+    return dict(study_months=months,interim_review_month=5,cost_policy_status=cost_status,portfolios=portfolios,recorder='OFF',disk_free_bytes=None if isinstance(base, Postgres) else shutil.disk_usage(base).free)
 
 
 def digest(path):
@@ -150,109 +165,9 @@ def restore_check(dest):
 
 
 def create_app(frontend=WEB, *, port=8074):
-    base=runtime()
-    settings()
-    initialize(base)
-    from .rapo_closes import ExchangeCloses
-    from .rapo_portfolio_close import saved_account_at_close
-    from .rapo_schedule import monitor, standby_history
-    evaluation = import_module('deliverables.BTP_FINAL_EVALUATION_2026-11-26.demo_app')
-    index = frontend / 'index.html'
-    if not index.is_file():
-        raise RuntimeError('Build the unified frontend with ops/rapo/build_frontend.sh')
-    html = index.read_text().replace(
-        '<head>', "<head><script>localStorage.setItem('qlab-mode','HISTORICAL_RESEARCH')</script>", 1
-    )
-    app = evaluation.create_app()
-    app.title = 'RAPO — Regime-Adaptive Portfolio Optimization'
-    for route in app.router.routes:
-        if getattr(route, 'name', None) == 'native-strategy-terminal':
-            route.app = StaticFiles(directory=frontend)
-            break
-    else:
-        raise RuntimeError('Original terminal asset mount was not found')
+    from .rapo_app import create_app as standalone
 
-    @app.middleware('http')
-    async def unified_page(request, call_next):
-        response = await call_next(request)
-        path = request.url.path
-        if request.method == 'GET' and response.status_code == 200 and (
-            path in {'/', '/live-strategies', '/markets', '/watchlist', '/portfolio',
-                     '/orders', '/quant', '/strategy', '/settings'} or path.startswith('/stocks/')
-        ):
-            return HTMLResponse(html, headers={'Cache-Control': 'no-store',
-                                               'X-Content-Type-Options': 'nosniff'})
-        return response
-
-    evaluation_lifespan = app.router.lifespan_context
-
-    @asynccontextmanager
-    async def lifespan(app):
-        async with evaluation_lifespan(app):
-            task = asyncio.create_task(monitor(base))
-            try:
-                yield
-            finally:
-                task.cancel()
-                with suppress(asyncio.CancelledError):
-                    await task
-
-    app.router.lifespan_context = lifespan
-
-    @app.middleware('http')
-    async def preview_origin(request, call_next):
-        # The sealed preview guard knows the original evaluation port (8000).
-        # Accept its exact same-origin equivalent on the combined local service.
-        if request.method == 'POST' and request.url.path == evaluation.PREVIEW:
-            origin = request.headers.get('origin')
-            host = request.headers.get('host')
-            if origin and host in {f'127.0.0.1:{port}', f'localhost:{port}'}:
-                if origin != f'http://{host}':
-                    return JSONResponse({'error': {'code': 'LOCAL_EXPLICIT_ACTION_REQUIRED'}}, 403)
-                evaluation_origin = origin.removesuffix(f':{port}').encode('ascii') + b':8000'
-                request.scope['headers'] = [
-                    (key, evaluation_origin if key == b'origin' else value)
-                    for key, value in request.scope['headers']
-                ]
-        return await call_next(request)
-
-    original_route_count = len(app.router.routes)
-
-    closes = ExchangeCloses(base / 'manifests' / 'exchange_closes.json',
-                            app.state.research.instruments)
-
-    @app.get('/api/rapo/exchange-closes')
-    def exchange_closes():
-        return closes.view(datetime.now(timezone.utc))
-
-    @app.get('/api/rapo/saved-portfolio')
-    def saved_portfolio():
-        close = closes.view(datetime.now(timezone.utc))
-        with app.state.authorized_engine.connection() as db:
-            return saved_account_at_close(db, close, app.state.research.instruments)
-
-    @app.get('/api/rapo/study-history')
-    def study_history():
-        return standby_history(base)
-
-    @app.get('/rapo/portfolios', include_in_schema=False)
-    def study_page():
-        return HTMLResponse(html, headers={'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff'})
-
-    @app.get('/api/rapo/portfolios')
-    def portfolios():
-        return snapshot(base)
-    from .strategy_demo_api import create_app as archived_research
-    app.mount('/archive',archived_research())
-    @app.get('/rapo', include_in_schema=False)
-    @app.get('/rapo/', include_in_schema=False)
-    def rapo_index():
-        return RedirectResponse('/portfolio', status_code=308)
-
-    # Match the new module and its API before the legacy SPA fallback.
-    routes = app.router.routes
-    routes[:] = routes[original_route_count:] + routes[:original_route_count]
-    return app
+    return standalone(frontend)
 
 
 if __name__=='__main__':

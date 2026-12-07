@@ -1,0 +1,16 @@
+**
+!EQUITY_L.csv
+!ops/rapo/requirements.txt
+!ops/rapo/build_frontend.sh
+!ops/rapo/study.toml
+!outputs/b4_9_1/v1/exchange_calendar_revision4.json
+!outputs/nse_a3_5_direct/v2/free_source_manifest.json
+!paper_trading/__init__.py
+!paper_trading/rapo*.py
+!paper_trading/migrations/rapo/*.sql
+!paper_trading/frontend/package.json
+!paper_trading/frontend/package-lock.json
+!paper_trading/frontend/tsconfig.json
+!paper_trading/frontend/rapo.html
+!paper_trading/frontend/vite.rapo.config.ts
+!paper_trading/frontend/src/**

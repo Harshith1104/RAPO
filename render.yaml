@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: rapo-web
+    branch: deploy/aiven-render
+    runtime: docker
+    region: singapore
+    plan: 0.5c-512mb
+    dockerfilePath: ./ops/rapo/Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: RAPO_DATABASE_URL
+        sync: false
+      - key: RAPO_DATABASE_CA_PEM
+        sync: false
+      - fromGroup: rapo-production
+
+  - type: cron
+    name: rapo-standby
+    branch: deploy/aiven-render
+    runtime: docker
+    region: singapore
+    plan: 0.5c-512mb
+    dockerfilePath: ./ops/rapo/Dockerfile
+    dockerCommand: python -m paper_trading.rapo_app observe
+    schedule: '*/15 10-18 * * *'
+    envVars:
+      - key: RAPO_DATABASE_URL
+        sync: false
+      - key: RAPO_DATABASE_CA_PEM
+        sync: false
+      - fromGroup: rapo-production
+
+envVarGroups:
+  - name: rapo-production
+    envVars:
+      - key: RAPO_PUBLISH_NSE_CLOSES
+        value: '0'

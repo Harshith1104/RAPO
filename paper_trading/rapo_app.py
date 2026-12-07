@@ -1,0 +1,186 @@
+"""Standalone RAPO observatory and production scheduled job."""
+import argparse
+from contextlib import asynccontextmanager, closing, suppress
+import asyncio
+import csv
+from datetime import datetime, timezone
+import json
+import os
+import sqlite3
+from pathlib import Path
+from typing import Annotated
+
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
+from fastapi.staticfiles import StaticFiles
+
+from .rapo import ROOT, WEB, initialize, runtime, settings, snapshot
+from .rapo_closes import ExchangeCloses
+from .rapo_db import Postgres, production_store
+from .rapo_portfolio_close import saved_account_at_close
+from .rapo_schedule import exchange_calendar, monitor, session_phase, standby_history, tick
+
+PAGES = ('/', '/markets', '/watchlist', '/portfolio', '/orders', '/quant', '/strategy',
+         '/live-strategies', '/settings', '/rapo/portfolios', '/stocks/{symbol}')
+
+
+def catalog():
+    # Use the existing study universe and checked-in NSE EQ identity reference.
+    # The research manifest's workstation paths and data are not read.
+    manifest = ROOT / 'outputs/nse_a3_5_direct/v2/free_source_manifest.json'
+    symbols = {row['symbol'] for row in json.loads(manifest.read_bytes())['datasets']
+               if row['status'] == 'QUALIFIED'}
+    with (ROOT / 'EQUITY_L.csv').open(newline='', encoding='utf-8-sig') as source:
+        result = {row['SYMBOL']: dict(symbol=row['SYMBOL'], series='EQ', isin=row['ISIN NUMBER'],
+                                      identity_as_of=None, source_name='NSE equity listing reference',
+                                      quality='IDENTITY_REFERENCE')
+                  for row in csv.DictReader(source, skipinitialspace=True)
+                  if row['SYMBOL'] in symbols and row['SERIES'] == 'EQ'}
+    return dict(sorted(result.items()))
+
+
+def prices_enabled(base):
+    return not isinstance(base, Postgres) or os.environ.get('RAPO_PUBLISH_NSE_CLOSES') == '1'
+
+
+def prepare(base):
+    settings()
+    exchange_calendar()
+    initialize(base)
+    snapshot(base)
+
+
+def create_app(frontend=WEB, *, storage=None):
+    frontend = Path(frontend)
+    index = frontend / 'index.html'
+    if not index.is_file():
+        raise RuntimeError('Build the RAPO frontend with ops/rapo/build_frontend.sh')
+    base = storage if storage is not None else production_store() or runtime()
+    instruments = catalog()
+    show_prices = prices_enabled(base)
+    storage_errors = (RuntimeError, ValueError, OSError, sqlite3.Error)
+    if isinstance(base, Postgres):
+        from psycopg import Error
+        storage_errors += (Error,)
+    saved_file = os.environ.get('RAPO_SAVED_ACCOUNT_PATH') if not isinstance(base, Postgres) else None
+
+    @asynccontextmanager
+    async def lifespan(app):
+        await asyncio.to_thread(prepare, base)
+        app.state.closes = await asyncio.to_thread(
+            ExchangeCloses, base if isinstance(base, Postgres) else base / 'manifests/exchange_closes.json',
+            instruments,
+        )
+        if isinstance(base, Postgres):
+            yield
+        else:
+            task = asyncio.create_task(monitor(base))
+            try:
+                yield
+            finally:
+                task.cancel()
+                with suppress(asyncio.CancelledError):
+                    await task
+
+    app = FastAPI(title='RAPO — Regime-Adaptive Portfolio Optimization', lifespan=lifespan)
+
+    @app.get('/healthz')
+    def health():
+        try:
+            snapshot(base)
+        except storage_errors:
+            return JSONResponse({'status': 'REVIEW_REQUIRED'}, status_code=503)
+        return {'status': 'ok', 'execution': 'PAPER_ONLY', 'recorder': 'OFF'}
+
+    @app.get('/api/rapo/instruments')
+    def instrument_list():
+        return list(instruments.values())
+
+    @app.get('/api/rapo/portfolios')
+    def portfolios():
+        try:
+            return snapshot(base)
+        except storage_errors as exc:
+            raise HTTPException(503, 'Study ledger review required') from exc
+
+    @app.get('/api/rapo/study-history')
+    def study_history():
+        return standby_history(base)
+
+    @app.get('/api/rapo/exchange-closes')
+    def exchange_closes():
+        now = datetime.now(timezone.utc)
+        if not show_prices:
+            return {'session': None, 'latest_completed_session': None,
+                    'market_phase': session_phase(now), 'prices': {}}
+        return app.state.closes.view(now, refresh=not isinstance(base, Postgres))
+
+    @app.get('/api/rapo/history/{symbol}')
+    def history(symbol: str, limit: Annotated[int, Query(ge=1, le=1733)] = 252):
+        if symbol not in instruments:
+            raise HTTPException(404, 'Unknown study instrument')
+        if not show_prices:
+            reports = []
+        elif isinstance(base, Postgres):
+            reports = base.close_reports(limit)
+        else:
+            paths = sorted((base / 'manifests').glob('exchange-close-????-??-??.json'))[-limit:]
+            reports = [json.loads(path.read_bytes()) for path in paths]
+        records = []
+        for report in reports:
+            row = report['prices'].get(symbol, {})
+            if row.get('isin') == instruments[symbol]['isin'] and row.get('bar'):
+                records.append(dict(date=report['session'], **row['bar']))
+        return {'records': records, 'source_name': 'Official NSE daily report observations'}
+
+    @app.get('/api/rapo/saved-portfolio')
+    def saved_portfolio():
+        if not saved_file:
+            return dict(account=None, fees_paise=None, orders=[], valuation_session=None)
+        path = Path(saved_file).expanduser().resolve()
+        if not path.is_file() or any(path.with_name(path.name + suffix).exists()
+                                     for suffix in ('-wal', '-shm', '-journal')):
+            raise HTTPException(503, 'A closed paper account snapshot is required')
+        close = app.state.closes.view(datetime.now(timezone.utc))
+        try:
+            with closing(sqlite3.connect(path.as_uri() + '?mode=ro&immutable=1', uri=True)) as db:
+                db.row_factory = sqlite3.Row
+                return saved_account_at_close(db, close, instruments)
+        except sqlite3.Error as exc:
+            raise HTTPException(503, 'The paper account snapshot could not be read') from exc
+
+    @app.get('/rapo', include_in_schema=False)
+    @app.get('/rapo/', include_in_schema=False)
+    def rapo_index():
+        return RedirectResponse('/portfolio', status_code=308)
+
+    def page():
+        return FileResponse(index, headers={'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff'})
+
+    for path in PAGES:
+        app.add_api_route(path, page, methods=['GET'], include_in_schema=False)
+    app.mount('/terminal-assets', StaticFiles(directory=frontend), name='rapo-assets')
+    return app
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('command', choices=('migrate', 'observe'))
+    args = parser.parse_args()
+    base = production_store() or runtime()
+    prepare(base)
+    if args.command == 'observe':
+        now = datetime.now(timezone.utc)
+        report = tick(base, now)
+        close = {'session': None, 'latest_completed_session': None}
+        if prices_enabled(base):
+            close = ExchangeCloses(
+                base if isinstance(base, Postgres) else base / 'manifests/exchange_closes.json', catalog(),
+            ).view(now)
+        print(json.dumps({'session_phase': report['session_phase'], 'collector': report['collector'],
+                          'close_session': close['session'],
+                          'latest_completed_session': close['latest_completed_session']}))
+
+
+if __name__ == '__main__':
+    main()

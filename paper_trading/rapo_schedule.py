@@ -9,16 +9,16 @@ import tempfile
 from zoneinfo import ZoneInfo
 
 from .rapo import ROOT, snapshot
+from .rapo_db import Postgres
 
 ZONE = ZoneInfo('Asia/Kolkata')
-REGISTRY = ROOT / 'outputs/b4_9_1/v1/active_registry.json'
+CALENDAR = ROOT / 'outputs/b4_9_1/v1/exchange_calendar_revision4.json'
 CALENDAR_HASH = '835910dee13eeb7d2bc18736e8ad315e5398fccf3c3d061862d6010f13725808'
 
 
 def exchange_calendar():
-    ref = json.loads(REGISTRY.read_bytes())['calendar']
-    raw = Path(ref['file']).read_bytes()
-    if hashlib.sha256(raw).hexdigest() != CALENDAR_HASH or ref['sha256'] != CALENDAR_HASH:
+    raw = CALENDAR.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != CALENDAR_HASH:
         raise ValueError('Calendar binding mismatch')
     return json.loads(raw)
 
@@ -78,8 +78,13 @@ def tick(base, at):
     data = dict(at=at.isoformat(), session_phase=phase, collector='OFF', study=snapshot(base))
     if phase == 'POST_CLOSE':
         day = at.astimezone(ZONE).date().isoformat()
-        publish(base/'daily_reports'/f'{day}-standby.json', data, once=True)
-    publish(base/'health'/'standby.json', data)
+        if isinstance(base, Postgres):
+            base.record_observation(day, data)
+        else:
+            publish(base/'daily_reports'/f'{day}-standby.json', data, once=True)
+    if not isinstance(base, Postgres):
+        publish(base/'health'/'standby.json', data)
+    return data
 
 
 async def monitor(base):
@@ -91,20 +96,28 @@ async def monitor(base):
         await asyncio.sleep(60)
 
 
+def local_observations(base):
+    for path in sorted((base / 'daily_reports').glob('????-??-??-standby.json'))[-186:]:
+        try:
+            yield path.name[:10], json.loads(path.read_bytes())
+        except (OSError, ValueError):
+            continue
+
+
 def standby_history(base):
     """Expose existing daily study observations in chronological order."""
     rows = []
-    for path in sorted((base / 'daily_reports').glob('????-??-??-standby.json'))[-186:]:
+    reports = base.observations() if isinstance(base, Postgres) else local_observations(base)
+    for session, report in reports:
         try:
-            report = json.loads(path.read_bytes())
             observed = datetime.fromisoformat(report['at']).astimezone(ZONE)
-            if report['session_phase'] != 'POST_CLOSE' or not path.name.startswith(observed.date().isoformat()):
+            if report['session_phase'] != 'POST_CLOSE' or session != observed.date().isoformat():
                 continue
-            rows.append(dict(session=observed.date().isoformat(), observed_at=report['at'],
+            rows.append(dict(session=session, observed_at=report['at'],
                              collector=report['collector'], portfolios=[
                                  {field: row.get(field) for field in ('id', 'status', 'nav', 'cash', 'trade_count')}
                                  for row in report['study']['portfolios']
                              ]))
-        except (OSError, ValueError, KeyError, TypeError):
+        except (ValueError, KeyError, TypeError):
             continue
     return {'sessions': rows}
