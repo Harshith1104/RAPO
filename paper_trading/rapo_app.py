@@ -8,9 +8,10 @@ import json
 import os
 import sqlite3
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Literal
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
+from pydantic import BaseModel, Field
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
@@ -22,6 +23,13 @@ from .rapo_schedule import exchange_calendar, monitor, session_phase, standby_hi
 
 PAGES = ('/', '/markets', '/watchlist', '/portfolio', '/orders', '/quant', '/strategy',
          '/live-strategies', '/settings', '/rapo/portfolios', '/stocks/{symbol}')
+
+
+class PreviewInstruction(BaseModel):
+    strategy: Literal['S1', 'S2', 'S3']
+    symbol: str
+    side: Literal['BUY', 'SELL']
+    quantity: int = Field(strict=True, ge=1, le=100000)
 
 
 def catalog():
@@ -154,6 +162,37 @@ def create_app(frontend=WEB, *, storage=None):
                     'source_label': archive['source_label'], 'snapshots': snapshots}
         except (OSError, ValueError, KeyError, TypeError) as exc:
             raise HTTPException(503, 'Strategy archive review required') from exc
+
+    @app.post('/api/rapo/live-paper-preview')
+    def live_paper_preview(instruction: PreviewInstruction, request: Request):
+        # The existing private archive middleware authenticates this route.
+        token = os.environ.get('RAPO_UPSTOX_ACCESS_TOKEN')
+        if not archive_enabled or not token:
+            raise HTTPException(404, 'Private Upstox preview is disabled')
+        if request.headers.get('X-RAPO-Preview') != '1':
+            raise HTTPException(403, 'Explicit preview request required')
+        instrument = instruments.get(instruction.symbol)
+        if instrument is None:
+            raise HTTPException(404, 'Unknown study instrument')
+
+        from .rapo import CONFIG
+        from .rapo_fill import configured_costs
+        from .rapo_upstox import paper_preview
+
+        try:
+            study = snapshot(base)
+        except storage_errors as exc:
+            raise HTTPException(503, 'Study ledger review required') from exc
+        portfolio = next(row for row in study['portfolios']
+                         if row['id'] == 'RAPO-PAPER-' + instruction.strategy)
+        try:
+            costs = configured_costs(CONFIG)
+        except (KeyError, ValueError):
+            costs = None
+        result = paper_preview(token, instrument, instruction.side, instruction.quantity, costs)
+        return {**result, 'execution_enabled': False, 'strategy': instruction.strategy,
+                'gate': portfolio['status'], 'strategy_reason': portfolio['reason'],
+                'funded_capital_inr': portfolio['initial_capital_inr']}
 
     @app.get('/api/rapo/portfolios')
     def portfolios():

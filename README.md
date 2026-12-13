@@ -36,3 +36,11 @@ The pinned calendar certifies sessions through December 2026. Extend it with ver
 Public NSE price display is off by default. Use `RAPO_PUBLISH_NSE_CLOSES=1` for both services only if you have rights to retrieve and publish that data in this deployment. The chart shows verified observations as they become available. Existing workstation account state and private research archives are outside the production build. S1/S2/S3 have no funded capital, fills, or NAV to import into a fresh deployment.
 
 [Aiven TLS documentation](https://aiven.io/docs/platform/concepts/tls-ssl-certificates) · [Render Blueprints](https://render.com/docs/infrastructure-as-code) · [Render cron jobs](https://render.com/docs/cronjobs) · [NSE data usage policy](https://www.nseindia.com/static/market-data/nse-data-policy)
+
+## Private Upstox demo
+
+The portfolio page can request a private authenticated quote and preview the arithmetic for a buy or sell. Set `RAPO_UPSTOX_ACCESS_TOKEN` on the web service after obtaining a token through Upstox. Use the existing private archive login with `RAPO_ARCHIVED_ACCOUNT_ENABLED=1`. During a normal NSE session, choose S1, S2, or S3, open **Upstox paper-order preview**, and select an instrument, side, and quantity. A fresh quote may be displayed even while strategy execution is blocked. An estimate also needs a dated cost policy. The preview leaves every ledger untouched.
+
+S1 still needs a fresh qualified Ridge rank and decision cutoff. S2 additionally needs qualified calibration and covariance. S3 needs the original qualified HMM cohort and matching causal risk history. Fresh Upstox prices alone cannot meet those gates. Follow the study approval process before considering paper activation.
+
+[Mathematics for the defense](docs/rapo-mathematics.md) · [Upstox authentication](https://upstox.com/developer/api-documentation/authentication/)

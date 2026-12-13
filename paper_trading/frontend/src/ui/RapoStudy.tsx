@@ -1,3 +1,5 @@
+import {RapoLivePreview} from './RapoLivePreview';
+import type {Instrument} from '../api';
 import {lazy, Suspense, useEffect, useMemo, useState} from 'react';
 import {readApiResponse} from '../api';
 import {Icon, StatusBadge} from './primitives';
@@ -67,7 +69,7 @@ function ArchivedAllocation({portfolio}: {portfolio: Portfolio}) {
   </section>;
 }
 
-export function RapoStudy({openStock}: {openStock: (symbol: string) => void}) {
+export function RapoStudy({openStock, instruments}: {openStock: (symbol: string) => void; instruments?: Instrument[]}) {
   const [study, setStudy] = useState<Study>();
   const [history, setHistory] = useState<History>();
   const [selected, setSelected] = useState('');
@@ -132,6 +134,7 @@ export function RapoStudy({openStock}: {openStock: (symbol: string) => void}) {
             <div><dt>Paper fills</dt><dd>{portfolio.trade_count}</dd></div>
           </dl>
           <ArchivedAllocation portfolio={portfolio}/>
+          {instruments && <RapoLivePreview key={portfolio.id} strategy={portfolio.id.slice(-2)} instruments={instruments}/>}
           <h3>Holdings</h3>
           {portfolio.holdings.length ? <div className="q-table"><table><thead><tr><th>Stock</th><th>Shares</th>
             <th>Average cost</th><th>Verified mark</th></tr></thead>

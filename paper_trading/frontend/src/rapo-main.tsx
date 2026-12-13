@@ -156,7 +156,7 @@ function Terminal() {
       </>}
       {route === '/orders' && <GlassPanel><div className="mq-section-header"><h1>Order history</h1>
         <button className="q-secondary" onClick={refresh}>Refresh activity</button></div><OrdersTable activity={saved.activity}/></GlassPanel>}
-      {route === '/rapo/portfolios' && <RapoStudy openStock={openStock}/>}
+      {route === '/rapo/portfolios' && <RapoStudy openStock={openStock} instruments={instruments}/>}
       {['/strategy', '/live-strategies', '/quant'].includes(route) && <Research route={route}/>}
       {route === '/settings' && <GlassPanel><h1>Settings</h1>
         <h2>Appearance &amp; accessibility</h2>
