@@ -173,6 +173,7 @@ export function RapoStudy({openStock, instruments, liveStrategies = false}: {
             <button key={name} type="button" aria-pressed={name===tab} onClick={() => setTab(name)}>{name}</button>)}
         </div>
         {tab === 'Overview' && <>
+          {liveStrategies && instruments && <RapoLivePreview quotesOnly strategy={portfolio.id.slice(-2)} instruments={instruments}/>}
           <dl className="rt-study-metrics">
             <div><dt>Proposed capital</dt><dd>{amount(portfolio.configured_capital_inr)}</dd></div>
             <div><dt>Funded capital</dt><dd>{amount(portfolio.initial_capital_inr)}</dd></div>

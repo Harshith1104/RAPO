@@ -87,5 +87,6 @@ def paper_preview(token, instrument, side, quantity, costs=None):
     if costs is None:
         reasons.append('Dated paper cost policy required')
     return {'connection': 'Authenticated snapshot received',
-            'quote': {'price_paise': quote.price_paise, 'market_timestamp': quote.market_timestamp},
+            'quote': {'price_paise': quote.price_paise, 'market_timestamp': quote.market_timestamp,
+                      'eligible_at_request': not blockers, 'market_state': provider['market_state']},
             'estimate': estimate, 'reasons': reasons}
