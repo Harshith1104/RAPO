@@ -158,8 +158,20 @@ def create_app(frontend=WEB, *, storage=None):
                         raise ValueError('Unexpected execution status')
                     rows[s['id']] = {k: s[k] for k in ('id', 'name', 'weights', 'cash_weight', 'risk_daily', 'equity_weight', 'information_through')}
                 snapshots[date] = rows
+            evidence = archive['evidence']
+            rank = [
+                {'model': row['model'], 'mean_ic': row['mean_ic'], 'dates': row['dates'],
+                 'interval': {bound: row['interval'][bound] for bound in ('low', 'high')}}
+                for row in evidence['rank']['summary']
+            ]
+            risk = [
+                {'model': row['model'], 'gaussian_loss': row['gaussian_loss']}
+                for row in evidence['rank']['risk']
+            ]
             return {'dates': archive['dates'], 'default_date': archive['default_date'],
-                    'source_label': archive['source_label'], 'snapshots': snapshots}
+                    'source_label': archive['source_label'], 'snapshots': snapshots,
+                    'research': {'rank': rank, 'risk': risk,
+                                 'rama_x_verdict': evidence['rama_x']['historical_HMM_verdict']}}
         except (OSError, ValueError, KeyError, TypeError) as exc:
             raise HTTPException(503, 'Strategy archive review required') from exc
 

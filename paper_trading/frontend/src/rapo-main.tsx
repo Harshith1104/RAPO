@@ -11,7 +11,7 @@ import {companyNames, HoldingsTable, MarketCards, MarketTable, OrdersTable, Port
 import {EmptyState, GlassPanel, StatusBadge, TransitionRegion} from './ui/primitives';
 import {calendarStatus, ClosingPrice, ExchangeClosesProvider, PortfolioCloseReference, useCloseSnapshot} from './ui/RapoClose';
 import {RapoOverview} from './ui/RapoOverview';
-import {RapoStudy} from './ui/RapoStudy';
+import {ArchivedAllocation, RapoStudy} from './ui/RapoStudy';
 
 const TradingChart = lazy(() => import('./TradingChart').then(module => ({default: module.TradingChart})));
 const mode = 'HISTORICAL_RESEARCH';
@@ -59,12 +59,25 @@ function Stock({symbol, dark, watched, toggle}: {
   </>;
 }
 
-function Research({route}: {route: string}) {
-  const quant = route === '/quant';
+function StrategyLab() {
+  return <div className="rt-study">
+    <header className="rt-page-header"><div><h1>Strategy Lab</h1>
+      <p>Compare archived model allocations and research results.</p></div>
+      <StatusBadge tone="research">Historical research</StatusBadge>
+    </header>
+    <GlassPanel><h2>Research and qualification</h2>
+      <p>Archived targets are available for comparison. Current strategy decisions require qualified inputs and operator approval.</p>
+      <ArchivedAllocation compare/>
+      <a className="rt-link" href="/live-strategies">View live strategy readiness</a>
+    </GlassPanel>
+  </div>;
+}
+
+function QuantLab() {
   return <>
-    <div className="q-title"><div><h1>{quant ? 'Quant Lab' : route === '/strategy' ? 'Strategy Lab' : 'Live Strategies'}</h1>
-      <p>RAPO study qualification and portfolio evidence</p></div><StatusBadge tone="caution">Standby</StatusBadge></div>
-    {quant && <GlassPanel><h2>Historical research</h2><p>The archived forecasts, covariance diagnostics and HMM series require a source approved for publication.</p></GlassPanel>}
+    <div className="q-title"><div><h1>Quant Lab</h1><p>RAPO study qualification and portfolio evidence</p></div>
+      <StatusBadge tone="caution">Standby</StatusBadge></div>
+    <GlassPanel><h2>Historical research</h2><p>The archived forecasts, covariance diagnostics and HMM series require a source approved for publication.</p></GlassPanel>
     <RapoStudy openStock={symbol => {location.href = '/stocks/' + encodeURIComponent(symbol);}}/>
   </>;
 }
@@ -157,7 +170,9 @@ function Terminal() {
       {route === '/orders' && <GlassPanel><div className="mq-section-header"><h1>Order history</h1>
         <button className="q-secondary" onClick={refresh}>Refresh activity</button></div><OrdersTable activity={saved.activity}/></GlassPanel>}
       {route === '/rapo/portfolios' && <RapoStudy openStock={openStock} instruments={instruments}/>}
-      {['/strategy', '/live-strategies', '/quant'].includes(route) && <Research route={route}/>}
+      {route === '/live-strategies' && <RapoStudy liveStrategies openStock={openStock} instruments={instruments}/>}
+      {route === '/strategy' && <StrategyLab/>}
+      {route === '/quant' && <QuantLab/>}
       {route === '/settings' && <GlassPanel><h1>Settings</h1>
         <h2>Appearance &amp; accessibility</h2>
         <button className="q-secondary" onClick={() => setDark(!dark)}>Switch to {dark ? 'light' : 'dark'} theme</button>

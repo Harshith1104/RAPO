@@ -9,7 +9,7 @@ type Preview = {
   strategy_reason: string;
 };
 
-export function RapoLivePreview({strategy, instruments}: {strategy: string; instruments: Instrument[]}) {
+export function RapoLivePreview({strategy, instruments, initiallyOpen = false}: {strategy: string; instruments: Instrument[]; initiallyOpen?: boolean}) {
   const [symbol, setSymbol] = useState('RELIANCE');
   const [side, setSide] = useState('BUY');
   const [quantity, setQuantity] = useState('1');
@@ -42,7 +42,7 @@ export function RapoLivePreview({strategy, instruments}: {strategy: string; inst
     }
   }
 
-  return <details className="rt-panel">
+  return <details className="rt-panel" open={initiallyOpen || undefined}>
     <summary>Upstox paper-order preview</summary>
     <p>Request an authenticated quote and check the purchase or sale. Portfolio qualification remains in effect.</p>
     <form onSubmit={run} onChange={() => {setPreview(undefined); setError('');}}>

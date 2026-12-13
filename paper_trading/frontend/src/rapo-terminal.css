@@ -404,3 +404,15 @@
   .rt-market-strip strong { font-size: 14px; }
   .rt-market-strip > div > div > span { font-size: 11px; }
 }
+
+.rt-archived-allocation { margin-block: 24px; }
+.rt-archived-allocation .q-table { margin-block: 14px; }
+.rt-archived-allocation caption { text-align: left; font-weight: 720; padding-block: 0 8px; }
+.rt-weight { display: inline-flex; align-items: center; justify-content: flex-end; gap: 8px; white-space: nowrap; }
+.rt-weight meter { width: clamp(36px, 8vw, 110px); accent-color: var(--mq-accent); }
+.rt-strategy-evidence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  align-items: start;
+  gap: 15px;
+}
