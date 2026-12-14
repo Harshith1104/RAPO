@@ -37,9 +37,13 @@ Public NSE price display is off by default. Use `RAPO_PUBLISH_NSE_CLOSES=1` for 
 
 [Aiven TLS documentation](https://aiven.io/docs/platform/concepts/tls-ssl-certificates) · [Render Blueprints](https://render.com/docs/infrastructure-as-code) · [Render cron jobs](https://render.com/docs/cronjobs) · [NSE data usage policy](https://www.nseindia.com/static/market-data/nse-data-policy)
 
-## Private Upstox demo
+## Private Upstox market data
 
-The portfolio page can request a private authenticated quote and preview the arithmetic for a buy or sell. Set `RAPO_UPSTOX_ACCESS_TOKEN` on the web service after obtaining a token through Upstox. Use the existing private archive login with `RAPO_ARCHIVED_ACCOUNT_ENABLED=1`. During a normal NSE session, choose S1, S2, or S3, open **Upstox paper-order preview**, and select an instrument, side, and quantity. A fresh quote may be displayed even while strategy execution is blocked. An estimate also needs a dated cost policy. The preview leaves every ledger untouched.
+The home dashboard requests a read-only Upstox snapshot for NIFTY 50, the selected chart stock, and up to 20 watchlist stocks through the RAPO backend. The access token stays on the server. Upstox failures are returned as explicit states (authentication required, token rejected, access denied, rate limited, provider unavailable, or invalid response); archived NSE closes remain separately labeled and are never presented as live. The dashboard refreshes the snapshot every 30 seconds.
+
+Enable the PostgreSQL private archive with `RAPO_ARCHIVED_ACCOUNT_ENABLED=1` and configure `RAPO_ARCHIVE_USERNAME` plus `RAPO_ARCHIVE_PASSWORD`. The private archive login protects the site APIs. Keep these credentials private: Upstox market data is for your own private use and must not be shown or redistributed to other users. Set `RAPO_UPSTOX_ACCESS_TOKEN` on the web service. Upstox's current token flow requires user authorization and tokens expire; update the Render secret with a current token when it expires. The application does not store the token in Aiven or implement automatic OAuth renewal.
+
+The existing **Upstox paper-order preview** still requests a quote for an explicit instrument, side, and quantity. It leaves every ledger untouched. Current quotes do not generate live HMM classifications, satisfy portfolio qualification gates, fund portfolios, or create fills. S1, S2, and S3 remain blocked until their separate research and activation gates pass. The regime card remains labeled as historical HMM research until qualified current model inputs exist.
 
 S1 still needs a fresh qualified Ridge rank and decision cutoff. S2 additionally needs qualified calibration and covariance. S3 needs the original qualified HMM cohort and matching causal risk history. Fresh Upstox prices alone cannot meet those gates. Follow the study approval process before considering paper activation.
 

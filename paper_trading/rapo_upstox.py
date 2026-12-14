@@ -8,6 +8,14 @@ import httpx
 from .rapo_quote import instant, quote_reasons
 from .rapo_schedule import ZONE, session_phase
 
+INDEX_KEY = 'NSE_INDEX|Nifty 50'
+
+
+class UpstoxUnavailable(ValueError):
+    def __init__(self, status, message):
+        super().__init__(message)
+        self.status = status
+
 
 def milliseconds(value):
     if isinstance(value, bool):
@@ -57,11 +65,92 @@ def preview_quote(client, symbol, isin, clock=lambda: datetime.now(timezone.utc)
 
 
 def response_data(response):
-    response.raise_for_status()
+    if response.status_code >= 400:
+        status = response.status_code
+        if status == 401:
+            raise UpstoxUnavailable('TOKEN_EXPIRED_OR_INVALID', 'Upstox rejected the access token.')
+        if status == 403:
+            raise UpstoxUnavailable('ACCESS_DENIED', 'Upstox denied access to this market-data API.')
+        if status == 429:
+            raise UpstoxUnavailable('RATE_LIMITED', 'Upstox rate limit reached; retry later.')
+        if status >= 500:
+            raise UpstoxUnavailable('API_UNAVAILABLE', 'Upstox market-data service is unavailable.')
+        raise UpstoxUnavailable('UPSTREAM_REQUEST_REJECTED', f'Upstox rejected the request (HTTP {status}).')
     body = response.json()
-    if body['status'] != 'success' or not isinstance(body['data'], dict):
-        raise ValueError('Invalid Upstox response')
+    if body.get('status') != 'success' or not isinstance(body.get('data'), dict):
+        raise UpstoxUnavailable('INVALID_PROVIDER_RESPONSE', 'Upstox returned an unexpected response.')
     return body['data']
+
+
+def market_snapshot(token, instruments, symbols=(), clock=lambda: datetime.now(timezone.utc), client=None):
+    """Fetch one bounded, read-only Upstox snapshot for NIFTY 50 and requested NSE equities."""
+    if not token:
+        return dict(status='AUTHENTICATION_REQUIRED', connection='DISCONNECTED',
+                    message='Configure a current Upstox access token in the private backend environment.',
+                    checked_at=clock().isoformat(), exchange_status=None, market_state='UNKNOWN', quotes={})
+    requested = list(dict.fromkeys(symbol for symbol in symbols if symbol in instruments))[:20]
+    keys = [INDEX_KEY, *('NSE_EQ|' + instruments[symbol]['isin'] for symbol in requested)]
+    owned_client = client is None
+    if owned_client:
+        client = httpx.Client(base_url='https://api.upstox.com', timeout=8, trust_env=False,
+                              headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/json'})
+    try:
+        market = response_data(client.get('/v2/market/status/NSE'))
+        data = response_data(client.get('/v3/market-quote/quotes', params={'instrument_key': ','.join(keys)}))
+    except UpstoxUnavailable as exc:
+        return dict(status=exc.status, connection='DISCONNECTED', message=str(exc),
+                    checked_at=clock().isoformat(), exchange_status=None, market_state='UNKNOWN', quotes={})
+    except (httpx.HTTPError, OSError):
+        return dict(status='API_UNAVAILABLE', connection='DISCONNECTED',
+                    message='Could not reach the Upstox market-data service.',
+                    checked_at=clock().isoformat(), exchange_status=None, market_state='UNKNOWN', quotes={})
+    except (ValueError, KeyError, TypeError, OverflowError, InvalidOperation):
+        return dict(status='INVALID_PROVIDER_RESPONSE', connection='DISCONNECTED',
+                    message='Upstox returned incomplete or invalid market data.',
+                    checked_at=clock().isoformat(), exchange_status=None, market_state='UNKNOWN', quotes={})
+    finally:
+        if owned_client:
+            client.close()
+
+    now = clock()
+    state = market.get('status')
+    quotes = {}
+    identities = [('NIFTY 50', INDEX_KEY, 'NSE_INDEX:Nifty 50')]
+    identities.extend((symbol, 'NSE_EQ|' + instruments[symbol]['isin'], 'NSE_EQ:' + symbol)
+                      for symbol in requested)
+    try:
+        status_time = milliseconds(market['last_updated'])
+        status_fresh = (market.get('exchange') == 'NSE' and status_time <= now
+                        and status_time.astimezone(ZONE).date() == now.astimezone(ZONE).date())
+        for symbol, key, response_key in identities:
+            row = data[response_key]
+            if row.get('instrument_token') != key or (symbol != 'NIFTY 50' and row.get('symbol') != symbol):
+                raise ValueError('Upstox instrument identity mismatch')
+            price = Decimal(str(row['last_price']))
+            if not price.is_finite() or not 0 < price < 10_000_000:
+                raise ValueError('Invalid quote price')
+            traded_at = milliseconds(row['last_trade_time'])
+            provider_at = provider_time(row['timestamp'])
+            age = (now - traded_at).total_seconds()
+            live = (state == 'NORMAL_OPEN' and status_fresh and session_phase(now) == 'SCHEDULED_SESSION'
+                    and 0 <= age <= 180)
+            previous_raw = row.get('prev_close_price') or row.get('ohlc', {}).get('close') or '0'
+            previous_close = Decimal(str(previous_raw))
+            change_percent = float((price / previous_close - 1) * 100) if previous_close > 0 else None
+            quotes[symbol] = dict(price=float(price), change_percent=change_percent,
+                                  last_trade_at=traded_at.isoformat(),
+                                  provider_timestamp=provider_at.isoformat(),
+                                  instrument_key=key, freshness='LIVE' if live else 'LAST_TRADE',
+                                  age_seconds=max(0, int(age)))
+    except (ValueError, KeyError, TypeError, OverflowError, InvalidOperation):
+        return dict(status='INVALID_PROVIDER_RESPONSE', connection='DISCONNECTED',
+                    message='Upstox quote data did not match the requested instrument identities.',
+                    checked_at=now.isoformat(), exchange_status=state, market_state='UNKNOWN', quotes={})
+    return dict(status='CONNECTED', connection='CONNECTED', message='Authenticated Upstox market snapshot received.',
+                checked_at=now.isoformat(), exchange_status=state,
+                market_state='OPEN' if state == 'NORMAL_OPEN' and status_fresh else 'CLOSED_OR_UNQUALIFIED',
+                quotes=quotes, regime_status='HISTORICAL_ONLY',
+                regime_message='The saved HMM research is historical; no live regime is inferred from quote snapshots.')
 
 
 def paper_preview(token, instrument, side, quantity, costs=None):
@@ -70,10 +159,12 @@ def paper_preview(token, instrument, side, quantity, costs=None):
         with httpx.Client(base_url='https://api.upstox.com', timeout=5, trust_env=False,
                           headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/json'}) as client:
             quote, identity, provider, now = preview_quote(client, instrument['symbol'], instrument['isin'])
+    except UpstoxUnavailable as exc:
+        return {'connection': exc.status, 'quote': None, 'estimate': None, 'reasons': [str(exc)]}
     except (httpx.HTTPError, ValueError, AttributeError, TypeError, KeyError, OverflowError,
             OSError, InvalidOperation):
-        return {'connection': 'Unavailable', 'quote': None, 'estimate': None,
-                'reasons': ['Upstox quote or market status unavailable']}
+        return {'connection': 'API_UNAVAILABLE', 'quote': None, 'estimate': None,
+                'reasons': ['Could not retrieve or validate the Upstox quote and market status.']}
     blockers = quote_reasons(quote, identity, provider, now)
     reasons = [reason.replace('_', ' ').capitalize() for reason in blockers]
     estimate = None
