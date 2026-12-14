@@ -10,11 +10,22 @@ const TradingChart = lazy(() => import('../TradingChart').then(module => ({defau
 const ranges = {'1M': 21, '3M': 63, '6M': 126, '1Y': 252, '5Y': 1260};
 type Range = keyof typeof ranges;
 const compact = new Intl.NumberFormat('en-IN', {notation: 'compact', maximumFractionDigits: 2});
+type LiveSnapshot = {
+  status: string; message: string; checked_at?: string; market_state?: string;
+  exchange_status?: string; quotes: Record<string, {price: number; change_percent: number | null; last_trade_at: string; provider_timestamp: string; freshness: string}>;
+  regime_status?: string; regime_message?: string;
+};
 const date = (value?: string | null) => value
   ? new Intl.DateTimeFormat('en-IN', {dateStyle: 'medium', timeZone: 'UTC'}).format(new Date(value.slice(0, 10)))
   : '—';
 const amount = (value: number | null | undefined) => value == null ? '—' : money(value);
 const percent = (value: number) => `${value >= 0 ? '+' : ''}${value.toFixed(2)}%`;
+const providerState: Record<string, string> = {
+  AUTHENTICATION_REQUIRED: 'authentication required', TOKEN_EXPIRED_OR_INVALID: 'token expired or invalid',
+  ACCESS_DENIED: 'access denied', RATE_LIMITED: 'rate limited', API_UNAVAILABLE: 'API unavailable',
+  PRIVATE_MARKET_DATA_DISABLED: 'private access disabled', BACKEND_AUTH_REQUIRED: 'RAPO authentication required',
+  INVALID_PROVIDER_RESPONSE: 'invalid provider response', UPSTREAM_REQUEST_REJECTED: 'request rejected',
+};
 
 type Props = {
   instruments: Instrument[];
@@ -53,6 +64,22 @@ export function RapoOverview(p: Props) {
   const [range, setRange] = useState<Range>('6M');
   const [history, setHistory] = useState<{symbol: string; bars: ChartBar[]; source: string}>();
   const [failed, setFailed] = useState('');
+  const [live, setLive] = useState<LiveSnapshot>();
+  const watchKey = p.watch.join(',');
+  useEffect(() => {
+    const controller = new AbortController();
+    const fetchLive = () => {
+      const params = new URLSearchParams();
+      [...new Set([symbol, ...p.watch])].slice(0, 20).forEach(item => params.append('symbols', item));
+      fetch(`/api/rapo/market-snapshot?${params}`, {signal: controller.signal, cache: 'no-store'})
+        .then(response => response.ok ? response.json() : Promise.reject(new Error(`RAPO_API_${response.status}`)))
+        .then((data: LiveSnapshot) => {if (!controller.signal.aborted) setLive(data);})
+        .catch(error => {if (!controller.signal.aborted) setLive({status: String(error).includes('401') ? 'BACKEND_AUTH_REQUIRED' : 'API_UNAVAILABLE', message: 'RAPO could not retrieve current Upstox status.', quotes: {}});});
+    };
+    fetchLive();
+    const timer = window.setInterval(fetchLive, 30_000);
+    return () => {controller.abort();window.clearInterval(timer);};
+  }, [symbol, watchKey]);
   useEffect(() => {
     let active = true;
     rapoGet<History>(`/history/${encodeURIComponent(symbol)}?limit=1260`)
@@ -64,8 +91,10 @@ export function RapoOverview(p: Props) {
   const bars = history?.symbol === symbol ? history.bars : [];
   const lastBar = bars.at(-1);
   const savedPrice = snapshot?.prices[symbol];
+  const liveQuote = live?.status === 'CONNECTED' ? live.quotes[symbol] : undefined;
+  const chartPrice = liveQuote?.price ?? savedPrice;
   const before = snapshot?.previous_closes?.[symbol];
-  const dailyChange = savedPrice != null && before && before > 0 ? (savedPrice / before - 1) * 100 : null;
+  const dailyChange = liveQuote ? liveQuote.change_percent : savedPrice != null && before && before > 0 ? (savedPrice / before - 1) * 100 : null;
   const invested = p.account?.initialized ? p.account.positions.reduce((total, row) => total + row.cost_paise, 0) : null;
   const nav = p.account?.valuation_paise;
   const cashShare = nav && p.account ? 100 * p.account.cash_paise / nav : null;
@@ -88,9 +117,9 @@ export function RapoOverview(p: Props) {
       <span className="rt-date"><Icon name="signal"/>{snapshot?.session ? date(snapshot.session) : 'Awaiting exchange close'}</span>
     </header>
     <div className="rt-market-strip">
-      <div><span className="rt-strip-icon"><Icon name="market"/></span><div><small>Market data</small><strong>{closeLabel}</strong><span>{sourceStatus}</span></div></div>
-      <div><span className="rt-strip-icon"><Icon name="chart"/></span><div><small>NIFTY 50</small><strong>Unavailable</strong><span>Index feed unavailable</span></div></div>
-      <div><span className="rt-strip-icon"><Icon name="quant"/></span><div><small>Market regime</small><strong>{p.regime?.toLowerCase().replaceAll('_', ' ') ?? 'Unavailable'}</strong><span>{p.regimeDate ? `Research through ${date(p.regimeDate)}` : 'Saved HMM research'}</span></div></div>
+      <div><span className="rt-strip-icon"><Icon name="market"/></span><div><small>Market data</small><strong>{live?.status === 'CONNECTED' ? `Upstox · ${live.market_state === 'OPEN' ? 'connected, market open' : 'connected, market closed'}` : live ? `Upstox · ${providerState[live.status] ?? live.status.toLowerCase().replaceAll('_', ' ')}` : 'Checking Upstox…'}</strong><span>{live?.status === 'CONNECTED' ? `${closeLabel} · checked ${live.checked_at ? new Date(live.checked_at).toLocaleTimeString('en-IN', {timeZone: 'Asia/Kolkata'}) : 'just now'}` : `Historical/archive fallback · ${live?.message ?? sourceStatus}`}</span></div></div>
+      <div><span className="rt-strip-icon"><Icon name="chart"/></span><div><small>NIFTY 50</small><strong>{live?.quotes['NIFTY 50'] ? money(Math.round(live.quotes['NIFTY 50'].price * 100)) : live?.status === 'CONNECTED' ? 'No index quote returned' : live?.message ?? 'Waiting for Upstox status'}</strong><span>{live?.quotes['NIFTY 50'] ? `${live.quotes['NIFTY 50'].freshness === 'LIVE' ? 'Upstox live' : 'Last trade'} · ${new Date(live.quotes['NIFTY 50'].last_trade_at).toLocaleString('en-IN', {timeZone: 'Asia/Kolkata'})} IST` : 'NSE index quote'}</span></div></div>
+      <div><span className="rt-strip-icon"><Icon name="quant"/></span><div><small>Market regime</small><strong>{p.regime?.toLowerCase().replaceAll('_', ' ') ?? 'Historical HMM research'}</strong><span>{p.regimeDate ? `Research through ${date(p.regimeDate)}` : live?.regime_message ?? 'Live regime is not inferred from quote snapshots'}</span></div></div>
     </div>
     <div className="rt-primary">
       <Card title="Equity chart" icon="market" className="rt-chart"
@@ -103,9 +132,9 @@ export function RapoOverview(p: Props) {
         </div>}>
         <div className="rt-chart-title">
           <div><div className="rt-company">{companyNames[symbol] ?? symbol} <span>· NSE EQ</span></div>
-            <div className="rt-price-line"><div className="rt-price">{amount(savedPrice)}</div>
+            <div className="rt-price-line"><div className="rt-price">{chartPrice == null ? '—' : liveQuote ? money(Math.round(chartPrice * 100)) : amount(chartPrice)}</div>
               {dailyChange != null && <span title="Change from previous NSE close" className={`rt-change ${dailyChange >= 0 ? 'positive' : 'negative'}`}>{percent(dailyChange)}</span>}
-            </div><small>{closeLabel}</small>
+            </div><small>{liveQuote ? `Upstox ${liveQuote.freshness === 'LIVE' ? 'live quote' : 'last trade'} · ${new Date(liveQuote.last_trade_at).toLocaleString('en-IN', {timeZone: 'Asia/Kolkata'})} IST` : `Historical/archive close · ${closeLabel}${live?.status && live.status !== 'CONNECTED' ? ` · Upstox ${live.status.toLowerCase().replaceAll('_', ' ')}` : ''}`}</small>
           </div>
           <div className="rt-ranges" aria-label="Chart timeframe">{(Object.keys(ranges) as Range[]).map(item =>
             <button key={item} type="button" aria-pressed={item === range} onClick={() => setRange(item)}>{item}</button>)}</div>

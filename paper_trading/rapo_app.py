@@ -10,7 +10,7 @@ import sqlite3
 from pathlib import Path
 from typing import Annotated, Literal
 
-from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi import FastAPI, HTTPException, Query, Request, Response
 from pydantic import BaseModel, Field
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
@@ -224,6 +224,18 @@ def create_app(frontend=WEB, *, storage=None):
             return {'session': None, 'latest_completed_session': None,
                     'market_phase': session_phase(now), 'prices': {}}
         return app.state.closes.view(now, refresh=not isinstance(base, Postgres))
+
+    @app.get('/api/rapo/market-snapshot')
+    def market_snapshot_endpoint(response: Response, symbols: list[str] = Query(default=[])):
+        # Market data is fetched server-side; never send the Upstox token to the browser.
+        response.headers['Cache-Control'] = 'no-store, private'
+        from .rapo_upstox import market_snapshot
+        if not archive_enabled:
+            return {'status': 'PRIVATE_MARKET_DATA_DISABLED', 'connection': 'DISCONNECTED',
+                    'message': 'Private market-data access is disabled on this installation.',
+                    'exchange_status': None, 'market_state': 'UNKNOWN', 'quotes': {}}
+        token = os.environ.get('RAPO_UPSTOX_ACCESS_TOKEN', '').strip()
+        return market_snapshot(token, instruments, symbols)
 
     @app.get('/api/rapo/history/{symbol}')
     def history(symbol: str, limit: Annotated[int, Query(ge=1, le=1733)] = 252):
