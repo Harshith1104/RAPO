@@ -6,6 +6,8 @@ import './rapo-terminal.css';
 import type {Instrument} from './api';
 import {rapoGet, type History} from './rapoApi';
 import {useSavedPortfolio} from './useSavedPortfolio';
+import {useRapoLiveFeed} from './useRapoLiveFeed';
+import {deriveRapoValuation} from './rapoValuation';
 import {AppShell} from './ui/AppShell';
 import {companyNames, HoldingsTable, MarketCards, MarketTable, OrdersTable, PortfolioSummary} from './ui/MarketViews';
 import {EmptyState, GlassPanel, StatusBadge, TransitionRegion} from './ui/primitives';
@@ -91,8 +93,16 @@ function Terminal() {
   const [failed, setFailed] = useState(false);
   const [opaque, setOpaque] = useState(() => localStorage.getItem('rapo-opaque') === 'true');
   const [refreshFailed, setRefreshFailed] = useState(false);
+  const [chartSymbol, setChartSymbol] = useState('RELIANCE');
+  const [chartInterval, setChartInterval] = useState<1|5|15|30>(1);
   const close = useCloseSnapshot();
   const saved = useSavedPortfolio(['/', '/portfolio', '/orders'].includes(route));
+  const knownSymbols = new Set(instruments.map(item=>item.symbol));
+  const liveWatch = watch.filter(symbol=>knownSymbols.has(symbol));
+  const liveHoldings = saved.account?.positions.map(row=>row.symbol).filter(symbol=>knownSymbols.has(symbol))??[];
+  const liveFeed = useRapoLiveFeed({enabled:['/', '/portfolio', '/orders'].includes(route),chartSymbol,interval:chartInterval,
+    watch:liveWatch,holdings:liveHoldings});
+  const currentAccount = deriveRapoValuation(saved.account,liveFeed.quotes,liveFeed.status.market_state);
   const stock = route.match(/^\/stocks\/([A-Z0-9-]+)$/)?.[1];
   const market = route === '/markets' || route === '/watchlist';
 
@@ -143,14 +153,16 @@ function Terminal() {
     busy: false, exchangeClose: true, query, onlyWatch: route === '/watchlist'} as const;
   const phase = calendarStatus(close?.market_phase) ?? 'Session unconfirmed';
   return <AppShell rapo route={route} navigate={navigate} dark={dark} setDark={setDark} query={query}
-    setQuery={setQuery} mode={mode} changeMode={() => {}} locked account={saved.account}
+    setQuery={setQuery} mode={mode} changeMode={() => {}} locked account={currentAccount}
     connection={close?.session ? 'Close available' : 'Awaiting close'} marketState={phase} sourceLabel="NSE close reference · Paper only">
     {failed && <p role="alert">The study instrument list could not be loaded.</p>}
     {refreshFailed && <p role="alert">The paper account could not be refreshed.</p>}
     <TransitionRegion identity={route} className="mq-page">
-      {route === '/' && <RapoOverview instruments={instruments} watch={watch} account={saved.account}
+      {route === '/' && <RapoOverview instruments={instruments} watch={watch} account={currentAccount}
         accountSource={saved.source} activity={saved.activity} dark={dark} marketState={phase}
-        navigate={navigate} openStock={openStock}/>}
+        navigate={navigate} openStock={openStock} liveQuotes={liveFeed.quotes}
+        liveBars={liveFeed.bars} liveStatus={liveFeed.status} liveSeedSource={liveFeed.seedSource}
+        chartSymbol={chartSymbol} setChartSymbol={setChartSymbol} chartInterval={chartInterval} setChartInterval={setChartInterval}/>}
       {market && <>
         <div className="q-title"><div><h1>{route === '/markets' ? 'Markets' : 'Watchlist'}</h1><p>NSE equity closing references</p></div></div>
         <MarketCards {...marketProps}/>
@@ -163,8 +175,8 @@ function Terminal() {
         <div className="q-title"><div><h1>Portfolio</h1><p>{saved.source}</p></div></div>
         <div className="rt-study-link"><a className="rt-link" href="/rapo/portfolios">RAPO strategy portfolios</a></div>
         <PortfolioCloseReference instruments={instruments} watch={watch}/>
-        <PortfolioSummary account={saved.account} mode={mode} fees={saved.fees}/>
-        <HoldingsTable account={saved.account} choose={openStock}/>
+        <PortfolioSummary account={currentAccount} mode={mode} fees={saved.fees}/>
+        <HoldingsTable account={currentAccount} choose={openStock}/>
         <GlassPanel><h2>Recent virtual instructions</h2><OrdersTable activity={saved.activity} compact/></GlassPanel>
       </>}
       {route === '/orders' && <GlassPanel><div className="mq-section-header"><h1>Order history</h1>

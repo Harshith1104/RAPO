@@ -12,6 +12,16 @@ services:
         sync: false
       - key: RAPO_DATABASE_CA_PEM
         sync: false
+      - key: RAPO_ARCHIVED_ACCOUNT_ENABLED
+        value: '1'
+      - key: RAPO_ARCHIVE_USERNAME
+        sync: false
+      - key: RAPO_ARCHIVE_PASSWORD
+        sync: false
+      - key: RAPO_UPSTOX_ACCESS_TOKEN
+        sync: false
+      - key: UPSTOX_DATA_MODE
+        value: live
       - fromGroup: rapo-production
 
   - type: cron

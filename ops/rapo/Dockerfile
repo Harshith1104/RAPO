@@ -13,6 +13,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 RAPO_REQUIRE_POSTGRES=1
 COPY ops/rapo/requirements.txt ops/rapo/
 RUN pip install --no-cache-dir -r ops/rapo/requirements.txt
 COPY paper_trading/__init__.py paper_trading/rapo*.py paper_trading/
+COPY paper_trading/upstox_v3/ paper_trading/upstox_v3/
 COPY paper_trading/migrations/rapo/ paper_trading/migrations/rapo/
 COPY ops/rapo/study.toml ops/rapo/
 COPY EQUITY_L.csv ./

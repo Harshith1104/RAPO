@@ -4,13 +4,16 @@ from contextlib import asynccontextmanager, closing, suppress
 import asyncio
 import csv
 from datetime import datetime, timezone
+import hmac
 import json
 import os
 import sqlite3
+import time
+import uuid
 from pathlib import Path
 from typing import Annotated, Literal
 
-from fastapi import FastAPI, HTTPException, Query, Request, Response
+from fastapi import FastAPI, HTTPException, Query, Request, Response, WebSocket, WebSocketDisconnect
 from pydantic import BaseModel, Field
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
@@ -20,6 +23,7 @@ from .rapo_closes import ExchangeCloses
 from .rapo_db import Postgres, production_store
 from .rapo_portfolio_close import saved_account_at_close
 from .rapo_schedule import exchange_calendar, monitor, session_phase, standby_history, tick
+from .rapo_live import LiveFeedManager, derive_valuation
 
 PAGES = ('/', '/markets', '/watchlist', '/portfolio', '/orders', '/quant', '/strategy',
          '/live-strategies', '/settings', '/rapo/portfolios', '/stocks/{symbol}')
@@ -47,6 +51,56 @@ def catalog():
     return dict(sorted(result.items()))
 
 
+def equity_catalog():
+    """Resolve any open NSE EQ holding from the checked-in identity reference."""
+    with (ROOT / 'EQUITY_L.csv').open(newline='', encoding='utf-8-sig') as source:
+        rows = [row for row in csv.DictReader(source, skipinitialspace=True)
+                if row.get('SERIES') == 'EQ' and row.get('SYMBOL') and row.get('ISIN NUMBER')]
+    grouped = {}
+    for row in rows:
+        grouped.setdefault(row['SYMBOL'], set()).add(row['ISIN NUMBER'])
+    result = {}
+    for symbol, isins in grouped.items():
+        if len(isins) == 1:
+            isin = next(iter(isins))
+            result[symbol] = dict(symbol=symbol, series='EQ', isin=isin,
+                                  instrument_key='NSE_EQ|' + isin,
+                                  identity_as_of=None, source_name='NSE equity listing reference',
+                                  quality='IDENTITY_REFERENCE')
+    return dict(sorted(result.items()))
+
+
+def valid_archive_authorization(header, credentials):
+    import base64
+
+    scheme, _, token = (header or '').partition(' ')
+    try:
+        supplied = base64.b64decode(token, validate=True) if scheme.lower() == 'basic' else b''
+    except (ValueError, TypeError):
+        supplied = b''
+    return hmac.compare_digest(supplied, credentials)
+
+
+def archive_websocket_session(credentials, *, at=None):
+    bucket = int((time.time() if at is None else at) // 600)
+    message = f'rapo-private-websocket-v1:{bucket}'.encode()
+    signature = hmac.new(credentials, message, 'sha256').hexdigest()
+    return f'{bucket}.{signature}'
+
+
+def valid_archive_websocket_session(cookie, credentials, *, at=None):
+    try:
+        raw_bucket, supplied = cookie.split('.', 1)
+        bucket = int(raw_bucket)
+        current = int((time.time() if at is None else at) // 600)
+    except (AttributeError, ValueError, TypeError):
+        return False
+    if bucket not in (current, current - 1):
+        return False
+    expected = archive_websocket_session(credentials, at=bucket * 600).split('.', 1)[1]
+    return hmac.compare_digest(supplied, expected)
+
+
 def prices_enabled(base):
     return not isinstance(base, Postgres) or os.environ.get('RAPO_PUBLISH_NSE_CLOSES') == '1'
 
@@ -65,6 +119,7 @@ def create_app(frontend=WEB, *, storage=None):
         raise RuntimeError('Build the RAPO frontend with ops/rapo/build_frontend.sh')
     base = storage if storage is not None else production_store() or runtime()
     instruments = catalog()
+    all_equities = equity_catalog()
     show_prices = prices_enabled(base)
     storage_errors = (RuntimeError, ValueError, OSError, sqlite3.Error)
     if isinstance(base, Postgres):
@@ -73,31 +128,31 @@ def create_app(frontend=WEB, *, storage=None):
     saved_file = os.environ.get('RAPO_SAVED_ACCOUNT_PATH') if not isinstance(base, Postgres) else None
     archive_enabled = (isinstance(base, Postgres) and
                        os.environ.get('RAPO_ARCHIVED_ACCOUNT_ENABLED') == '1')
+    archive_credentials = b''
     if archive_enabled:
-        import base64
-        import hmac
-
         archive_user = os.environ.get('RAPO_ARCHIVE_USERNAME', '')
         archive_password = os.environ.get('RAPO_ARCHIVE_PASSWORD', '')
         if not archive_user or ':' in archive_user or len(archive_password) < 16:
             raise RuntimeError('Configure archive access credentials before enabling the account archive')
         archive_credentials = (archive_user + ':' + archive_password).encode('utf-8')
-
+    live_mode = os.environ.get('UPSTOX_DATA_MODE', '').strip().lower() == 'live'
+    upstox_token = os.environ.get('RAPO_UPSTOX_ACCESS_TOKEN', '').strip()
+    live_feed = LiveFeedManager(all_equities, upstox_token, enabled=archive_enabled and live_mode)
+    if archive_enabled:
         async def archive_auth(request, call_next):
             # Render health probes must continue to work without credentials.
             if request.url.path == '/healthz':
                 return await call_next(request)
-            scheme, _, token = request.headers.get('authorization', '').partition(' ')
-            try:
-                supplied = base64.b64decode(token, validate=True) if scheme.lower() == 'basic' else b''
-            except ValueError:
-                supplied = b''
-            if not hmac.compare_digest(supplied, archive_credentials):
+            if not valid_archive_authorization(request.headers.get('authorization'), archive_credentials):
                 return JSONResponse({'detail': 'Authentication required'}, status_code=401,
                                     headers={'WWW-Authenticate': 'Basic realm="RAPO private archive"',
                                              'Cache-Control': 'no-store'})
             response = await call_next(request)
             response.headers['Cache-Control'] = 'no-store'
+            forwarded_proto = request.headers.get('x-forwarded-proto', '').split(',')[0].strip().lower()
+            response.set_cookie('_rapo_ws', archive_websocket_session(archive_credentials), max_age=600, httponly=True,
+                                secure=request.url.scheme == 'https' or forwarded_proto == 'https',
+                                samesite='strict', path='/api/rapo/live-feed')
             return response
 
     @asynccontextmanager
@@ -107,18 +162,24 @@ def create_app(frontend=WEB, *, storage=None):
             ExchangeCloses, base if isinstance(base, Postgres) else base / 'manifests/exchange_closes.json',
             instruments,
         )
+        await live_feed.start()
         if isinstance(base, Postgres):
-            yield
+            try:
+                yield
+            finally:
+                await live_feed.stop()
         else:
             task = asyncio.create_task(monitor(base))
             try:
                 yield
             finally:
+                await live_feed.stop()
                 task.cancel()
                 with suppress(asyncio.CancelledError):
                     await task
 
     app = FastAPI(title='RAPO — Regime-Adaptive Portfolio Optimization', lifespan=lifespan)
+    app.state.live_feed = live_feed
     if archive_enabled:
         app.middleware('http')(archive_auth)
 
@@ -230,12 +291,58 @@ def create_app(frontend=WEB, *, storage=None):
         # Market data is fetched server-side; never send the Upstox token to the browser.
         response.headers['Cache-Control'] = 'no-store, private'
         from .rapo_upstox import market_snapshot
-        if not archive_enabled:
+        if not archive_enabled or not live_mode:
             return {'status': 'PRIVATE_MARKET_DATA_DISABLED', 'connection': 'DISCONNECTED',
                     'message': 'Private market-data access is disabled on this installation.',
                     'exchange_status': None, 'market_state': 'UNKNOWN', 'quotes': {}}
-        token = os.environ.get('RAPO_UPSTOX_ACCESS_TOKEN', '').strip()
-        return market_snapshot(token, instruments, symbols)
+        return market_snapshot(upstox_token, all_equities, symbols)
+
+    @app.websocket('/api/rapo/live-feed')
+    async def live_market_feed(websocket: WebSocket):
+        cookie = websocket.cookies.get('_rapo_ws', '')
+        cookie_valid = valid_archive_websocket_session(cookie, archive_credentials) if archive_enabled else False
+        if not archive_enabled or not (valid_archive_authorization(
+                websocket.headers.get('authorization'), archive_credentials) or cookie_valid):
+            await websocket.close(code=4401)
+            return
+        await websocket.accept()
+        if not live_feed.enabled:
+            await websocket.send_json(dict(type='status', status=live_feed.public_status()))
+            await websocket.close(code=1008)
+            return
+        client_id = uuid.uuid4().hex
+        queue = live_feed.register(client_id)
+        await websocket.send_json(dict(type='status', status=live_feed.public_status()))
+        receive_task = asyncio.create_task(websocket.receive_json())
+        queue_task = asyncio.create_task(queue.get())
+        try:
+            while True:
+                done, _ = await asyncio.wait((receive_task, queue_task),
+                                             return_when=asyncio.FIRST_COMPLETED)
+                if receive_task in done:
+                    try:
+                        request = receive_task.result()
+                    except WebSocketDisconnect:
+                        break
+                    if not isinstance(request, dict) or request.get('type') != 'subscribe':
+                        await websocket.close(code=1008)
+                        break
+                    try:
+                        await live_feed.configure(client_id, request)
+                    except ValueError:
+                        await websocket.close(code=1008)
+                        break
+                    receive_task = asyncio.create_task(websocket.receive_json())
+                if queue_task in done:
+                    await websocket.send_json(queue_task.result())
+                    queue_task = asyncio.create_task(queue.get())
+        except (WebSocketDisconnect, RuntimeError):
+            pass
+        finally:
+            receive_task.cancel()
+            queue_task.cancel()
+            await asyncio.gather(receive_task, queue_task, return_exceptions=True)
+            await live_feed.unregister(client_id)
 
     @app.get('/api/rapo/history/{symbol}')
     def history(symbol: str, limit: Annotated[int, Query(ge=1, le=1733)] = 252):
@@ -267,7 +374,22 @@ def create_app(frontend=WEB, *, storage=None):
             except storage_errors as exc:
                 raise HTTPException(503, 'Saved archive review required') from exc
             if row:
-                return row[0]
+                payload = row[0]
+                if live_feed.enabled:
+                    from .rapo_upstox import market_snapshot
+                    account = payload.get('account') if isinstance(payload, dict) else None
+                    symbols = [position.get('symbol') for position in account.get('positions', [])
+                               if isinstance(position, dict)] if isinstance(account, dict) else []
+                    snapshot_now = market_snapshot(upstox_token, all_equities, symbols)
+                    if isinstance(account, dict):
+                        valued = derive_valuation(account, snapshot_now.get('quotes', {}),
+                                                  snapshot_now.get('market_state'),
+                                                  now=datetime.now(timezone.utc))
+                        payload = {**payload, 'account': valued,
+                                   'valuation_source': 'UPSTOX_V3_LAST_TRADE' if valued and
+                                   valued.get('valuation_status') == 'COMPLETE_LAST_TRADE' else
+                                   'UPSTOX_V3_MARKET_DATA'}
+                return payload
         if not saved_file:
             return dict(account=None, fees_paise=None, orders=[], valuation_session=None)
         path = Path(saved_file).expanduser().resolve()
@@ -278,7 +400,16 @@ def create_app(frontend=WEB, *, storage=None):
         try:
             with closing(sqlite3.connect(path.as_uri() + '?mode=ro&immutable=1', uri=True)) as db:
                 db.row_factory = sqlite3.Row
-                return saved_account_at_close(db, close, instruments)
+                payload = saved_account_at_close(db, close, instruments)
+                if live_feed.enabled and payload.get('account'):
+                    from .rapo_upstox import market_snapshot
+                    symbols = [position['symbol'] for position in payload['account']['positions']]
+                    snapshot_now = market_snapshot(upstox_token, all_equities, symbols)
+                    payload['account'] = derive_valuation(payload['account'], snapshot_now.get('quotes', {}),
+                                                          snapshot_now.get('market_state'),
+                                                          now=datetime.now(timezone.utc))
+                    payload['valuation_source'] = 'UPSTOX_V3_MARKET_DATA'
+                return payload
         except sqlite3.Error as exc:
             raise HTTPException(503, 'The paper account snapshot could not be read') from exc
 

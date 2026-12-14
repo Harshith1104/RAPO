@@ -133,6 +133,19 @@
 .rt-market-strip strong { display: block; font-size: 15px; text-transform: none; overflow-wrap: anywhere; }
 .rt-market-strip > div > div > span, .rt-muted { color: var(--mq-muted); font-size: 13px; }
 .rt-market-strip > div > div > span { text-transform: capitalize; }
+.rt-portfolio-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--mq-line);
+  border-radius: 12px;
+  background: var(--mq-surface);
+}
+.rt-portfolio-strip > div { display: grid; gap: 4px; min-width: 0; }
+.rt-portfolio-strip small { color: var(--mq-muted); font-size: 12px; }
+.rt-portfolio-strip strong { font-size: 16px; overflow-wrap: anywhere; }
+.rt-portfolio-strip > p { grid-column: 1 / -1; margin: 0; color: var(--mq-muted); font-size: 12px; }
 .rt-strip-icon, .rt-strategy-top > .mq-icon {
   flex: 0 0 auto;
   border-radius: 8px;
@@ -403,6 +416,8 @@
   .rt-market-strip > div { padding: 8px 11px; }
   .rt-market-strip strong { font-size: 14px; }
   .rt-market-strip > div > div > span { font-size: 11px; }
+  .rt-portfolio-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 10px; gap: 9px; }
+  .rt-portfolio-strip strong { font-size: 14px; }
 }
 
 .rt-archived-allocation { margin-block: 24px; }

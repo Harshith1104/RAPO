@@ -83,12 +83,14 @@ def response_data(response):
 
 
 def market_snapshot(token, instruments, symbols=(), clock=lambda: datetime.now(timezone.utc), client=None):
-    """Fetch one bounded, read-only Upstox snapshot for NIFTY 50 and requested NSE equities."""
+    """Fetch a bounded, identity-checked Upstox snapshot for NIFTY and every requested equity."""
     if not token:
         return dict(status='AUTHENTICATION_REQUIRED', connection='DISCONNECTED',
                     message='Configure a current Upstox access token in the private backend environment.',
                     checked_at=clock().isoformat(), exchange_status=None, market_state='UNKNOWN', quotes={})
-    requested = list(dict.fromkeys(symbol for symbol in symbols if symbol in instruments))[:20]
+    requested = list(dict.fromkeys(symbol for symbol in symbols if symbol in instruments))
+    omitted = requested[500:]
+    requested = requested[:500]
     keys = [INDEX_KEY, *('NSE_EQ|' + instruments[symbol]['isin'] for symbol in requested)]
     owned_client = client is None
     if owned_client:
@@ -96,7 +98,13 @@ def market_snapshot(token, instruments, symbols=(), clock=lambda: datetime.now(t
                               headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/json'})
     try:
         market = response_data(client.get('/v2/market/status/NSE'))
-        data = response_data(client.get('/v3/market-quote/quotes', params={'instrument_key': ','.join(keys)}))
+        data = {}
+        # The quote endpoint has a bounded request size. Batch conservatively and
+        # preserve the full portfolio symbol set across requests.
+        for offset in range(0, len(keys), 20):
+            part = keys[offset:offset + 20]
+            data.update(response_data(client.get('/v3/market-quote/quotes',
+                                                  params={'instrument_key': ','.join(part)})))
     except UpstoxUnavailable as exc:
         return dict(status=exc.status, connection='DISCONNECTED', message=str(exc),
                     checked_at=clock().isoformat(), exchange_status=None, market_state='UNKNOWN', quotes={})
@@ -115,6 +123,7 @@ def market_snapshot(token, instruments, symbols=(), clock=lambda: datetime.now(t
     now = clock()
     state = market.get('status')
     quotes = {}
+    missing_quotes = []
     identities = [('NIFTY 50', INDEX_KEY, 'NSE_INDEX:Nifty 50')]
     identities.extend((symbol, 'NSE_EQ|' + instruments[symbol]['isin'], 'NSE_EQ:' + symbol)
                       for symbol in requested)
@@ -122,8 +131,14 @@ def market_snapshot(token, instruments, symbols=(), clock=lambda: datetime.now(t
         status_time = milliseconds(market['last_updated'])
         status_fresh = (market.get('exchange') == 'NSE' and status_time <= now
                         and status_time.astimezone(ZONE).date() == now.astimezone(ZONE).date())
+        market_state = ('OPEN' if state == 'NORMAL_OPEN' and status_fresh else
+                        'CLOSED' if state in ('NORMAL_CLOSE', 'CLOSING_END') and status_fresh else 'UNKNOWN')
         for symbol, key, response_key in identities:
-            row = data[response_key]
+            row = data.get(response_key)
+            if row is None:
+                if symbol != 'NIFTY 50':
+                    missing_quotes.append(symbol)
+                continue
             if row.get('instrument_token') != key or (symbol != 'NIFTY 50' and row.get('symbol') != symbol):
                 raise ValueError('Upstox instrument identity mismatch')
             price = Decimal(str(row['last_price']))
@@ -137,7 +152,8 @@ def market_snapshot(token, instruments, symbols=(), clock=lambda: datetime.now(t
             previous_raw = row.get('prev_close_price') or row.get('ohlc', {}).get('close') or '0'
             previous_close = Decimal(str(previous_raw))
             change_percent = float((price / previous_close - 1) * 100) if previous_close > 0 else None
-            quotes[symbol] = dict(price=float(price), change_percent=change_percent,
+            paise = int((price * 100).to_integral_value(rounding=ROUND_HALF_UP))
+            quotes[symbol] = dict(price=float(price), price_paise=paise, change_percent=change_percent,
                                   last_trade_at=traded_at.isoformat(),
                                   provider_timestamp=provider_at.isoformat(),
                                   instrument_key=key, freshness='LIVE' if live else 'LAST_TRADE',
@@ -145,11 +161,13 @@ def market_snapshot(token, instruments, symbols=(), clock=lambda: datetime.now(t
     except (ValueError, KeyError, TypeError, OverflowError, InvalidOperation):
         return dict(status='INVALID_PROVIDER_RESPONSE', connection='DISCONNECTED',
                     message='Upstox quote data did not match the requested instrument identities.',
-                    checked_at=now.isoformat(), exchange_status=state, market_state='UNKNOWN', quotes={})
+                checked_at=now.isoformat(), exchange_status=state, market_state='UNKNOWN', quotes={},
+                omitted_symbols=omitted, missing_quotes=missing_quotes)
     return dict(status='CONNECTED', connection='CONNECTED', message='Authenticated Upstox market snapshot received.',
                 checked_at=now.isoformat(), exchange_status=state,
-                market_state='OPEN' if state == 'NORMAL_OPEN' and status_fresh else 'CLOSED_OR_UNQUALIFIED',
-                quotes=quotes, regime_status='HISTORICAL_ONLY',
+                market_state=market_state,
+                quotes=quotes, omitted_symbols=omitted, missing_quotes=missing_quotes,
+                regime_status='HISTORICAL_ONLY',
                 regime_message='The saved HMM research is historical; no live regime is inferred from quote snapshots.')
 
 
