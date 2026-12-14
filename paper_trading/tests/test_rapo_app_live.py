@@ -1,6 +1,7 @@
 """Standalone RAPO local startup and private market-data WebSocket contract tests."""
 from contextlib import asynccontextmanager
 import base64
+from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
@@ -9,6 +10,18 @@ from starlette.websockets import WebSocketDisconnect
 from paper_trading.rapo_app import (archive_websocket_session, create_app, equity_catalog,
                                     valid_archive_authorization, valid_archive_websocket_session)
 from paper_trading.rapo_db import Postgres
+
+
+def test_v3_protobuf_sources_are_in_docker_build_context():
+    root = Path(__file__).resolve().parents[2]
+    required = ('paper_trading/upstox_v3/MarketDataFeed.proto',
+                'paper_trading/upstox_v3/MarketDataFeed_pb2.py')
+    docker_ignore = (root / 'ops/rapo/Dockerfile.dockerignore').read_text().splitlines()
+    dockerfile = (root / 'ops/rapo/Dockerfile').read_text()
+    for name in required:
+        assert (root / name).is_file()
+        assert '!' + name in docker_ignore
+    assert 'COPY paper_trading/upstox_v3/ paper_trading/upstox_v3/' in dockerfile
 
 
 def test_exchange_identity_catalog_includes_held_symbols_outside_study_universe():
